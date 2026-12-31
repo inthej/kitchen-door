@@ -1,19 +1,20 @@
 """
 숫자 세기 — CLAUDE.md 1단계
 
-인천/부평/송도의 AI 추천 식당(젠랭크)을 받아 식약처 자료와 맞춘다.
-결과:
-  - data/genrank_<날짜>.json       : 젠랭크 원본 (지역·질문·AI 답변·엔티티)
-  - data/mfds_i2630_<날짜>.json    : 식약처 행정처분 (인천 필터)
-  - data/mfds_c004_<날짜>.json     : 식약처 위생등급 (인천 필터)
-  - data/matches_<날짜>.csv        : 사람이 눈으로 확인할 매칭 후보
-  - data/summary_<날짜>.json       : 숫자 요약 (몇 곳, 몇 편 등)
+젠랭크 AI 추천 식당을 받아 식약처 자료와 맞춘다. 지역은 CLI 로 지정 (기본 인천 trio).
+결과 파일명에 label 포함:
+  - data/genrank_<label>_<날짜>.json       : 젠랭크 원본
+  - data/mfds_i2630_<label>_<날짜>.json    : 식약처 행정처분 (주소 필터)
+  - data/mfds_c004_<label>_<날짜>.json     : 식약처 위생등급 (주소 필터)
+  - data/matches_<label>_<날짜>.csv        : 사람이 눈으로 확인할 매칭 후보
+  - data/summary_<label>_<날짜>.json       : 숫자 요약
 
-사용:
-  uv run scripts/count.py              # 전체 (A → B → 매칭)
-  uv run scripts/count.py genrank      # 파트 A만
-  uv run scripts/count.py mfds         # 파트 B의 식약처 다운만
-  uv run scripts/count.py match        # 저장된 자료로 매칭/요약만
+사용 (레포 루트에서):
+  uv run --project backend backend/scripts/count.py                  # 인천 전체 (기본)
+  uv run --project backend backend/scripts/count.py genrank          # 파트 A만
+  uv run --project backend backend/scripts/count.py --label wider \\
+     --regions seoul-gangnam,seoul-mapo,busan-seomyeon \\
+     --mfds-filter "서울|부산"                                        # 지역 넓혀 재조사
 
 규칙 (CLAUDE.md "꼭 지킬 것"):
   - 키는 .env 에만. 로그·에러에 URL 원문 찍지 않기 (식약처는 URL에 키).
@@ -43,12 +44,15 @@ for _s in (sys.stdout, sys.stderr):
     if hasattr(_s, "reconfigure") and (_s.encoding or "").lower() != "utf-8":
         _s.reconfigure(encoding="utf-8")
 
-ROOT = Path(__file__).resolve().parent.parent
+# 레포 루트: backend/scripts/count.py → parent.parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 DATA = ROOT / "data"
 DATA.mkdir(exist_ok=True)
 
-# 인천 세 곳. slug 는 /regions 응답에서 매칭.
-INCHEON_SLUGS = ("incheon", "incheon-bupyeong", "incheon-songdo")
+# 기본 조사 지역 — 인천 세 곳 (CLAUDE.md 1단계). CLI 로 override.
+DEFAULT_REGION_SLUGS = ("incheon", "incheon-bupyeong", "incheon-songdo")
+DEFAULT_LABEL = "incheon"
+DEFAULT_MFDS_FILTER = "인천"
 CATEGORY_KEY = "places-dining"
 
 # 하루 100 한도 (일반 키). 이걸 넘을 것 같으면 중단하고 사람에게 물어본다.
@@ -122,7 +126,7 @@ def genrank_get(
     return r.json()
 
 
-def fetch_genrank(date: str) -> dict:
+def fetch_genrank(date: str, label: str, region_slugs: tuple[str, ...]) -> dict:
     api_key = os.environ.get("GENRANK_API_KEY")
     if not api_key:
         sys.exit(".env 에 GENRANK_API_KEY 가 없음")
@@ -132,10 +136,10 @@ def fetch_genrank(date: str) -> dict:
 
     with httpx.Client(headers=headers) as client:
         # 1) 지역 목록
-        print("[젠랭크] /regions 호출")
+        print(f"[젠랭크][{label}] /regions 호출 ({len(region_slugs)}곳 대상)")
         regions_resp = genrank_get(client, "/regions", {"language": "ko"}, budget)
         all_regions = regions_resp.get("regions", [])
-        wanted = {slug: None for slug in INCHEON_SLUGS}
+        wanted = {slug: None for slug in region_slugs}
         for r in all_regions:
             if r.get("slug") in wanted:
                 wanted[r["slug"]] = r
@@ -241,7 +245,7 @@ def fetch_genrank(date: str) -> dict:
         "results": region_results,
         "api_calls_used": budget.used,
     }
-    path = DATA / f"genrank_{date}.json"
+    path = DATA / f"genrank_{label}_{date}.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\n저장: {path}  (API 호출 {budget.used}회)")
     return out
@@ -285,8 +289,8 @@ def _parse_mfds_date(s: str | None) -> dt.date | None:
         return None
 
 
-def mfds_fetch_service(service: str, date: str) -> list[dict]:
-    """식약처 OpenAPI 한 서비스 전체를 받아 '인천' 주소만 반환.
+def mfds_fetch_service(service: str, date: str, label: str, addr_filter: str) -> list[dict]:
+    """식약처 OpenAPI 한 서비스 전체를 받아 주소 필터(정규식) 통과하는 행만 반환.
     CLAUDE.md: I2630 은 공개기한(PUBLIC_DT) 지난 것 제외.
     """
     api_key = os.environ.get("FOODSAFETY_API_KEY")
@@ -296,6 +300,7 @@ def mfds_fetch_service(service: str, date: str) -> list[dict]:
     fields = MFDS_FIELDS[service]
     today = _parse_mfds_date(today_kst())
     assert today is not None
+    addr_re = re.compile(addr_filter)
 
     rows: list[dict] = []
     page = 1
@@ -326,7 +331,7 @@ def mfds_fetch_service(service: str, date: str) -> list[dict]:
                 break
             for row in batch:
                 addr = row.get(fields["addr"], "") or ""
-                if "인천" not in addr:
+                if not addr_re.search(addr):
                     continue
                 if "public_end" in fields:
                     pend = _parse_mfds_date(row.get(fields["public_end"]))
@@ -336,8 +341,8 @@ def mfds_fetch_service(service: str, date: str) -> list[dict]:
                 rows.append(row)
             got = len(batch)
             print(
-                f"[식약처 {service}] {start}~{end} 수신 {got}건 "
-                f"→ 인천 누적 {len(rows)}"
+                f"[식약처 {service}][{label}] {start}~{end} 수신 {got}건 "
+                f"→ 필터({addr_filter}) 누적 {len(rows)}"
                 + (f", 공개기한 지난 제외 {hidden_by_public_end}" if "public_end" in fields else "")
             )
             if got < page_size or (total_count and end >= total_count):
@@ -345,15 +350,15 @@ def mfds_fetch_service(service: str, date: str) -> list[dict]:
             page += page_size
             time.sleep(0.5)
 
-    path = DATA / f"mfds_{service.lower()}_{date}.json"
+    path = DATA / f"mfds_{service.lower()}_{label}_{date}.json"
     path.write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"저장: {path}  ({len(rows)}건, 인천만)")
+    print(f"저장: {path}  ({len(rows)}건, 필터={addr_filter})")
     return rows
 
 
-def fetch_mfds(date: str) -> dict:
-    i2630 = mfds_fetch_service("I2630", date)
-    c004 = mfds_fetch_service("C004", date)
+def fetch_mfds(date: str, label: str, addr_filter: str) -> dict:
+    i2630 = mfds_fetch_service("I2630", date, label, addr_filter)
+    c004 = mfds_fetch_service("C004", date, label, addr_filter)
     return {"I2630": i2630, "C004": c004}
 
 
@@ -426,10 +431,10 @@ def count_hygiene_mentions(genrank: dict) -> dict:
     return per_region
 
 
-def match_and_summarize(date: str) -> None:
-    genrank = json.loads((DATA / f"genrank_{date}.json").read_text(encoding="utf-8"))
-    i2630 = json.loads((DATA / f"mfds_i2630_{date}.json").read_text(encoding="utf-8"))
-    c004 = json.loads((DATA / f"mfds_c004_{date}.json").read_text(encoding="utf-8"))
+def match_and_summarize(date: str, label: str, region_slugs: tuple[str, ...]) -> None:
+    genrank = json.loads((DATA / f"genrank_{label}_{date}.json").read_text(encoding="utf-8"))
+    i2630 = json.loads((DATA / f"mfds_i2630_{label}_{date}.json").read_text(encoding="utf-8"))
+    c004 = json.loads((DATA / f"mfds_c004_{label}_{date}.json").read_text(encoding="utf-8"))
 
     def index_mfds(rows: list[dict], name_field: str) -> dict[str, list[dict]]:
         idx: dict[str, list[dict]] = {}
@@ -447,7 +452,7 @@ def match_and_summarize(date: str) -> None:
     i2630_names = list(i2630_idx.keys())
     c004_names = list(c004_idx.keys())
 
-    out_path = DATA / f"matches_{date}.csv"
+    out_path = DATA / f"matches_{label}_{date}.csv"
     import csv
 
     ai_restaurants = list(iter_ai_restaurants(genrank))
@@ -504,7 +509,7 @@ def match_and_summarize(date: str) -> None:
         "ai_restaurants_total": total_ai,
         "ai_restaurants_per_region": {
             slug: sum(1 for ai in ai_restaurants if ai["region_slug"] == slug)
-            for slug in INCHEON_SLUGS
+            for slug in region_slugs
         },
         "matches_name_fuzzy_>=85": matched_total,
         "hygiene_mentions_per_region": hygiene,
@@ -515,7 +520,7 @@ def match_and_summarize(date: str) -> None:
             "1~4곳이면 지역 넓혀 다시, 0이면 멈추고 상의"
         ),
     }
-    s_path = DATA / f"summary_{date}.json"
+    s_path = DATA / f"summary_{label}_{date}.json"
     s_path.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\n요약: {s_path}")
     print(json.dumps(summary, ensure_ascii=False, indent=2))
@@ -534,14 +539,31 @@ def main() -> None:
         choices=["all", "genrank", "mfds", "match"],
     )
     parser.add_argument("--date", default=today_kst(), help="YYYY-MM-DD (기본: 오늘 KST)")
+    parser.add_argument(
+        "--label",
+        default=DEFAULT_LABEL,
+        help="데이터 라벨 (파일명에 포함). 기본: incheon",
+    )
+    parser.add_argument(
+        "--regions",
+        default=",".join(DEFAULT_REGION_SLUGS),
+        help="콤마로 구분된 GenRank region slug. 기본: 인천 trio",
+    )
+    parser.add_argument(
+        "--mfds-filter",
+        default=DEFAULT_MFDS_FILTER,
+        help="식약처 주소 필터 정규식. 기본: '인천'. 여러 지역: '서울|부산'",
+    )
     args = parser.parse_args()
 
+    region_slugs = tuple(s.strip() for s in args.regions.split(",") if s.strip())
+
     if args.step in ("all", "genrank"):
-        fetch_genrank(args.date)
+        fetch_genrank(args.date, args.label, region_slugs)
     if args.step in ("all", "mfds"):
-        fetch_mfds(args.date)
+        fetch_mfds(args.date, args.label, args.mfds_filter)
     if args.step in ("all", "match"):
-        match_and_summarize(args.date)
+        match_and_summarize(args.date, args.label, region_slugs)
 
 
 if __name__ == "__main__":

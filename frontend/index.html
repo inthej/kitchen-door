@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17604B">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="주방 문">
+<title>주방 문 열어 봐</title>
+<meta name="claude:search" content="주방 문 열어 봐는 AI가 추천한 식당을 고르고 주방 문을 손으로 밀어 여는 웹앱 시연판입니다. 문이 열리면 위생 처분 기록 유무가 주문표 모양으로 나오고, 근처 위생 인증 식당으로 바꾸거나 일행에게 보낼 문장을 복사합니다. 흰 타일 벽과 스테인리스 여닫이문 디자인이며 식당 위생 조회, 맛집 확인 앱으로도 부를 수 있습니다. 전국 75개 지역을 동네 이름으로 검색할 수 있습니다. 모든 식당은 예시입니다.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* 배치: 왼쪽 식당 목록, 오른쪽 주방 문과 주문표. 폰에서는 한 줄. 힘은 문 하나에만. 폰에서는 식당을 옆으로 넘기고 바로 아래 문이 보인다. 넓은 화면은 두 칸. 한 가지 밝은 테마로 고정. */
+:root{color-scheme:light;--tile:#E3EDEA;--grout:#D2E0DB;--card:#FFFFFF;--ink:#13241F;--soft:#4C625B;--green:#17604B;--tomato:#C5321E;--mustard:#F4BE2A;--line:#B9CBC5;--f-d:"Jua","Noto Sans KR",sans-serif;--f-b:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--tile);background-image:linear-gradient(var(--grout) 2px,transparent 2px),linear-gradient(90deg,var(--grout) 2px,transparent 2px);background-size:56px 56px;color:var(--ink);font:16px/1.6 var(--f-b)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px 32px}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+h1,h2,p{margin:0}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--tomato);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.demo{background:var(--mustard);font-size:14px;font-weight:500;text-align:center;padding:7px 16px}
+.head{padding:18px 0 14px}
+.head h1{font:400 34px/1.1 var(--f-d);color:var(--green)}
+.head p{font-size:16px;margin-top:8px;max-width:34em}
+@media(max-width:760px){.head{padding:12px 0 10px}.head h1{font-size:28px}.head p:not(.fact){display:none}.head .fact{margin-top:2px}}
+.fact{margin-top:12px;font-size:15px;color:var(--soft)}
+.fact b{color:var(--tomato);font-size:19px;font-variant-numeric:tabular-nums}
+</style>
+<div class="demo">시연판 · 식당과 기록은 모두 지어낸 예시입니다</div>
+<div class="wrap">
+<header class="head" id="head">
+  <h1>주방 문 열어 봐</h1>
+  <p>AI가 추천한 식당, 예약하기 전에 주방 문부터 열어 보세요.</p>
+  <p class="fact" id="fact"></p>
+</header>
+
+<style>
+.main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:20px;align-items:start}
+.panel{background:var(--card);border:2px solid var(--ink);border-radius:8px;padding:16px}
+.panel h2{font-size:17px;font-weight:700;margin-bottom:10px}
+.panel label{display:block;font-size:14px;color:var(--soft)}
+#q{width:100%;height:46px;margin-top:4px;padding:0 12px;border:1.5px solid var(--ink);border-radius:6px;background:#fff}
+.areas{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
+.areas button{min-height:40px;padding:0 14px;border:1.5px solid var(--line);border-radius:6px;background:#fff;font-size:14px}
+.areas button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+#sel{width:100%;height:46px;margin-top:4px;padding:0 10px;border:1.5px solid var(--line);border-radius:6px;background:#fff;font:inherit;color:inherit}
+.here{font-weight:700;margin:14px 0 6px}
+.list{display:grid}
+.shop{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;text-align:left;padding:11px 10px;border:0;border-top:1px solid var(--line);background:none}
+.shop:hover{background:#F1F7F5}
+.shop[aria-pressed=true]{background:#DCECE6;box-shadow:inset 5px 0 0 var(--green)}
+.shop b{font-size:16px}.shop small{font-size:13px;color:var(--soft);grid-column:1}
+.shop em{font-style:normal;font-size:13px;font-weight:500;grid-row:1/3;grid-column:2;align-self:center;white-space:nowrap}
+@media(max-width:760px){
+.main{grid-template-columns:minmax(0,1fr);gap:12px}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) 7.4em;gap:8px;padding:12px}
+.panel h2,.panel label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#q,#sel{margin:0;grid-row:1}
+.areas,.here,.list{grid-column:1/-1;margin:0}
+.areas,.list{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px}
+.areas button{flex:none}.here{font-size:14px}
+.shop{flex:0 0 132px;grid-template-columns:minmax(0,1fr);border:1.5px solid var(--line);border-radius:6px;padding:8px 10px}
+.shop em{grid-row:auto;grid-column:1;align-self:start}
+.shop[aria-pressed=true]{box-shadow:inset 0 5px 0 var(--green);border-color:var(--green)}
+}
+.none{font-size:15px;color:var(--soft);padding:12px 0}
+</style>
+<div class="main">
+<section class="panel" id="v-find" aria-label="식당 고르기">
+  <h2>어디 가려고 하세요?</h2>
+  <label for="q">동네나 음식 이름</label>
+  <input id="q" autocomplete="off" placeholder="예: 송도, 부평 국밥">
+  <div class="areas" id="areas"></div>
+  <label for="sel">전체 지역에서 고르기</label>
+  <select id="sel"></select>
+  <p class="here" id="here"></p>
+  <div class="list" id="list"></div>
+</section>
+
+<style>
+.stage{position:relative;height:350px;border:10px solid #5C6B67;border-bottom-width:4px;border-radius:6px 6px 0 0;overflow:hidden;perspective:900px;background:#F6E3B0;touch-action:pan-y;cursor:grab;user-select:none}
+.stage.drag{cursor:grabbing}
+.inside{position:absolute;inset:0}
+.inside svg{width:100%;height:100%;display:block}
+.sign{position:absolute;left:50%;top:92px;transform:translateX(-50%);width:min(56%,250px);background:#fff;border:2px solid var(--ink);padding:12px 10px;text-align:center;font:400 21px/1.3 var(--f-d)}
+.sign.bad{color:var(--tomato);border-color:var(--tomato)}.sign.ok{color:var(--green);border-color:var(--green)}
+.door{position:absolute;top:0;bottom:0;width:50%;background:linear-gradient(100deg,#AEB9B6,#DDE4E2 45%,#B4BFBC);border:2px solid #5C6B67;transition:transform .45s cubic-bezier(.3,1.3,.5,1)}
+.drag .door{transition:none}
+.door.l{left:0;transform-origin:left}.door.r{right:0;transform-origin:right}
+.door i{position:absolute;left:50%;top:58px;width:74px;height:74px;margin-left:-37px;border-radius:50%;background:#F9D67A;border:7px solid #77857F}
+.door u{position:absolute;bottom:0;left:0;right:0;height:62px;background:#8A9793;border-top:2px solid #5C6B67}
+.door s{position:absolute;top:160px;width:12px;height:76px;border-radius:6px;background:#5C6B67}
+.door.l s{right:12px}.door.r s{left:12px}
+.name{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:var(--green);color:#fff;padding:4px 18px;border-radius:4px;font:400 20px/1.4 var(--f-d);white-space:nowrap;pointer-events:none}
+@media(max-width:760px){.stage{height:290px}.sign{top:80px}}
+.push{width:100%;min-height:52px;border:0;border-radius:0 0 6px 6px;background:var(--green);color:#fff;font-weight:700;font-size:17px}
+.slip{margin-top:16px;background:var(--card);border:2px solid var(--ink);border-radius:2px;padding:16px 18px}
+.slip h2{font-size:20px;line-height:1.4;text-wrap:balance}
+.slip .sub{font-size:15px;color:var(--soft);margin-top:4px}
+.slip dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;margin:12px 0 0;padding:12px 0;border-block:2px dashed var(--line);font-size:15px}
+.slip dt{color:var(--soft)}.slip dd{margin:0;font-weight:500}
+.ais{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;font-size:13px}
+.ais span{padding:3px 9px;border:1.5px solid var(--line);border-radius:4px;color:var(--soft)}
+.ais .y{border-color:var(--green);background:#DCECE6;color:var(--ink);font-weight:500}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.acts button,.alt button{min-height:46px;padding:0 16px;border:2px solid var(--ink);border-radius:6px;background:#fff;font-weight:700}
+.acts .go{background:var(--ink);color:#fff}
+.alt{margin-top:14px;display:grid;gap:8px}
+.alt p{font-size:15px;font-weight:700}
+.alt button{text-align:left;font-weight:500;padding-block:8px}
+.say{font-size:15px;margin-top:10px;color:var(--green);font-weight:500;overflow-wrap:anywhere}
+.foot{font-size:13px;color:var(--soft);margin-top:20px;max-width:65ch}
+</style>
+<section id="v-door" aria-label="주방 문">
+  <div class="stage" id="stage">
+    <div class="inside" id="inside" aria-hidden="true">
+      <svg viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice"><rect width="400" height="340" fill="#F6E3B0"/><path d="M0 34H400" stroke="#5C6B67" stroke-width="6"/><g fill="#5C6B67"><path d="M96 34h4v22h-4zM300 34h4v22h-4z"/><circle cx="98" cy="68" r="15"/><path d="M286 56h32l-5 24h-22z"/></g><rect y="250" width="400" height="90" fill="#9DABA7"/><rect y="250" width="400" height="9" fill="#5C6B67"/><rect x="150" y="212" width="100" height="38" rx="4" fill="#C5321E"/><rect x="142" y="205" width="116" height="9" rx="4" fill="#13241F"/><g fill="#5C6B67"><rect x="70" y="280" width="90" height="42" rx="3"/><rect x="240" y="280" width="90" height="42" rx="3"/></g></svg>
+      <div class="sign" id="sign"></div>
+    </div>
+    <div class="door l" id="dl"><i></i><s></s><u></u></div>
+    <div class="door r" id="dr"><i></i><s></s><u></u></div>
+    <div class="name" id="name"></div>
+  </div>
+  <button class="push" id="push" type="button">주방 문 열기</button>
+  <article class="slip" id="slip">
+    <h2 id="rh" aria-live="polite"></h2>
+    <p class="sub" id="rs"></p>
+    <dl id="dl2" hidden></dl>
+    <div class="ais" id="ais"></div>
+    <div class="acts" id="acts" hidden>
+      <button class="go" id="alt" type="button">근처 인증 식당 보기</button>
+      <button id="send" type="button">일행에게 보낼 말 복사</button>
+    </div>
+    <div class="alt" id="altbox" hidden></div>
+    <p class="say" id="say" aria-live="polite"></p>
+  </article>
+</section>
+</div>
+<p class="foot">실제 서비스에서는 추천 목록을 GenRank.com에서, 처분 기록과 위생 인증을 식품의약품안전처 공공데이터에서 가져올 계획입니다. 기록이 없다는 것은 공개된 처분이 없다는 뜻이며 위생 상태를 보증하지 않습니다.</p>
+</div>
+<script>
+(()=>{
+const AI=['ChatGPT','Claude','Gemini','구글 AI 개요','네이버 AI 브리핑','네이버 AI탭'];
+// 젠랭크가 식당을 따로 묻는 75개 지역 (2026년 12월 확인)
+const R={'서울':'가산,강남,강동,강서,건대,구로,노원,도봉,마포,목동,사당,서초,성북,성수,송파,수유,신림,신촌,영등포,용산,은평,을지로,종로,중랑,청량리','인천':'인천 전체,부평,송도','경기':'광명,구리,김포,다산,동탄,부천,분당,산본,수원,시흥,안산,용인,의정부,일산,파주,평촌,평택,하남','부산':'부산 전체,서면,해운대','대구':'대구 전체,수성구','광주':'광주 전체,상무지구','대전':'대전 전체,둔산','울산':'울산 전체','세종':'세종 전체','강원':'강릉,원주,춘천','충청':'청주,아산,천안','전라':'익산,전주,목포,순천,여수','경상':'구미,포항,김해,양산,진주,창원','제주':'제주 전체'};
+const AR=[];for(const g in R)R[g].split(',').forEach(n=>AR.push({n,g}));
+// 식당은 모두 지어낸 예시. 실제 가게 이름에 가짜 기록을 붙이지 않는다.
+const F=[['예시국밥','국밥'],['샘플파스타','파스타'],['견본갈비','갈비'],['연습반점','중식'],['모형횟집','회'],['가상분식','떡볶이'],['시범돈까스','돈까스'],['임시족발','족발']];
+const V=[{ai:[0,1,2,4],rec:{d:'2026년 9월 14일',t:'영업정지 7일',w:'소비기한 지난 재료 보관',o:'예시구청'}},{ai:[0,2,3],cert:1},{ai:[1,3,4,5]},{ai:[2,5],cert:1},{ai:[0,1,2,3,4],rec:{d:'2026년 6월 3일',t:'과태료',w:'종사자 건강진단 미실시',o:'예시구청'}},{ai:[0,4],cert:1},{ai:[1,2,5]},{ai:[3,4,5]}];
+const D=[];AR.forEach((a,i)=>F.forEach((f,k)=>D.push({id:'r'+i+'-'+k,n:f[0],f:f[1],a:a.n,...V[(k+i*3)%8]})));
+const inA=a=>D.filter(x=>x.a===a).sort((x,y)=>y.ai.length-x.ai.length);
+const $=id=>document.getElementById(id),QUICK=['인천 전체','부평','송도','강남','해운대'],MAX=80,REST=2;
+let S={area:'부평',id:inA('부평').find(x=>x.rec).id,open:false,q:''};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const cur=()=>D.find(x=>x.id===S.id);
+function swing(a){$('dl').style.transform='rotateY('+a+'deg)';$('dr').style.transform='rotateY('+(-a)+'deg)'}
+function find(q){ // "부평 국밥"처럼 동네와 음식을 섞어 써도 찾는다
+ const w=q.split(/\s+/).filter(Boolean),ar=[],fd=[];let bad=0;
+ w.forEach(t=>{if(t==='전체'||/^(맛집|식당)$/.test(t))return;const k=t.replace(/(특별시|광역시)$/,'');const m=AR.filter(a=>a.g===k||a.n===k||(k.length>1&&a.n.startsWith(k))||(k.length>2&&k.startsWith(a.n)));
+  if(m.length)ar.push(...m);else if(F.some(f=>(f[0]+f[1]).includes(t)))fd.push(t);else bad=1});
+ return{ar:[...new Set(ar.map(a=>a.n))],fd,bad}}
+function setArea(a,keep){S.area=a;if(!keep)S.q=$('q').value='';pick(inA(a)[0].id)}
+function list(){
+ const r=find(S.q),A=$('areas');A.textContent='';
+ (r.ar.length?r.ar:QUICK).forEach(a=>{const b=el('button','',a);b.type='button';b.setAttribute('aria-pressed',a===S.area);b.onclick=()=>setArea(a);A.append(b)});
+ $('sel').value=S.area;$('here').textContent=S.area+'에서 AI가 추천한 식당';
+ const L=$('list'),lx=L.dataset.a===S.area?L.scrollLeft:0;L.dataset.a=S.area;L.textContent='';
+ if(r.bad){$('here').textContent='찾는 곳이 추천 목록에 없습니다';L.append(el('p','none','시연판에서는 동네 75곳과 예시 식당만 찾습니다. 실제 서비스에서는 목록에 없는 동네도 식당 이름을 넣으면 위생 기록만 찾아 드릴 계획입니다.'));return}
+ const all=inA(S.area);(r.fd.length?all.filter(x=>r.fd.every(t=>(x.n+x.f).includes(t))):all.slice(0,5)).forEach(x=>{const b=el('button','shop');b.type='button';b.setAttribute('aria-pressed',x.id===S.id);b.append(el('b','',x.n),el('small','',x.a+' · '+x.f),el('em','','AI '+x.ai.length+'곳 추천'));b.onclick=()=>pick(x.id,true);L.append(b)});L.scrollLeft=lx;
+ $('fact').textContent='';$('fact').append(S.area+' 예시 식당 '+all.length+'곳 중 처분 기록이 있는 곳 ',el('b','',all.filter(x=>x.rec).length+'곳'));
+}
+function pick(id,show){S.id=id;S.open=false;draw();if(show&&innerWidth<=760){const y=$('stage').getBoundingClientRect();if(y.top<0||y.bottom>innerHeight)$('stage').scrollIntoView({block:'center'})}}
+function draw(){
+ const x=cur(),o=S.open,g=$('sign');list();
+ $('name').textContent=x.n;$('inside').setAttribute('aria-hidden',!o);
+ g.className='sign '+(x.rec?'bad':x.cert?'ok':'');g.textContent=x.rec?'처분 기록 1건':x.cert?'위생 인증 식당':'공개된 처분 기록 없음';
+ swing(o?MAX:REST);$('push').textContent=o?'문 닫기':'주방 문 열기';
+ $('say').textContent='';$('altbox').hidden=true;$('acts').hidden=!o;
+ const dl=$('dl2');dl.textContent='';dl.hidden=!(o&&x.rec);
+ if(!o){$('rh').textContent=x.n+', AI '+x.ai.length+'곳이 추천했습니다';$('rs').textContent='문을 옆으로 밀거나 버튼을 누르면 기록이 나옵니다.'}
+ else if(x.rec){$('rh').textContent='처분받은 기록이 있습니다';$('rs').textContent='추천한 AI '+x.ai.length+'곳 중 이 기록을 말한 곳은 0곳입니다. (예시)';[['처분일',x.rec.d],['처분',x.rec.t],['이유',x.rec.w],['처분한 곳',x.rec.o]].forEach(p=>dl.append(el('dt','',p[0]),el('dd','',p[1])))}
+ else{$('rh').textContent=x.cert?'위생 인증을 받은 식당입니다':'공개된 처분 기록이 없습니다';$('rs').textContent=x.cert?'공개된 처분 기록도 없습니다.':'위생 인증도 확인되지 않았습니다. 인증은 신청한 식당만 받습니다.'}
+ const A=$('ais');A.textContent='';AI.forEach((n,i)=>{const y=x.ai.includes(i);A.append(el('span',y?'y':'',n+(y?' 추천':'')))});
+}
+function toggle(v){S.open=v;draw()}
+let sx=null,ang=REST,moved=0;const st=$('stage');
+st.addEventListener('pointerdown',e=>{if(e.button)return;sx=e.clientX;moved=0;ang=S.open?MAX:REST;st.classList.add('drag');try{st.setPointerCapture(e.pointerId)}catch(_){}});
+st.addEventListener('pointermove',e=>{if(sx===null)return;const d=Math.abs(e.clientX-sx);moved=Math.max(moved,d);const k=d/(st.clientWidth*.4)*MAX;ang=S.open?Math.max(REST,MAX-k):Math.min(MAX,REST+k);swing(ang)});
+const end=ok=>{if(sx===null)return;sx=null;st.classList.remove('drag');if(!ok){swing(S.open?MAX:REST);return}if(moved<6)toggle(!S.open);else{const v=S.open?ang>50:ang>32;if(v===S.open)swing(v?MAX:REST);else toggle(v)}};
+st.addEventListener('pointerup',()=>end(true));st.addEventListener('pointercancel',()=>end(false));
+$('push').onclick=()=>toggle(!S.open);
+$('q').addEventListener('input',e=>{S.q=e.target.value.trim();const f=find(S.q);if(f.bad){list();return}const a=f.ar.length&&!f.ar.includes(S.area)?f.ar[0]:S.area;const m=f.fd.length?inA(a).filter(x=>f.fd.every(t=>(x.n+x.f).includes(t))):inA(a);S.area=a;const c=cur();if(m.length&&(c.a!==a||(f.fd.length&&!m.includes(c))))pick(m[0].id);else list()});
+for(const g in R){const o=document.createElement('optgroup');o.label=g;R[g].split(',').forEach(n=>o.append(new Option(n,n)));$('sel').append(o)}
+$('sel').onchange=e=>setArea(e.target.value);
+$('alt').onclick=()=>{const x=cur(),b=$('altbox');b.textContent='';b.hidden=false;const r=D.filter(y=>y.a===x.a&&y.cert&&y.id!==x.id);b.append(el('p','',r.length?x.a+'에서 AI도 추천하고 인증도 받은 곳':x.a+'에는 다른 인증 식당이 없습니다.'));r.forEach(y=>{const k=el('button','',y.n+' · '+y.f+' · AI '+y.ai.length+'곳 추천');k.type='button';k.onclick=()=>pick(y.id,true);b.append(k)})};
+$('send').onclick=()=>{const x=cur(),t=x.rec?x.a+' '+x.n+' 처분 기록이 있네. '+x.rec.d+', '+x.rec.t+'. 다른 데 갈까?':x.a+' '+x.n+(x.cert?' 위생 인증 받은 곳이래.':' 공개된 처분 기록은 없대.')+' 여기로 예약할까?';
+ const f=()=>{$('say').textContent='이 문장을 길게 눌러 복사하세요: '+t};try{navigator.clipboard.writeText(t).then(()=>{$('say').textContent='복사했습니다: '+t},f)}catch(_){f()}};
+function start(d){if(d&&D.some(x=>x.id===d.id))S={...S,...d};$('q').value=S.q;
+ draw()}
+const h=window.claude?.hot;h?.snapshot?.(()=>S);h?.ready?h.ready(start):start(h?.data);
+})();
+</script>
+</body>
+</html>
