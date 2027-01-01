@@ -1,88 +1,137 @@
-# 주방문 (jubangmoon)
+<div align="center">
 
-> **AI가 추천한 식당, 공공데이터로 X-레이 찍어 드려요.**
+# 🚪 주방문 (Jubangmoon)
 
-🌐 **데모**: https://kitchen-door.vercel.app
+### **AI가 추천한 맛집, 공공데이터로 X-레이 찍어 드려요.**
 
-ChatGPT·Claude·Gemini가 추천한 식당 한 곳을 고르면,
-**위생등급·행정처분·영업상태** 등 공공데이터로 **투명 리포트**를 생성합니다.
-AI가 모르는 **이미 폐업한 유령 식당**도 탐지합니다.
+ChatGPT·Claude·Gemini 가 추천한 식당이 진짜 믿을만한지 —
+식약처 위생등급, 행정처분, 영업 신고 공공기록을 한 화면에 대조해 보여주는 웹앱.
 
-GenRank.com 개발·영상 공모전 2027 개발 트랙 출품용.
-자세한 배경·규칙은 [CLAUDE.md](CLAUDE.md) (로컬 전용).
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-kitchen--door.vercel.app-E85A4F?style=for-the-badge)](https://kitchen-door.vercel.app)
+[![Video](https://img.shields.io/badge/📹_시연_영상-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/53HR9DkihGc)
+[![GenRank Contest](https://img.shields.io/badge/GenRank_2027-개발_트랙_출품작-FFC266?style=for-the-badge)](https://www.genrank.com)
 
-## 왜 이 앱이 필요한가
+![홈 화면](docs/images/home.png)
 
-- ChatGPT가 추천한 맛집, 알고 보니 **이미 폐업**했던 경험?
-- "AI가 추천한 리스트"를 그대로 믿기엔 **검증 레이어**가 부족.
-- 주방문은 공공데이터로 그 검증을 **자동**으로 해드립니다.
+</div>
 
-2026-12-31 실측: 강남·마포·부산 서면 **AI 추천 식당 467곳 중 25곳이 유령 식당**
-(삼원가든·정식당·강남교자 등 유명 맛집 포함).
+---
 
-## 쓰는 공공데이터
+## 💡 풀려는 문제
 
-| 소스 | 뭘 체크하나 |
-|---|---|
-| **GenRank.com API** | 어느 AI가 몇 번·어느 질문에서 이 집을 추천했나 |
-| **식약처 C004** 위생등급 | "매우우수/우수/좋음" 등급 보유 + 유효기간 |
-| **식약처 I2630** 행정처분 | 영업정지·과태료·시정명령 이력 (공개 기한 내만) |
-| **행안부 LOCALDATA** 일반음식점 | 현재 영업상태 · 폐업일 · 인허가 정보 |
+AI 에게 맛집을 물어보면 화려한 추천을 받죠. **하지만 AI 는 그 식당의 위생이나 처분 기록은 말해주지 않습니다.**
 
-## 핵심 UX
+> 실측: GenRank 2026-12-26 측정 기준, AI 답 **1,644편 중 위생을 언급한 건 단 12편 (0.7%)**.  
+> 그나마도 대부분 '위생적'·'위생등급 우수' 같은 **긍정 문맥**. 실제 행정처분·폐업 같은 부정 신호는 거의 없음.
 
-1. 지역 선택 (강남·마포·부산 서면)
-2. GenRank에서 AI 추천 Top N 자동 노출 (유령 식당엔 💀 표시)
-3. 각 가게에 **"주방 문 열어 봐"** 버튼
-4. 문 열림 애니메이션 → **X-레이 리포트**: 종합 점수(0~100) + 4섹션 상태
-5. 공유 카드 자동 생성 → PNG 저장 / 공유 시트
+AI 는 "추천"은 해도 **"검증"은 하지 않습니다**. 주방문은 그 빈자리를 공공데이터로 채웁니다.
 
-## 폴더 구조
+---
+
+## 🎯 어떻게 쓰나
+
+1. 내 동네를 고르고
+2. **"AI 추천 맛집 검색"** 누르고
+3. 궁금한 식당에서 **"문 열어 봐"** 누르면 끝
+
+똑, 똑, 똑 노크 후 문이 열리면 공공기록 네 가지가 나옵니다.
+
+| ![AI 추천 리스트](docs/images/ai-list.png) | ![식당 리포트](docs/images/report.png) |
+|:---:|:---:|
+| AI 추천 맛집 리스트 | 식당 리포트 (해목 논현점 · 위생등급 '적합') |
+
+### 🔄 반대 방향도 돼요
+
+AI 는 모르지만 위생등급은 인증받은 식당부터 시작할 수도 있어요.  
+그 중 **AI 도 추천한 곳만** 골라보면 두 신뢰 지표가 겹친 식당이 남습니다.
+
+![위생등급 식당 검색 + AI 도 추천 필터](docs/images/hygiene-search.png)
+
+### 📤 공유 카드 자동 생성
+
+카톡·인스타로 보낼 수 있는 PNG 카드 — 식당명, 공공기록 요약, 주소, AI 통계, 측정일.
+
+<div align="center">
+  <img src="docs/images/share-card.png" width="600"/>
+</div>
+
+---
+
+## 📊 쓰는 공공데이터
+
+| 데이터 | 출처 | 뭘 보나 |
+|---|---|---|
+| **AI 추천** | [GenRank.com API v2](https://www.genrank.com/data/api) | 어느 AI가 몇 번·어느 질문에서 이 집을 추천했나 |
+| **위생등급** | [식약처 공공 API `C004`](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=C004) | '매우우수·우수·좋음' 등급 + 유효기간 |
+| **행정처분** | [식약처 공공 API `I2630`](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I2630) | 영업정지·과태료·시정명령 이력 (공개 기한 내만) |
+| **영업 신고** | [행정안전부 LOCALDATA](https://www.data.go.kr/data/15154916/openapi.do) | 현재 영업상태·폐업일·도로명 주소 |
+
+---
+
+## 🏗 어떻게 만들었나
+
+### 아키텍처 — 정적 JSON + 자동 파이프라인
 
 ```
-kitchen-door/
-├── CLAUDE.md                       # 프로젝트 배경·규칙 (로컬)
-├── README.md
-├── vercel.json                     # Vercel 정적 배포 설정
-├── .github/workflows/
-│   └── daily-update.yml            # 매일 KST 자정 자동 갱신 (cron)
-├── backend/
-│   ├── pyproject.toml, uv.lock, .python-version
-│   └── scripts/count.py            # GenRank + 식약처 + LOCALDATA 수집·점수 계산
-├── frontend/                       # 배포 대상 (Vercel Root Directory)
-│   ├── index.html                  # 주방문 X-레이 앱
-│   ├── legacy-v1.html              # (구) kitchen-door v1 데모
-│   └── data/
-│       ├── index.json
-│       └── report_<region>.json    # 지역별 리포트 (workflow 가 매일 갱신)
-└── data/                           # 로컬 수집 원본 (gitignored)
+GenRank API   ┐
+식약처 C004   ├─► Python 수집 파이프라인 ──► frontend/data/*.json ──► Vercel 정적 배포
+식약처 I2630   │        (매칭·집계·요약)              (리포트·검색 인덱스)
+행안부 LOCAL  ┘
+                                                              ▼
+                                                    사용자 브라우저에서 fetch()
+                                                    → 인터랙티브 SPA
 ```
 
-## 🎮 지금 바로 플레이 (로컬)
+**왜 정적 JSON?** 서버 없이 Vercel 무료 플랜으로 배포. 데이터는 파이프라인이 주기적으로 갱신해 올려놓으면 프론트가 그대로 읽음. 공모전 기간엔 수동 실행, 이후엔 cron 자동화.
+
+### 매칭 규칙 — 오매칭을 조심하게
+
+공공데이터와 AI 추천을 **이름 기준** 매칭. 단 **같은 지역 주소 범위 내**로 좁힌 후 fuzzy (WRatio + token_set_ratio 결합, 임계값 82+).
+
+- **유령 식당(폐업) 낙인은 엄격** — 매칭 점수 95+ AND 정규화 이름 4자↑ 만 인정. 짧은 AI 이름이 빌딩 내 여러 폐업 가게에 오매칭되는 것 방지
+- **위생등급은 중간** — 매칭되면 표시, 동명 여러 곳이면 '확인 불가'
+- **매칭 실패** — "공개 중 처분 기록 없음" 같은 단정은 하지 않음. "대조 전" 또는 "확인 불가"로 남김
+
+### 데이터 파이프라인 단계
+
+```bash
+backend/scripts/count.py genrank   # GenRank API 로 지역별 AI 추천 식당 수집
+backend/scripts/count.py mfds      # 식약처 위생등급·행정처분 전국 수집
+backend/scripts/count.py localdata # 행안부 영업 신고 정보 수집 (식당 이름별)
+backend/scripts/count.py match     # 수집 결과 매칭 리포트 CSV
+backend/scripts/count.py report    # frontend/data/report_*.json 생성
+backend/scripts/count.py search    # 위생등급 식당 검색 인덱스 생성
+```
+
+---
+
+## 🛠 기술 스택
+
+- **Frontend**: Vanilla HTML/CSS/JS (Pretendard web font, html2canvas)
+- **Backend (수집)**: Python 3.12, uv, httpx, rapidfuzz (fuzzy 매칭), Pillow
+- **Deploy**: Vercel (정적 호스팅, 무료 플랜)
+- **APIs**: GenRank API v2, 식약처 openapi, 행정안전부 data.go.kr
+- **CI/CD**: GitHub Actions (cron 수집 workflow — 공모전 기간 수동)
+
+---
+
+## 🚀 로컬 실행
+
+### 프론트만 돌려보기
 
 ```powershell
-cd D:\git\kitchen-door\frontend
+cd frontend
 python -m http.server 8000
 # 브라우저: http://localhost:8000
 ```
 
-## 🚀 배포 (Vercel, 무료)
+`frontend/data/*.json` 이 이미 저장소에 포함돼 있어 API 키 없이도 바로 탐색 가능.
 
-1. https://vercel.com/new
-2. GitHub 저장소 `inthej/kitchen-door` 선택
-3. **Framework Preset**: `Other`
-4. **Root Directory**: `frontend`
-5. **Build Command / Output Directory**: 비움 (정적 호스팅)
-6. Deploy 클릭 → 30초 내 URL 받음
+### 데이터 수집까지 돌려보기
 
-GitHub main 브랜치에 푸시되면 자동 재배포.
-`.github/workflows/daily-update.yml` 이 매일 KST 자정에 `frontend/data/*.json` 갱신 → Vercel 자동 배포.
+[uv](https://docs.astral.sh/uv/) + Python 3.12. `.env`:
 
-## 🔄 수집 스크립트 (수동 실행)
-
-필요: [uv](https://docs.astral.sh/uv/), Python 3.12.
-`.env`:
-```
+```env
 GENRANK_API_KEY=grk_...
 FOODSAFETY_API_KEY=...
 DATA_GO_KR_API_KEY=%2B...
@@ -90,16 +139,94 @@ DATA_GO_KR_API_KEY=%2B...
 
 ```powershell
 uv sync --project backend
-# 전체 파이프라인 (수집 + 매칭 + 점수 계산 + frontend/data export)
-uv run --project backend backend/scripts/count.py all `
-  --label wider `
-  --regions seoul-gangnam,seoul-mapo,busan-seomyeon,incheon-songdo `
-  --mfds-filter "서울|부산|인천"
+
+# 단계별 실행
+uv run --project backend backend/scripts/count.py genrank --label live `
+  --regions seoul-gangnam,seoul-mapo,busan-seomyeon
+uv run --project backend backend/scripts/count.py mfds     --label live --mfds-filter "서울|부산"
+uv run --project backend backend/scripts/count.py localdata --label live --regions seoul-gangnam,seoul-mapo,busan-seomyeon
+uv run --project backend backend/scripts/count.py report   --label live --regions seoul-gangnam,seoul-mapo,busan-seomyeon
+uv run --project backend backend/scripts/count.py search   --label live --regions seoul-gangnam,seoul-mapo,busan-seomyeon
 ```
 
-## 공모전
+---
 
-- 주관: [GenRank.com](https://www.genrank.com)
-- 트랙: 개발
-- 마감: 2027-01-11 23:59 (KST)
-- 결과 발표: 2027-01-19
+## 📁 폴더 구조
+
+```
+kitchen-door/
+├── README.md                      # (이 파일)
+├── vercel.json                    # Vercel 정적 배포 설정
+├── .github/workflows/
+│   └── daily-update.yml           # 데이터 갱신 workflow (수동 실행)
+├── backend/
+│   ├── pyproject.toml, uv.lock
+│   └── scripts/
+│       ├── count.py               # 데이터 수집·매칭·리포트 생성 파이프라인
+│       ├── calc_hero_numbers.py   # 히어로 수치 계산
+│       └── build_sitemap.py       # SEO sitemap 생성
+├── frontend/                      # Vercel Root Directory
+│   ├── index.html                 # 주방문 SPA (HTML + CSS + JS 한 파일)
+│   ├── sitemap.xml, robots.txt    # SEO
+│   ├── og-image.png               # Open Graph 공유 이미지
+│   └── data/
+│       ├── index.json             # 전체 지역 인덱스 + totals
+│       ├── report_<region>.json   # 지역별 AI 추천 X-레이 리포트
+│       └── search_<region>.json   # 지역별 위생등급 검색 인덱스
+└── docs/images/                   # README 스크린샷
+```
+
+---
+
+## ⚠ 한계와 원칙 (정직하게)
+
+AI 서비스들은 자신 있게 말하지만 공공데이터는 정직해야 합니다. 그래서:
+
+1. **이름으로 매칭** — 같은 이름 다른 가게일 수 있음. 반드시 주소도 같이 확인하세요
+2. **매칭 실패 ≠ "깨끗하다"** — 공개된 처분 기록이 없을 뿐 실제로 없다는 뜻 아님
+3. **공개 기한 지난 처분은 자동 제외** — 식약처 제공 공개 기한 내 기록만 표시
+4. **식당 순위를 매기지 않음** — 고른 식당의 공공기록만 보여줌. '나쁜 가게 랭킹' 만들지 않음
+5. **GenRank 원문 그대로** — AI 추천 수·순위를 가중치 바꾸지 않고 그대로 표시 (GenRank 약관 제3조)
+
+---
+
+## 🏆 공모전
+
+- **주관**: [GenRank.com](https://www.genrank.com) 개발·영상 공모전 2027
+- **트랙**: 개발 트랙
+- **마감**: 2027-01-11 23:59 (KST)
+- **결과 발표**: 2027-01-19
+
+### 심사 항목 연결 (8개 × 10점)
+
+| 항목 | 주방문이 어떻게 |
+|---|---|
+| 독창성 | AI 추천 + 공공기록 대조 — 같은 컨셉의 참가작 없음 · 노크 인터랙션 서사 |
+| 데이터의 새 쓰임 | AI 언급 데이터 × 4개 공공 DB 결합. 한쪽으론 풀 수 없던 검증 |
+| 사용자와 문제 | "예약 전 검증" 실사용 시나리오 · 모바일 우선 UX |
+| 핵심 기능 | 양방향(AI→공공, 공공→AI) 탐색, 딥링크 공유, 공유 카드 |
+| 디자인과 만듦새 | 반응형 · 노크 애니메이션 · sticky 공유 카드 · 브랜드 컬러 |
+| 검색 노출 | 동적 og 메타 · sitemap.xml · robots.txt |
+| GenRank 연결 | 각 식당에 GenRank 엔티티 링크 · 측정 주차 표시 · 화면 출처 표기 |
+| 안정성 | 로딩 스피너 · fallback · 매칭 실패 시 '확인 불가' 명시 |
+
+---
+
+## 📹 영상·블로그
+
+- **시연 영상**: https://youtu.be/53HR9DkihGc
+- **소개 블로그**: (준비 중)
+
+---
+
+<div align="center">
+
+**예약 전에, 주방 문부터 두드려 보세요.**
+
+🌐 https://kitchen-door.vercel.app
+
+⭐ 유용하셨다면 Star 부탁드려요!
+
+데이터 출처: GenRank.com · 식품안전나라 · 행정안전부 공공데이터
+
+</div>
