@@ -1214,6 +1214,7 @@ async function goList() {
         `<div class="load-box">이 지역에는 아직 수집된 AI 추천 식당이 없어요.</div>`;
       return;
     }
+    listVisibleCount = 30;  // 지역 바뀌면 리셋
     renderList();
     // 탭 배지 — 맞은편 탭 개수를 미리 프리페치해서 표시
     if (currentRegion.search_file) {
@@ -1240,8 +1241,14 @@ async function goList() {
 // ============ 동네 검색 탭 ============
 // search 필터 모드: "all" | "sanction" | "ai"
 let searchFilterMode = "all";
+let searchVisibleCount = 30;
 function setSearchFilter(mode) {
   searchFilterMode = (searchFilterMode === mode) ? "all" : mode;
+  searchVisibleCount = 30;
+  renderSearch();
+}
+function showMoreSearch() {
+  searchVisibleCount += 30;
   renderSearch();
 }
 
@@ -1276,6 +1283,7 @@ async function goSearch() {
         `<div class="load-box">이 지역 위생등급 데이터가 아직 없어요.</div>`;
       return;
     }
+    searchVisibleCount = 30;  // 지역 바뀌면 리셋
     renderSearch();
     // 반대 탭 프리페치
     if (currentRegion.report_file) {
@@ -1328,16 +1336,18 @@ function renderSearch() {
     (x.name || "").toLowerCase().includes(q) ||
     (x.addr || "").toLowerCase().includes(q)
   );
-  const MAX = 40;
-  const shown = list.slice(0, MAX);
+  const shown = list.slice(0, searchVisibleCount);
 
   const body = document.getElementById("search-body");
   if (!shown.length) {
     body.innerHTML = `<div class="load-box">조건에 맞는 식당이 없어요 ${q ? '("'+q+'")' : ''}</div>`;
     return;
   }
+  const hasMore = list.length > searchVisibleCount;
   body.innerHTML = '<div class="rest-list" id="search-rest-list"></div>'
-    + (list.length > MAX ? `<div class="muted" style="text-align:center;margin-top:10px;font-size:12px;">${MAX}곳만 표시 · 검색으로 좁혀보세요</div>` : '');
+    + (hasMore
+      ? `<button class="btn block" style="margin-top:14px;" onclick="showMoreSearch()">+ ${Math.min(30, list.length - searchVisibleCount)}곳 더 보기 <span class="muted" style="margin-left:6px;font-weight:500;font-size:12px;">(전체 ${list.length})</span></button>`
+      : (list.length > 30 ? `<div class="muted" style="text-align:center;margin-top:10px;font-size:12px;">전체 ${list.length}곳 표시됨</div>` : ''));
   const ul = body.querySelector("#search-rest-list");
   shown.forEach((rest, i) => {
     const el = document.createElement("div");
@@ -1426,8 +1436,14 @@ function calcSimpleGrade(rest) {
 
 // list 필터 모드: "all" | "ghost" | "verified"
 let listFilterMode = "all";
+let listVisibleCount = 30;
 function setListFilter(mode) {
   listFilterMode = (listFilterMode === mode) ? "all" : mode;
+  listVisibleCount = 30;  // 필터 바뀌면 초기화
+  renderList();
+}
+function showMoreList() {
+  listVisibleCount += 30;
   renderList();
 }
 
@@ -1463,16 +1479,18 @@ function renderList() {
   if (listFilterMode === "ghost") list = list.filter(x => x.sections.status?.status === "bad");
   else if (listFilterMode === "verified") list = list.filter(x => (x.sections.hygiene?.status || "").startsWith("ok"));
   if (q) list = list.filter(x => (x.name || "").toLowerCase().includes(q));
-  const MAX = 30;
-  const shown = list.slice(0, MAX);
+  const shown = list.slice(0, listVisibleCount);
 
   const body = document.getElementById("list-body");
   if (!shown.length) {
     body.innerHTML = `<div class="load-box">조건에 맞는 식당이 없어요 ${q ? '("' + q + '")' : ''}</div>`;
     return;
   }
+  const hasMore = list.length > listVisibleCount;
   body.innerHTML = '<div class="rest-list" id="rest-list"></div>'
-    + (list.length > MAX ? `<div class="muted" style="text-align:center;margin-top:10px;font-size:12px;">${MAX}곳만 표시 · 검색으로 좁혀보세요</div>` : '');
+    + (hasMore
+      ? `<button class="btn block" style="margin-top:14px;" onclick="showMoreList()">+ ${Math.min(30, list.length - listVisibleCount)}곳 더 보기 <span class="muted" style="margin-left:6px;font-weight:500;font-size:12px;">(전체 ${list.length})</span></button>`
+      : (list.length > 30 ? `<div class="muted" style="text-align:center;margin-top:10px;font-size:12px;">전체 ${list.length}곳 표시됨</div>` : ''));
   const ul = body.querySelector("#rest-list");
   shown.forEach((rest, i) => {
     const el = document.createElement("div");
