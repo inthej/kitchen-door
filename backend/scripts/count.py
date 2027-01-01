@@ -1033,12 +1033,12 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
                 sections["status"] = {
                     "status": kind,
                     "detail": detail,
-                    "source": "행안부 LOCALDATA",
+                    "source": "행정안전부 공공데이터",
                     "address": l_row.get("ROAD_NM_ADDR") or l_row.get("LOTNO_ADDR"),
                     "business_type": l_row.get("BZSTAT_SE_NM"),
                 }
             else:
-                sections["status"] = {"status": "unknown", "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)", "source": "행안부 LOCALDATA"}
+                sections["status"] = {"status": "unknown", "detail": "공식 영업 정보를 찾지 못했어요", "source": "행정안전부 공공데이터"}
 
             score, grade = _compute_score(sections)
             restaurants.append({
