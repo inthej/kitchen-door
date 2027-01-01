@@ -550,20 +550,26 @@
     color: var(--ink-soft); font-size: 12px; margin-bottom: 14px;
     font-weight: 500;
   }
-  .score-ring { width: 150px; height: 150px; margin: 12px auto 10px; position: relative; }
-  .score-ring .label {
-    position: absolute; inset: 0;
-    display: flex; flex-direction: column; justify-content: center; align-items: center;
+  /* 확인·미확인 항목 요약 — 점수 대신 공공기록 확인 건수만 표시 */
+  .verify-summary {
+    margin: 14px auto 12px; max-width: 320px;
+    display: flex; justify-content: center; align-items: stretch; gap: 0;
+    border: 1px solid var(--line); border-radius: var(--radius-lg);
+    background: var(--card); overflow: hidden;
   }
-  .score-ring .num {
-    font-size: 46px; font-weight: 800; letter-spacing: -0.04em;
+  .verify-summary .cell {
+    flex: 1; padding: 14px 10px; text-align: center;
+  }
+  .verify-summary .cell + .cell { border-left: 1px solid var(--line); }
+  .verify-summary .num {
+    font-size: 30px; font-weight: 800; letter-spacing: -0.03em;
     line-height: 1; font-variant-numeric: tabular-nums;
   }
-  .score-ring .max { font-size: 10px; color: var(--ink-ghost); margin-top: 2px; font-weight: 600; letter-spacing: 0.04em; }
-  .score-ring .grade {
-    font-size: 11px; font-weight: 800; margin-top: 8px;
-    padding: 3px 11px; border-radius: 999px;
-    letter-spacing: 0.04em;
+  .verify-summary .cell.ok .num { color: #16A34A; }
+  .verify-summary .cell.na .num { color: var(--ink-ghost); }
+  .verify-summary .lbl {
+    font-size: 11px; color: var(--ink-ghost); margin-top: 5px;
+    font-weight: 700; letter-spacing: 0.02em;
   }
   .ai-summary {
     display: inline-flex; align-items: center; gap: 8px;
@@ -976,7 +982,7 @@
     <div class="rpt-top">
       <div class="rest-name" id="rpt-name"></div>
       <div class="rest-addr" id="rpt-addr"></div>
-      <div class="score-ring" id="score-ring"></div>
+      <div class="verify-summary" id="verify-summary"></div>
       <div class="ai-summary" id="ai-summary"></div>
     </div>
 
@@ -990,7 +996,7 @@
       <div class="share-card" id="share-card">
         <div>
           <div class="logo">🚪 주방문 · X-레이</div>
-          <div class="score-big" id="share-score">0</div>
+          <div class="score-big" id="share-verify">0 / 3</div>
           <div class="score-sub" id="share-sub"></div>
         </div>
         <div>
@@ -1710,11 +1716,10 @@ function openSearchReport(rest) {
   const converted = {
     name: rest.name,
     slug: null,
+    addr: rest.addr,
     ai_models: [],
     ai_count: rest.ai_count || 0,
     mean_rank: null,
-    score: calcSimpleScore(rest),
-    grade: calcSimpleGrade(rest),
     sections: {
       ai: {
         status: "info",
@@ -1725,13 +1730,7 @@ function openSearchReport(rest) {
         detail: `위생등급 '${rest.hygiene_lv||"없음"}' (${rest.hygiene_state||""}) · ${rest.hygiene_from||""}~${rest.hygiene_to||""}`,
         source: "식약처 C004",
       },
-      sanction: rest.has_sanction
-        ? {
-            status: /폐쇄|취소/.test(rest.sanction?.type||"") ? "bad" : /정지/.test(rest.sanction?.type||"") ? "warn" : "warn",
-            detail: `${rest.sanction?.type||""} (${rest.sanction?.date||""}, ${rest.sanction?.org||""})`,
-            source: "식약처 I2630",
-          }
-        : { status: "ok", detail: "공개 중인 처분 기록 없음", source: "식약처 I2630" },
+      sanction: { status: "unknown", detail: "처분 기록 대조 전", source: "식약처 I2630" },
       status: {
         status: "unknown",
         detail: "영업 여부는 'AI 추천 맛집' 탭에서만 확인할 수 있어요",
@@ -1745,28 +1744,6 @@ function openSearchReport(rest) {
   window._searchNavFast = false;
   openReport(converted, !skipAnim);
 }
-function calcSimpleScore(rest) {
-  let s = 60;
-  const lv = rest.hygiene_lv || "";
-  if (/매우우수/.test(lv)) s += 25;
-  else if (/우수/.test(lv)) s += 20;
-  else if (/좋음|적합/.test(lv)) s += 15;
-  if (rest.has_sanction) {
-    const t = rest.sanction?.type || "";
-    if (/폐쇄|취소/.test(t)) s -= 20;
-    else if (/정지/.test(t)) s -= 10;
-    else s -= 5;
-  } else s += 5;
-  return Math.max(0, Math.min(100, s));
-}
-function calcSimpleGrade(rest) {
-  const s = calcSimpleScore(rest);
-  if (s >= 85) return "GREEN";
-  if (s >= 60) return "YELLOW";
-  if (s >= 40) return "ORANGE";
-  return "RED";
-}
-
 // list 필터 모드: "all" | "ghost" | "verified"
 let listFilterMode = "all";
 let listVisibleCount = 30;
@@ -1960,16 +1937,16 @@ function renderReport(r) {
     || "";
   document.getElementById("rpt-addr").textContent = addr;
 
-  // 점수 링 (카운트업 애니메이션)
-  const ring = document.getElementById("score-ring");
-  ring.innerHTML = buildScoreSvg(r.score) + `
-    <div class="label">
-      <div class="num">0</div>
-      <div class="max">/ 100 점</div>
-      <div class="grade" style="background:${gradeBg(r.grade)};color:${gradeColor(r.grade)};">${gradeLabel(r.grade)}</div>
-    </div>`;
-  // DOM 반영 후 애니메이션 시작
-  setTimeout(() => animateScore(r.score), 80);
+  // 확인·미확인 항목 요약 — 공공기록 3종(위생·처분·영업) 기준
+  const pubKeys = ["hygiene", "sanction", "status"];
+  const confirmedN = pubKeys.filter(k => {
+    const s = r.sections?.[k]?.status;
+    return s && s !== "unknown";
+  }).length;
+  const unknownN = pubKeys.length - confirmedN;
+  document.getElementById("verify-summary").innerHTML = `
+    <div class="cell ok"><div class="num">${confirmedN}</div><div class="lbl">건 확인</div></div>
+    <div class="cell na"><div class="num">${unknownN}</div><div class="lbl">건 대조 전</div></div>`;
 
   // AI 요약
   document.getElementById("ai-summary").innerHTML =
@@ -2011,19 +1988,16 @@ function renderReport(r) {
     box.appendChild(el);
   }
 
-  // 공유 카드
-  const total = order.filter(k => r.sections[k] && k !== "ai").length;
-  const passCount = order.filter(k => {
-    const s = r.sections[k]?.status;
-    return s === "ok" || (s || "").startsWith("ok_");
-  }).length;
-  document.getElementById("share-score").textContent = r.score;
-  document.getElementById("share-sub").textContent = `${total}개 항목 중 ${passCount}개 통과`;
-  let headline;
-  if (r.sections.status?.status === "bad") headline = "💀 유령 식당!";
-  else if (r.score >= 85) headline = "공공데이터는 OK";
-  else if (r.score >= 60) headline = "일단 알고 가세요";
-  else headline = "⚠️ 확인하고 가세요";
+  // 공유 카드 — 점수 대신 공공기록 확인 건수 + 상태 문구
+  document.getElementById("share-verify").textContent = `${confirmedN} / ${pubKeys.length}`;
+  document.getElementById("share-sub").textContent =
+    confirmedN === 0 ? "공공기록 대조 전"
+    : confirmedN === pubKeys.length ? "공공기록 모두 확인"
+    : `공공기록 ${confirmedN}건 확인 · ${unknownN}건 대조 전`;
+  const headline =
+    confirmedN >= 2 ? "공공기록 여러 건 확인"
+    : confirmedN === 1 ? "공공기록 일부 확인"
+    : "공공기록 대조 전";
   document.getElementById("share-head").innerHTML = `${r.name}<br/>${headline}`;
 
   // 공유 카드 meta — 주소·AI 통계
@@ -2051,14 +2025,11 @@ function renderReport(r) {
     dateStr ? `kitchen-door.vercel.app · ${dateStr} 기준` : "kitchen-door.vercel.app";
 
   document.getElementById("share-badge").textContent =
-    r.sections.status?.status === "bad" ? "💀" :
-    r.score >= 85 ? "🟢" : r.score >= 60 ? "🟡" : r.score >= 40 ? "🟠" : "🔴";
+    confirmedN >= 2 ? "✓" : confirmedN === 1 ? "·" : "?";
   document.getElementById("share-card").style.background =
-    r.sections.status?.status === "bad"
-      ? 'linear-gradient(140deg, #4B5563, #1F2937)'
-      : r.score >= 85 ? 'linear-gradient(140deg, #166534, #16A34A 60%, #86EFAC)'
-      : r.score >= 60 ? 'linear-gradient(140deg, #B45309, #EAB308 60%, #FDE68A)'
-      : 'linear-gradient(140deg, #991B1B, #DC2626 60%, #FCA5A5)';
+    confirmedN >= 2 ? 'linear-gradient(140deg, #166534, #16A34A 60%, #86EFAC)'
+    : confirmedN === 1 ? 'linear-gradient(140deg, #6B7280, #9CA3AF 60%, #D1D5DB)'
+    : 'linear-gradient(140deg, #374151, #4B5563 60%, #9CA3AF)';
 
   // GenRank 링크 (엔티티 slug 기반 추정)
   if (r.slug) {
@@ -2094,7 +2065,7 @@ async function saveShareCard() {
         await navigator.share({
           files: [file],
           title: `주방문 X-레이: ${currentRest.name}`,
-          text: `${currentRest.name} · ${currentRest.score}점 · 주방문 X-레이 리포트`,
+          text: `${currentRest.name} · 주방문 X-레이 리포트`,
         });
         btn.textContent = "✅ 공유됨";
         setTimeout(() => { btn.textContent = oldText; btn.disabled = false; }, 1500);
@@ -2168,65 +2139,6 @@ function buildSectionDetail(key, sec, rest) {
   }
   return rows.join("");
 }
-
-function buildScoreSvg(score) {
-  const R = 64, C = 2 * Math.PI * R, len = (score / 100) * C;
-  const id = `g${Math.random().toString(36).slice(2, 7)}`;
-  const gradStops = score >= 85
-    ? [["#34D399", "#16A34A"]]
-    : score >= 60
-    ? [["#FBBF24", "#D97706"]]
-    : [["#F87171", "#DC2626"]];
-  return `<svg width="150" height="150" viewBox="0 0 150 150" style="transform:rotate(-90deg);">
-    <defs>
-      <linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0%" stop-color="${gradStops[0][0]}"/>
-        <stop offset="100%" stop-color="${gradStops[0][1]}"/>
-      </linearGradient>
-      <filter id="${id}f" x="-20%" y="-20%" width="140%" height="140%">
-        <feGaussianBlur stdDeviation="2"/>
-      </filter>
-    </defs>
-    <!-- 배경 원 -->
-    <circle cx="75" cy="75" r="${R}" fill="none" stroke="var(--line)" stroke-width="10"/>
-    <!-- 블러 그림자 (색상 잔광) -->
-    <circle cx="75" cy="75" r="${R}" fill="none" stroke="url(#${id})" stroke-width="12"
-            stroke-dasharray="${len} ${C}" stroke-linecap="round"
-            filter="url(#${id}f)" opacity="0.5" class="score-glow"/>
-    <!-- 본 진행률 링 -->
-    <circle cx="75" cy="75" r="${R}" fill="none" stroke="url(#${id})" stroke-width="10"
-            stroke-dasharray="0 ${C}" stroke-linecap="round" class="score-arc"
-            style="transition: stroke-dasharray 1.2s cubic-bezier(.4,0,.2,1);"/>
-  </svg>`;
-}
-
-// 점수 카운트업 애니메이션
-function animateScore(target) {
-  const el = document.querySelector("#score-ring .num");
-  const arc = document.querySelector(".score-arc");
-  const glow = document.querySelector(".score-glow");
-  if (!el) return;
-  const R = 64, C = 2 * Math.PI * R;
-  const final = (target / 100) * C;
-  // Arc 채우기
-  requestAnimationFrame(() => {
-    if (arc) arc.setAttribute("stroke-dasharray", `${final} ${C}`);
-  });
-  // 숫자 카운트업
-  const start = performance.now();
-  const duration = 1100;
-  function step(now) {
-    const t = Math.min(1, (now - start) / duration);
-    const eased = 1 - Math.pow(1 - t, 3);
-    el.textContent = Math.round(target * eased);
-    if (t < 1) requestAnimationFrame(step);
-    else el.textContent = target;
-  }
-  requestAnimationFrame(step);
-}
-function gradeLabel(g) { return { GREEN:"안심·GREEN", YELLOW:"주의·YELLOW", ORANGE:"경계·ORANGE", RED:"위험·RED" }[g] || g; }
-function gradeBg(g) { return { GREEN:"#DCFCE7", YELLOW:"#FEF3C7", ORANGE:"#FED7AA", RED:"#FEE2E2" }[g] || "#F3F4F6"; }
-function gradeColor(g) { return { GREEN:"#15803D", YELLOW:"#A16207", ORANGE:"#9A3412", RED:"#991B1B" }[g] || "#6B7280"; }
 
 boot();
 </script>
