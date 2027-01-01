@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-nowon",
   "region_name_ko": "노원구",
-  "updated_at": "2027-01-01T15:58:43+09:00",
+  "updated_at": "2027-01-01T16:42:51+09:00",
   "label": "live",
   "count": 67,
   "source_counts": {
@@ -13,7 +13,7 @@
     {
       "name": "예향정 노원점",
       "slug": "예향정-노원점-seoul-nowon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna",
@@ -50,8 +50,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -268,7 +270,7 @@
     {
       "name": "동래정 (노원점)",
       "slug": "동래정-노원점-seoul-nowon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
@@ -299,8 +301,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -658,15 +662,15 @@
     {
       "name": "감동식당",
       "slug": "감동식당-seoul-nowon",
-      "addr": null,
+      "addr": "서울특별시 강동구 천중로53길 13, 1층 101,102호 (길동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna"
       ],
       "ai_count": 2,
       "mean_rank": 7.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -688,9 +692,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 천중로53길 13, 1층 101,102호 (길동)",
+          "business_type": "일식"
         }
       }
     },
@@ -1631,7 +1637,7 @@
     {
       "name": "경회루한정식 (공릉동)",
       "slug": "경회루한정식-공릉동-seoul-nowon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1660,8 +1666,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },

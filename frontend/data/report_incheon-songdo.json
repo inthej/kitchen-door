@@ -1,7 +1,7 @@
 {
   "region_slug": "incheon-songdo",
   "region_name_ko": "연수구",
-  "updated_at": "2027-01-01T15:58:43+09:00",
+  "updated_at": "2027-01-01T16:42:51+09:00",
   "label": "live",
   "count": 148,
   "source_counts": {
@@ -1000,15 +1000,15 @@
     {
       "name": "인브스키친 송도점",
       "slug": "인브스키친-송도점-incheon-songdo",
-      "addr": null,
+      "addr": "인천광역시 연수구 센트럴로 160(판매시설동 지상1층 128,129호 송도동, 송도센트럴파크푸르지오)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 3.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -1020,9 +1020,10 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "인천광역시 연수구 센트럴로 160(판매시설동 지상1층 128,129호 송도동, 송도센트럴파크푸르지오)"
         },
         "sanction": {
           "status": "ok",
@@ -1392,7 +1393,7 @@
     {
       "name": "정아각 송도점",
       "slug": "정아각-송도점-incheon-songdo",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -1423,23 +1424,25 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "오일리",
       "slug": "오일리-incheon-songdo",
-      "addr": null,
+      "addr": "인천광역시 연수구 테크노파크로 151(송도동, 지상1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna"
       ],
       "ai_count": 2,
       "mean_rank": 6.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -1451,9 +1454,10 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "인천광역시 연수구 테크노파크로 151(송도동, 지상1층)"
         },
         "sanction": {
           "status": "ok",
@@ -1959,7 +1963,7 @@
     {
       "name": "한정원",
       "slug": "한정원-incheon-songdo",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1988,8 +1992,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2403,7 +2409,7 @@
     {
       "name": "정온한",
       "slug": "정온한-incheon-songdo",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2432,8 +2438,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3553,7 +3561,7 @@
     {
       "name": "우정일식",
       "slug": "우정일식-incheon-songdo",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3582,8 +3590,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4374,7 +4384,7 @@
     {
       "name": "정씨함박 송도점",
       "slug": "정씨함박-송도점-incheon-songdo",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4403,8 +4413,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5152,7 +5164,7 @@
     {
       "name": "예향정 인천송도점",
       "slug": "예향정-인천송도점-incheon-songdo",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5181,8 +5193,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5263,7 +5277,7 @@
     {
       "name": "은주정",
       "slug": "은주정-incheon-songdo",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5292,8 +5306,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5413,7 +5429,7 @@
     {
       "name": "남동 정식이",
       "slug": "남동-정식이-incheon-songdo",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5442,8 +5458,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },

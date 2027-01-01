@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-jungnang",
   "region_name_ko": "중랑구",
-  "updated_at": "2027-01-01T15:58:43+09:00",
+  "updated_at": "2027-01-01T16:42:51+09:00",
   "label": "live",
   "count": 39,
   "source_counts": {
@@ -698,7 +698,7 @@
     {
       "name": "사가정냉삼집",
       "slug": "사가정냉삼집-seoul-jungnang",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -727,8 +727,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1068,7 +1070,7 @@
     {
       "name": "나베정",
       "slug": "나베정-seoul-jungnang",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1097,22 +1099,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "천상애장어가 면목사가정점",
       "slug": "천상애장어가-면목사가정점-seoul-jungnang",
-      "addr": "서울특별시 중랑구 면목로 370(1층 면목동)",
+      "addr": "서울특별시 강남구 학동로77길 20 (청담동,.지상1층)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1134,9 +1138,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 학동로77길 20 (청담동,.지상1층)",
+          "business_type": "분식"
         }
       }
     },

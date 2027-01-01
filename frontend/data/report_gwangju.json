@@ -1,7 +1,7 @@
 {
   "region_slug": "gwangju",
   "region_name_ko": "광주광역시",
-  "updated_at": "2027-01-01T15:58:43+09:00",
+  "updated_at": "2027-01-01T16:42:51+09:00",
   "label": "live",
   "count": 186,
   "source_counts": {
@@ -13,7 +13,7 @@
     {
       "name": "송정떡갈비",
       "slug": "송정떡갈비-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -23,8 +23,8 @@
       ],
       "ai_count": 5,
       "mean_rank": 3.4,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -39,9 +39,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -50,8 +51,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -102,7 +105,7 @@
     {
       "name": "명가원한정식",
       "slug": "명가원한정식-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -110,8 +113,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 1.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -124,9 +127,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -135,8 +139,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -264,7 +270,7 @@
     {
       "name": "대광식당",
       "slug": "대광식당-gwangju",
-      "addr": null,
+      "addr": "전남광주통합특별시 북구 양일1로 50(1층 103호 연제동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna",
@@ -272,8 +278,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -286,9 +292,10 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 북구 양일1로 50(1층 103호 연제동)"
         },
         "sanction": {
           "status": "ok",
@@ -782,15 +789,15 @@
     {
       "name": "미미원",
       "slug": "미미원-gwangju",
-      "addr": null,
+      "addr": "전남광주통합특별시 영광군 영광읍 대하길 98(1층)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -802,9 +809,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 영광군 영광읍 대하길 98(1층)"
         },
         "sanction": {
           "status": "ok",
@@ -1092,15 +1100,15 @@
     {
       "name": "남가정",
       "slug": "남가정-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 5.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -1112,9 +1120,10 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -1123,8 +1132,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1320,7 +1331,7 @@
     {
       "name": "영빈관 한정식",
       "slug": "영빈관-한정식-gwangju",
-      "addr": "전남광주통합특별시 담양군 담양읍 지침6길 45",
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1341,7 +1352,7 @@
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
           "source": "식약처 C004",
-          "address": "전남광주통합특별시 담양군 담양읍 지침6길 45"
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -1350,8 +1361,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1397,15 +1410,15 @@
     {
       "name": "진식당",
       "slug": "진식당-gwangju",
-      "addr": "서울특별시 마포구 홍익로3길 15 (서교동)",
+      "addr": "서울특별시 강남구 압구정로48길 35, 지상2층 (신사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 11.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1417,9 +1430,10 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 서구 천변좌로 243(양동복개상가 가동 2층 208호 양동)"
         },
         "sanction": {
           "status": "ok",
@@ -1427,11 +1441,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2025-11-04",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
-          "business_type": "한식"
+          "address": "서울특별시 강남구 압구정로48길 35, 지상2층 (신사동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -1808,14 +1822,14 @@
     {
       "name": "이비가짬뽕 전남대점",
       "slug": "이비가짬뽕-전남대점-gwangju",
-      "addr": null,
+      "addr": "전남광주통합특별시 화순군 화순읍 일심동길 3(1층)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -1826,9 +1840,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 화순군 화순읍 일심동길 3(1층)"
         },
         "sanction": {
           "status": "ok",
@@ -2252,14 +2267,14 @@
     {
       "name": "화정떡갈비",
       "slug": "화정떡갈비-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -2270,9 +2285,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -2281,8 +2297,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2956,14 +2974,14 @@
     {
       "name": "백식",
       "slug": "백식-gwangju",
-      "addr": "전남광주통합특별시 여수시 여객선터미널길 18(교동)",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -2974,10 +2992,9 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004",
-          "address": "전남광주통합특별시 여수시 여객선터미널길 18(교동)"
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
         },
         "sanction": {
           "status": "ok",
@@ -3185,8 +3202,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -3207,8 +3224,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2022-06-23",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 송파대로22길 11, 1,2층 (문정동)",
           "business_type": "한식"
@@ -4331,14 +4348,14 @@
     {
       "name": "해남식당",
       "slug": "해남식당-gwangju",
-      "addr": null,
+      "addr": "전남광주통합특별시 해남군 해남읍 구교2길 26",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -4349,9 +4366,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 해남군 해남읍 구교2길 26"
         },
         "sanction": {
           "status": "ok",
@@ -4368,14 +4386,14 @@
     {
       "name": "나주식당",
       "slug": "나주식당-gwangju",
-      "addr": null,
+      "addr": "전남광주통합특별시 나주시 교육길 13(스마트파크 지식산업센터  E동 127호 빛가람동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -4386,9 +4404,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 나주시 교육길 13(스마트파크 지식산업센터  E동 127호 빛가람동)"
         },
         "sanction": {
           "status": "ok",
@@ -4442,14 +4461,14 @@
     {
       "name": "정박가든",
       "slug": "정박가든-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -4460,9 +4479,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -4471,8 +4491,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4613,7 +4635,7 @@
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
           "source": "식약처 C004",
-          "address": "전남광주통합특별시 보성군 겸백면 남해고속도로 70"
+          "address": "전남광주통합특별시 영광군 영광읍 대하길 98(1층)"
         },
         "sanction": {
           "status": "ok",
@@ -4892,14 +4914,14 @@
     {
       "name": "나정상회",
       "slug": "나정상회-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -4910,9 +4932,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -4921,8 +4944,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5115,14 +5140,14 @@
     {
       "name": "다현정식",
       "slug": "다현정식-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -5133,9 +5158,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -5144,8 +5170,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5598,14 +5626,14 @@
     {
       "name": "찹찹클럽",
       "slug": "찹찹클럽-gwangju",
-      "addr": null,
+      "addr": "전남광주통합특별시 북구 복룡길 77(1~3층 신용동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -5616,9 +5644,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 북구 복룡길 77(1~3층 신용동)"
         },
         "sanction": {
           "status": "ok",
@@ -5747,14 +5776,14 @@
     {
       "name": "정주막",
       "slug": "정주막-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -5765,9 +5794,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -5776,8 +5806,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5969,14 +6001,14 @@
     {
       "name": "취홍",
       "slug": "취홍-gwangju",
-      "addr": null,
+      "addr": "전남광주통합특별시 여수시 주동로 122(1층 주삼동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -5987,9 +6019,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 여수시 주동로 122(1층 주삼동)"
         },
         "sanction": {
           "status": "ok",
@@ -6081,14 +6114,14 @@
     {
       "name": "금다연한정식",
       "slug": "금다연한정식-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -6099,9 +6132,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -6110,8 +6144,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -6342,14 +6378,14 @@
     {
       "name": "도화정",
       "slug": "도화정-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -6360,9 +6396,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -6371,8 +6408,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -6824,14 +6863,14 @@
     {
       "name": "정희 동명점",
       "slug": "정희-동명점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 14.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -6842,9 +6881,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 담양군 담양읍 메타프로방스1길 17(p1-3동)"
         },
         "sanction": {
           "status": "ok",
@@ -6853,8 +6893,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },

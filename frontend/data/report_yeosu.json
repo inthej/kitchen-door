@@ -1,7 +1,7 @@
 {
   "region_slug": "yeosu",
   "region_name_ko": "여수시",
-  "updated_at": "2027-01-01T15:58:43+09:00",
+  "updated_at": "2027-01-01T16:42:51+09:00",
   "label": "live",
   "count": 166,
   "source_counts": {
@@ -401,7 +401,7 @@
     {
       "name": "청정게장촌",
       "slug": "청정게장촌-yeosu",
-      "addr": "전남광주통합특별시 여수시 봉산남4길 23-32(1층 봉산동)",
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview",
@@ -435,8 +435,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1036,7 +1038,7 @@
     {
       "name": "어부사시사 한정식",
       "slug": "어부사시사-한정식-yeosu",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/google-ai-overview"
@@ -1067,8 +1069,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1721,7 +1725,7 @@
     {
       "name": "다다한정식",
       "slug": "다다한정식-yeosu",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1750,8 +1754,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1833,7 +1839,7 @@
     {
       "name": "정희 여수점",
       "slug": "정희-여수점-yeosu",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1862,8 +1868,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2649,7 +2657,7 @@
     {
       "name": "진미반점",
       "slug": "진미반점-yeosu",
-      "addr": null,
+      "addr": "서울특별시 마포구 홍익로3길 15 (서교동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2678,22 +2686,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "홍포",
       "slug": "홍포-yeosu",
-      "addr": null,
+      "addr": "전남광주통합특별시 여수시 주동로 122(1층 주삼동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -2704,9 +2714,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 여수시 주동로 122(1층 주삼동)"
         },
         "sanction": {
           "status": "ok",
@@ -2945,7 +2956,7 @@
     {
       "name": "정현횟집",
       "slug": "정현횟집-yeosu",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2974,22 +2985,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "돌산식당",
       "slug": "돌산식당-yeosu",
-      "addr": null,
+      "addr": "전남광주통합특별시 여수시 돌산읍 강남로 64(1층)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -3000,9 +3013,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 여수시 돌산읍 강남로 64(1층)"
         },
         "sanction": {
           "status": "ok",
@@ -3315,14 +3329,14 @@
     {
       "name": "리홍",
       "slug": "리홍-yeosu",
-      "addr": null,
+      "addr": "전남광주통합특별시 여수시 주동로 122(1층 주삼동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -3333,9 +3347,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 여수시 주동로 122(1층 주삼동)"
         },
         "sanction": {
           "status": "ok",
@@ -3834,7 +3849,7 @@
     {
       "name": "정심",
       "slug": "정심-yeosu",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3863,8 +3878,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4241,7 +4258,7 @@
     {
       "name": "여수정쿡",
       "slug": "여수정쿡-yeosu",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4270,8 +4287,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4464,14 +4483,14 @@
     {
       "name": "동서식당",
       "slug": "동서식당-yeosu",
-      "addr": null,
+      "addr": "전남광주통합특별시 여수시 신월로 675(국동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -4482,9 +4501,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 여수시 신월로 675(국동)"
         },
         "sanction": {
           "status": "ok",
@@ -4834,7 +4854,7 @@
     {
       "name": "여수게장 정담식당",
       "slug": "여수게장-정담식당-yeosu",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4863,8 +4883,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5093,14 +5115,14 @@
     {
       "name": "중앙식당",
       "slug": "중앙식당-yeosu",
-      "addr": null,
+      "addr": "서울특별시 강남구 삼성로 550, 은성빌딩 지상1층 (삼성동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5121,9 +5143,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 삼성로 550, 은성빌딩 지상1층 (삼성동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -5501,14 +5525,14 @@
     {
       "name": "여수청정게장촌",
       "slug": "여수청정게장촌-yeosu",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -5519,9 +5543,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "전남광주통합특별시 여수시 봉산남4길 23-32(1층 봉산동)"
         },
         "sanction": {
           "status": "ok",
@@ -5530,8 +5555,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5872,7 +5899,7 @@
     {
       "name": "정가네",
       "slug": "정가네-yeosu",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5901,15 +5928,17 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "라홍방마라탕",
       "slug": "라홍방마라탕-yeosu",
-      "addr": "전남광주통합특별시 여수시 소라면 죽림로 9",
+      "addr": "전남광주통합특별시 여수시 주동로 122(1층 주삼동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5930,7 +5959,7 @@
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
           "source": "식약처 C004",
-          "address": "전남광주통합특별시 여수시 소라면 죽림로 9"
+          "address": "전남광주통합특별시 여수시 주동로 122(1층 주삼동)"
         },
         "sanction": {
           "status": "ok",

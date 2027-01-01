@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-gangnam",
   "region_name_ko": "강남구",
-  "updated_at": "2027-01-01T15:58:43+09:00",
+  "updated_at": "2027-01-01T16:42:51+09:00",
   "label": "live",
   "count": 212,
   "source_counts": {
@@ -727,8 +727,8 @@
       ],
       "ai_count": 2,
       "mean_rank": 1.0,
-      "score": 45,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -751,8 +751,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2010-03-30",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 논현동 82-20 지상1층",
           "business_type": "일식"
@@ -892,8 +892,8 @@
       ],
       "ai_count": 2,
       "mean_rank": 2.5,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -915,8 +915,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2022-09-28",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 도산대로11길 15, 1층 101호 (신사동)",
           "business_type": "일식"
@@ -1121,7 +1121,7 @@
     {
       "name": "수담 한정식",
       "slug": "수담-한정식-seoul-gangnam",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
@@ -1152,8 +1152,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1167,8 +1169,8 @@
       ],
       "ai_count": 2,
       "mean_rank": 3.5,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -1190,8 +1192,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2016-10-04",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 영동대로 512 (삼성동, 2016 강남글로벌명장쉐프음식축제)",
           "business_type": "기타"
@@ -3285,7 +3287,7 @@
     {
       "name": "조양관한정식 강남본점",
       "slug": "조양관한정식-강남본점-seoul-gangnam",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3314,8 +3316,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3821,8 +3825,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 45,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -3844,8 +3848,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2026-10-05",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 봉은사로 616, 삼성1동 주민센터 (삼성동)",
           "business_type": "기타"
@@ -4016,8 +4020,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -4038,8 +4042,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2026-08-19",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 도산대로101길 6, 지하1층, 지상1층 (청담동)",
           "business_type": "한식"
@@ -4086,7 +4090,7 @@
     {
       "name": "수담 한정식 강남점",
       "slug": "수담-한정식-강남점-seoul-gangnam",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4115,8 +4119,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4129,8 +4135,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -4151,8 +4157,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2018-06-15",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 압구정로 165, 현대백화점본점 지하1층 (압구정동)",
           "business_type": "한식"
@@ -4318,8 +4324,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -4340,8 +4346,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2026-10-05",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 봉은사로 616, 삼성1동 주민센터 (삼성동)",
           "business_type": "기타"
@@ -4886,7 +4892,7 @@
     {
       "name": "더기와 압구정본점",
       "slug": "더기와-압구정본점-seoul-gangnam",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4915,8 +4921,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5649,8 +5657,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 45,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -5672,8 +5680,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2020-03-10",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 언주로30길 57, 타워팰리스 지하1층 (도곡동, 타워팰리스)",
           "business_type": "일식"
@@ -6214,7 +6222,7 @@
     {
       "name": "명정루 선릉본점",
       "slug": "명정루-선릉본점-seoul-gangnam",
-      "addr": "서울특별시 강남구 삼성로85길 33(2층 201호 대치동, 현대썬앤빌 테헤란)",
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -6244,8 +6252,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -6973,14 +6983,14 @@
     {
       "name": "한성칼국수 논현점",
       "slug": "한성칼국수-논현점-seoul-gangnam",
-      "addr": null,
+      "addr": "서울특별시 강남구 언주로148길 14(청호불교문화원 가동 지상2층 논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -6991,9 +7001,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 강남구 언주로148길 14(청호불교문화원 가동 지상2층 논현동)"
         },
         "sanction": {
           "status": "ok",
@@ -7625,8 +7636,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 11.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 45,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -7637,18 +7648,20 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 강남구 헌릉로569길 13(라온 프라이빗시티 1층 109호 세곡동)"
         },
         "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
+          "status": "bad",
+          "detail": "영업소폐쇄 (20070911)",
+          "source": "식약처 I2630",
+          "address": "서울특별시 강남구 개포동 1210-0"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2025-05-16",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
           "business_type": "한식"
@@ -7703,8 +7716,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 12.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -7725,8 +7738,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2022-09-28",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 도산대로11길 15, 1층 101호 (신사동)",
           "business_type": "일식"
@@ -7736,14 +7749,14 @@
     {
       "name": "갓덴스시 강남점",
       "slug": "갓덴스시-강남점-seoul-gangnam",
-      "addr": null,
+      "addr": "서울특별시 강남구 테헤란로 109(역삼동,강남제일빌딩 1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 13.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -7754,9 +7767,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 강남구 테헤란로 109(역삼동,강남제일빌딩 1층)"
         },
         "sanction": {
           "status": "ok",
@@ -7849,14 +7863,14 @@
     {
       "name": "진미식당 (게장 전문점)",
       "slug": "진미식당-게장-전문점-seoul-gangnam",
-      "addr": "서울특별시 마포구 홍익로3길 15 (서교동)",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 14.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -7877,11 +7891,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2025-11-04",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
-          "business_type": "한식"
+          "status": "unknown",
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -8040,7 +8052,7 @@
     {
       "name": "토끼정 강남점",
       "slug": "토끼정-강남점-seoul-gangnam",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -8069,8 +8081,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },

@@ -684,10 +684,15 @@ def normalize_name(name: str) -> str:
     # 괄호 내용 제거 (분점 표기 등)
     name = re.sub(r"\([^)]*\)", "", name)
     name = re.sub(r"\[[^\]]*\]", "", name)
-    # 흔한 꼬리 제거
-    for tail in ("본점", "분점", "지점", "점"):
+    # 흔한 꼬리 제거 (순서 중요 — 긴 것부터)
+    for tail in (
+        "전문점", "레스토랑", "음식점", "프랜차이즈",
+        "코리아", "카페", "하우스", "가든", "식당", "빵집",
+        "본점", "분점", "지점", "점",
+    ):
         if name.endswith(tail):
             name = name[: -len(tail)]
+            break  # 한 번만
     return _NORMALIZE_RE.sub("", name).lower()
 
 
@@ -950,18 +955,26 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
                 idx.setdefault(n, []).append(row)
         return idx
 
-    # 전국 인덱스 (지역 매핑 없는 경우 fallback) + 이름 인덱스 (LOCALDATA 만)
+    # 전국 인덱스 (지역 매핑 없는 경우 fallback)
     i2630_idx_all = index_by_name(i2630, MFDS_FIELDS["I2630"]["name"])
     c004_idx_all = index_by_name(c004, MFDS_FIELDS["C004"]["name"])
-    ld_idx = index_by_name(localdata, "BPLC_NM")
+    ld_idx_all = index_by_name(localdata, "BPLC_NM")
 
-    def best(norm: str, names: list[str], threshold: int = 85) -> dict | None:
+    def best_with_score(norm: str, names: list[str], threshold: int = 82) -> tuple[str, int] | None:
+        """WRatio + token_set_ratio 결합 — 둘 중 더 높은 점수 기준."""
         if not names:
             return None
-        hit = process.extractOne(norm, names, scorer=fuzz.WRatio)
-        if hit and hit[1] >= threshold:
-            return hit[0]
-        return None
+        hit_w = process.extractOne(norm, names, scorer=fuzz.WRatio)
+        hit_t = process.extractOne(norm, names, scorer=fuzz.token_set_ratio)
+        candidates = [h for h in (hit_w, hit_t) if h and h[1] >= threshold]
+        if not candidates:
+            return None
+        win = max(candidates, key=lambda h: h[1])
+        return (win[0], win[1])
+
+    def best(norm: str, names: list[str], threshold: int = 82) -> str | None:
+        hit = best_with_score(norm, names, threshold)
+        return hit[0] if hit else None
 
     def region_scoped_idx(rows: list[dict], name_field: str, addr_field: str, keywords: list[str]) -> dict[str, list[dict]]:
         """현재 지역 주소(prefix)에 해당하는 식당만 이름 인덱스로 구성."""
@@ -984,6 +997,10 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
         else:
             c004_idx = c004_idx_all
             i2630_idx = i2630_idx_all
+
+        # LOCALDATA 는 _region_slug 메타로 현재 지역만 — 타 지역 폐업 가게에 유령 낙인 방지
+        ld_region_rows = [r for r in localdata if r.get("_region_slug") == region_slug]
+        ld_idx = index_by_name(ld_region_rows, "BPLC_NM") if ld_region_rows else ld_idx_all
 
         # 엔티티별로 어떤 질문·모델·추천 횟수 집계
         entities: dict[str, dict] = {}
@@ -1045,11 +1062,18 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
                 sections["sanction"] = {"status": "ok", "detail": "공개 중인 처분 기록 없음", "source": "식약처 I2630"}
 
             # 영업상태 / 폐업
+            # - 주소 fallback 용으론 느슨한 매칭 허용 (82)
+            # - '유령 식당(bad)' 낙인은 강한 주장이니 오매칭 방지 위해 엄격 (점수≥95 AND 정규화 이름 4자↑)
             l_row = None
-            l_name = best(norm, list(ld_idx.keys()))
-            if l_name:
+            l_hit = best_with_score(norm, list(ld_idx.keys()), threshold=82)
+            if l_hit:
+                l_name, l_score = l_hit
                 l_row = ld_idx[l_name][0]
                 kind, detail = _ld_status_kind(l_row)
+                # 유령 판정은 높은 신뢰도 필요 — 아니면 unknown 으로 강등 (주소·업종만 유지)
+                if kind == "bad" and (l_score < 95 or len(norm) < 4):
+                    kind = "unknown"
+                    detail = "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요"
                 sections["status"] = {
                     "status": kind,
                     "detail": detail,

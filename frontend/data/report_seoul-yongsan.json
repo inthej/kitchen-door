@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-yongsan",
   "region_name_ko": "용산구",
-  "updated_at": "2027-01-01T15:58:43+09:00",
+  "updated_at": "2027-01-01T16:42:51+09:00",
   "label": "live",
   "count": 198,
   "source_counts": {
@@ -1005,15 +1005,15 @@
     {
       "name": "고로고로 용산점",
       "slug": "고로고로-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -1025,9 +1025,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)"
         },
         "sanction": {
           "status": "ok",
@@ -2246,14 +2247,14 @@
     {
       "name": "고산식육점",
       "slug": "고산식육점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -2264,9 +2265,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)"
         },
         "sanction": {
           "status": "ok",
@@ -2357,7 +2359,7 @@
     {
       "name": "쌈밥정식 담",
       "slug": "쌈밥정식-담-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2386,8 +2388,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2809,8 +2813,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -2831,8 +2835,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2026-10-05",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 봉은사로 616, 삼성1동 주민센터 (삼성동)",
           "business_type": "기타"
@@ -2916,14 +2920,14 @@
     {
       "name": "태용불고기",
       "slug": "태용불고기-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -2934,9 +2938,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)"
         },
         "sanction": {
           "status": "ok",
@@ -3406,8 +3411,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -3428,8 +3433,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2026-10-05",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 봉은사로 616, 삼성1동 주민센터 (삼성동)",
           "business_type": "기타"
@@ -5154,14 +5159,14 @@
     {
       "name": "해방식당",
       "slug": "해방식당-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 소월로20길 23(씨호 1층 용산동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -5172,9 +5177,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 용산구 소월로20길 23(씨호 1층 용산동2가)"
         },
         "sanction": {
           "status": "ok",
@@ -5302,14 +5308,14 @@
     {
       "name": "정",
       "slug": "정-seoul-yongsan",
-      "addr": "서울특별시 강남구 봉은사로63길 7, 수목빌딩 A동 지하1층 (삼성동)",
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 100,
-      "grade": "GREEN",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -5331,11 +5337,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 봉은사로63길 7, 수목빌딩 A동 지하1층 (삼성동)",
-          "business_type": "경양식"
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5713,7 +5719,7 @@
     {
       "name": "온기정 (용산아이파크몰점)",
       "slug": "온기정-용산아이파크몰점-seoul-yongsan",
-      "addr": "서울특별시 용산구 한남대로 91(지하2층 한남동, 나인원 한남)",
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -5743,8 +5749,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5831,8 +5839,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -5853,8 +5861,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2026-08-19",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 도산대로101길 6, 지하1층, 지상1층 (청담동)",
           "business_type": "한식"
@@ -6273,14 +6281,14 @@
     {
       "name": "고두리 용산점",
       "slug": "고두리-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -6291,9 +6299,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)"
         },
         "sanction": {
           "status": "ok",
@@ -6310,7 +6319,7 @@
     {
       "name": "초이다이닝 (신용산)",
       "slug": "초이다이닝-신용산-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 강남구 봉은사로2길 7, 지상2층 202호 (역삼동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6339,8 +6348,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 봉은사로2길 7, 지상2층 202호 (역삼동)",
+          "business_type": "일식"
         }
       }
     },
@@ -6876,8 +6887,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 45,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -6899,8 +6910,8 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "bad",
-          "detail": "폐업 · 폐업일 2025-11-04",
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
           "business_type": "한식"

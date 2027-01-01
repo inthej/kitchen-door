@@ -1,7 +1,7 @@
 {
   "region_slug": "incheon",
   "region_name_ko": "인천광역시",
-  "updated_at": "2027-01-01T15:58:43+09:00",
+  "updated_at": "2027-01-01T16:42:51+09:00",
   "label": "live",
   "count": 204,
   "source_counts": {
@@ -13,7 +13,7 @@
     {
       "name": "신포닭강정",
       "slug": "신포닭강정-incheon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -50,8 +50,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -101,7 +103,7 @@
     {
       "name": "스시더쿠 더송도",
       "slug": "스시더쿠-더송도-incheon",
-      "addr": null,
+      "addr": "인천광역시 영종구 영종해안남로321번길 186(파라다이스시티씨메르 2층 운서동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview",
@@ -109,8 +111,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 3.25,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -123,9 +125,10 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "인천광역시 영종구 영종해안남로321번길 186(파라다이스시티씨메르 2층 운서동)"
         },
         "sanction": {
           "status": "ok",
@@ -1894,14 +1897,14 @@
     {
       "name": "베이지가든",
       "slug": "베이지가든-incheon",
-      "addr": null,
+      "addr": "인천광역시 계양구 계양산로134번길 37-1(1층 계산동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -1912,9 +1915,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "인천광역시 계양구 계양산로134번길 37-1(1층 계산동)"
         },
         "sanction": {
           "status": "ok",
@@ -2636,7 +2640,7 @@
     {
       "name": "산향 한정식",
       "slug": "산향-한정식-incheon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2665,8 +2669,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3117,14 +3123,14 @@
     {
       "name": "인브스키친 구월",
       "slug": "인브스키친-구월-incheon",
-      "addr": null,
+      "addr": "인천광역시 부평구 부평대로 39-6(1층 부평동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -3135,9 +3141,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "인천광역시 부평구 부평대로 39-6(1층 부평동)"
         },
         "sanction": {
           "status": "ok",
@@ -3341,7 +3348,7 @@
     {
       "name": "고목정쌈밥 본점",
       "slug": "고목정쌈밥-본점-incheon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3370,8 +3377,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3452,7 +3461,7 @@
     {
       "name": "보릿골 정찬",
       "slug": "보릿골-정찬-incheon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3481,8 +3490,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3824,14 +3835,14 @@
     {
       "name": "뽁식당",
       "slug": "뽁식당-incheon",
-      "addr": null,
+      "addr": "인천광역시 미추홀구 연남로 35(인천종합터미널,롯데백화점 지하 1층 일부호 관교동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -3842,9 +3853,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "인천광역시 미추홀구 연남로 35(인천종합터미널,롯데백화점 지하 1층 일부호 관교동)"
         },
         "sanction": {
           "status": "ok",
@@ -3861,14 +3873,14 @@
     {
       "name": "오일리",
       "slug": "오일리-incheon",
-      "addr": null,
+      "addr": "인천광역시 연수구 테크노파크로 151(송도동, 지상1층)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -3879,9 +3891,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "인천광역시 연수구 테크노파크로 151(송도동, 지상1층)"
         },
         "sanction": {
           "status": "ok",
@@ -4938,13 +4951,13 @@
     {
       "name": "도쿄하나",
       "slug": "도쿄하나-incheon",
-      "addr": null,
+      "addr": "인천광역시 계양구 아나지로248번길 12(1층 일부호 효성동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
+      "score": 40,
       "grade": "ORANGE",
       "sections": {
         "ai": {
@@ -4961,9 +4974,10 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
+          "status": "warn",
+          "detail": "영업정지 (20261223)",
+          "source": "식약처 I2630",
+          "address": "인천광역시 계양구 아나지로248번길 12(1층 일부호 효성동)"
         },
         "status": {
           "status": "unknown",
@@ -5348,7 +5362,7 @@
     {
       "name": "고목정쌈밥",
       "slug": "고목정쌈밥-incheon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5377,8 +5391,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -6904,7 +6920,7 @@
     {
       "name": "봄날의 정원 한식당",
       "slug": "봄날의-정원-한식당-incheon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6933,8 +6949,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -7498,7 +7516,7 @@
     {
       "name": "시정순대",
       "slug": "시정순대-incheon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7527,8 +7545,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },

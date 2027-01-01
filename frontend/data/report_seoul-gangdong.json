@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-gangdong",
   "region_name_ko": "강동구",
-  "updated_at": "2027-01-01T15:58:43+09:00",
+  "updated_at": "2027-01-01T16:42:51+09:00",
   "label": "live",
   "count": 58,
   "source_counts": {
@@ -726,14 +726,14 @@
     {
       "name": "상일식당",
       "slug": "상일식당-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 고덕로 391(1층 B호 고덕동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -744,9 +744,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 강동구 고덕로 391(1층 B호 고덕동)"
         },
         "sanction": {
           "status": "ok",
@@ -990,14 +991,14 @@
     {
       "name": "신식당",
       "slug": "신식당-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 풍성로61길 44(1층 둔촌동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -1008,9 +1009,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 강동구 풍성로61길 44(1층 둔촌동)"
         },
         "sanction": {
           "status": "ok",

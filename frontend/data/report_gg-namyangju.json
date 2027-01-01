@@ -1,7 +1,7 @@
 {
   "region_slug": "gg-namyangju",
   "region_name_ko": "남양주시",
-  "updated_at": "2027-01-01T15:58:43+09:00",
+  "updated_at": "2027-01-01T16:42:51+09:00",
   "label": "live",
   "count": 74,
   "source_counts": {
@@ -1338,7 +1338,7 @@
     {
       "name": "황금산정육식당",
       "slug": "황금산정육식당-gg-namyangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1367,8 +1367,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1712,7 +1714,7 @@
     {
       "name": "모담 한정식",
       "slug": "모담-한정식-gg-namyangju",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1741,8 +1743,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1934,14 +1938,14 @@
     {
       "name": "텍사스로드하우스 (남양주점 등 인근 연계)",
       "slug": "텍사스로드하우스-남양주점-등-인근-연계-gg-namyangju",
-      "addr": null,
+      "addr": "경기도 남양주시 다산순환로 50(현대프리미엄아울렛 SPACE1-A102호 다산동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -1952,9 +1956,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "경기도 남양주시 다산순환로 50(현대프리미엄아울렛 SPACE1-A102호 다산동)"
         },
         "sanction": {
           "status": "ok",

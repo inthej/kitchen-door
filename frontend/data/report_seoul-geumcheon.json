@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-geumcheon",
   "region_name_ko": "금천구",
-  "updated_at": "2027-01-01T15:58:43+09:00",
+  "updated_at": "2027-01-01T16:42:51+09:00",
   "label": "live",
   "count": 38,
   "source_counts": {
@@ -1322,14 +1322,14 @@
     {
       "name": "하이디라오 가산점",
       "slug": "하이디라오-가산점-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 디지털로10길 9(현대시티아울렛 가산점 6층 일부호 가산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 11.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -1340,9 +1340,10 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 금천구 디지털로10길 9(현대시티아울렛 가산점 6층 일부호 가산동)"
         },
         "sanction": {
           "status": "ok",
