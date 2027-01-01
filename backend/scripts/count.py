@@ -989,6 +989,16 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
         region_meta = genrank["regions"].get(region_slug, {})
         results = genrank["results"].get(region_slug, {}).get("results", [])
 
+        # GenRank 측정 시점 — 응답들의 measured_at 중 최빈 날짜
+        measured_dates: dict[str, int] = {}
+        for result in results:
+            for resp in result.get("responses", []):
+                ma = resp.get("measured_at") or ""
+                if ma:
+                    d = ma[:10]  # YYYY-MM-DD
+                    measured_dates[d] = measured_dates.get(d, 0) + 1
+        measured_week = max(measured_dates.items(), key=lambda kv: kv[1])[0] if measured_dates else None
+
         # 지역 주소 범위 내로 위생등급·처분 인덱스 좁힘 — 타 지역 동명 가게 오매칭 방지
         region_keywords = REGION_ADDR_KEYWORDS.get(region_slug, [])
         if region_keywords:
@@ -1110,6 +1120,7 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
             "region_slug": region_slug,
             "region_name_ko": region_meta.get("name_ko", region_slug),
             "updated_at": now_iso,
+            "measured_week": measured_week,  # GenRank 응답의 measured_at 최빈 날짜 (YYYY-MM-DD)
             "label": label,
             "count": len(restaurants),
             "source_counts": {

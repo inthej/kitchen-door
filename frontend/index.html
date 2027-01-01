@@ -1865,10 +1865,12 @@ function renderList(appendMode = false) {
   wrap.innerHTML = moreHTML;
   body.appendChild(wrap);
 
-  const updated = new Date(r.updated_at);
+  const measured = r.measured_week || (r.updated_at ? r.updated_at.slice(0,10) : "");
+  const buildStr = r.updated_at ? new Date(r.updated_at).toLocaleDateString("ko-KR") : "-";
   document.getElementById("list-meta").innerHTML =
-    `측정: ${updated.toLocaleString("ko-KR")} · ` +
-    `소스: 처분 ${r.source_counts.mfds_i2630}건 · ` +
+    (measured ? `GenRank 측정: <b>${measured}</b> · ` : "") +
+    `리포트 생성: ${buildStr} · ` +
+    `처분 ${r.source_counts.mfds_i2630}건 · ` +
     `위생등급 ${r.source_counts.mfds_c004}건 · ` +
     `영업상태 ${r.source_counts.localdata}건`;
 }
@@ -1879,7 +1881,9 @@ function shortModel(m) {
   if (m.includes("gpt")) return "GPT";
   if (m.includes("gemini")) return "Gemini";
   if (m.includes("perplexity")) return "Perplexity";
-  if (m.includes("google-ai")) return "Google AI";
+  if (m.includes("google-ai")) return "Google AI 개요";
+  if (m.includes("naver-ai-mode")) return "네이버 AI탭";
+  if (m.includes("naver-ai-overview")) return "네이버 AI 브리핑";
   if (m.includes("naver")) return "Naver AI";
   return m.split("/").pop();
 }
@@ -2060,10 +2064,14 @@ function renderReport(r) {
       : r.score >= 60 ? 'linear-gradient(140deg, #B45309, #EAB308 60%, #FDE68A)'
       : 'linear-gradient(140deg, #991B1B, #DC2626 60%, #FCA5A5)';
 
-  // GenRank 링크 (엔티티 slug 기반 추정)
+  // GenRank 엔티티 페이지 링크 (/ko-kr/e/{slug})
+  const glink = document.getElementById("genrank-link");
   if (r.slug) {
-    document.getElementById("genrank-link").href =
-      `https://www.genrank.com/ko-kr/places-dining/${r.slug}`;
+    glink.href = `https://www.genrank.com/ko-kr/e/${encodeURIComponent(r.slug)}`;
+    glink.style.display = "";
+  } else {
+    glink.removeAttribute("href");
+    glink.style.display = "none";
   }
 }
 
