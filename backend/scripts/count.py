@@ -1144,6 +1144,7 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
     grand_total = 0
     grand_ghost = 0
     grand_verified = 0
+    grand_sanction = 0
     per_region_stats = {}
     for slug in region_slugs:
         p = FRONTEND_DATA / f"report_{slug}.json"
@@ -1153,10 +1154,12 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
         rs = r.get("restaurants", [])
         g = sum(1 for x in rs if x.get("sections", {}).get("status", {}).get("status") == "bad")
         v = sum(1 for x in rs if (x.get("sections", {}).get("hygiene", {}).get("status", "") or "").startswith("ok"))
+        sa = sum(1 for x in rs if (x.get("sections", {}).get("sanction", {}).get("status", "") or "") in ("bad", "warn"))
         grand_total += len(rs)
         grand_ghost += g
         grand_verified += v
-        per_region_stats[slug] = {"total": len(rs), "ghost": g, "verified": v}
+        grand_sanction += sa
+        per_region_stats[slug] = {"total": len(rs), "ghost": g, "verified": v, "sanction": sa}
 
     # 가상 '전체' 합산 리포트 — 현재 비활성 (구 리스트 만으로 충분, 혼동 방지)
     # 나중에 필요하면 seoul-all / gg-all 다시 활성화.
@@ -1255,6 +1258,17 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
             "virtual_sido": True,
         })
 
+    # AI 답 원문 단위 위생/처분 언급 집계 — 첫 화면 히어로 문구용
+    ai_answers_total = 0
+    ai_answers_mentioning_hygiene = 0
+    for _region_slug, region_data in genrank.get("results", {}).items():
+        for result in region_data.get("results", []):
+            for resp in result.get("responses", []):
+                ai_answers_total += 1
+                text = resp.get("response_text") or ""
+                if any(kw in text for kw in HYGIENE_KEYWORDS):
+                    ai_answers_mentioning_hygiene += 1
+
     index_out = {
         "updated_at": now_iso,
         "totals": {
@@ -1262,6 +1276,9 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
             "ai_restaurants": grand_total,
             "ghost_restaurants": grand_ghost,
             "verified_hygiene": grand_verified,
+            "ai_answers_total": ai_answers_total,
+            "ai_answers_mentioning_hygiene": ai_answers_mentioning_hygiene,
+            "restaurants_with_sanction": grand_sanction,
         },
         "regions": region_entries,
     }
