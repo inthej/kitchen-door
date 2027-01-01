@@ -55,11 +55,23 @@ DEFAULT_LABEL = "incheon"
 DEFAULT_MFDS_FILTER = "인천"
 CATEGORY_KEY = "places-dining"
 
-# 공모전 개발 트랙 키 기준 — 분당 30회 / 하루 1,000회 / 월 10,000회.
-# (일요일엔 일반 키 수준으로 낮아짐: 분당 10, 하루 100.
-#  일반 키면 GENRANK_MIN_INTERVAL_S=6.1, GENRANK_DAILY_LIMIT=100 로 조정할 것.)
-GENRANK_DAILY_LIMIT = 1000
-GENRANK_MIN_INTERVAL_S = 2.1  # 분당 30회 = 2초 간격
+# GenRank 호출 한도 — 공모전 개발 트랙(분당 30 / 하루 1,000) vs 일반 키(분당 10 / 하루 100).
+# 일요일엔 공모전 트랙도 일반 키 수준으로 낮아짐 → KST 요일 기준 자동 판정.
+GENRANK_LIMITS_WEEKDAY = {"daily": 1000, "min_interval_s": 2.1}   # 공모전 트랙 월~토
+GENRANK_LIMITS_SUNDAY  = {"daily":  100, "min_interval_s": 6.1}   # 일요일 (공모전·일반 동일)
+GENRANK_LIMITS_GENERAL = {"daily":  100, "min_interval_s": 6.1}   # 일반 키 (공모전 트랙 미신청)
+
+def _gen_limits() -> dict:
+    """오늘 KST 요일 + 환경변수(GENRANK_TRACK=general) 보고 한도 결정."""
+    if os.environ.get("GENRANK_TRACK", "contest").lower() == "general":
+        return GENRANK_LIMITS_GENERAL
+    # 일요일 = weekday() 6
+    kst_now = dt.datetime.now(dt.UTC) + dt.timedelta(hours=9)
+    return GENRANK_LIMITS_SUNDAY if kst_now.weekday() == 6 else GENRANK_LIMITS_WEEKDAY
+
+# 초기 값 — fetch_genrank 내부에서 _gen_limits() 로 다시 읽음
+GENRANK_DAILY_LIMIT = GENRANK_LIMITS_WEEKDAY["daily"]
+GENRANK_MIN_INTERVAL_S = GENRANK_LIMITS_WEEKDAY["min_interval_s"]
 
 # AI 답에서 셀 키워드 — "위생이나 처분을 말한 답이 몇 편인지"
 HYGIENE_KEYWORDS = (
@@ -134,7 +146,12 @@ def fetch_genrank(date: str, label: str, region_slugs: tuple[str, ...]) -> dict:
         sys.exit(".env 에 GENRANK_API_KEY 가 없음")
 
     headers = {"Authorization": f"Bearer {api_key}", "User-Agent": "kitchen-door/0.0.1"}
-    budget = RateBudget(GENRANK_MIN_INTERVAL_S, GENRANK_DAILY_LIMIT)
+    limits = _gen_limits()
+    print(
+        f"[젠랭크] 오늘 쿼터: 분당 {int(60 / limits['min_interval_s'])}회 · "
+        f"하루 {limits['daily']}회 (KST {'일요일' if (dt.datetime.now(dt.UTC) + dt.timedelta(hours=9)).weekday() == 6 else '평일'})"
+    )
+    budget = RateBudget(limits["min_interval_s"], limits["daily"])
 
     with httpx.Client(headers=headers) as client:
         # 1) 지역 목록
