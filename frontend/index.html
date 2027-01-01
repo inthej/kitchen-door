@@ -1213,26 +1213,26 @@ const GYEONGNAM_SI = [
 ];
 
 const CITY_META = [
+  // 수도권
   { key: "seoul",   name: "서울",   emoji: "🏙", flag: "SEOUL",    fixed: SEOUL_GU,
     match: s => s.startsWith("seoul-") || s === "seoul" },
-  { key: "busan",   name: "부산",   emoji: "🌊", flag: "BUSAN",    fixed: BUSAN_GU,
-    match: s => s === "busan" || s.startsWith("busan-") },
+  { key: "gg",      name: "경기",   emoji: "🏘", flag: "GYEONGGI", fixed: GG_SI,
+    match: s => s.startsWith("gg-") || s === "gg-all" },
   { key: "incheon", name: "인천",   emoji: "🌉", flag: "INCHEON",  fixed: INCHEON_GU_DEDUP,
     match: s => s === "incheon" || s.startsWith("incheon-") },
+  // 광역시 (인구순)
+  { key: "busan",   name: "부산",   emoji: "🌊", flag: "BUSAN",    fixed: BUSAN_GU,
+    match: s => s === "busan" || s.startsWith("busan-") },
   { key: "daegu",   name: "대구",   emoji: "🏯", flag: "DAEGU",    fixed: DAEGU_GU,
     match: s => s === "daegu" || s.startsWith("daegu-") },
-  { key: "gwangju", name: "광주",   emoji: "🌳", flag: "GWANGJU",  fixed: GWANGJU_GU_DEDUP,
-    match: s => s === "gwangju" || s.startsWith("gwangju-") },
   { key: "daejeon", name: "대전",   emoji: "🏛", flag: "DAEJEON",  fixed: DAEJEON_GU_DEDUP,
     match: s => s === "daejeon" || s.startsWith("daejeon-") },
+  { key: "gwangju", name: "광주",   emoji: "🌳", flag: "GWANGJU",  fixed: GWANGJU_GU_DEDUP,
+    match: s => s === "gwangju" || s.startsWith("gwangju-") },
   { key: "ulsan",   name: "울산",   emoji: "⛰",  flag: "ULSAN",    fixed: ULSAN_GU,
     match: s => s === "ulsan" || s.startsWith("ulsan-") },
   { key: "sejong",  name: "세종",   emoji: "🏢", flag: "SEJONG",   fixed: [["sejong","세종시",""]],
     match: s => s === "sejong" },
-  { key: "jeju",    name: "제주",   emoji: "🍊", flag: "JEJU",     fixed: JEJU_GU,
-    match: s => s === "jeju" || s.startsWith("jeju-") },
-  { key: "gg",      name: "경기",   emoji: "🏘", flag: "GYEONGGI", fixed: GG_SI,
-    match: s => s.startsWith("gg-") || s === "gg-all" },
   { key: "gangwon",   name: "강원", emoji: "🏔", flag: "GANGWON",  fixed: GANGWON_SI,
     match: s => GANGWON_SI.some(x => x[0] === s) },
   { key: "chungbuk",  name: "충북", emoji: "🌾", flag: "CHUNGBUK", fixed: CHUNGBUK_SI,
@@ -1247,6 +1247,9 @@ const CITY_META = [
     match: s => GYEONGBUK_SI.some(x => x[0] === s) },
   { key: "gyeongnam", name: "경남", emoji: "🏞", flag: "GYEONGNAM", fixed: GYEONGNAM_SI,
     match: s => GYEONGNAM_SI.some(x => x[0] === s) },
+  // 제주 마지막
+  { key: "jeju",    name: "제주",   emoji: "🍊", flag: "JEJU",     fixed: JEJU_GU,
+    match: s => s === "jeju" || s.startsWith("jeju-") },
 ];
 // slug 를 시도 key 로 매핑
 function cityKeyOfSlug(slug) {
@@ -1332,10 +1335,13 @@ function renderRegionGrid() {
   //  없으면 실제 데이터 기반 (강원·충청·전라·경상)
   let displayList;
   if (cityMeta.fixed) {
-    // fixed 리스트 + 데이터 있는 -all 가상 엔트리 추가
-    const extras = [...dataMap.values()].filter(r => r.slug.endsWith("-all"));
-    displayList = extras.map(r => ({ slug: r.slug, name: "전체", hint: cityMeta.name + " 광역", dataEntry: r }))
-      .concat(cityMeta.fixed.map(([slug, name, hint]) => ({ slug, name, hint, dataEntry: dataMap.get(slug) })));
+    // fixed 리스트 기준 (seoul-all, gg-all 가상 '전체' 는 제외 — 위생등급 검색 없어 혼동)
+    displayList = cityMeta.fixed.map(([slug, name, hint]) => ({ slug, name, hint, dataEntry: dataMap.get(slug) }));
+    // 단, 광역시 sido slug (busan/incheon/... 는 실 데이터) 는 '전체' 칩으로 맨 앞에 추가
+    const sidoEntry = dataMap.get(cityMeta.key);
+    if (sidoEntry) {
+      displayList.unshift({ slug: cityMeta.key, name: "전체", hint: cityMeta.name + " 광역", dataEntry: sidoEntry });
+    }
   } else {
     // sido 레벨 우선 + 나머지 알파벳
     const arr = [...dataMap.values()].sort((a, b) => {
