@@ -1155,11 +1155,32 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
             "slug": slug,
             "name_ko": genrank["regions"].get(slug, {}).get("name_ko", slug),
             "report_file": f"report_{slug}.json",
-            "search_file": f"search_{slug}.json",
+            "search_file": f"search_{slug}.json" if (FRONTEND_DATA / f"search_{slug}.json").exists() else None,
             "stats": per_region_stats.get(slug, {}),
         }
         for slug in region_slugs
     ]
+    # 위생등급 검색만 가능한 시군구 (GenRank 측정 없지만 REGION_ADDR_KEYWORDS 매핑 있음)
+    search_only_slugs = sorted(set(REGION_ADDR_KEYWORDS.keys()) - set(region_slugs))
+    for slug in search_only_slugs:
+        search_path = FRONTEND_DATA / f"search_{slug}.json"
+        if not search_path.exists():
+            continue  # search 파일 없으면 skip
+        # name_ko 는 search 파일 안에서 추출 시도 (또는 slug 그대로)
+        try:
+            s = json.loads(search_path.read_text(encoding="utf-8"))
+            name_ko = s.get("region_name_ko") or slug
+            count = s.get("count", 0)
+        except Exception:
+            name_ko, count = slug, 0
+        region_entries.append({
+            "slug": slug,
+            "name_ko": name_ko,
+            "report_file": None,  # AI 추천 없음
+            "search_file": f"search_{slug}.json",
+            "stats": {"total": count, "ghost": 0, "verified": count},
+            "search_only": True,
+        })
     # 가상 sido (seoul-all, gg-all) — 검색 인덱스도 합산해서 만듦
     for vslug, vname in virtual_slugs:
         region_entries.append({
@@ -1274,6 +1295,59 @@ REGION_ADDR_KEYWORDS: dict[str, list[str]] = {
 }
 
 
+REGION_NAME_KO: dict[str, str] = {}  # slug → 시군구 이름 (search-only 엔트리용)
+
+
+def _auto_extend_region_addr_keywords() -> None:
+    """frontend/index.html 의 fixed 시군구 리스트 regex 파싱 →
+    시도 prefix 조합해서 REGION_ADDR_KEYWORDS 자동 확장.
+    수동 매핑과 충돌 시 수동 매핑 우선. REGION_NAME_KO 도 같이 채움.
+    """
+    html_path = ROOT / "frontend" / "index.html"
+    if not html_path.exists():
+        return
+    html = html_path.read_text(encoding="utf-8")
+    # 시도 prefix 규칙: JS 배열명 → (한글 prefix 여러 개)
+    sido_map = {
+        "SEOUL_GU":     ["서울특별시"],
+        "BUSAN_GU":     ["부산광역시"],
+        "DAEGU_GU":     ["대구광역시"],
+        "INCHEON_GU":   ["인천광역시"],
+        "GWANGJU_GU":   ["광주광역시", "전남광주통합특별시"],
+        "DAEJEON_GU":   ["대전광역시"],
+        "ULSAN_GU":     ["울산광역시"],
+        "JEJU_GU":      ["제주특별자치도"],
+        "GG_SI":        ["경기도"],
+        "GANGWON_SI":   ["강원특별자치도", "강원도"],
+        "CHUNGBUK_SI":  ["충청북도"],
+        "CHUNGNAM_SI":  ["충청남도"],
+        "JEONBUK_SI":   ["전북특별자치도", "전라북도"],
+        "JEONNAM_SI":   ["전남광주통합특별시", "전라남도"],
+        "GYEONGBUK_SI": ["경상북도"],
+        "GYEONGNAM_SI": ["경상남도"],
+    }
+    import re
+    added = 0
+    for arr_name, sido_prefixes in sido_map.items():
+        m = re.search(rf"const {arr_name} = \[(.*?)\];", html, re.S)
+        if not m:
+            continue
+        # 엔트리: ["slug","name_ko", ...] 형태
+        entries = re.findall(r'\["([^"]+)","([^"]+)"', m.group(1))
+        for slug, name in entries:
+            REGION_NAME_KO[slug] = name
+            if slug in REGION_ADDR_KEYWORDS:
+                continue  # 이미 수동 매핑 있음
+            # name 에 "시"/"구"/"군" 이 포함됨 ("수원시", "강남구" 등)
+            REGION_ADDR_KEYWORDS[slug] = [f"{sp} {name}" for sp in sido_prefixes]
+            added += 1
+    if added:
+        print(f"[REGION_ADDR_KEYWORDS] 자동 확장: +{added} 시군구 (총 {len(REGION_ADDR_KEYWORDS)})")
+
+
+_auto_extend_region_addr_keywords()
+
+
 def _build_virtual_search(vslug: str, vname: str, child_slugs: list[str], now_iso: str) -> None:
     """virtual sido search 파일 — 자식 지역 search_*.json 합치기 (이름 중복 제거, ai_count 합산)."""
     merged: dict[str, dict] = {}
@@ -1329,11 +1403,14 @@ def export_search_indexes(date: str, label: str, region_slugs: tuple[str, ...]) 
 
     now_iso = dt.datetime.now(dt.UTC).astimezone(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="seconds")
 
-    for region_slug in region_slugs:
+    # REGION_ADDR_KEYWORDS 에 있는 모든 시군구에 대해 search 인덱스 생성
+    all_slugs = list({*region_slugs, *REGION_ADDR_KEYWORDS.keys()})
+    for region_slug in all_slugs:
         keywords = REGION_ADDR_KEYWORDS.get(region_slug)
         if not keywords:
-            print(f"  [검색 인덱스] {region_slug}: REGION_ADDR_KEYWORDS 매핑 없음 — 건너뜀")
             continue
+        # search-only 지역 (GenRank 측정 없음) 의 region_name_ko
+        fallback_name = REGION_NAME_KO.get(region_slug, region_slug)
 
         # AI 추천 엔티티 (있으면 배지 표시)
         ai_names: set[str] = set()
@@ -1387,7 +1464,7 @@ def export_search_indexes(date: str, label: str, region_slugs: tuple[str, ...]) 
 
         out = {
             "region_slug": region_slug,
-            "region_name_ko": genrank["regions"].get(region_slug, {}).get("name_ko", region_slug),
+            "region_name_ko": genrank["regions"].get(region_slug, {}).get("name_ko") or fallback_name,
             "updated_at": now_iso,
             "count": len(restaurants),
             "source": "식약처 C004 위생등급 보유 식당 (AI 추천·행정처분 매칭 포함)",

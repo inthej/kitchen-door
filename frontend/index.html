@@ -321,27 +321,23 @@
   }
   .region-chip.sido.active .meta { color: rgba(255,255,255,0.85); }
 
-  /* 데이터 없는 칩 (비활성) */
-  .region-chip.disabled {
-    opacity: 0.4; background: var(--bg-soft); cursor: not-allowed;
-    color: var(--ink-ghost);
+  /* AI 배지 — 칩 우상단 작은 아이콘 (있으면 표시, 없으면 공간 차지 안 함) */
+  .region-chip .chip-ai {
+    position: absolute; top: 5px; right: 6px;
+    font-size: 10px; line-height: 1; opacity: 0.85;
   }
-  .region-chip.disabled:hover { transform: none; border-color: var(--line); box-shadow: none; }
 
-  /* 칩 하단 배지 */
-  .region-chip .chip-badges {
-    display: flex; gap: 3px; justify-content: center;
-    margin-top: 5px; font-size: 10px; line-height: 1;
+  /* 데이터 없는 칩 (no-data) — 선택은 가능, 배지 회색 톤만 */
+  .region-chip.no-data { opacity: 0.72; }
+  .region-chip.no-data .meta { opacity: 0.8; }
+
+  /* 비활성화 버튼 */
+  .btn:disabled {
+    opacity: 0.45; cursor: not-allowed;
+    background: var(--bg-soft); color: var(--ink-ghost); border-color: var(--line);
+    box-shadow: none;
   }
-  .region-chip .chip-badges .cb {
-    padding: 2px 5px; border-radius: 999px;
-    background: rgba(0,0,0,0.05);
-  }
-  .region-chip.sido .chip-badges .cb { background: rgba(255,255,255,0.18); }
-  .region-chip .chip-badges .cb.off {
-    background: transparent; color: var(--ink-ghost);
-    font-size: 9px; font-weight: 700;
-  }
+  .btn:disabled:hover { border-color: var(--line); box-shadow: none; }
 
   .region-summary {
     margin-top: 14px; padding: 12px 14px;
@@ -1365,30 +1361,42 @@ function renderRegionGrid() {
     el.className = "region-chip"
       + (enabled && currentRegion?.slug === d.slug ? " active" : "")
       + (isSido ? " sido" : "")
-      + (!enabled ? " disabled" : "");
+      + (!enabled ? " no-data" : "");  // 배지만 회색 톤, 선택은 가능
 
-    // 배지: AI ✓ 또는 🏅 ✓ 표시
-    const hasAI = enabled;  // 리포트가 있으면 AI 데이터 있음
-    const hasHygiene = !!entry?.search_file;  // 위생등급 검색 파일 존재
-    const badgeHTML = enabled
-      ? `<span class="chip-badges">${hasAI ? '<span class="cb">🤖</span>' : ''}${hasHygiene ? '<span class="cb">🏅</span>' : ''}</span>`
-      : `<span class="chip-badges"><span class="cb off">준비 중</span></span>`;
-
+    // 배지는 간결하게: AI 측정 있으면 🤖, 없으면 배지 없음 (위생은 기본 제공이라 생략)
+    const hasAI = !!entry?.report_file;
+    const badgeHTML = hasAI ? `<span class="chip-ai">🤖</span>` : '';
     el.innerHTML = `${d.name}<span class="meta">${d.hint || ""}</span>${badgeHTML}`;
-    if (enabled) {
-      el.onclick = () => {
+    el.onclick = () => {
+      // 데이터 없는 시군구도 '선택'은 허용 — 단 버튼이 disable 됨
+      if (!entry) {
+        // 빈 shell 엔트리 만들어 summary 에만 쓰기
+        currentRegion = { slug: d.slug, name_ko: d.name, report_file: null, search_file: null };
+      } else {
         currentRegion = entry;
-        document.querySelectorAll(".region-chip").forEach(c => c.classList.remove("active"));
-        el.classList.add("active");
-        updateRegionSummary();
-      };
-    } else {
-      el.disabled = true;
-      el.title = "이 지역은 아직 데이터 준비 중이에요";
-    }
+      }
+      document.querySelectorAll(".region-chip").forEach(c => c.classList.remove("active"));
+      el.classList.add("active");
+      updateRegionSummary();
+      updateActionButtons();
+    };
     grid.appendChild(el);
   }
   updateRegionSummary();
+  updateActionButtons();
+}
+
+// 선택된 지역에 따라 홈 2개 버튼(AI 추천·위생등급) 활성/비활성
+function updateActionButtons() {
+  const aiBtn = document.getElementById("go-list-btn");
+  const hyBtn = document.getElementById("go-search-btn");
+  if (!aiBtn || !hyBtn) return;
+  const hasAI = !!currentRegion?.report_file;
+  const hasHy = !!currentRegion?.search_file;
+  aiBtn.disabled = !hasAI;
+  aiBtn.title = hasAI ? "AI 모델별 추천 식당 보기" : "이 지역은 아직 AI 추천 데이터 없음";
+  hyBtn.disabled = !hasHy;
+  hyBtn.title = hasHy ? "위생등급 받은 식당 검색" : "이 지역은 위생등급 데이터 준비 중";
 }
 // 시군구 칩 보조 텍스트 — 잘 알려진 핫스팟
 function prettyRegionHint(slug) {
