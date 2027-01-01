@@ -129,8 +129,8 @@
     }
     .stat-banner { max-width: 560px; margin-left: auto; margin-right: auto; }
 
-    /* 지역 선택 — 시군구 4열 */
-    .region-grid { grid-template-columns: repeat(4, 1fr); }
+    /* 지역 선택 — 시군구 4열 (specificity 높여서 base rule 덮지 않도록) */
+    #view-home .region-grid { grid-template-columns: repeat(4, 1fr); }
     .city-bar { justify-content: flex-start; }
 
     /* 리스트/검색 식당 카드 2열 */
