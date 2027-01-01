@@ -110,7 +110,7 @@
 
   /* ========== 데스크톱 반응형 (≥900px) — 단일 컬럼 랜딩 페이지 느낌 ========== */
   @media (min-width: 900px) {
-    .app { max-width: 880px; padding: 28px 32px 80px; }
+    .app { max-width: 960px; padding: 28px 32px 80px; }
 
     /* 히어로: 좌 텍스트 + 우 문 일러스트 가로 배치 */
     .hero .hero-inner {
@@ -139,10 +139,21 @@
       display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
     }
 
-    /* 리포트 — 공유 카드가 좌측 리포트 본문 옆으로 가지 않고,
-       리포트 자체를 더 읽기 편한 너비로 유지 */
-    #view-report { max-width: 760px; margin: 0 auto; }
+    /* 리포트 — 데스크톱 2컬럼: 좌 본문, 우 공유 카드 sticky */
+    .rpt-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      column-gap: 32px;
+      align-items: start;
+    }
+    .rpt-side {
+      position: sticky; top: 24px;
+      display: flex; flex-direction: column; gap: 10px;
+    }
+    .rpt-side .share-preview { margin-top: 0; }
   }
+
+  /* 모바일: rpt-grid 는 단순 쌓임 (grid 없음) */
 
   /* 모바일 기본: .hero-inner 는 블록 쌓임 (특별한 display 없음) */
   /* ========== 브랜드 ========== */
@@ -1108,53 +1119,59 @@
   <section id="view-report" class="view hide">
     <div class="back-row"><button class="ghost" onclick="goBack()">← 목록으로</button></div>
 
-    <div class="rpt-top">
-      <div class="rest-name" id="rpt-name"></div>
-      <div class="rest-addr" id="rpt-addr"></div>
-      <div class="score-ring" id="score-ring"></div>
-      <div class="ai-summary" id="ai-summary"></div>
-    </div>
-
-    <div class="rpt-sections" id="rpt-sections"></div>
-
-    <!-- 같은 동네 위생등급 확인된 식당 추천 (조건부 표시) -->
-    <div class="nearby-verified hide" id="nearby-verified">
-      <div class="nearby-label">🍽 같은 동네, 위생등급이 확인된 곳</div>
-      <div class="nearby-list" id="nearby-list"></div>
-    </div>
-
-    <div class="section-title" style="margin-top:22px;">
-      <h2 style="font-size:16px;">공유 카드</h2>
-      <span class="sub" style="font-size:12px;">저장해서 올려보세요</span>
-    </div>
-    <div class="share-preview">
-      <div class="share-card" id="share-card">
-        <div>
-          <div class="logo">🚪 주방문 · X-레이</div>
-          <div class="score-big" id="share-score">0</div>
-          <div class="score-sub" id="share-sub"></div>
+    <div class="rpt-grid">
+      <div class="rpt-main">
+        <div class="rpt-top">
+          <div class="rest-name" id="rpt-name"></div>
+          <div class="rest-addr" id="rpt-addr"></div>
+          <div class="score-ring" id="score-ring"></div>
+          <div class="ai-summary" id="ai-summary"></div>
         </div>
-        <div>
-          <div class="headline" id="share-head"></div>
-          <div class="meta-row" id="share-meta"></div>
-          <div class="foot">
-            <span id="share-foot-left">kitchen-door.vercel.app</span>
-            <span id="share-badge">🟢</span>
-          </div>
+
+        <div class="rpt-sections" id="rpt-sections"></div>
+
+        <!-- 같은 동네 위생등급 확인된 식당 추천 (조건부 표시) -->
+        <div class="nearby-verified hide" id="nearby-verified">
+          <div class="nearby-label">🍽 같은 동네, 위생등급이 확인된 곳</div>
+          <div class="nearby-list" id="nearby-list"></div>
+        </div>
+
+        <div class="cta-row" style="grid-template-columns: 1fr 1fr 1fr;">
+          <button class="btn" onclick="goBack()">← 목록으로</button>
+          <button class="btn" onclick="shareReportLink()" id="share-link-btn">🔗 링크 복사</button>
+          <button class="btn accent" onclick="saveShareCard()" id="share-btn">📤 카드 저장</button>
+        </div>
+
+        <div class="footer-note">
+          출처: <a href="#" id="genrank-link" target="_blank">GenRank 페이지</a> ·
+          각 섹션 상세 데이터는 해당 공공데이터 포털 참고.<br/>
+          공개 기한이 지난 처분 기록은 자동 제외됩니다.
         </div>
       </div>
-    </div>
 
-    <div class="cta-row" style="grid-template-columns: 1fr 1fr 1fr;">
-      <button class="btn" onclick="goBack()">← 목록으로</button>
-      <button class="btn" onclick="shareReportLink()" id="share-link-btn">🔗 링크 복사</button>
-      <button class="btn accent" onclick="saveShareCard()" id="share-btn">📤 카드 저장</button>
-    </div>
-
-    <div class="footer-note">
-      출처: <a href="#" id="genrank-link" target="_blank">GenRank 페이지</a> ·
-      각 섹션 상세 데이터는 해당 공공데이터 포털 참고.<br/>
-      공개 기한이 지난 처분 기록은 자동 제외됩니다.
+      <aside class="rpt-side">
+        <div class="section-title" style="margin-top:0;">
+          <h2 style="font-size:16px;">공유 카드</h2>
+          <span class="sub" style="font-size:12px;">저장해서 올려보세요</span>
+        </div>
+        <div class="share-preview">
+          <div class="share-card" id="share-card">
+            <div>
+              <div class="logo">🚪 주방문 · X-레이</div>
+              <div class="score-big" id="share-score">0</div>
+              <div class="score-sub" id="share-sub"></div>
+            </div>
+            <div>
+              <div class="headline" id="share-head"></div>
+              <div class="meta-row" id="share-meta"></div>
+              <div class="foot">
+                <span id="share-foot-left">kitchen-door.vercel.app</span>
+                <span id="share-badge">🟢</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
     </div>
   </section>
 </div>
