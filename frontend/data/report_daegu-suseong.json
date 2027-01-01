@@ -1,14 +1,14 @@
 {
   "region_slug": "daegu-suseong",
   "region_name_ko": "수성구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 79,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -256,15 +256,15 @@
     {
       "name": "리안",
       "slug": "리안-daegu-suseong",
-      "addr": null,
+      "addr": "서울특별시 종로구 대명1길 25, 지상 2층 (명륜4가)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -286,9 +286,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 대명1길 25, 지상 2층 (명륜4가)",
+          "business_type": "한식"
         }
       }
     },
@@ -789,14 +791,14 @@
     {
       "name": "우연1972",
       "slug": "우연1972-daegu-suseong",
-      "addr": null,
+      "addr": "서울특별시 강북구 노해로8길 28, 프리마베라 빌딩 4층 (수유동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -817,9 +819,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 노해로8길 28, 프리마베라 빌딩 4층 (수유동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1351,14 +1355,14 @@
     {
       "name": "신라식당 범어점",
       "slug": "신라식당-범어점-daegu-suseong",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1379,9 +1383,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1462,7 +1468,7 @@
     {
       "name": "뜰안집",
       "slug": "뜰안집-daegu-suseong",
-      "addr": null,
+      "addr": "서울특별시 종로구 내수동 225-0",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1491,8 +1497,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 내수동 225-0",
+          "business_type": "한식"
         }
       }
     },

@@ -1,7 +1,7 @@
 {
   "region_slug": "daejeon-seo",
   "region_name_ko": "서구",
-  "updated_at": "2027-01-01T14:35:05+09:00",
+  "updated_at": "2027-01-02T06:26:45+09:00",
   "count": 350,
   "source": "식약처 C004 위생등급 보유 식당 (AI 추천·행정처분 매칭 포함)",
   "restaurants": [
@@ -2477,8 +2477,12 @@
       "hygiene_to": "20291123",
       "hygiene_state": "정상",
       "ai_count": 0,
-      "has_sanction": false,
-      "sanction": null
+      "has_sanction": true,
+      "sanction": {
+        "type": "영업소폐쇄",
+        "date": "20260515",
+        "org": "대구광역시 동구"
+      }
     },
     {
       "name": "아비꼬 롯데백화점 대전점",

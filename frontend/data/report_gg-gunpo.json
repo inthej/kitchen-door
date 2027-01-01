@@ -1,14 +1,14 @@
 {
   "region_slug": "gg-gunpo",
   "region_name_ko": "군포시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 44,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -892,14 +892,14 @@
     {
       "name": "미분당 산본점",
       "slug": "미분당-산본점-gg-gunpo",
-      "addr": null,
+      "addr": "서울특별시 광진구 군자로3길 27, 1층 (화양동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -920,9 +920,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 군자로3길 27, 1층 (화양동)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
@@ -1299,14 +1301,14 @@
     {
       "name": "등촌샤브칼국수 산본점",
       "slug": "등촌샤브칼국수-산본점-gg-gunpo",
-      "addr": null,
+      "addr": "서울특별시 관악구 신림로 309, 2층 (신림동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1327,9 +1329,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신림로 309, 2층 (신림동)",
+          "business_type": "한식"
         }
       }
     },

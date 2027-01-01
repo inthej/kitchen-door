@@ -1,14 +1,14 @@
 {
   "region_slug": "gg-suwon",
   "region_name_ko": "수원시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 177,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -184,7 +184,7 @@
     {
       "name": "하루온",
       "slug": "하루온-gg-suwon",
-      "addr": null,
+      "addr": "서울특별시 강북구 한천로123길 27, 1층 (번동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna",
@@ -193,8 +193,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 6.25,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -218,9 +218,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 한천로123길 27, 1층 (번동)",
+          "business_type": "분식"
         }
       }
     },
@@ -1388,15 +1390,15 @@
     {
       "name": "호호식당 스타필드수원점",
       "slug": "호호식당-스타필드수원점-gg-suwon",
-      "addr": "경기도 수원시 장안구 수성로 175(2층 2326호 정자동)",
+      "addr": "서울특별시 용산구 한강대로7길 23-5, 1층 (한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 6.5,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1419,9 +1421,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로7길 23-5, 1층 (한강로3가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
@@ -1770,14 +1774,14 @@
     {
       "name": "신차이 AK플라자",
       "slug": "신차이-ak플라자-gg-suwon",
-      "addr": "경기도 수원시 팔달구 덕영대로 924(AK플라자 6층 매산로1가)",
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1799,9 +1803,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1994,14 +2000,14 @@
     {
       "name": "오마카세 오사이초밥 수원역점",
       "slug": "오마카세-오사이초밥-수원역점-gg-suwon",
-      "addr": null,
+      "addr": "서울특별시 광진구 군자로 14, 1층 (화양동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2022,9 +2028,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 군자로 14, 1층 (화양동)",
+          "business_type": "일식"
         }
       }
     },
@@ -3044,14 +3052,14 @@
     {
       "name": "긴자 신영통점",
       "slug": "긴자-신영통점-gg-suwon",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3072,9 +3080,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3268,14 +3278,14 @@
     {
       "name": "금금",
       "slug": "금금-gg-suwon",
-      "addr": "경기도 수원시 장안구 수성로 175(스타필드수원 7층 7142호 정자동)",
+      "addr": "서울특별시 용산구 한강대로23길 55, 용산아이파크몰 7층 (한강로3가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3297,9 +3307,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로23길 55, 용산아이파크몰 7층 (한강로3가)",
+          "business_type": "한식"
         }
       }
     },
@@ -6132,14 +6144,14 @@
     {
       "name": "시골집 우렁이 쌈밥",
       "slug": "시골집-우렁이-쌈밥-gg-suwon",
-      "addr": null,
+      "addr": "서울특별시 중구 동호로34길 5-1, 1층 (을지로5가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6160,9 +6172,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 동호로34길 5-1, 1층 (을지로5가)",
+          "business_type": "한식"
         }
       }
     },

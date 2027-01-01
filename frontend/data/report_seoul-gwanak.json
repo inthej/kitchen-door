@@ -1,14 +1,14 @@
 {
   "region_slug": "seoul-gwanak",
   "region_name_ko": "관악구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 40,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -55,7 +55,7 @@
     {
       "name": "등촌샤브칼국수 신림점",
       "slug": "등촌샤브칼국수-신림점-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 신림로 309, 2층 (신림동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna",
@@ -63,8 +63,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -87,9 +87,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신림로 309, 2층 (신림동)",
+          "business_type": "한식"
         }
       }
     },
@@ -135,15 +137,15 @@
     {
       "name": "또순이원조순대",
       "slug": "또순이원조순대-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 신림로59길 14, 1층 (신림동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -165,9 +167,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신림로59길 14, 1층 (신림동)",
+          "business_type": "한식"
         }
       }
     },
@@ -252,15 +256,15 @@
     {
       "name": "문성골족발집",
       "slug": "문성골족발집-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 신원로 16, 영신상가 1층 (신림동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 7.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -282,24 +286,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신원로 16, 영신상가 1층 (신림동)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "사부링",
       "slug": "사부링-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 남부순환로 1591, 2층 (신림동)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 7.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -321,9 +327,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 남부순환로 1591, 2층 (신림동)",
+          "business_type": "한식"
         }
       }
     },
@@ -369,14 +377,14 @@
     {
       "name": "고기박사 신림점",
       "slug": "고기박사-신림점-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 남부순환로 1633, 1층 (신림동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -397,23 +405,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 남부순환로 1633, 1층 (신림동)",
+          "business_type": "횟집"
         }
       }
     },
     {
       "name": "사생활",
       "slug": "사생활-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 신사로14길 19, 지하1층 (신림동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -434,9 +444,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신사로14길 19, 지하1층 (신림동)",
+          "business_type": "기타"
         }
       }
     },
@@ -517,14 +529,14 @@
     {
       "name": "하나감자탕",
       "slug": "하나감자탕-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 신림로65길 24 (신림동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -545,23 +557,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신림로65길 24 (신림동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "신사조개",
       "slug": "신사조개-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 신림동길 17 (신림동, 지상1층)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -582,9 +596,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신림동길 17 (신림동, 지상1층)",
+          "business_type": "기타"
         }
       }
     },
@@ -628,14 +644,14 @@
     {
       "name": "고기싸롱 난곡점",
       "slug": "고기싸롱-난곡점-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 난곡로 186, C&A빌딩 1층 101호 (신림동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -656,23 +672,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 난곡로 186, C&A빌딩 1층 101호 (신림동)",
+          "business_type": "식육(숯불구이)"
         }
       }
     },
     {
       "name": "막불감동",
       "slug": "막불감동-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 남부순환로 1599, 1층 (신림동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -693,9 +711,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 남부순환로 1599, 1층 (신림동)",
+          "business_type": "한식"
         }
       }
     },
@@ -887,14 +907,14 @@
     {
       "name": "운산국밥 신림점",
       "slug": "운산국밥-신림점-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 신림로59길 8, 1층 (신림동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -915,9 +935,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신림로59길 8, 1층 (신림동)",
+          "business_type": "한식"
         }
       }
     },
@@ -961,14 +983,14 @@
     {
       "name": "고베규카츠 신림점",
       "slug": "고베규카츠-신림점-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 남부순환로176길 8, 2층 (신림동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -989,23 +1011,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 남부순환로176길 8, 2층 (신림동)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "정원쌈밥보리밥",
       "slug": "정원쌈밥보리밥-seoul-gwanak",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 관악구 신림로18가길 23, 1층 (신림동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1026,10 +1050,10 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "address": "서울특별시 관악구 신림로18가길 23, 1층 (신림동)",
           "business_type": "한식"
         }
       }
@@ -1037,14 +1061,14 @@
     {
       "name": "우리설렁탕",
       "slug": "우리설렁탕-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 신림로 190, 1층 (신림동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1065,23 +1089,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신림로 190, 1층 (신림동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "밀담",
       "slug": "밀담-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 신원로 40-11, 지하1층 (신림동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1102,9 +1128,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신원로 40-11, 지하1층 (신림동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -1185,14 +1213,14 @@
     {
       "name": "신림춘천집 본점",
       "slug": "신림춘천집-본점-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 남부순환로 1600-8, 1층 (신림동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1213,9 +1241,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 남부순환로 1600-8, 1층 (신림동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1259,14 +1289,14 @@
     {
       "name": "앵그리포테이토 신림점",
       "slug": "앵그리포테이토-신림점-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 남부순환로 1594, 1층 (신림동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1287,23 +1317,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 남부순환로 1594, 1층 (신림동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "독산닭발",
       "slug": "독산닭발-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 남부순환로 1600-10, 1층 (신림동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1324,23 +1356,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 남부순환로 1600-10, 1층 (신림동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "작은따옴표",
       "slug": "작은따옴표-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 관천로 53 (신림동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -1361,9 +1395,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2024-09-28",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 관천로 53 (신림동)",
+          "business_type": "기타"
         }
       }
     },
@@ -1407,14 +1443,14 @@
     {
       "name": "지미존스 신림역점",
       "slug": "지미존스-신림역점-seoul-gwanak",
-      "addr": "서울특별시 관악구 신림로 327(1,2층 신림동)",
+      "addr": "서울특별시 관악구 신림로 327, 1,2층 (신림동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 13.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1436,23 +1472,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신림로 327, 1,2층 (신림동)",
+          "business_type": "분식"
         }
       }
     },
     {
       "name": "움버거앤윙스 신림역점",
       "slug": "움버거앤윙스-신림역점-seoul-gwanak",
-      "addr": null,
+      "addr": "서울특별시 관악구 신림로 303, 호림빌딩 1층 (신림동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 14.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1473,9 +1511,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신림로 303, 호림빌딩 1층 (신림동)",
+          "business_type": "분식"
         }
       }
     },

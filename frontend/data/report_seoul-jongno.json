@@ -1,20 +1,20 @@
 {
   "region_slug": "seoul-jongno",
   "region_name_ko": "종로구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 185,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
       "name": "익선취향",
       "slug": "익선취향-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 수표로28길 17-32, 1층 (익선동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -23,8 +23,8 @@
       ],
       "ai_count": 5,
       "mean_rank": 6.6,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -48,16 +48,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 수표로28길 17-32, 1층 (익선동)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "일품 광화문점",
       "slug": "일품-광화문점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로 19, 르메이에르종로타운1 지하2층 223호 (종로1가)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/google-ai-overview",
@@ -66,8 +68,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 3.25,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -91,9 +93,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 19, 르메이에르종로타운1 지하2층 223호 (종로1가)",
+          "business_type": "일식"
         }
       }
     },
@@ -184,7 +188,7 @@
     {
       "name": "부촌육회",
       "slug": "부촌육회-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로 200-4, 제우빌딩 (종로4가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -192,8 +196,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 6.25,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -216,16 +220,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 200-4, 제우빌딩 (종로4가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "솥내음 종로인사동점",
       "slug": "솥내음-종로인사동점-seoul-jongno",
-      "addr": "서울특별시 종로구 인사동길 14(지상2층 인사동)",
+      "addr": "서울특별시 종로구 인사동길 14, 지상2층 (인사동)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode",
@@ -233,8 +239,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 3.67,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -258,24 +264,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 인사동길 14, 지상2층 (인사동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "오죽이네",
       "slug": "오죽이네-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로11나길 26-5, 1층 (익선동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 3,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -297,16 +305,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로11나길 26-5, 1층 (익선동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "온천집",
       "slug": "온천집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로11나길 31-10 (익선동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -314,8 +324,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -338,24 +348,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로11나길 31-10 (익선동)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "소문난집",
       "slug": "소문난집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 지봉로 12 (창신동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 3,
       "mean_rank": 11.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -377,24 +389,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2019-04-10",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 지봉로 12 (창신동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "대련집",
       "slug": "대련집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로16길 37 (관수동,지상1층)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -416,9 +430,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로16길 37 (관수동,지상1층)",
+          "business_type": "한식"
         }
       }
     },
@@ -503,14 +519,14 @@
     {
       "name": "달리181 광화문점",
       "slug": "달리181-광화문점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로5길 13, 삼공빌딩 지하1층 (청진동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -531,9 +547,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로5길 13, 삼공빌딩 지하1층 (청진동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -579,15 +597,15 @@
     {
       "name": "유진식당",
       "slug": "유진식당-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로17길 40 (낙원동,지상1층)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 4.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -609,24 +627,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로17길 40 (낙원동,지상1층)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "스시소라 종로점",
       "slug": "스시소라-종로점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 우정국로 26, 센트로폴리스 201호 (공평동)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -648,24 +668,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 우정국로 26, 센트로폴리스 201호 (공평동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "카츠쇼신 종각역센트로폴리스점",
       "slug": "카츠쇼신-종각역센트로폴리스점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 우정국로 26, 센트로폴리스 B2층 RETAIL-1호 (공평동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 5.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -687,24 +709,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 우정국로 26, 센트로폴리스 B2층 RETAIL-1호 (공평동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "올리페페 광화문점",
       "slug": "올리페페-광화문점-seoul-jongno",
-      "addr": "서울특별시 종로구 청계천로 11(청계 한국빌딩 2층 서린동)",
+      "addr": "서울특별시 종로구 청계천로 11, 청계 한국빌딩 2층 (서린동)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 5.5,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -727,9 +751,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 청계천로 11, 청계 한국빌딩 2층 (서린동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -851,15 +877,15 @@
     {
       "name": "일월카츠",
       "slug": "일월카츠-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 계동길 17 (계동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 6.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -881,24 +907,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 계동길 17 (계동)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "삼해집",
       "slug": "삼해집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로11길 10, 지상1.2층 (인사동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -920,24 +948,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로11길 10, 지상1.2층 (인사동)",
+          "business_type": "분식"
         }
       }
     },
     {
       "name": "샤오바오우육면 종로본점",
       "slug": "샤오바오우육면-종로본점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼일대로17길 15 (관철동,지상1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 7.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -959,23 +989,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼일대로17길 15 (관철동,지상1층)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "자하손만두",
       "slug": "자하손만두-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 백석동길 12 (부암동,지하1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 2,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -996,23 +1028,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 백석동길 12 (부암동,지하1층)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "뼈탄집",
       "slug": "뼈탄집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로11길 12, 1층 (돈의동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 2,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1033,9 +1067,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로11길 12, 1층 (돈의동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1155,15 +1191,15 @@
     {
       "name": "종로돈부리",
       "slug": "종로돈부리-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼일대로 385 (관철동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1185,9 +1221,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼일대로 385 (관철동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -1268,7 +1306,7 @@
     {
       "name": "계림",
       "slug": "계림-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로40길 18 (종로5가,지상1층)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1297,8 +1335,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로40길 18 (종로5가,지상1층)",
+          "business_type": "한식"
         }
       }
     },
@@ -1379,7 +1419,122 @@
     {
       "name": "필경재",
       "slug": "필경재-seoul-jongno",
-      "addr": "서울특별시 강남구 광평로 205 (수서동)",
+      "addr": null,
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
+        }
+      }
+    },
+    {
+      "name": "삼봉도담",
+      "slug": "삼봉도담-seoul-jongno",
+      "addr": "서울특별시 종로구 우정국로 45-5, 지상1층 (견지동)",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 85,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 우정국로 45-5, 지상1층 (견지동)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "토속촌삼계탕",
+      "slug": "토속촌삼계탕-seoul-jongno",
+      "addr": "서울특별시 종로구 자하문로5길 4 (체부동,지상1층)",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 85,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 자하문로5길 4 (체부동,지상1층)",
+          "business_type": "분식"
+        }
+      }
+    },
+    {
+      "name": "스시소라",
+      "slug": "스시소라-seoul-jongno",
+      "addr": "서울특별시 종로구 우정국로 26, 센트로폴리스 201호 (공평동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1410,119 +1565,8 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 광평로 205 (수서동)",
-          "business_type": "한식"
-        }
-      }
-    },
-    {
-      "name": "삼봉도담",
-      "slug": "삼봉도담-seoul-jongno",
-      "addr": null,
-      "ai_models": [
-        "serpapi/google-ai-overview"
-      ],
-      "ai_count": 1,
-      "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
-      "sections": {
-        "ai": {
-          "status": "info",
-          "detail": "1개 AI 모델 · 1번 언급",
-          "models": [
-            "serpapi/google-ai-overview"
-          ],
-          "question_count": 1
-        },
-        "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
-        },
-        "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
-        },
-        "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
-        }
-      }
-    },
-    {
-      "name": "토속촌삼계탕",
-      "slug": "토속촌삼계탕-seoul-jongno",
-      "addr": null,
-      "ai_models": [
-        "serpapi/naver-ai-overview"
-      ],
-      "ai_count": 1,
-      "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
-      "sections": {
-        "ai": {
-          "status": "info",
-          "detail": "1개 AI 모델 · 1번 언급",
-          "models": [
-            "serpapi/naver-ai-overview"
-          ],
-          "question_count": 1
-        },
-        "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
-        },
-        "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
-        },
-        "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
-        }
-      }
-    },
-    {
-      "name": "스시소라",
-      "slug": "스시소라-seoul-jongno",
-      "addr": null,
-      "ai_models": [
-        "anthropic/claude-haiku-5.5"
-      ],
-      "ai_count": 1,
-      "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
-      "sections": {
-        "ai": {
-          "status": "info",
-          "detail": "1개 AI 모델 · 1번 언급",
-          "models": [
-            "anthropic/claude-haiku-5.5"
-          ],
-          "question_count": 1
-        },
-        "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
-        },
-        "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
-        },
-        "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "address": "서울특별시 종로구 우정국로 26, 센트로폴리스 201호 (공평동)",
+          "business_type": "일식"
         }
       }
     },
@@ -1566,14 +1610,14 @@
     {
       "name": "호시보시",
       "slug": "호시보시-seoul-jongno",
-      "addr": "서울특별시 종로구 종로 33(그랑서울 타워1동 B1층 B113호 청진동)",
+      "addr": "서울특별시 종로구 종로 33, 그랑서울 타워1동 B1층 B113호 (청진동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1595,23 +1639,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 33, 그랑서울 타워1동 B1층 B113호 (청진동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "이치규 광화문점",
       "slug": "이치규-광화문점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로 19, 르메이에르종로타운1 제지하1층 제비123호 (종로1가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1632,9 +1678,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 19, 르메이에르종로타운1 제지하1층 제비123호 (종로1가)",
+          "business_type": "일식"
         }
       }
     },
@@ -1678,14 +1726,14 @@
     {
       "name": "독립밀방 익선",
       "slug": "독립밀방-익선-seoul-jongno",
-      "addr": "서울특별시 종로구 돈화문로11나길 30(익선동)",
+      "addr": "서울특별시 종로구 돈화문로11나길 30 (익선동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1707,9 +1755,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로11나길 30 (익선동)",
+          "business_type": "까페"
         }
       }
     },
@@ -1827,14 +1877,14 @@
     {
       "name": "주유별장 광화문점",
       "slug": "주유별장-광화문점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로3길 17, D타워4층 406호.407호 (청진동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1855,23 +1905,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로3길 17, D타워4층 406호.407호 (청진동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "수정식당",
       "slug": "수정식당-seoul-jongno",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 종로구 종로67길 9, 1층 (숭인동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1892,10 +1944,10 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "address": "서울특별시 종로구 종로67길 9, 1층 (숭인동)",
           "business_type": "한식"
         }
       }
@@ -1940,14 +1992,14 @@
     {
       "name": "영춘옥",
       "slug": "영춘옥-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로5가길 13 (돈의동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1968,23 +2020,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로5가길 13 (돈의동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "설이동",
       "slug": "설이동-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로3길 24-17 (청진동,지상1층)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2005,23 +2059,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로3길 24-17 (청진동,지상1층)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "하녹 서순라길점",
       "slug": "하녹-서순라길점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼일대로32길 49-9 (운니동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2042,9 +2098,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼일대로32길 49-9 (운니동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2125,14 +2183,14 @@
     {
       "name": "아이소",
       "slug": "아이소-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 수표로22길 46 (돈의동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2153,9 +2211,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 수표로22길 46 (돈의동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2310,14 +2370,14 @@
     {
       "name": "찬양집",
       "slug": "찬양집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로11다길 5 (돈의동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2338,16 +2398,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로11다길 5 (돈의동)",
+          "business_type": "분식"
         }
       }
     },
     {
       "name": "계림식당",
       "slug": "계림식당-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로40길 18 (종로5가,지상1층)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2376,22 +2438,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로40길 18 (종로5가,지상1층)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "광화문집",
       "slug": "광화문집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 새문안로5길 9 (당주동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -2412,9 +2476,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2012-10-08",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 새문안로5길 9 (당주동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2495,7 +2561,7 @@
     {
       "name": "진미식당",
       "slug": "진미식당-seoul-jongno",
-      "addr": "서울특별시 마포구 홍익로3길 15 (서교동)",
+      "addr": "서울특별시 종로구 종로52길 12-3 (창신동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2526,8 +2592,8 @@
           "status": "unknown",
           "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
-          "business_type": "한식"
+          "address": "서울특별시 종로구 종로52길 12-3 (창신동)",
+          "business_type": "분식"
         }
       }
     },
@@ -2571,7 +2637,7 @@
     {
       "name": "안집",
       "slug": "안집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 내수동 225-0",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2600,8 +2666,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 내수동 225-0",
+          "business_type": "한식"
         }
       }
     },
@@ -2645,14 +2713,14 @@
     {
       "name": "하녹",
       "slug": "하녹-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼일대로32길 49-9 (운니동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2673,9 +2741,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼일대로32길 49-9 (운니동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2756,14 +2826,14 @@
     {
       "name": "도노베아토",
       "slug": "도노베아토-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 새문안로 92 (신문로1가,지하1층 114호)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2784,23 +2854,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 새문안로 92 (신문로1가,지하1층 114호)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "이스토",
       "slug": "이스토-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 자하문로7길 69-3, 1, 2층 (누하동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2821,9 +2893,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 자하문로7길 69-3, 1, 2층 (누하동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2904,14 +2978,14 @@
     {
       "name": "지오쿠치나 익선",
       "slug": "지오쿠치나-익선-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 수표로28길 33-11, 1층 (익선동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2932,23 +3006,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 수표로28길 33-11, 1층 (익선동)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "까몬 광화문점",
       "slug": "까몬-광화문점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 새문안로3길 12, 신문로빌딩 지상 1층 (신문로1가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2969,23 +3045,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 새문안로3길 12, 신문로빌딩 지상 1층 (신문로1가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "빠리가옥",
       "slug": "빠리가옥-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 수표로28길 33-4, 1층 (익선동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3006,16 +3084,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 수표로28길 33-4, 1층 (익선동)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "새벽집",
       "slug": "새벽집-seoul-jongno",
-      "addr": "서울특별시 강남구 도산대로101길 6, 지하1층, 지상1층 (청담동)",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3044,24 +3124,22 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 도산대로101길 6, 지하1층, 지상1층 (청담동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "장군굴보쌈",
       "slug": "장군굴보쌈-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 수표로20길 22 (관수동,지상1층)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3082,23 +3160,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 수표로20길 22 (관수동,지상1층)",
+          "business_type": "분식"
         }
       }
     },
     {
       "name": "도취 하녹식당",
       "slug": "도취-하녹식당-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 사직로9가길 12 (필운동,1층)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3119,23 +3199,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 사직로9가길 12 (필운동,1층)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "오봉집 종로점",
       "slug": "오봉집-종로점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로8길 20 (관철동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3156,23 +3238,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로8길 20 (관철동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "인사도담",
       "slug": "인사도담-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 인사동16길 5-1, 1층 (관훈동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3193,23 +3277,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 인사동16길 5-1, 1층 (관훈동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "스시소라 광화문점",
       "slug": "스시소라-광화문점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로 19, 르메이에르종로타운 지하1층 비115비-2호, 비116비-1호 (종로1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3230,23 +3316,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 19, 르메이에르종로타운 지하1층 비115비-2호, 비116비-1호 (종로1가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "스시키마에",
       "slug": "스시키마에-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼봉로 81, 1층 141호 (수송동, 두산파빌리온)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3267,23 +3355,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼봉로 81, 1층 141호 (수송동, 두산파빌리온)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "오레노 야끼 종로점",
       "slug": "오레노-야끼-종로점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 우정국로 45-27, 1층 (수송동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3304,23 +3394,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 우정국로 45-27, 1층 (수송동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "종로돈부리 연남",
       "slug": "종로돈부리-연남-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼일대로 385 (관철동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3341,9 +3433,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼일대로 385 (관철동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -3461,14 +3555,14 @@
     {
       "name": "멜팅샵 & 퍼프룸",
       "slug": "멜팅샵-퍼프룸-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로3길 17, D타워 4층 404호 (청진동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3489,9 +3583,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로3길 17, D타워 4층 404호 (청진동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -3647,14 +3743,14 @@
     {
       "name": "반궁 종각역점",
       "slug": "반궁-종각역점-seoul-jongno",
-      "addr": "서울특별시 종로구 종로 51(종로타워 지하2층 B202,202-1,214호 종로2가)",
+      "addr": "서울특별시 종로구 종로 51, 종로타워 지하2층 B202,202-1,214호 (종로2가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3676,9 +3772,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 51, 종로타워 지하2층 B202,202-1,214호 (종로2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -3722,14 +3820,14 @@
     {
       "name": "월하동",
       "slug": "월하동-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 인사동8길 16-1, 1층 (관훈동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3750,23 +3848,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 인사동8길 16-1, 1층 (관훈동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "뚝배기집",
       "slug": "뚝배기집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 내수동 95-0",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -3787,23 +3887,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 1996-11-11",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 내수동 95-0",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "이춘복참치",
       "slug": "이춘복참치-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로 69, 서울 YMCA 1층 101호 (종로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3824,23 +3926,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 69, 서울 YMCA 1층 101호 (종로2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "숙썽수산 종로본점",
       "slug": "숙썽수산-종로본점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼일대로19길 16, 덕흥빌딩 3층 (관철동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3861,9 +3965,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼일대로19길 16, 덕흥빌딩 3층 (관철동)",
+          "business_type": "기타"
         }
       }
     },
@@ -3907,14 +4013,14 @@
     {
       "name": "팔오구 코리안 비스트로",
       "slug": "팔오구-코리안-비스트로-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 대명1길 25, 지상 2층 (명륜4가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3935,9 +4041,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 대명1길 25, 지상 2층 (명륜4가)",
+          "business_type": "한식"
         }
       }
     },
@@ -3981,14 +4089,14 @@
     {
       "name": "쌤쌤쌤 광화문점",
       "slug": "쌤쌤쌤-광화문점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로3길 17, D타워 117,118,119호 (청진동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4009,23 +4117,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로3길 17, D타워 117,118,119호 (청진동)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "서양면옥 서순라길점",
       "slug": "서양면옥-서순라길점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 율곡로8길 45, 1층 (와룡동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4046,16 +4156,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 율곡로8길 45, 1층 (와룡동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "이다 (IDA)",
       "slug": "이다-ida-seoul-jongno",
-      "addr": "서울특별시 강남구 봉은사로2길 7, 지상2층 202호 (역삼동)",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4084,24 +4196,22 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 봉은사로2길 7, 지상2층 202호 (역삼동)",
-          "business_type": "일식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "최부자보쌈",
       "slug": "최부자보쌈-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 수표로20길 22 (관수동,지상1층)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4122,9 +4232,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 수표로20길 22 (관수동,지상1층)",
+          "business_type": "한식"
         }
       }
     },
@@ -4168,14 +4280,14 @@
     {
       "name": "더 소와나",
       "slug": "더-소와나-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼청로9길 5, 상진빌딩 1층 (삼청동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4196,23 +4308,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼청로9길 5, 상진빌딩 1층 (삼청동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "참돼짓간 종로본점",
       "slug": "참돼짓간-종로본점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로5가길 1, 피카디리플러스 지상 1층 1-89호 (돈의동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4233,23 +4347,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로5가길 1, 피카디리플러스 지상 1층 1-89호 (돈의동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "익선애뜻",
       "slug": "익선애뜻-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로11다길 24, 1층 (익선동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4270,23 +4386,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로11다길 24, 1층 (익선동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "안국약방",
       "slug": "안국약방-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 북촌로 4 (재동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4307,23 +4425,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 북촌로 4 (재동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "일봉",
       "slug": "일봉-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로 192-1 (종로4가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4344,9 +4464,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 192-1 (종로4가)",
+          "business_type": "한식"
         }
       }
     },
@@ -4501,14 +4623,14 @@
     {
       "name": "종로타워",
       "slug": "종로타워-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로 51, 종로타워 지하2층 B211-1호 (종로2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4529,23 +4651,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 51, 종로타워 지하2층 B211-1호 (종로2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "북촌도담",
       "slug": "북촌도담-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 북촌로1길 9 (안국동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4566,9 +4690,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 북촌로1길 9 (안국동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4687,14 +4813,14 @@
     {
       "name": "온미관 안국",
       "slug": "온미관-안국-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 북촌로2길 5-4 (재동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4715,9 +4841,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 북촌로2길 5-4 (재동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4761,14 +4889,14 @@
     {
       "name": "초이라멘",
       "slug": "초이라멘-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 새문안로5길 13, 지하1층 제35호 (당주동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4789,9 +4917,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 새문안로5길 13, 지하1층 제35호 (당주동)",
+          "business_type": "일식"
         }
       }
     },
@@ -4947,14 +5077,14 @@
     {
       "name": "디타워",
       "slug": "디타워-seoul-jongno",
-      "addr": "서울특별시 종로구 종로3길 17(지상3층 306,307호 청진동, 디타워)",
+      "addr": "서울특별시 종로구 종로3길 17, D타워 5층 506, 507호 (청진동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4976,23 +5106,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로3길 17, D타워 5층 506, 507호 (청진동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "이층양옥",
       "slug": "이층양옥-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로11나길 28, 1-2층 (익선동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5013,16 +5145,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로11나길 28, 1-2층 (익선동)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "우물집",
       "slug": "우물집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 창신길 200, 지하1,1,2층 (창신동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -5051,22 +5185,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 창신길 200, 지하1,1,2층 (창신동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "곧은",
       "slug": "곧은-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼일대로17길 51, 스타골드빌딩 1층 (관철동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5087,16 +5223,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼일대로17길 51, 스타골드빌딩 1층 (관철동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "황생가칼국수",
       "slug": "황생가칼국수-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 새문안로 76, 콘코디언(concordian) 지하1층 B103,104,105호 (신문로1가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5125,22 +5263,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 새문안로 76, 콘코디언(concordian) 지하1층 B103,104,105호 (신문로1가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "익선애뜻 IK seon atteut",
       "slug": "익선애뜻-ik-seon-atteut-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로11다길 24, 1층 (익선동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5161,9 +5301,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로11다길 24, 1층 (익선동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5207,14 +5349,14 @@
     {
       "name": "엄용백 돼지구이",
       "slug": "엄용백-돼지구이-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 율곡로4길 51, 1,2층 (수송동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5235,9 +5377,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 율곡로4길 51, 1,2층 (수송동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5281,14 +5425,14 @@
     {
       "name": "이춘복참치 (종각점 / YMCA점 등)",
       "slug": "이춘복참치-종각점-ymca점-등-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로 69, 서울 YMCA 1층 101호 (종로2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5309,23 +5453,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 69, 서울 YMCA 1층 101호 (종로2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "스시산원 궁",
       "slug": "스시산원-궁-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로1길 50, 더케이트윈타워 제B동 지하1층 제14호 (중학동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5346,23 +5492,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로1길 50, 더케이트윈타워 제B동 지하1층 제14호 (중학동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "배수사",
       "slug": "배수사-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로11가길 47, 1층 (익선동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5383,9 +5531,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로11가길 47, 1층 (익선동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5429,14 +5579,14 @@
     {
       "name": "심퍼티쿠시 광화문점",
       "slug": "심퍼티쿠시-광화문점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 율곡로 6, 트윈 트리 빌딩 B동 102호, 103호 (중학동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5457,23 +5607,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 율곡로 6, 트윈 트리 빌딩 B동 102호, 103호 (중학동)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "오빈스",
       "slug": "오빈스-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 사직로 113, 사학회관 지하 1층 (내자동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5494,23 +5646,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 사직로 113, 사학회관 지하 1층 (내자동)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "청진옥",
       "slug": "청진옥-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로3길 32, 1~4층 (청진동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5531,9 +5685,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로3길 32, 1~4층 (청진동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5577,14 +5733,14 @@
     {
       "name": "목석정",
       "slug": "목석정-seoul-jongno",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 종로구 팔판길 29 (팔판동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5605,11 +5761,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "address": "서울특별시 종로구 팔판길 29 (팔판동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -5653,14 +5809,14 @@
     {
       "name": "사발",
       "slug": "사발-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 사직로8길 34, 경희궁의아침 3단지 142~143, 113~116호 (내수동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5681,9 +5837,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 사직로8길 34, 경희궁의아침 3단지 142~143, 113~116호 (내수동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5764,14 +5922,14 @@
     {
       "name": "서양집 혜화대학로본점",
       "slug": "서양집-혜화대학로본점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 대학로9길 23-2, 2층 (명륜4가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5792,23 +5950,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 대학로9길 23-2, 2층 (명륜4가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "방아다리 감자국",
       "slug": "방아다리-감자국-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로39길 50 (종로6가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5829,23 +5989,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로39길 50 (종로6가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "우하나 종각역점",
       "slug": "우하나-종각역점-seoul-jongno",
-      "addr": "서울특별시 종로구 종로 33(그랑서울 2층 OA-203호 청진동)",
+      "addr": "서울특별시 종로구 종로 33, 그랑서울 2층 OA-203호 (청진동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5867,9 +6029,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 33, 그랑서울 2층 OA-203호 (청진동)",
+          "business_type": "한식"
         }
       }
     },
@@ -6025,14 +6189,14 @@
     {
       "name": "르브와 종로점",
       "slug": "르브와-종로점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 우정국로2길 42 (관철동,(지상4층))",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6053,16 +6217,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 우정국로2길 42 (관철동,(지상4층))",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "진주집",
       "slug": "진주집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로6가 239-35",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6091,22 +6257,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로6가 239-35",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "옥인23",
       "slug": "옥인23-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 필운대로 57, 1층 (옥인동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 11.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6127,9 +6295,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 필운대로 57, 1층 (옥인동)",
+          "business_type": "감성주점"
         }
       }
     },
@@ -6210,14 +6380,14 @@
     {
       "name": "육회자매집",
       "slug": "육회자매집-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로 208, 2층 (종로5가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 12.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -6238,9 +6408,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2020-09-24",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 208, 2층 (종로5가)",
+          "business_type": "한식"
         }
       }
     },
@@ -6284,14 +6456,14 @@
     {
       "name": "라쿠엔",
       "slug": "라쿠엔-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼일대로 440, 1층 (낙원동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 12.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6312,9 +6484,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼일대로 440, 1층 (낙원동)",
+          "business_type": "일식"
         }
       }
     },
@@ -6469,14 +6643,14 @@
     {
       "name": "유소바 안국역점",
       "slug": "유소바-안국역점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 창덕궁1길 32, 지상 1층 (계동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 13.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6497,9 +6671,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 창덕궁1길 32, 지상 1층 (계동)",
+          "business_type": "일식"
         }
       }
     },
@@ -6580,14 +6756,14 @@
     {
       "name": "할머니곱창",
       "slug": "할머니곱창-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로40가길 37-2 (종로5가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 16.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6608,9 +6784,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로40가길 37-2 (종로5가)",
+          "business_type": "기타"
         }
       }
     },
@@ -6654,14 +6832,14 @@
     {
       "name": "호호식당 익선",
       "slug": "호호식당-익선-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 수표로28길 30-6, 1층 (돈의동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 16.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6682,23 +6860,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 수표로28길 30-6, 1층 (돈의동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "석암생소금구이 종로익선점",
       "slug": "석암생소금구이-종로익선점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로11길 12, 1층 (돈의동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 17.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -6719,9 +6899,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2026-12-02",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로11길 12, 1층 (돈의동)",
+          "business_type": "호프/통닭"
         }
       }
     },
@@ -6802,14 +6984,14 @@
     {
       "name": "나래함박",
       "slug": "나래함박-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 대학로9길 31-3 (명륜4가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 18.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6830,23 +7012,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 대학로9길 31-3 (명륜4가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "킨토토 혜화점",
       "slug": "킨토토-혜화점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 창경궁로 248-4, 1층 (명륜2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 19.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6867,23 +7051,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 창경궁로 248-4, 1층 (명륜2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "후라토식당 혜화점",
       "slug": "후라토식당-혜화점-seoul-jongno",
-      "addr": null,
+      "addr": "서울특별시 종로구 동숭길 39, 2층 (동숭동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 20.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6904,9 +7090,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 동숭길 39, 2층 (동숭동)",
+          "business_type": "일식"
         }
       }
     },

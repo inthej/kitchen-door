@@ -1,14 +1,14 @@
 {
   "region_slug": "wonju",
   "region_name_ko": "원주시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 171,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -1248,15 +1248,15 @@
     {
       "name": "신혼부부",
       "slug": "신혼부부-wonju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1278,9 +1278,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1782,14 +1784,14 @@
     {
       "name": "산동원",
       "slug": "산동원-wonju",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로39길 5, 1층 (한강로2가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1810,9 +1812,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로39길 5, 1층 (한강로2가)",
+          "business_type": "분식"
         }
       }
     },
@@ -2229,14 +2233,14 @@
     {
       "name": "혁신뜰",
       "slug": "혁신뜰-wonju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2257,9 +2261,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2340,14 +2346,14 @@
     {
       "name": "유가호",
       "slug": "유가호-wonju",
-      "addr": null,
+      "addr": "서울특별시 중구 퇴계로12길 66, 1층 (회현동1가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2368,9 +2374,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 퇴계로12길 66, 1층 (회현동1가)",
+          "business_type": "중국식"
         }
       }
     },
@@ -3978,14 +3986,14 @@
     {
       "name": "미분당",
       "slug": "미분당-wonju",
-      "addr": null,
+      "addr": "서울특별시 광진구 군자로3길 27, 1층 (화양동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4006,9 +4014,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 군자로3길 27, 1층 (화양동)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
@@ -4796,14 +4806,14 @@
     {
       "name": "해바라기식당",
       "slug": "해바라기식당-wonju",
-      "addr": null,
+      "addr": "서울특별시 용산구 청파로 269-1, 2층 (청파동3가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4824,9 +4834,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 청파로 269-1, 2층 (청파동3가)",
+          "business_type": "한식"
         }
       }
     },
@@ -5875,14 +5887,14 @@
     {
       "name": "현이네",
       "slug": "현이네-wonju",
-      "addr": null,
+      "addr": "서울특별시 광진구 군자로3길 23 (화양동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5903,9 +5915,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 군자로3길 23 (화양동)",
+          "business_type": "분식"
         }
       }
     },
@@ -6430,14 +6444,14 @@
     {
       "name": "쿠우쿠우 원주혁신점",
       "slug": "쿠우쿠우-원주혁신점-wonju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 22.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6458,9 +6472,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     }

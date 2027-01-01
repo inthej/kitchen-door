@@ -1,14 +1,14 @@
 {
   "region_slug": "jeonju",
   "region_name_ko": "전주시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 155,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -141,7 +141,7 @@
     {
       "name": "자매갈비전골",
       "slug": "자매갈비전골-jeonju",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉로156길 13, 1층 (도봉동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -176,8 +176,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로156길 13, 1층 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
@@ -637,7 +639,7 @@
     {
       "name": "현대옥 (전주본점)",
       "slug": "현대옥-전주본점-jeonju",
-      "addr": null,
+      "addr": "서울특별시 광진구 자양로 297, 제1층 제101호 (구의동, 대동빌라)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -645,8 +647,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -669,9 +671,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 자양로 297, 제1층 제101호 (구의동, 대동빌라)",
+          "business_type": "한식"
         }
       }
     },
@@ -760,15 +764,15 @@
     {
       "name": "신돈조선별관",
       "slug": "신돈조선별관-jeonju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 3,
       "mean_rank": 7.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -790,24 +794,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "또순이네집",
       "slug": "또순이네집-jeonju",
-      "addr": null,
+      "addr": "서울특별시 영등포구 선유로47길 16 (양평동4가,지상2층)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 3,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -829,9 +835,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 영등포구 선유로47길 16 (양평동4가,지상2층)",
+          "business_type": "한식"
         }
       }
     },
@@ -996,15 +1004,15 @@
     {
       "name": "세이토",
       "slug": "세이토-jeonju",
-      "addr": null,
+      "addr": "서울특별시 광진구 아차산로33길 22, 지하1층 (화양동)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1026,9 +1034,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 아차산로33길 22, 지하1층 (화양동)",
+          "business_type": "일식"
         }
       }
     },
@@ -1113,15 +1123,15 @@
     {
       "name": "현대옥 (남부시장점)",
       "slug": "현대옥-남부시장점-jeonju",
-      "addr": null,
+      "addr": "서울특별시 광진구 자양로 297, 제1층 제101호 (구의동, 대동빌라)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 3.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1143,9 +1153,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 자양로 297, 제1층 제101호 (구의동, 대동빌라)",
+          "business_type": "한식"
         }
       }
     },
@@ -1346,15 +1358,15 @@
     {
       "name": "오마카세 오사이초밥 전주효자점",
       "slug": "오마카세-오사이초밥-전주효자점-jeonju",
-      "addr": null,
+      "addr": "서울특별시 광진구 군자로 14, 1층 (화양동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1376,9 +1388,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 군자로 14, 1층 (화양동)",
+          "business_type": "일식"
         }
       }
     },
@@ -2595,14 +2609,14 @@
     {
       "name": "송림일식",
       "slug": "송림일식-jeonju",
-      "addr": null,
+      "addr": "서울특별시 광진구 능동로5길 41, 1층 103호 (자양동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2623,9 +2637,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 능동로5길 41, 1층 103호 (자양동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3337,14 +3353,14 @@
     {
       "name": "신동명각",
       "slug": "신동명각-jeonju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3365,9 +3381,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3559,14 +3577,14 @@
     {
       "name": "짬뽕지존 혁신점",
       "slug": "짬뽕지존-혁신점-jeonju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3587,9 +3605,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3744,14 +3764,14 @@
     {
       "name": "멘지 전주신시가지점",
       "slug": "멘지-전주신시가지점-jeonju",
-      "addr": "전북특별자치도 전주시 완산구 홍산남로 73(1층 102호 효자동3가)",
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3773,9 +3793,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4341,14 +4363,14 @@
     {
       "name": "가마",
       "slug": "가마-jeonju",
-      "addr": "전북특별자치도 전주시 완산구 홍산중앙로 47(1층 109호,110호 효자동3가)",
+      "addr": "서울특별시 도봉구 도봉산4가길 10 (도봉동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4370,9 +4392,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉산4가길 10 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4675,14 +4699,14 @@
     {
       "name": "백리향",
       "slug": "백리향-jeonju",
-      "addr": null,
+      "addr": "서울특별시 영등포구 63로 50, 63한화생명빌딩 57층 (여의도동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4703,23 +4727,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 영등포구 63로 50, 63한화생명빌딩 57층 (여의도동)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "세이토우동",
       "slug": "세이토우동-jeonju",
-      "addr": null,
+      "addr": "서울특별시 광진구 아차산로33길 22, 지하1층 (화양동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4740,9 +4766,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 아차산로33길 22, 지하1층 (화양동)",
+          "business_type": "일식"
         }
       }
     },
@@ -4786,7 +4814,7 @@
     {
       "name": "솔가숯불갈비",
       "slug": "솔가숯불갈비-jeonju",
-      "addr": null,
+      "addr": "서울특별시 강북구 솔매로 69 (미아동,(지상2층))",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4815,8 +4843,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 솔매로 69 (미아동,(지상2층))",
+          "business_type": "한식"
         }
       }
     },
@@ -5757,14 +5787,14 @@
     {
       "name": "신쓰부",
       "slug": "신쓰부-jeonju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 15.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5785,16 +5815,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "기와",
       "slug": "기와-jeonju",
-      "addr": "서울특별시 마포구 독막로3길 25, 1,2층 (서교동)",
+      "addr": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5825,8 +5857,8 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 마포구 독막로3길 25, 1,2층 (서교동)",
-          "business_type": "기타"
+          "address": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
+          "business_type": "한식"
         }
       }
     },

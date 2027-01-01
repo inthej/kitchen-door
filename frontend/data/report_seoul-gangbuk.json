@@ -1,14 +1,14 @@
 {
   "region_slug": "seoul-gangbuk",
   "region_name_ko": "강북구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 55,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -59,15 +59,15 @@
     {
       "name": "수유손칼국수",
       "slug": "수유손칼국수-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 수유동 47-66",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna"
       ],
       "ai_count": 2,
       "mean_rank": 1.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -89,24 +89,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2004-04-07",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 수유동 47-66",
+          "business_type": "분식"
         }
       }
     },
     {
       "name": "수유다락",
       "slug": "수유다락-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 한천로140길 5-6, 1층 (수유동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -128,9 +130,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 한천로140길 5-6, 1층 (수유동)",
+          "business_type": "한식"
         }
       }
     },
@@ -215,14 +219,14 @@
     {
       "name": "동네푸드 한식뷔페",
       "slug": "동네푸드-한식뷔페-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 도봉로 328, 가든타워빌딩 지하1층 104,105호 (번동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -243,9 +247,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 도봉로 328, 가든타워빌딩 지하1층 104,105호 (번동)",
+          "business_type": "한식"
         }
       }
     },
@@ -326,14 +332,14 @@
     {
       "name": "숙이네",
       "slug": "숙이네-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 도봉로71길 17, 수유산업사 A05호 (수유동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -354,9 +360,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 도봉로71길 17, 수유산업사 A05호 (수유동)",
+          "business_type": "한식"
         }
       }
     },
@@ -474,14 +482,14 @@
     {
       "name": "자연수산",
       "slug": "자연수산-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 수유로12길 100 (수유동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -502,23 +510,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 수유로12길 100 (수유동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "조연탄",
       "slug": "조연탄-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 한천로140길 20 (수유동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -539,9 +549,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 한천로140길 20 (수유동)",
+          "business_type": "한식"
         }
       }
     },
@@ -622,14 +634,14 @@
     {
       "name": "그린파크",
       "slug": "그린파크-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 노해로8가길 9 (수유동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -650,23 +662,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 노해로8가길 9 (수유동)",
+          "business_type": "호프/통닭"
         }
       }
     },
     {
       "name": "대탐소실 수유점",
       "slug": "대탐소실-수유점-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 노해로 3, 평익타워 2층 201~203호 (수유동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -687,23 +701,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 노해로 3, 평익타워 2층 201~203호 (수유동)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "솔밭숯불갈비",
       "slug": "솔밭숯불갈비-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 솔매로 69 (미아동,(지상2층))",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -724,23 +740,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2016-06-10",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 솔매로 69 (미아동,(지상2층))",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "서북면옥",
       "slug": "서북면옥-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 수유동 173-7",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -761,9 +779,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 1992-10-30",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 수유동 173-7",
+          "business_type": "한식"
         }
       }
     },
@@ -881,14 +901,14 @@
     {
       "name": "우연",
       "slug": "우연-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 노해로8길 28, 프리마베라 빌딩 4층 (수유동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -909,23 +929,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 노해로8길 28, 프리마베라 빌딩 4층 (수유동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "산성골",
       "slug": "산성골-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 덕릉로 126 (번동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -946,23 +968,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 덕릉로 126 (번동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "분코",
       "slug": "분코-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 도봉로87길 34-4, 1층 (수유동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -983,23 +1007,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 도봉로87길 34-4, 1층 (수유동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "분코 수유점",
       "slug": "분코-수유점-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 도봉로87길 34-4, 1층 (수유동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1020,23 +1046,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 도봉로87길 34-4, 1층 (수유동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "청가숯불구이 수유본점",
       "slug": "청가숯불구이-수유본점-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 노해로 33, 1층 (수유동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1057,16 +1085,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 노해로 33, 1층 (수유동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "온",
       "slug": "온-seoul-gangbuk",
-      "addr": "서울특별시 강남구 봉은사로63길 7, 수목빌딩 A동 지하1층 (삼성동)",
+      "addr": "서울특별시 강북구 노해로 90, 106호 B호 (수유동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1097,8 +1127,8 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 봉은사로63길 7, 수목빌딩 A동 지하1층 (삼성동)",
-          "business_type": "경양식"
+          "address": "서울특별시 강북구 노해로 90, 106호 B호 (수유동)",
+          "business_type": "기타"
         }
       }
     },
@@ -1179,14 +1209,14 @@
     {
       "name": "봄담아 수유점",
       "slug": "봄담아-수유점-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 도봉로 313, 효성 인텔리안 오피스텔 201~204호 (수유동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1207,9 +1237,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 도봉로 313, 효성 인텔리안 오피스텔 201~204호 (수유동)",
+          "business_type": "기타"
         }
       }
     },
@@ -1290,14 +1322,14 @@
     {
       "name": "수유갈비산성골",
       "slug": "수유갈비산성골-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 덕릉로 126 (번동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1318,16 +1350,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 덕릉로 126 (번동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "다래함박스텍",
       "slug": "다래함박스텍-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 삼양로27길 43, 위브 테라스 파크 1층 108호 (미아동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1356,22 +1390,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 삼양로27길 43, 위브 테라스 파크 1층 108호 (미아동)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "윤가네고기창고",
       "slug": "윤가네고기창고-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 도봉로98길 56 (번동,(지상1층))",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1392,9 +1428,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 도봉로98길 56 (번동,(지상1층))",
+          "business_type": "호프/통닭"
         }
       }
     },
@@ -1512,14 +1550,14 @@
     {
       "name": "편편집 수유점",
       "slug": "편편집-수유점-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 덕릉로 95, 2층 (번동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1540,9 +1578,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 덕릉로 95, 2층 (번동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1660,14 +1700,14 @@
     {
       "name": "스시이안앤 수유역점",
       "slug": "스시이안앤-수유역점-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 도봉로 315, 1층 103호 (수유동, 에피소드 수유 838)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 15.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1688,23 +1728,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 도봉로 315, 1층 103호 (수유동, 에피소드 수유 838)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "수유골목냉면",
       "slug": "수유골목냉면-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 노해로21길 8 (수유동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 16.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -1725,23 +1767,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2017-12-29",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 노해로21길 8 (수유동)",
+          "business_type": "호프/통닭"
         }
       }
     },
     {
       "name": "수유라멘",
       "slug": "수유라멘-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 한천로131길 17, 1층 (번동)[*미고시]",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 17.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1762,9 +1806,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 한천로131길 17, 1층 (번동)[*미고시]",
+          "business_type": "일식"
         }
       }
     },
@@ -1808,14 +1854,14 @@
     {
       "name": "다온칼국수",
       "slug": "다온칼국수-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 노해로 90, 106호 B호 (수유동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 19.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1836,9 +1882,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 노해로 90, 106호 B호 (수유동)",
+          "business_type": "기타"
         }
       }
     },
@@ -1993,14 +2041,14 @@
     {
       "name": "상미규카츠 수유본점",
       "slug": "상미규카츠-수유본점-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 도봉로87길 32 (수유동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 25.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2021,23 +2069,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 도봉로87길 32 (수유동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "수유다락 수유본점",
       "slug": "수유다락-수유본점-seoul-gangbuk",
-      "addr": null,
+      "addr": "서울특별시 강북구 한천로140길 5-6, 1층 (수유동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 26.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2058,9 +2108,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 한천로140길 5-6, 1층 (수유동)",
+          "business_type": "한식"
         }
       }
     }

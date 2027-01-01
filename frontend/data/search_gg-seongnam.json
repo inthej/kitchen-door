@@ -1,8 +1,8 @@
 {
   "region_slug": "gg-seongnam",
   "region_name_ko": "성남시",
-  "updated_at": "2027-01-01T14:35:05+09:00",
-  "count": 808,
+  "updated_at": "2027-01-02T06:26:45+09:00",
+  "count": 807,
   "source": "식약처 C004 위생등급 보유 식당 (AI 추천·행정처분 매칭 포함)",
   "restaurants": [
     {
@@ -6889,17 +6889,6 @@
       "sanction": null
     },
     {
-      "name": "카페(Caffe)",
-      "addr": "경기도 성남시 분당구 백현로 26(정자동 관광호텔 및 가족호텔 1층 일부호 정자동)",
-      "hygiene_lv": "적합",
-      "hygiene_from": "20251023",
-      "hygiene_to": "20281022",
-      "hygiene_state": "정상",
-      "ai_count": 0,
-      "has_sanction": false,
-      "sanction": null
-    },
-    {
       "name": "카페디(Cafe D)",
       "addr": "경기도 성남시 분당구 정자일로 155(분당두산타워 7층 일부호 정자동)",
       "hygiene_lv": "적합",
@@ -7182,8 +7171,12 @@
       "hygiene_to": "20290922",
       "hygiene_state": "정상",
       "ai_count": 0,
-      "has_sanction": false,
-      "sanction": null
+      "has_sanction": true,
+      "sanction": {
+        "type": "영업소폐쇄",
+        "date": "20260729",
+        "org": "서울특별시 강동구"
+      }
     },
     {
       "name": "쿠우쿠우 분당점",

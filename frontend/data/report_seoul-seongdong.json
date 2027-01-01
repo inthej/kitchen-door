@@ -1,20 +1,20 @@
 {
   "region_slug": "seoul-seongdong",
   "region_name_ko": "성동구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 175,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
       "name": "성수다락",
       "slug": "성수다락-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 뚝섬로9길 20, 2,3층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -24,8 +24,8 @@
       ],
       "ai_count": 7,
       "mean_rank": 4.86,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -50,16 +50,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 뚝섬로9길 20, 2,3층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "소문난성수감자탕",
       "slug": "소문난성수감자탕-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장길 45 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -68,8 +70,8 @@
       ],
       "ai_count": 6,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -93,9 +95,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장길 45 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -145,7 +149,7 @@
     {
       "name": "오밀 성수",
       "slug": "오밀-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로5길 37-1, 1층 101호 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode",
@@ -153,8 +157,8 @@
       ],
       "ai_count": 6,
       "mean_rank": 4.83,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -177,16 +181,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로5길 37-1, 1층 101호 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "난포",
       "slug": "난포-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲4길 18-8, 지하1층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -196,8 +202,8 @@
       ],
       "ai_count": 6,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -222,16 +228,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲4길 18-8, 지하1층 (성수동1가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "심퍼티쿠시 성수점",
       "slug": "심퍼티쿠시-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로 6, 누디트 서울숲 1동 3층 R5호 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -241,8 +249,8 @@
       ],
       "ai_count": 5,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -267,16 +275,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로 6, 누디트 서울숲 1동 3층 R5호 (성수동1가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "세디치",
       "slug": "세디치-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로22길 37, 성수동 아크벨리 108호 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna",
@@ -284,8 +294,8 @@
       ],
       "ai_count": 5,
       "mean_rank": 4.4,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -308,9 +318,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로22길 37, 성수동 아크벨리 108호 (성수동2가)",
+          "business_type": "경양식"
         }
       }
     },
@@ -358,7 +370,7 @@
     {
       "name": "그리노",
       "slug": "그리노-seoul-seongdong",
-      "addr": "서울특별시 강남구 선릉로161길 12, 지상1층 (신사동)",
+      "addr": "서울특별시 성동구 성수이로 147, 1층 103호 (성수동2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna",
@@ -395,15 +407,15 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 선릉로161길 12, 지상1층 (신사동)",
-          "business_type": "한식"
+          "address": "서울특별시 성동구 성수이로 147, 1층 103호 (성수동2가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "브리비트 성수",
       "slug": "브리비트-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 상원6길 5-1, 1층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview",
@@ -411,8 +423,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -435,9 +447,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 상원6길 5-1, 1층 (성수동1가)",
+          "business_type": "경양식"
         }
       }
     },
@@ -485,7 +499,7 @@
     {
       "name": "할머니의 레시피",
       "slug": "할머니의-레시피-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲2길 44-12, 지하1,1층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -494,8 +508,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 4.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -519,9 +533,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲2길 44-12, 지하1,1층 (성수동1가)",
+          "business_type": "한식"
         }
       }
     },
@@ -653,7 +669,7 @@
     {
       "name": "고로고로 성수",
       "slug": "고로고로-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로13길 16, 지상1층 101,102,103호 (성수동2가, 램킨상가)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-mode",
@@ -661,8 +677,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -685,9 +701,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로13길 16, 지상1층 101,102,103호 (성수동2가, 램킨상가)",
+          "business_type": "한식"
         }
       }
     },
@@ -735,15 +753,15 @@
     {
       "name": "온량",
       "slug": "온량-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲4길 26-10, 1층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 3,
       "mean_rank": 2.33,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -765,24 +783,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲4길 26-10, 1층 (성수동1가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "코너룸 성수",
       "slug": "코너룸-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 상원길 64, 2층 (성수동1가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 3,
       "mean_rank": 2.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -804,16 +824,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 상원길 64, 2층 (성수동1가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "일상담미 성수점",
       "slug": "일상담미-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 뚝섬로13길 36, 6층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -821,8 +843,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -845,16 +867,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 뚝섬로13길 36, 6층 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "핌피",
       "slug": "핌피-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장9길 6 (성수동2가, 성수2가 315-12,19 지상1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna",
@@ -862,8 +886,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -886,9 +910,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장9길 6 (성수동2가, 성수2가 315-12,19 지상1층)",
+          "business_type": "한식"
         }
       }
     },
@@ -936,7 +962,7 @@
     {
       "name": "전자방",
       "slug": "전자방-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수일로12길 23 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview",
@@ -944,8 +970,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 3.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -968,16 +994,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수일로12길 23 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "스케줄 성수",
       "slug": "스케줄-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로 104, 스탈릿성수 2층 (성수동2가)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode",
@@ -985,8 +1013,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 6.33,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1009,9 +1037,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로 104, 스탈릿성수 2층 (성수동2가)",
+          "business_type": "경양식"
         }
       }
     },
@@ -1059,7 +1089,7 @@
     {
       "name": "카츠메",
       "slug": "카츠메-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲2길 46-12, 지하1층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -1067,8 +1097,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1091,24 +1121,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲2길 46-12, 지하1층 (성수동1가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "고우성수",
       "slug": "고우성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장길 9-1, 2층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna"
       ],
       "ai_count": 2,
       "mean_rank": 1.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1130,23 +1162,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장길 9-1, 2층 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "성수 담린",
       "slug": "성수-담린-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로4길 20, 지하1층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1167,9 +1201,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로4길 20, 지하1층 (성수동1가)",
+          "business_type": "기타"
         }
       }
     },
@@ -1291,15 +1327,15 @@
     {
       "name": "중앙감속기",
       "slug": "중앙감속기-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수일로6길 7-1, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 2.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1321,9 +1357,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수일로6길 7-1, 1층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
@@ -1486,15 +1524,15 @@
     {
       "name": "피그",
       "slug": "피그-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로16가길 4 (성수동1가)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1516,9 +1554,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로16가길 4 (성수동1가)",
+          "business_type": "한식"
         }
       }
     },
@@ -1564,15 +1604,15 @@
     {
       "name": "르프리크",
       "slug": "르프리크-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장5길 9-16, 지하1층 B103호 (성수동2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 4.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1594,24 +1634,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장5길 9-16, 지하1층 B103호 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "아웃오브오더",
       "slug": "아웃오브오더-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로13길 2, 2층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 4.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1633,24 +1675,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로13길 2, 2층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "마야",
       "slug": "마야-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장3길 3, 2층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 4.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1672,9 +1716,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장3길 3, 2층 (성수동2가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
@@ -1721,15 +1767,15 @@
     {
       "name": "장가",
       "slug": "장가-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로7길 27, 지상1층 101호 (성수동2가, 333-140)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna"
       ],
       "ai_count": 2,
       "mean_rank": 4.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1751,24 +1797,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로7길 27, 지상1층 101호 (성수동2가, 333-140)",
+          "business_type": "정종/대포집/소주방"
         }
       }
     },
     {
       "name": "누메로도스",
       "slug": "누메로도스-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 상원1길 35-9, 1층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1790,9 +1838,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 상원1길 35-9, 1층 (성수동1가)",
+          "business_type": "경양식"
         }
       }
     },
@@ -1836,14 +1886,14 @@
     {
       "name": "로그 성수",
       "slug": "로그-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲2길 36, 지1층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1864,24 +1914,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲2길 36, 지1층 (성수동1가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "호루",
       "slug": "호루-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성덕정길 105, 이내과의원 1층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1903,24 +1955,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성덕정길 105, 이내과의원 1층 (성수동2가)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "핫쵸 성수점",
       "slug": "핫쵸-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로5길 9-20 (성수동1가,(지상1층))",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 6.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1942,9 +1996,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로5길 9-20 (성수동1가,(지상1층))",
+          "business_type": "한식"
         }
       }
     },
@@ -1988,15 +2044,15 @@
     {
       "name": "텐바",
       "slug": "텐바-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장길 41-22, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2018,24 +2074,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장길 41-22, 1층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "미도인 성수",
       "slug": "미도인-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장7가길 3, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2057,24 +2115,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장7가길 3, 1층 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "콩카세",
       "slug": "콩카세-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로5길 11, 1층 (성수동1가)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2096,24 +2156,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로5길 11, 1층 (성수동1가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "피에세",
       "slug": "피에세-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲6길 22, 무차사 빌딩 3층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2135,24 +2197,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲6길 22, 무차사 빌딩 3층 (성수동1가)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "성수온실",
       "slug": "성수온실-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로4길 26-14, 2, 3층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 7.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2174,9 +2238,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로4길 26-14, 2, 3층 (성수동1가)",
+          "business_type": "한식"
         }
       }
     },
@@ -2300,15 +2366,15 @@
     {
       "name": "희릿",
       "slug": "희릿-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로2길 34, 1층 (성수동1가)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2330,9 +2396,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로2길 34, 1층 (성수동1가)",
+          "business_type": "기타"
         }
       }
     },
@@ -2454,14 +2522,14 @@
     {
       "name": "오르노 성수점",
       "slug": "오르노-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 뚝섬로17가길 49, 베이스성수 1층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2482,23 +2550,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 뚝섬로17가길 49, 베이스성수 1층 (성수동2가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "남영돈 성수점",
       "slug": "남영돈-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로16길 32, 주1, 1층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2519,23 +2589,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로16길 32, 주1, 1층 (성수동2가)",
+          "business_type": "식육(숯불구이)"
         }
       }
     },
     {
       "name": "난포 서울숲",
       "slug": "난포-서울숲-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲4길 18-8, 지하1층 (성수동1가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2556,23 +2628,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲4길 18-8, 지하1층 (성수동1가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "석청 by 한미옥",
       "slug": "석청-by-한미옥-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로26길 13, 스탈릿성수N 지하1층 B102호 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2593,16 +2667,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로26길 13, 스탈릿성수N 지하1층 B102호 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "세밀",
       "slug": "세밀-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수일로4길 48-2, 1층 (성수동2가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2631,8 +2707,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수일로4길 48-2, 1층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
@@ -2676,14 +2754,14 @@
     {
       "name": "근본 소셜바",
       "slug": "근본-소셜바-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 상원1길 35-18, 지1층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2704,23 +2782,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 상원1길 35-18, 지1층 (성수동1가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "계월",
       "slug": "계월-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성덕정3길 8, 1층 (성수동1가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2741,23 +2821,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성덕정3길 8, 1층 (성수동1가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "고로고로",
       "slug": "고로고로-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로13길 16, 지상1층 101,102,103호 (성수동2가, 램킨상가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2778,9 +2860,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로13길 16, 지상1층 101,102,103호 (성수동2가, 램킨상가)",
+          "business_type": "한식"
         }
       }
     },
@@ -2824,7 +2908,7 @@
     {
       "name": "동구식당",
       "slug": "동구식당-seoul-seongdong",
-      "addr": "서울특별시 성동구 고산자로6길 40(118,120호 행당동, 행당동 140 레몬프라자 118,120호 지상1층)",
+      "addr": "서울특별시 성동구 독서당로46길 1, 1층 (금호동4가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2854,22 +2938,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 독서당로46길 1, 1층 (금호동4가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "채육식당 성수점",
       "slug": "채육식당-성수점-seoul-seongdong",
-      "addr": "서울특별시 성동구 아차산로15길 52(삼환디지털벤처타워 1층 104호 성수동2가)",
+      "addr": "서울특별시 성동구 아차산로15길 52, 삼환디지털벤처타워 1층 104호 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2891,16 +2977,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로15길 52, 삼환디지털벤처타워 1층 104호 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "정선부뚜막",
       "slug": "정선부뚜막-seoul-seongdong",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2929,24 +3017,22 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "언더바파스타",
       "slug": "언더바파스타-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로10길 19, 지하1층 (성수동1가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -2967,23 +3053,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2026-01-12",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로10길 19, 지하1층 (성수동1가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "플레이버타운",
       "slug": "플레이버타운-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲4길 18-7, 1,2층 (성수동1가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3004,9 +3092,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲4길 18-7, 1,2층 (성수동1가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
@@ -3050,14 +3140,14 @@
     {
       "name": "희희 더블해피니스 성수",
       "slug": "희희-더블해피니스-성수-seoul-seongdong",
-      "addr": "서울특별시 성동구 연무장길 39-25(1, 2층 성수동2가)",
+      "addr": "서울특별시 성동구 연무장길 39-25, 1, 2층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3079,23 +3169,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장길 39-25, 1, 2층 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "헤이든",
       "slug": "헤이든-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로10길 24, 지1층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3116,9 +3208,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로10길 24, 지1층 (성수동1가)",
+          "business_type": "기타"
         }
       }
     },
@@ -3236,7 +3330,7 @@
     {
       "name": "행복한식당",
       "slug": "행복한식당-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 용답동 234 지하A동 나열 9,36호",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3265,22 +3359,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 용답동 234 지하A동 나열 9,36호",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "미키스시 성수",
       "slug": "미키스시-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장9길 8-1, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3301,23 +3397,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장9길 8-1, 1층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "정돈 성수점",
       "slug": "정돈-성수점-seoul-seongdong",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 성동구 왕십리로 83-21, 디타워동 B106, B107, B108호 (성수동1가, 아크로 서울포레스트)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3338,25 +3436,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "address": "서울특별시 성동구 왕십리로 83-21, 디타워동 B106, B107, B108호 (성수동1가, 아크로 서울포레스트)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "무색",
       "slug": "무색-seoul-seongdong",
-      "addr": "서울특별시 성동구 상원2길 1-10(2층 성수동1가)",
+      "addr": "서울특별시 성동구 상원2길 1-10, 2층 (성수동1가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3378,23 +3476,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 상원2길 1-10, 2층 (성수동1가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "실비옥",
       "slug": "실비옥-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로 126, 더리브 세종타워 지하1층 B107호 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3415,23 +3515,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로 126, 더리브 세종타워 지하1층 B107호 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "담린",
       "slug": "담린-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로4길 20, 지하1층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3452,9 +3554,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로4길 20, 지하1층 (성수동1가)",
+          "business_type": "기타"
         }
       }
     },
@@ -3498,14 +3602,14 @@
     {
       "name": "희희 더블해피니스",
       "slug": "희희-더블해피니스-seoul-seongdong",
-      "addr": "서울특별시 성동구 연무장길 39-25(1, 2층 성수동2가)",
+      "addr": "서울특별시 성동구 연무장길 39-25, 1, 2층 (성수동2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3527,23 +3631,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장길 39-25, 1, 2층 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "골든센트리",
       "slug": "골든센트리-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장9길 8-1, 2층 (성수동2가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3564,23 +3670,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장9길 8-1, 2층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "진사천훠궈 성수점",
       "slug": "진사천훠궈-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로 132, 201호 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3601,23 +3709,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로 132, 201호 (성수동2가)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "소바식당",
       "slug": "소바식당-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장7가길 6, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3638,9 +3748,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장7가길 6, 1층 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -3684,7 +3796,7 @@
     {
       "name": "게방식당 성수점",
       "slug": "게방식당-성수점-seoul-seongdong",
-      "addr": "서울특별시 강남구 압구정로 165, 현대백화점본점 지하1층 (압구정동)",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3713,24 +3825,22 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 압구정로 165, 현대백화점본점 지하1층 (압구정동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "대낚식당",
       "slug": "대낚식당-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장길 39-21, 1층 (성수동2가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3751,9 +3861,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장길 39-21, 1층 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -3797,14 +3909,14 @@
     {
       "name": "코시 성수점",
       "slug": "코시-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 상원1길 31, 1층 (성수동1가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3825,23 +3937,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 상원1길 31, 1층 (성수동1가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "규엔당 성수본점",
       "slug": "규엔당-성수본점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장7가길 10, 2층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3862,9 +3976,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장7가길 10, 2층 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },
@@ -3908,14 +4024,14 @@
     {
       "name": "노스 성수점",
       "slug": "노스-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장9길 4, 성일산업 1층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3936,9 +4052,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장9길 4, 성일산업 1층 (성수동2가)",
+          "business_type": "까페"
         }
       }
     },
@@ -4093,7 +4211,7 @@
     {
       "name": "중국관",
       "slug": "중국관-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 용답동 60-9",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4122,22 +4240,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 용답동 60-9",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "전자방 성수본점",
       "slug": "전자방-성수본점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수일로12길 23 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4158,9 +4278,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수일로12길 23 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -4204,14 +4326,14 @@
     {
       "name": "코치",
       "slug": "코치-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성덕정17길 11, 1층 (성수동2가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4232,23 +4354,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성덕정17길 11, 1층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "오근내7닭갈비",
       "slug": "오근내7닭갈비-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로17길 48, 성수 SK V1 CENTER I 1층 R107, R108호 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4269,23 +4393,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로17길 48, 성수 SK V1 CENTER I 1층 R107, R108호 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "스시훈",
       "slug": "스시훈-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로7길 36, 1층 1-5호 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4306,23 +4432,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로7길 36, 1층 1-5호 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "코코로반 성수본점",
       "slug": "코코로반-성수본점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로7가길 22-5, 1층,2층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4343,23 +4471,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로7가길 22-5, 1층,2층 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "식당 오츠",
       "slug": "식당-오츠-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로10길 21, 지1층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4380,16 +4510,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로10길 21, 지1층 (성수동1가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "정선부뚜막 서울숲",
       "slug": "정선부뚜막-서울숲-seoul-seongdong",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4418,24 +4550,22 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "솔솥 성수점",
       "slug": "솔솥-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장5가길 24, 1층 (성수동2가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4456,23 +4586,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장5가길 24, 1층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "송덕봉",
       "slug": "송덕봉-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수일로4길 4-1, 1층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4493,9 +4625,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수일로4길 4-1, 1층 (성수동1가)",
+          "business_type": "한식"
         }
       }
     },
@@ -4539,14 +4673,14 @@
     {
       "name": "홍보석",
       "slug": "홍보석-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성덕정7길 13 (성수동1가,(지상1층))",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4567,23 +4701,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성덕정7길 13 (성수동1가,(지상1층))",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "수향",
       "slug": "수향-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로10길 14, 1층 105호 (성수동2가, 에이스하이엔드 성수타워)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4604,23 +4740,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로10길 14, 1층 105호 (성수동2가, 에이스하이엔드 성수타워)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "서우 룸 다이닝 서울성수점",
       "slug": "서우-룸-다이닝-서울성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲2길 32-14, 지하1층 B117호 (성수동1가, 갤러리아 포레)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4641,23 +4779,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲2길 32-14, 지하1층 B117호 (성수동1가, 갤러리아 포레)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "샤브인서울 성수점",
       "slug": "샤브인서울-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수일로6길 53, 유원지식산업센터 1층 103호~107호 (성수동2가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4678,9 +4818,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수일로6길 53, 유원지식산업센터 1층 103호~107호 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },
@@ -4798,14 +4940,14 @@
     {
       "name": "아카보시",
       "slug": "아카보시-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로7길 36 (성수동2가,지상1층1-3가( 감나무길 44 ))",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4826,23 +4968,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로7길 36 (성수동2가,지상1층1-3가( 감나무길 44 ))",
+          "business_type": "호프/통닭"
         }
       }
     },
     {
       "name": "도우또 성수",
       "slug": "도우또-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲4길 18-8, 1층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4863,23 +5007,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲4길 18-8, 1층 (성수동1가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "홍정원",
       "slug": "홍정원-seoul-seongdong",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 성동구 뚝섬로 426, 지상1층 (성수동2가, 264-5)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4900,18 +5046,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "address": "서울특별시 성동구 뚝섬로 426, 지상1층 (성수동2가, 264-5)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "무로정",
       "slug": "무로정-seoul-seongdong",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 성동구 아차산로17길 48, 1층 R116,117호 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4942,7 +5088,7 @@
           "status": "unknown",
           "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "address": "서울특별시 성동구 아차산로17길 48, 1층 R116,117호 (성수동2가)",
           "business_type": "한식"
         }
       }
@@ -4987,14 +5133,14 @@
     {
       "name": "다로베",
       "slug": "다로베-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲길 51, 그리드 성수 1층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5015,23 +5161,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲길 51, 그리드 성수 1층 (성수동1가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "지금이밤",
       "slug": "지금이밤-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로 127, 2층 202, 203호 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5052,23 +5200,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로 127, 2층 202, 203호 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "미루성수",
       "slug": "미루성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장길 39-21, 2층 (성수동2가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5089,16 +5239,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장길 39-21, 2층 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "기후",
       "slug": "기후-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 동일로 139, 3층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5127,22 +5279,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 동일로 139, 3층 (성수동2가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "계월곰탕",
       "slug": "계월곰탕-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성덕정3길 8, 1층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5163,23 +5317,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성덕정3길 8, 1층 (성수동1가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "아도르 성수",
       "slug": "아도르-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로11길 3, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5200,9 +5356,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로11길 3, 1층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
@@ -5246,7 +5404,7 @@
     {
       "name": "봄의정원 성수점",
       "slug": "봄의정원-성수점-seoul-seongdong",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5275,24 +5433,22 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "차이나플레인 서울숲점",
       "slug": "차이나플레인-서울숲점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 뚝섬로1길 25, 서울숲 한라에코밸리 1층 105,106,107,108,109호 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5313,23 +5469,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 뚝섬로1길 25, 서울숲 한라에코밸리 1층 105,106,107,108,109호 (성수동1가)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "연어롭다",
       "slug": "연어롭다-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 서울숲2길 16-3, 2층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5350,9 +5508,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 서울숲2길 16-3, 2층 (성수동1가)",
+          "business_type": "일식"
         }
       }
     },
@@ -5396,7 +5556,7 @@
     {
       "name": "이로우",
       "slug": "이로우-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장길 12, 1층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5425,22 +5585,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장길 12, 1층 (성수동1가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "버섯집",
       "slug": "버섯집-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로5길 9-10, 1층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5461,9 +5623,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로5길 9-10, 1층 (성수동1가)",
+          "business_type": "한식"
         }
       }
     },
@@ -5544,14 +5708,14 @@
     {
       "name": "유향소",
       "slug": "유향소-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 광나루로 248-1 (성수동2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5572,9 +5736,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 광나루로 248-1 (성수동2가)",
+          "business_type": "중국식"
         }
       }
     },
@@ -5729,14 +5895,14 @@
     {
       "name": "성수일구",
       "slug": "성수일구-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성덕정17길 3-1, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5757,9 +5923,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성덕정17길 3-1, 1층 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },
@@ -5804,14 +5972,14 @@
     {
       "name": "미키스시",
       "slug": "미키스시-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장9길 8-1, 1층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5832,23 +6000,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장9길 8-1, 1층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "밀본",
       "slug": "밀본-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로7길 4, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5869,9 +6039,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로7길 4, 1층 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -5952,14 +6124,14 @@
     {
       "name": "메이플탑",
       "slug": "메이플탑-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로14길 14 (주)대명케미칼 나동 2층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5980,9 +6152,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로14길 14 (주)대명케미칼 나동 2층 (성수동2가)",
+          "business_type": "경양식"
         }
       }
     },
@@ -6063,14 +6237,14 @@
     {
       "name": "아키야마",
       "slug": "아키야마-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로7나길 18, 지상1층 106호 (성수동2가, 대선에이팩스센터)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6091,23 +6265,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로7나길 18, 지상1층 106호 (성수동2가, 대선에이팩스센터)",
+          "business_type": "정종/대포집/소주방"
         }
       }
     },
     {
       "name": "진도켄 성수점",
       "slug": "진도켄-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로4가길 3, 2층 (성수동1가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6128,23 +6304,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로4가길 3, 2층 (성수동1가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "메시",
       "slug": "메시-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 상원2길 3, 1층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6165,9 +6343,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 상원2길 3, 1층 (성수동1가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
@@ -6211,14 +6391,14 @@
     {
       "name": "조광201 성수점",
       "slug": "조광201-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로 6, 슈퍼패스트 서울숲 2층 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6239,9 +6419,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로 6, 슈퍼패스트 서울숲 2층 (성수동1가)",
+          "business_type": "한식"
         }
       }
     },
@@ -6359,14 +6541,14 @@
     {
       "name": "소인수서울",
       "slug": "소인수서울-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로 136, 1층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 12.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6387,9 +6569,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로 136, 1층 (성수동1가)",
+          "business_type": "한식"
         }
       }
     },
@@ -6433,14 +6617,14 @@
     {
       "name": "멘야코노하 성수",
       "slug": "멘야코노하-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로4길 10-1, 1층 (성수동1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 12.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6461,9 +6645,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로4길 10-1, 1층 (성수동1가)",
+          "business_type": "분식"
         }
       }
     },
@@ -6507,14 +6693,14 @@
     {
       "name": "더타코부스 성수점",
       "slug": "더타코부스-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 연무장7가길 5-1, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 14.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6535,23 +6721,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 연무장7가길 5-1, 1층 (성수동2가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "코노미스시 성수",
       "slug": "코노미스시-성수-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 뚝섬로13길 36, 위즈엘 성수(WiZ-L SEONGSU) 3층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 15.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6572,9 +6760,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 뚝섬로13길 36, 위즈엘 성수(WiZ-L SEONGSU) 3층 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },
@@ -6618,14 +6808,14 @@
     {
       "name": "우동키노야 성수점",
       "slug": "우동키노야-성수점-seoul-seongdong",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로12길 13, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 16.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6646,9 +6836,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로12길 13, 1층 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },

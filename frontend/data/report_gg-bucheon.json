@@ -1,14 +1,14 @@
 {
   "region_slug": "gg-bucheon",
   "region_name_ko": "부천시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 184,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -141,7 +141,7 @@
     {
       "name": "뽁식당",
       "slug": "뽁식당-gg-bucheon",
-      "addr": null,
+      "addr": "서울특별시 서대문구 연세로5나길 24, B1~4층 (창천동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -150,8 +150,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -175,9 +175,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 서대문구 연세로5나길 24, B1~4층 (창천동)",
+          "business_type": "기타"
         }
       }
     },
@@ -1324,14 +1326,14 @@
     {
       "name": "도원반점 상동직영점",
       "slug": "도원반점-상동직영점-gg-bucheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1352,9 +1354,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -2181,14 +2185,14 @@
     {
       "name": "오마카세 오사이초밥 부천신중동역점",
       "slug": "오마카세-오사이초밥-부천신중동역점-gg-bucheon",
-      "addr": "경기도 부천시 원미구 중동로248번길 55(무광 프라자 202호 중동)",
+      "addr": "서울특별시 광진구 군자로 14, 1층 (화양동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2210,9 +2214,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 군자로 14, 1층 (화양동)",
+          "business_type": "일식"
         }
       }
     },
@@ -2849,14 +2855,14 @@
     {
       "name": "동원횟집 (송내/소사)",
       "slug": "동원횟집-송내-소사-gg-bucheon",
-      "addr": null,
+      "addr": "서울특별시 중구 퇴계로27길 48, 1층 (초동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2877,9 +2883,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 퇴계로27길 48, 1층 (초동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3219,14 +3227,14 @@
     {
       "name": "신간짬뽕",
       "slug": "신간짬뽕-gg-bucheon",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3247,9 +3255,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3738,14 +3748,14 @@
     {
       "name": "신동랩 역곡점",
       "slug": "신동랩-역곡점-gg-bucheon",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3766,9 +3776,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4518,14 +4530,14 @@
     {
       "name": "신의식탁",
       "slug": "신의식탁-gg-bucheon",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4546,9 +4558,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4780,14 +4794,14 @@
     {
       "name": "삼미정",
       "slug": "삼미정-gg-bucheon",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 중구 을지로 157, 대림상가 가열 3층 355호 (산림동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4808,10 +4822,10 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "address": "서울특별시 중구 을지로 157, 대림상가 가열 3층 355호 (산림동)",
           "business_type": "한식"
         }
       }
@@ -4893,14 +4907,14 @@
     {
       "name": "호윤 부천신중동점",
       "slug": "호윤-부천신중동점-gg-bucheon",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4921,9 +4935,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5116,7 +5132,7 @@
     {
       "name": "차알",
       "slug": "차알-gg-bucheon",
-      "addr": "경기도 부천시 원미구 길주로 180(현대백화점 중동점 백화점동 8층 일부호 중동)",
+      "addr": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B104-1호 (한강로2가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5146,8 +5162,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B104-1호 (한강로2가)",
+          "business_type": "기타"
         }
       }
     },
@@ -5339,14 +5357,14 @@
     {
       "name": "금하한식뷔페",
       "slug": "금하한식뷔페-gg-bucheon",
-      "addr": null,
+      "addr": "서울특별시 광진구 아차산로36길 5, 4층 (자양동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5367,9 +5385,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 아차산로36길 5, 4층 (자양동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -5600,14 +5620,14 @@
     {
       "name": "명품코다리 신중동본점",
       "slug": "명품코다리-신중동본점-gg-bucheon",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5628,9 +5648,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5674,14 +5696,14 @@
     {
       "name": "신선설농탕",
       "slug": "신선설농탕-gg-bucheon",
-      "addr": "경기도 부천시 원미구 옥산로 104(중동,1층)",
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5703,9 +5725,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -6677,14 +6701,14 @@
     {
       "name": "분식의 신",
       "slug": "분식의-신-gg-bucheon",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 24.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6705,9 +6729,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -6825,14 +6851,14 @@
     {
       "name": "오사이초밥",
       "slug": "오사이초밥-gg-bucheon",
-      "addr": "경기도 부천시 원미구 중동로248번길 55(무광 프라자 202호 중동)",
+      "addr": "서울특별시 광진구 군자로 14, 1층 (화양동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 28.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6854,9 +6880,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 군자로 14, 1층 (화양동)",
+          "business_type": "일식"
         }
       }
     },

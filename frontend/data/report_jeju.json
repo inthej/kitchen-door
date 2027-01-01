@@ -1,14 +1,14 @@
 {
   "region_slug": "jeju",
   "region_name_ko": "제주특별자치도",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 209,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -141,7 +141,7 @@
     {
       "name": "송림반점",
       "slug": "송림반점-jeju",
-      "addr": null,
+      "addr": "서울특별시 광진구 능동로5길 41, 1층 103호 (자양동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna",
@@ -149,8 +149,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 2.33,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -173,9 +173,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 능동로5길 41, 1층 103호 (자양동)",
+          "business_type": "한식"
         }
       }
     },
@@ -960,15 +962,15 @@
     {
       "name": "BISTRO 낭",
       "slug": "bistro-낭-jeju",
-      "addr": null,
+      "addr": "서울특별시 동작구 동작대로1길 27, 2층 (사당동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 7.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -990,9 +992,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동작구 동작대로1길 27, 2층 (사당동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2042,14 +2046,14 @@
     {
       "name": "신춘반점",
       "slug": "신춘반점-jeju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2070,9 +2074,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3681,14 +3687,14 @@
     {
       "name": "홍보석",
       "slug": "홍보석-jeju",
-      "addr": null,
+      "addr": "서울특별시 성동구 성덕정7길 13 (성수동1가,(지상1층))",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3709,9 +3715,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성덕정7길 13 (성수동1가,(지상1층))",
+          "business_type": "중국식"
         }
       }
     },
@@ -3755,14 +3763,14 @@
     {
       "name": "료신",
       "slug": "료신-jeju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3783,23 +3791,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "료신 시청점",
       "slug": "료신-시청점-jeju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3820,9 +3830,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4125,7 +4137,7 @@
     {
       "name": "해녀세자매 협재본점",
       "slug": "해녀세자매-협재본점-jeju",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉로156길 13, 1층 (도봉동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4154,8 +4166,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로156길 13, 1층 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4534,14 +4548,14 @@
     {
       "name": "사해방",
       "slug": "사해방-jeju",
-      "addr": null,
+      "addr": "서울특별시 용산구 신흥로22길 5, 1층 (용산동2가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4562,16 +4576,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 신흥로22길 5, 1층 (용산동2가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "사리원",
       "slug": "사리원-jeju",
-      "addr": null,
+      "addr": "서울특별시 영등포구 당산동1가 79-5",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4600,8 +4616,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 영등포구 당산동1가 79-5",
+          "business_type": "한식"
         }
       }
     },
@@ -4719,14 +4737,14 @@
     {
       "name": "백리향",
       "slug": "백리향-jeju",
-      "addr": null,
+      "addr": "서울특별시 영등포구 63로 50, 63한화생명빌딩 57층 (여의도동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4747,9 +4765,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 영등포구 63로 50, 63한화생명빌딩 57층 (여의도동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -6211,14 +6231,14 @@
     {
       "name": "오브(OF)",
       "slug": "오브-of-jeju",
-      "addr": null,
+      "addr": "서울특별시 성동구 아차산로13길 2, 2층 (성수동2가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6239,9 +6259,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 아차산로13길 2, 2층 (성수동2가)",
+          "business_type": "기타"
         }
       }
     },
@@ -7174,14 +7196,14 @@
     {
       "name": "양가네 신화월드 본점",
       "slug": "양가네-신화월드-본점-jeju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -7202,9 +7224,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -7584,7 +7608,7 @@
     {
       "name": "자매국수",
       "slug": "자매국수-jeju",
-      "addr": "제주특별자치도 제주시 항골남길 46(1층 이호일동)",
+      "addr": "서울특별시 도봉구 도봉로156길 13, 1층 (도봉동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7614,8 +7638,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로156길 13, 1층 (도봉동)",
+          "business_type": "한식"
         }
       }
     },

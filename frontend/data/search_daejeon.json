@@ -1,8 +1,8 @@
 {
   "region_slug": "daejeon",
   "region_name_ko": "대전광역시",
-  "updated_at": "2027-01-01T14:35:05+09:00",
-  "count": 1081,
+  "updated_at": "2027-01-02T06:26:45+09:00",
+  "count": 1079,
   "source": "식약처 C004 위생등급 보유 식당 (AI 추천·행정처분 매칭 포함)",
   "restaurants": [
     {
@@ -4861,17 +4861,6 @@
       "sanction": null
     },
     {
-      "name": "본죽&비빔밥 카페",
-      "addr": "대전광역시 동구 대전로 816(1층 정동)",
-      "hygiene_lv": "적합",
-      "hygiene_from": "20251006",
-      "hygiene_to": "20281005",
-      "hygiene_state": "폐업(자진)",
-      "ai_count": 0,
-      "has_sanction": false,
-      "sanction": null
-    },
-    {
       "name": "본죽&비빔밥대전선화점",
       "addr": "대전광역시 중구 대종로594번길 51(302동 122호 선화동, 하늘채스카이앤1차)",
       "hygiene_lv": "적합",
@@ -4976,17 +4965,6 @@
       "hygiene_lv": "적합",
       "hygiene_from": "20250805",
       "hygiene_to": "20280804",
-      "hygiene_state": "정상",
-      "ai_count": 0,
-      "has_sanction": false,
-      "sanction": null
-    },
-    {
-      "name": "본죽앤비빔밥카페",
-      "addr": "대전광역시 중구 계백로 1717(오류동,,231층)",
-      "hygiene_lv": "적합",
-      "hygiene_from": "20260830",
-      "hygiene_to": "20290829",
       "hygiene_state": "정상",
       "ai_count": 0,
       "has_sanction": false,
@@ -5429,8 +5407,12 @@
       "hygiene_to": "20280918",
       "hygiene_state": "정상",
       "ai_count": 0,
-      "has_sanction": false,
-      "sanction": null
+      "has_sanction": true,
+      "sanction": {
+        "type": "영업소폐쇄",
+        "date": "20261127",
+        "org": "경기도 파주시"
+      }
     },
     {
       "name": "비알코리아(주)배스킨라빈스대전터미널서관점",
@@ -7673,8 +7655,12 @@
       "hygiene_to": "20291123",
       "hygiene_state": "정상",
       "ai_count": 0,
-      "has_sanction": false,
-      "sanction": null
+      "has_sanction": true,
+      "sanction": {
+        "type": "영업소폐쇄",
+        "date": "20260515",
+        "org": "대구광역시 동구"
+      }
     },
     {
       "name": "아비꼬 롯데백화점 대전점",

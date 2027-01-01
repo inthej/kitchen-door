@@ -1,14 +1,14 @@
 {
   "region_slug": "gg-siheung",
   "region_name_ko": "시흥시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 72,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -749,14 +749,14 @@
     {
       "name": "도담 (은행동)",
       "slug": "도담-은행동-gg-siheung",
-      "addr": null,
+      "addr": "서울특별시 종로구 북촌로1길 9 (안국동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -777,9 +777,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 북촌로1길 9 (안국동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1828,14 +1830,14 @@
     {
       "name": "전주기와집",
       "slug": "전주기와집-gg-siheung",
-      "addr": null,
+      "addr": "서울특별시 용산구 후암로 17-2, 1층 (후암동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1856,9 +1858,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 후암로 17-2, 1층 (후암동)",
+          "business_type": "한식"
         }
       }
     },

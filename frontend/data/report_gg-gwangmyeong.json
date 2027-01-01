@@ -1,14 +1,14 @@
 {
   "region_slug": "gg-gwangmyeong",
   "region_name_ko": "광명시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 69,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -334,15 +334,15 @@
     {
       "name": "경복궁 (밤일마을)",
       "slug": "경복궁-밤일마을-gg-gwangmyeong",
-      "addr": null,
+      "addr": "서울특별시 노원구 공릉로39길 10, 102호 (공릉동, 대아아파트 상가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 4.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -364,16 +364,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 노원구 공릉로39길 10, 102호 (공릉동, 대아아파트 상가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "매화곤드레밥 광명점",
       "slug": "매화곤드레밥-광명점-gg-gwangmyeong",
-      "addr": null,
+      "addr": "서울특별시 용산구 원효로41길 53 (원효로3가, 1-33 지상1층 103호)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -404,8 +406,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 원효로41길 53 (원효로3가, 1-33 지상1층 103호)",
+          "business_type": "한식"
         }
       }
     },
@@ -640,7 +644,7 @@
     {
       "name": "매화쌈밥 광명점",
       "slug": "매화쌈밥-광명점-gg-gwangmyeong",
-      "addr": null,
+      "addr": "서울특별시 용산구 원효로41길 53 (원효로3가, 1-33 지상1층 103호)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
@@ -671,8 +675,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 원효로41길 53 (원효로3가, 1-33 지상1층 103호)",
+          "business_type": "한식"
         }
       }
     },
@@ -793,14 +799,14 @@
     {
       "name": "대홍훠궈샤브샤브 광명사거리점",
       "slug": "대홍훠궈샤브샤브-광명사거리점-gg-gwangmyeong",
-      "addr": null,
+      "addr": "서울특별시 강서구 공항대로 269-15, 힐스테이트에코마곡 2층 212호 (마곡동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -821,9 +827,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 공항대로 269-15, 힐스테이트에코마곡 2층 212호 (마곡동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -945,14 +953,14 @@
     {
       "name": "담솥",
       "slug": "담솥-gg-gwangmyeong",
-      "addr": null,
+      "addr": "서울특별시 동대문구 답십리로1길 10, 힐스테이트 청량리 더퍼스트 힐스에비뉴동 119호, 120호 (전농동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -973,9 +981,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 답십리로1길 10, 힐스테이트 청량리 더퍼스트 힐스에비뉴동 119호, 120호 (전농동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1280,14 +1290,14 @@
     {
       "name": "문디",
       "slug": "문디-gg-gwangmyeong",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로3길 17, D타워 5층 506, 507호 (청진동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1308,9 +1318,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로3길 17, D타워 5층 506, 507호 (청진동)",
+          "business_type": "일식"
         }
       }
     },
@@ -1354,14 +1366,14 @@
     {
       "name": "서울경복궁 갈비구이&불고기",
       "slug": "서울경복궁-갈비구이-불고기-gg-gwangmyeong",
-      "addr": null,
+      "addr": "서울특별시 노원구 공릉로39길 10, 102호 (공릉동, 대아아파트 상가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1382,9 +1394,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 노원구 공릉로39길 10, 102호 (공릉동, 대아아파트 상가)",
+          "business_type": "한식"
         }
       }
     },
@@ -1690,14 +1704,14 @@
     {
       "name": "신짬뽕시대",
       "slug": "신짬뽕시대-gg-gwangmyeong",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1718,9 +1732,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1875,7 +1891,7 @@
     {
       "name": "매화곤드레밥 광명밤일마을점",
       "slug": "매화곤드레밥-광명밤일마을점-gg-gwangmyeong",
-      "addr": null,
+      "addr": "서울특별시 용산구 원효로41길 53 (원효로3가, 1-33 지상1층 103호)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1904,8 +1920,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 원효로41길 53 (원효로3가, 1-33 지상1층 103호)",
+          "business_type": "한식"
         }
       }
     },
@@ -2210,14 +2228,14 @@
     {
       "name": "운산국밥 본점",
       "slug": "운산국밥-본점-gg-gwangmyeong",
-      "addr": null,
+      "addr": "서울특별시 관악구 신림로59길 8, 1층 (신림동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2238,9 +2256,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신림로59길 8, 1층 (신림동)",
+          "business_type": "한식"
         }
       }
     },

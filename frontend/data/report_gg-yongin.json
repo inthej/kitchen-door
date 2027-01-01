@@ -1,14 +1,14 @@
 {
   "region_slug": "gg-yongin",
   "region_name_ko": "용인시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 126,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -2145,7 +2145,7 @@
     {
       "name": "도원",
       "slug": "도원-gg-yongin",
-      "addr": "서울특별시 강남구 테헤란로 113, 목화밀라트 지하1층 B101호 (역삼동)",
+      "addr": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2176,8 +2176,8 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 테헤란로 113, 목화밀라트 지하1층 B101호 (역삼동)",
-          "business_type": "일식"
+          "address": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -2332,14 +2332,14 @@
     {
       "name": "피그미엘",
       "slug": "피그미엘-gg-yongin",
-      "addr": null,
+      "addr": "서울특별시 성동구 왕십리로16가길 4 (성수동1가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2360,23 +2360,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 왕십리로16가길 4 (성수동1가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "코지하우스 용인처인점",
       "slug": "코지하우스-용인처인점-gg-yongin",
-      "addr": null,
+      "addr": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2397,9 +2399,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2966,14 +2970,14 @@
     {
       "name": "코지하우스 용인보라점",
       "slug": "코지하우스-용인보라점-gg-yongin",
-      "addr": null,
+      "addr": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2994,9 +2998,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3974,14 +3980,14 @@
     {
       "name": "기와집",
       "slug": "기와집-gg-yongin",
-      "addr": null,
+      "addr": "서울특별시 용산구 후암로 17-2, 1층 (후암동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4002,9 +4008,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 후암로 17-2, 1층 (후암동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4307,14 +4315,14 @@
     {
       "name": "풍성식당",
       "slug": "풍성식당-gg-yongin",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로52길 7-10 (한강로2가,(지상1층))",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4335,9 +4343,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로52길 7-10 (한강로2가,(지상1층))",
+          "business_type": "한식"
         }
       }
     },

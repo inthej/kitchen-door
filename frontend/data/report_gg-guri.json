@@ -1,14 +1,14 @@
 {
   "region_slug": "gg-guri",
   "region_name_ko": "구리시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 61,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -305,7 +305,7 @@
     {
       "name": "시골식당",
       "slug": "시골식당-gg-guri",
-      "addr": null,
+      "addr": "서울특별시 중구 퇴계로44길 8-10, 2층 (필동2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/naver-ai-mode",
@@ -313,8 +313,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 4.33,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -337,9 +337,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 퇴계로44길 8-10, 2층 (필동2가)",
+          "business_type": "호프/통닭"
         }
       }
     },
@@ -624,15 +626,15 @@
     {
       "name": "미성식당",
       "slug": "미성식당-gg-guri",
-      "addr": null,
+      "addr": "서울특별시 성동구 뚝섬로13길 36, 6층 (성수동2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -654,9 +656,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 뚝섬로13길 36, 6층 (성수동2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -774,15 +778,15 @@
     {
       "name": "우동 키노야",
       "slug": "우동-키노야-gg-guri",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로12길 13, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 7.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -804,9 +808,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로12길 13, 1층 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },
@@ -1891,14 +1897,14 @@
     {
       "name": "양평해장국",
       "slug": "양평해장국-gg-guri",
-      "addr": null,
+      "addr": "서울특별시 강동구 성안로 172, 102동 101,102,103호 (길동, 한빛아파트)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1919,23 +1925,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 성안로 172, 102동 101,102,103호 (길동, 한빛아파트)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "키노야",
       "slug": "키노야-gg-guri",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로12길 13, 1층 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 11.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1956,9 +1964,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로12길 13, 1층 (성수동2가)",
+          "business_type": "일식"
         }
       }
     },

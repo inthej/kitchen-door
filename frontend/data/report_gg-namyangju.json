@@ -1,14 +1,14 @@
 {
   "region_slug": "gg-namyangju",
   "region_name_ko": "남양주시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 74,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -409,14 +409,14 @@
     {
       "name": "경복궁 개성 손만두 다산점",
       "slug": "경복궁-개성-손만두-다산점-gg-namyangju",
-      "addr": null,
+      "addr": "서울특별시 노원구 공릉로39길 10, 102호 (공릉동, 대아아파트 상가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -437,9 +437,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 노원구 공릉로39길 10, 102호 (공릉동, 대아아파트 상가)",
+          "business_type": "한식"
         }
       }
     },
@@ -520,7 +522,7 @@
     {
       "name": "순정한우정육식당 다산본점",
       "slug": "순정한우정육식당-다산본점-gg-namyangju",
-      "addr": null,
+      "addr": "서울특별시 서대문구 북가좌동 371-12",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -549,8 +551,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 서대문구 북가좌동 371-12",
+          "business_type": "한식"
         }
       }
     },
@@ -594,14 +598,14 @@
     {
       "name": "신우식당",
       "slug": "신우식당-gg-namyangju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -622,23 +626,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "도원당",
       "slug": "도원당-gg-namyangju",
-      "addr": null,
+      "addr": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -659,9 +665,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -1075,14 +1083,14 @@
     {
       "name": "옥된장",
       "slug": "옥된장-gg-namyangju",
-      "addr": "경기도 남양주시 와부읍 덕소로116번길 17-1(1층)",
+      "addr": "서울특별시 노원구 노해로85길 1 (상계동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1104,9 +1112,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 노원구 노해로85길 1 (상계동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1228,7 +1238,7 @@
     {
       "name": "순정한우정육식당 다산점",
       "slug": "순정한우정육식당-다산점-gg-namyangju",
-      "addr": null,
+      "addr": "서울특별시 서대문구 북가좌동 371-12",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1257,8 +1267,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 서대문구 북가좌동 371-12",
+          "business_type": "한식"
         }
       }
     },
@@ -1302,14 +1314,14 @@
     {
       "name": "다산동 포식(PHO食)",
       "slug": "다산동-포식-pho食-gg-namyangju",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로39길 5, 1층 (한강로2가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1330,9 +1342,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로39길 5, 1층 (한강로2가)",
+          "business_type": "분식"
         }
       }
     },
@@ -2421,7 +2435,7 @@
     {
       "name": "유정춘천닭갈비막국수 (다산본점)",
       "slug": "유정춘천닭갈비막국수-다산본점-gg-namyangju",
-      "addr": null,
+      "addr": "서울특별시 서대문구 대현동 90-24",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2450,8 +2464,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 서대문구 대현동 90-24",
+          "business_type": "한식"
         }
       }
     },

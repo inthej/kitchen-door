@@ -1,14 +1,14 @@
 {
   "region_slug": "mokpo",
   "region_name_ko": "목포시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 106,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -2514,7 +2514,7 @@
     {
       "name": "형제꼬막짬뽕",
       "slug": "형제꼬막짬뽕-mokpo",
-      "addr": null,
+      "addr": "서울특별시 서대문구 남가좌동 2-1",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2543,8 +2543,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 서대문구 남가좌동 2-1",
+          "business_type": "정종/대포집/소주방"
         }
       }
     },
@@ -2664,14 +2666,14 @@
     {
       "name": "만선식당",
       "slug": "만선식당-mokpo",
-      "addr": null,
+      "addr": "서울특별시 중구 충무로9길 29, 1층 (을지로3가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2692,9 +2694,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 충무로9길 29, 1층 (을지로3가)",
+          "business_type": "호프/통닭"
         }
       }
     },
@@ -3753,7 +3757,7 @@
     {
       "name": "형제꼬막짬뽕 하당점",
       "slug": "형제꼬막짬뽕-하당점-mokpo",
-      "addr": null,
+      "addr": "서울특별시 서대문구 남가좌동 2-1",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3782,8 +3786,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 서대문구 남가좌동 2-1",
+          "business_type": "정종/대포집/소주방"
         }
       }
     },

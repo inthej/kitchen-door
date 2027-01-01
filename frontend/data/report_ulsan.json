@@ -1,14 +1,14 @@
 {
   "region_slug": "ulsan",
   "region_name_ko": "울산광역시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 187,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -57,7 +57,7 @@
     {
       "name": "언양기와집불고기",
       "slug": "언양기와집불고기-ulsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 후암로 17-2, 1층 (후암동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -66,8 +66,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 1.75,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -91,9 +91,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 후암로 17-2, 1층 (후암동)",
+          "business_type": "한식"
         }
       }
     },
@@ -225,7 +227,7 @@
     {
       "name": "손가",
       "slug": "손가-ulsan",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉산4가길 10 (도봉동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -233,8 +235,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 1.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -257,9 +259,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉산4가길 10 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
@@ -662,15 +666,15 @@
     {
       "name": "경복궁",
       "slug": "경복궁-ulsan",
-      "addr": "울산광역시 남구 산업로 595(2~3층 삼산동)",
+      "addr": "서울특별시 노원구 공릉로39길 10, 102호 (공릉동, 대아아파트 상가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 3.5,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -693,9 +697,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 노원구 공릉로39길 10, 102호 (공릉동, 대아아파트 상가)",
+          "business_type": "한식"
         }
       }
     },
@@ -819,7 +825,7 @@
     {
       "name": "938 동구점",
       "slug": "938-동구점-ulsan",
-      "addr": null,
+      "addr": "서울특별시 성동구 독서당로46길 1, 1층 (금호동4가)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-mode"
@@ -850,8 +856,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 독서당로46길 1, 1층 (금호동4가)",
+          "business_type": "한식"
         }
       }
     },
@@ -1089,15 +1097,15 @@
     {
       "name": "서양식당",
       "slug": "서양식당-ulsan",
-      "addr": null,
+      "addr": "서울특별시 종로구 율곡로8길 45, 1층 (와룡동)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 5.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1119,9 +1127,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 율곡로8길 45, 1층 (와룡동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1522,14 +1532,14 @@
     {
       "name": "신생원",
       "slug": "신생원-ulsan",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1550,9 +1560,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2234,14 +2246,14 @@
     {
       "name": "울산은하수",
       "slug": "울산은하수-ulsan",
-      "addr": null,
+      "addr": "서울특별시 은평구 진흥로15길 26, 1층, 지하1층 (불광동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2262,9 +2274,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 은평구 진흥로15길 26, 1층, 지하1층 (불광동)",
+          "business_type": "호프/통닭"
         }
       }
     },
@@ -3093,7 +3107,7 @@
     {
       "name": "산생",
       "slug": "산생-ulsan",
-      "addr": null,
+      "addr": "서울특별시 은평구 연서로28길 3, 1층 (대조동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3122,8 +3136,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 은평구 연서로28길 3, 1층 (대조동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3207,14 +3223,14 @@
     {
       "name": "신얼큰이짬뽕 (본점, 북구)",
       "slug": "신얼큰이짬뽕-본점-북구-ulsan",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3235,9 +3251,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3503,14 +3521,14 @@
     {
       "name": "스시미즈기와 울산우정혁신도시점",
       "slug": "스시미즈기와-울산우정혁신도시점-ulsan",
-      "addr": "울산광역시 중구 종가2길 48(1층 유곡동)",
+      "addr": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3532,9 +3550,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
+          "business_type": "한식"
         }
       }
     },
@@ -3652,14 +3672,14 @@
     {
       "name": "산전식당",
       "slug": "산전식당-ulsan",
-      "addr": "울산광역시 동구 전하로 28(1층 103호 전하동)",
+      "addr": "서울특별시 광진구 아차산로31길 19-5, 1층 (화양동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3681,9 +3701,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 아차산로31길 19-5, 1층 (화양동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -4509,14 +4531,14 @@
     {
       "name": "다솥맛집 현대백화점울산점",
       "slug": "다솥맛집-현대백화점울산점-ulsan",
-      "addr": "울산광역시 남구 삼산로 261(현대백화점 12층 삼산동)",
+      "addr": "서울특별시 영등포구 경인로 846, 롯데백화점 10층 (영등포동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4538,9 +4560,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 영등포구 경인로 846, 롯데백화점 10층 (영등포동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4621,14 +4645,14 @@
     {
       "name": "중화객잔",
       "slug": "중화객잔-ulsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로48길 17-6, 1층 (한강로2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4649,9 +4673,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로48길 17-6, 1층 (한강로2가)",
+          "business_type": "중국식"
         }
       }
     },
@@ -5369,14 +5395,14 @@
     {
       "name": "가마메시야 송빈",
       "slug": "가마메시야-송빈-ulsan",
-      "addr": null,
+      "addr": "서울특별시 성동구 상원2길 3, 1층 (성수동1가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5397,9 +5423,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 상원2길 3, 1층 (성수동1가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
@@ -6001,14 +6029,14 @@
     {
       "name": "동해반점",
       "slug": "동해반점-ulsan",
-      "addr": null,
+      "addr": "서울특별시 영등포구 선유로51길 27, 1층 (양평동4가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6029,9 +6057,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 영등포구 선유로51길 27, 1층 (양평동4가)",
+          "business_type": "중국식"
         }
       }
     },
@@ -6446,14 +6476,14 @@
     {
       "name": "소문난집",
       "slug": "소문난집-ulsan",
-      "addr": null,
+      "addr": "서울특별시 종로구 지봉로 12 (창신동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 11.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -6474,9 +6504,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2019-04-10",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 지봉로 12 (창신동)",
+          "business_type": "한식"
         }
       }
     },

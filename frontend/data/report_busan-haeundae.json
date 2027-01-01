@@ -1,14 +1,14 @@
 {
   "region_slug": "busan-haeundae",
   "region_name_ko": "해운대구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 144,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -189,7 +189,7 @@
     {
       "name": "해목 해운대점",
       "slug": "해목-해운대점-busan-haeundae",
-      "addr": "서울특별시 강남구 선릉로145길 14, 1,2층 (논현동)",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview",
@@ -198,8 +198,8 @@
       ],
       "ai_count": 5,
       "mean_rank": 4.0,
-      "score": 85,
-      "grade": "GREEN",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -223,11 +223,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 선릉로145길 14, 1,2층 (논현동)",
-          "business_type": "한식"
+          "status": "unknown",
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -277,7 +275,7 @@
     {
       "name": "해목",
       "slug": "해목-busan-haeundae",
-      "addr": "서울특별시 강남구 선릉로145길 14, 1,2층 (논현동)",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -285,8 +283,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 3.5,
-      "score": 85,
-      "grade": "GREEN",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -309,11 +307,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 선릉로145길 14, 1,2층 (논현동)",
-          "business_type": "한식"
+          "status": "unknown",
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -488,7 +484,7 @@
     {
       "name": "다온한정식",
       "slug": "다온한정식-busan-haeundae",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna",
@@ -521,10 +517,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1091,47 +1085,6 @@
     {
       "name": "코지하우스",
       "slug": "코지하우스-busan-haeundae",
-      "addr": "서울특별시 강남구 강남대로94길 10, 지상2층 (역삼동)",
-      "ai_models": [
-        "anthropic/claude-haiku-5.5",
-        "serpapi/naver-ai-overview"
-      ],
-      "ai_count": 2,
-      "mean_rank": 4.0,
-      "score": 85,
-      "grade": "GREEN",
-      "sections": {
-        "ai": {
-          "status": "info",
-          "detail": "2개 AI 모델 · 2번 언급",
-          "models": [
-            "anthropic/claude-haiku-5.5",
-            "serpapi/naver-ai-overview"
-          ],
-          "question_count": 1
-        },
-        "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
-        },
-        "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
-        },
-        "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로94길 10, 지상2층 (역삼동)",
-          "business_type": "기타"
-        }
-      }
-    },
-    {
-      "name": "강호",
-      "slug": "강호-busan-haeundae",
       "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
@@ -1165,6 +1118,47 @@
           "status": "unknown",
           "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
+        }
+      }
+    },
+    {
+      "name": "강호",
+      "slug": "강호-busan-haeundae",
+      "addr": "부산광역시 해운대구 구남로 42-1 (중동, 지상2층)",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.0,
+      "score": 85,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "부산광역시 해운대구 구남로 42-1 (중동, 지상2층)",
+          "business_type": "한식"
         }
       }
     },
@@ -1709,7 +1703,7 @@
     {
       "name": "솔내음한정식",
       "slug": "솔내음한정식-busan-haeundae",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1738,10 +1732,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2009,14 +2001,14 @@
     {
       "name": "거대곰탕",
       "slug": "거대곰탕-busan-haeundae",
-      "addr": "부산광역시 해운대구 센텀남대로 35(신세계백화점센텀시티점 지하1층 우동)",
+      "addr": "부산광역시 해운대구 센텀남대로 35, 신세계백화점센텀시티점 지하1층 (우동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2038,9 +2030,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "부산광역시 해운대구 센텀남대로 35, 신세계백화점센텀시티점 지하1층 (우동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2122,7 +2116,7 @@
     {
       "name": "정희 해리단길점",
       "slug": "정희-해리단길점-busan-haeundae",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "부산광역시 해운대구 센텀3로 20(우동, 센텀호텔 202호)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2152,24 +2146,22 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "정희",
       "slug": "정희-busan-haeundae",
-      "addr": "서울특별시 강남구 강남대로102길 15, 지상1층 (역삼동)",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 85,
-      "grade": "GREEN",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -2190,11 +2182,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로102길 15, 지상1층 (역삼동)",
-          "business_type": "한식"
+          "status": "unknown",
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2572,7 +2562,7 @@
     {
       "name": "풍원장 미역국정찬",
       "slug": "풍원장-미역국정찬-busan-haeundae",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2601,17 +2591,15 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "예이제 한정식",
       "slug": "예이제-한정식-busan-haeundae",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "부산광역시 해운대구 해운대해변로298번길 29(중동, 해운대푸르지오씨디 210~216호)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2641,10 +2629,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -3839,7 +3825,7 @@
     {
       "name": "서정",
       "slug": "서정-busan-haeundae",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3868,10 +3854,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -4327,14 +4311,14 @@
     {
       "name": "스시선수",
       "slug": "스시선수-busan-haeundae",
-      "addr": "서울특별시 강남구 도산대로45길 6, 호림아트센터 2빌딩 지하1층 3호 (신사동)",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 85,
-      "grade": "GREEN",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -4355,18 +4339,16 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 도산대로45길 6, 호림아트센터 2빌딩 지하1층 3호 (신사동)",
-          "business_type": "일식"
+          "status": "unknown",
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "흑송 우동소바 송정본점",
       "slug": "흑송-우동소바-송정본점-busan-haeundae",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4395,10 +4377,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },

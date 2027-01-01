@@ -1,14 +1,14 @@
 {
   "region_slug": "chuncheon",
   "region_name_ko": "춘천시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 166,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -268,15 +268,15 @@
     {
       "name": "장가네더덕밥",
       "slug": "장가네더덕밥-chuncheon",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로7길 27, 지상1층 101호 (성수동2가, 333-140)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 3,
       "mean_rank": 3.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -298,9 +298,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로7길 27, 지상1층 101호 (성수동2가, 333-140)",
+          "business_type": "정종/대포집/소주방"
         }
       }
     },
@@ -348,7 +350,7 @@
     {
       "name": "란",
       "slug": "란-chuncheon",
-      "addr": null,
+      "addr": "서울특별시 동작구 동작대로7길 97, 1층 (사당동)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode",
@@ -356,8 +358,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 3.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -380,9 +382,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동작구 동작대로7길 97, 1층 (사당동)",
+          "business_type": "한식"
         }
       }
     },
@@ -789,15 +793,15 @@
     {
       "name": "비노",
       "slug": "비노-chuncheon",
-      "addr": null,
+      "addr": "서울특별시 노원구 노해로81길 5-6, 노원스퀘어 B101, 102, 103호 (상계동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 2.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -819,9 +823,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 노원구 노해로81길 5-6, 노원스퀘어 B101, 102, 103호 (상계동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1371,15 +1377,15 @@
     {
       "name": "미소 (차이니즈 레스토랑)",
       "slug": "미소-차이니즈-레스토랑-chuncheon",
-      "addr": null,
+      "addr": "서울특별시 동작구 동작대로7길 32 (사당동)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 5.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1401,9 +1407,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동작구 동작대로7길 32 (사당동)",
+          "business_type": "기타"
         }
       }
     },
@@ -1946,14 +1954,14 @@
     {
       "name": "어구어",
       "slug": "어구어-chuncheon",
-      "addr": null,
+      "addr": "서울특별시 광진구 능동로13길 65, 1층 (화양동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1974,9 +1982,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 능동로13길 65, 1층 (화양동)",
+          "business_type": "정종/대포집/소주방"
         }
       }
     },
@@ -2618,14 +2628,14 @@
     {
       "name": "위안바오",
       "slug": "위안바오-chuncheon",
-      "addr": null,
+      "addr": "서울특별시 노원구 동일로 1426, 미도빌딩 1층 103호 (상계동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2646,9 +2656,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 노원구 동일로 1426, 미도빌딩 1층 103호 (상계동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -3103,14 +3115,14 @@
     {
       "name": "춘천",
       "slug": "춘천-chuncheon",
-      "addr": "강원특별자치도 춘천시 공지로 272(1층 101호 효자동)",
+      "addr": "서울특별시 관악구 남부순환로 1600-8, 1층 (신림동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3133,9 +3145,11 @@
           "address": "강원특별자치도 춘천시 후석로455번길 44(1층 후평동)"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 남부순환로 1600-8, 1층 (신림동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3327,7 +3341,7 @@
     {
       "name": "천진동만두전골",
       "slug": "천진동만두전골-chuncheon",
-      "addr": null,
+      "addr": "서울특별시 양천구 목동동로12길 45, 상가동 1층 3호 (목동, 목동삼익아파트)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3356,8 +3370,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 양천구 목동동로12길 45, 상가동 1층 3호 (목동, 목동삼익아파트)",
+          "business_type": "경양식"
         }
       }
     },
@@ -4068,14 +4084,14 @@
     {
       "name": "스시젠",
       "slug": "스시젠-chuncheon",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 95, 지하2층 B247호 (한강로2가, 래미안용산 더 센트럴)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4096,9 +4112,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 95, 지하2층 B247호 (한강로2가, 래미안용산 더 센트럴)",
+          "business_type": "일식"
         }
       }
     },
@@ -5550,14 +5568,14 @@
     {
       "name": "히로",
       "slug": "히로-chuncheon",
-      "addr": null,
+      "addr": "서울특별시 중랑구 면목로92라길 2, 2층 202호 (상봉동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5578,9 +5596,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중랑구 면목로92라길 2, 2층 202호 (상봉동)",
+          "business_type": "일식"
         }
       }
     },
@@ -5661,14 +5681,14 @@
     {
       "name": "도원뚝배기짬뽕",
       "slug": "도원뚝배기짬뽕-chuncheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5689,9 +5709,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -5958,7 +5980,7 @@
     {
       "name": "조부자 매운 순대국 (명동점)",
       "slug": "조부자-매운-순대국-명동점-chuncheon",
-      "addr": "강원특별자치도 춘천시 남산면 경춘로 212-30(제이드팰리스G.C.)",
+      "addr": "서울특별시 도봉구 도봉로156길 13, 1층 (도봉동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5988,22 +6010,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로156길 13, 1층 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "도원강",
       "slug": "도원강-chuncheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 14.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6024,9 +6048,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
+          "business_type": "중국식"
         }
       }
     },

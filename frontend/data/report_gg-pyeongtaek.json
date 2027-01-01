@@ -1,14 +1,14 @@
 {
   "region_slug": "gg-pyeongtaek",
   "region_name_ko": "평택시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 173,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -57,7 +57,7 @@
     {
       "name": "개화식당",
       "slug": "개화식당-gg-pyeongtaek",
-      "addr": null,
+      "addr": "서울특별시 광진구 동일로22길 48 (화양동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -92,8 +92,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 동일로22길 48 (화양동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1211,14 +1213,14 @@
     {
       "name": "코지하우스 평택세교점",
       "slug": "코지하우스-평택세교점-gg-pyeongtaek",
-      "addr": "경기도 평택시 서재10길 30(1동 1층 동삭동)",
+      "addr": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1240,9 +1242,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2792,14 +2796,14 @@
     {
       "name": "스시온 (안중읍)",
       "slug": "스시온-안중읍-gg-pyeongtaek",
-      "addr": null,
+      "addr": "서울특별시 강북구 삼양로24길 19, 102동 105호, 111호 (미아동, 현대성우아파트)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2820,9 +2824,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 삼양로24길 19, 102동 105호, 111호 (미아동, 현대성우아파트)",
+          "business_type": "일식"
         }
       }
     },
@@ -2940,14 +2946,14 @@
     {
       "name": "서북면옥",
       "slug": "서북면옥-gg-pyeongtaek",
-      "addr": null,
+      "addr": "서울특별시 강북구 수유동 173-7",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -2968,9 +2974,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 1992-10-30",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강북구 수유동 173-7",
+          "business_type": "한식"
         }
       }
     },
@@ -3129,14 +3137,14 @@
     {
       "name": "신복가복",
       "slug": "신복가복-gg-pyeongtaek",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3157,9 +3165,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4321,14 +4331,14 @@
     {
       "name": "코지하우스 평택송탄점",
       "slug": "코지하우스-평택송탄점-gg-pyeongtaek",
-      "addr": "경기도 평택시 장안외길 142(1동 1층 장안동)",
+      "addr": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4350,9 +4360,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
+          "business_type": "한식"
         }
       }
     },

@@ -1,14 +1,14 @@
 {
   "region_slug": "gg-dongtan",
   "region_name_ko": "화성시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 175,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -57,7 +57,7 @@
     {
       "name": "쇼쿠지 (동탄호수공원점)",
       "slug": "쇼쿠지-동탄호수공원점-gg-dongtan",
-      "addr": null,
+      "addr": "서울특별시 서초구 서운로6길 19, 1층 (서초동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna",
@@ -66,8 +66,8 @@
       ],
       "ai_count": 5,
       "mean_rank": 3.6,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -91,16 +91,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 서초구 서운로6길 19, 1층 (서초동)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "솔솥 (동탄호수공원점)",
       "slug": "솔솥-동탄호수공원점-gg-dongtan",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로 51, 종로타워 지하 1층 B108호 (종로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -108,8 +110,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -132,9 +134,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로 51, 종로타워 지하 1층 B108호 (종로2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -944,7 +948,7 @@
     {
       "name": "행복한반점",
       "slug": "행복한반점-gg-dongtan",
-      "addr": null,
+      "addr": "서울특별시 성동구 용답동 234 지하A동 나열 9,36호",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
@@ -975,23 +979,25 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 용답동 234 지하A동 나열 9,36호",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "포크너",
       "slug": "포크너-gg-dongtan",
-      "addr": null,
+      "addr": "서울특별시 양천구 목동서로 35, 102호 (목동)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 3.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1013,9 +1019,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 양천구 목동서로 35, 102호 (목동)",
+          "business_type": "기타"
         }
       }
     },
@@ -1137,15 +1145,15 @@
     {
       "name": "곧",
       "slug": "곧-gg-dongtan",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼일대로17길 51, 스타골드빌딩 1층 (관철동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1167,9 +1175,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼일대로17길 51, 스타골드빌딩 1층 (관철동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1408,15 +1418,15 @@
     {
       "name": "동신참치",
       "slug": "동신참치-gg-dongtan",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 6.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1438,9 +1448,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1983,14 +1995,14 @@
     {
       "name": "오마카세 오사이초밥 동탄점",
       "slug": "오마카세-오사이초밥-동탄점-gg-dongtan",
-      "addr": null,
+      "addr": "서울특별시 광진구 군자로 14, 1층 (화양동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2011,9 +2023,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 군자로 14, 1층 (화양동)",
+          "business_type": "일식"
         }
       }
     },
@@ -3878,14 +3892,14 @@
     {
       "name": "수향",
       "slug": "수향-gg-dongtan",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로10길 14, 1층 105호 (성수동2가, 에이스하이엔드 성수타워)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3906,9 +3920,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로10길 14, 1층 105호 (성수동2가, 에이스하이엔드 성수타워)",
+          "business_type": "중국식"
         }
       }
     },
@@ -5182,14 +5198,14 @@
     {
       "name": "담가화로구이 동탄센트럴파크점",
       "slug": "담가화로구이-동탄센트럴파크점-gg-dongtan",
-      "addr": "경기도 화성시 동탄구 동탄지성로 118(1동 1층 전체호 반송동)",
+      "addr": "서울특별시 도봉구 도봉로 604, 에이치큐브병원 1층 (창동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5211,9 +5227,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로 604, 에이치큐브병원 1층 (창동)",
+          "business_type": "한식"
         }
       }
     },

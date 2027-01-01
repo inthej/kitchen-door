@@ -1,14 +1,14 @@
 {
   "region_slug": "gwangju",
   "region_name_ko": "광주광역시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 186,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -271,7 +271,7 @@
     {
       "name": "대광식당",
       "slug": "대광식당-gwangju",
-      "addr": "전남광주통합특별시 북구 양일1로 50(1층 103호 연제동)",
+      "addr": "서울특별시 광진구 능동로13길 87, 1층 (화양동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna",
@@ -305,8 +305,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 능동로13길 87, 1층 (화양동)",
+          "business_type": "일식"
         }
       }
     },
@@ -751,15 +753,15 @@
     {
       "name": "신락원 상무점",
       "slug": "신락원-상무점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -781,9 +783,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -908,15 +912,15 @@
     {
       "name": "화경 광주본점",
       "slug": "화경-광주본점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -938,9 +942,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
@@ -984,15 +990,15 @@
     {
       "name": "유향",
       "slug": "유향-gwangju",
-      "addr": null,
+      "addr": "서울특별시 성동구 광나루로 248-1 (성수동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 4.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1014,9 +1020,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 광나루로 248-1 (성수동2가)",
+          "business_type": "중국식"
         }
       }
     },
@@ -1062,15 +1070,15 @@
     {
       "name": "캐치스피자 광주본점",
       "slug": "캐치스피자-광주본점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1092,9 +1100,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1143,14 +1153,14 @@
     {
       "name": "마리오셰프 광주동명점",
       "slug": "마리오셰프-광주동명점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 5.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1171,9 +1181,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1527,14 +1539,14 @@
     {
       "name": "옥된장",
       "slug": "옥된장-gwangju",
-      "addr": null,
+      "addr": "서울특별시 노원구 노해로85길 1 (상계동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1555,9 +1567,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 노원구 노해로85길 1 (상계동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1675,14 +1689,14 @@
     {
       "name": "신락원",
       "slug": "신락원-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1703,23 +1717,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "신락원 본점",
       "slug": "신락원-본점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1740,9 +1756,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1972,14 +1990,14 @@
     {
       "name": "모도리식당",
       "slug": "모도리식당-gwangju",
-      "addr": null,
+      "addr": "서울특별시 관악구 남부순환로 1600-11 (신림동,지상1층)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2000,9 +2018,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 남부순환로 1600-11 (신림동,지상1층)",
+          "business_type": "한식"
         }
       }
     },
@@ -2419,14 +2439,14 @@
     {
       "name": "온고당 광주매월본점",
       "slug": "온고당-광주매월본점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2447,9 +2467,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2493,14 +2515,14 @@
     {
       "name": "선채",
       "slug": "선채-gwangju",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로52길 29-10, 지1층 (한강로1가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2521,9 +2543,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로52길 29-10, 지1층 (한강로1가)",
+          "business_type": "한식"
         }
       }
     },
@@ -2716,14 +2740,14 @@
     {
       "name": "메이웨이 광주첨단점",
       "slug": "메이웨이-광주첨단점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2744,9 +2768,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3236,7 +3262,7 @@
     {
       "name": "행복한임금님",
       "slug": "행복한임금님-gwangju",
-      "addr": null,
+      "addr": "서울특별시 성동구 용답동 234 지하A동 나열 9,36호",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3265,8 +3291,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 용답동 234 지하A동 나열 9,36호",
+          "business_type": "한식"
         }
       }
     },
@@ -3347,14 +3375,14 @@
     {
       "name": "로니로티 (전대 후문)",
       "slug": "로니로티-전대-후문-gwangju",
-      "addr": null,
+      "addr": "서울특별시 광진구 아차산로 225, 3층 (화양동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3375,9 +3403,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 아차산로 225, 3층 (화양동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -3904,7 +3934,7 @@
     {
       "name": "행복한와그너옛집",
       "slug": "행복한와그너옛집-gwangju",
-      "addr": null,
+      "addr": "서울특별시 성동구 용답동 234 지하A동 나열 9,36호",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3933,8 +3963,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 용답동 234 지하A동 나열 9,36호",
+          "business_type": "한식"
         }
       }
     },
@@ -4052,14 +4084,14 @@
     {
       "name": "인더키친 몽뜨레셰프 광주점",
       "slug": "인더키친-몽뜨레셰프-광주점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4080,9 +4112,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4387,14 +4421,14 @@
     {
       "name": "나주식당",
       "slug": "나주식당-gwangju",
-      "addr": "전남광주통합특별시 나주시 교육길 13(스마트파크 지식산업센터  E동 127호 빛가람동)",
+      "addr": "서울특별시 서대문구 연세로2마길 29, 101,102호 (대현동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4416,9 +4450,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 서대문구 연세로2마길 29, 101,102호 (대현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4502,14 +4538,14 @@
     {
       "name": "돈명당 광주상무본점",
       "slug": "돈명당-광주상무본점-gwangju",
-      "addr": "전남광주통합특별시 서구 운천로 261(근린생활시설동 2층 237호 치평동, 광주 상무 퍼스티넘 스위첸)",
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4531,9 +4567,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4955,14 +4993,14 @@
     {
       "name": "애슐리퀸즈 광주유스퀘어점",
       "slug": "애슐리퀸즈-광주유스퀘어점-gwangju",
-      "addr": "전남광주통합특별시 서구 무진대로 904(유스퀘어광천터미널 2층 광천동)",
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4984,9 +5022,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5067,14 +5107,14 @@
     {
       "name": "유소바",
       "slug": "유소바-gwangju",
-      "addr": null,
+      "addr": "서울특별시 종로구 창덕궁1길 32, 지상 1층 (계동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5095,23 +5135,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 창덕궁1길 32, 지상 1층 (계동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "토방",
       "slug": "토방-gwangju",
-      "addr": null,
+      "addr": "서울특별시 노원구 동일로 1414 (상계동, 9층 롯데백화점노원점)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5132,9 +5174,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 노원구 동일로 1414 (상계동, 9층 롯데백화점노원점)",
+          "business_type": "한식"
         }
       }
     },
@@ -5403,14 +5447,14 @@
     {
       "name": "더닝하우스 광주수완본점",
       "slug": "더닝하우스-광주수완본점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5431,9 +5475,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5817,14 +5863,14 @@
     {
       "name": "올데이우동 광주첨단점",
       "slug": "올데이우동-광주첨단점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5845,23 +5891,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "어부의초밥 광주상무점",
       "slug": "어부의초밥-광주상무점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5882,23 +5930,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "이화수 전통육개장 광주장덕점",
       "slug": "이화수-전통육개장-광주장덕점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5919,9 +5969,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
@@ -6457,14 +6509,14 @@
     {
       "name": "뽁식당 광주점",
       "slug": "뽁식당-광주점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6485,9 +6537,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 동대문구 제기로5길 35, 1층 (제기동)",
+          "business_type": "한식"
         }
       }
     },
@@ -6679,7 +6733,7 @@
     {
       "name": "우물집 광주점",
       "slug": "우물집-광주점-gwangju",
-      "addr": null,
+      "addr": "서울특별시 종로구 창신길 200, 지하1,1,2층 (창신동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6708,8 +6762,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 창신길 200, 지하1,1,2층 (창신동)",
+          "business_type": "한식"
         }
       }
     },

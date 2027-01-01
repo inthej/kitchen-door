@@ -1,20 +1,20 @@
 {
   "region_slug": "seoul-gangseo",
   "region_name_ko": "강서구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 36,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
       "name": "화곡영양족발",
       "slug": "화곡영양족발-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 초록마을로2길 48, 1층 (화곡동, 본동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -23,8 +23,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 3.75,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -48,16 +48,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 초록마을로2길 48, 1층 (화곡동, 본동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "산청숯불가든 마곡",
       "slug": "산청숯불가든-마곡-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 마곡중앙8로 85, 파인스퀘어Ⅱ 1층 102~108호 (마곡동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview",
@@ -65,8 +67,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 1.33,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -89,9 +91,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 마곡중앙8로 85, 파인스퀘어Ⅱ 1층 102~108호 (마곡동)",
+          "business_type": "한식"
         }
       }
     },
@@ -139,15 +143,15 @@
     {
       "name": "조연탄",
       "slug": "조연탄-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 강서로5가길 8-8, 1층 (화곡동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 1.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -169,24 +173,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 강서로5가길 8-8, 1층 (화곡동)",
+          "business_type": "정종/대포집/소주방"
         }
       }
     },
     {
       "name": "유림닭도리탕",
       "slug": "유림닭도리탕-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 공항대로71길 5, 1,2층 (염창동)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 4.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -208,24 +214,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 공항대로71길 5, 1,2층 (염창동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "발산삼계탕",
       "slug": "발산삼계탕-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 강서로 344, 1~2층 (내발산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -247,16 +255,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 강서로 344, 1~2층 (내발산동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "일편등심 마곡나루점",
       "slug": "일편등심-마곡나루점-seoul-gangseo",
-      "addr": "서울특별시 강남구 테헤란로1길 20 (역삼동,지하1층)",
+      "addr": "서울특별시 강서구 마곡중앙로 171, 마곡나루역프라이빗타워Ⅱ 2층 211~215호 (마곡동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -287,8 +297,8 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 테헤란로1길 20 (역삼동,지하1층)",
-          "business_type": "경양식"
+          "address": "서울특별시 강서구 마곡중앙로 171, 마곡나루역프라이빗타워Ⅱ 2층 211~215호 (마곡동)",
+          "business_type": "한식"
         }
       }
     },
@@ -369,14 +379,14 @@
     {
       "name": "라우라",
       "slug": "라우라-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 마곡중앙6로 63, 마곡테크노타워 2층 202호 (마곡동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -397,9 +407,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 마곡중앙6로 63, 마곡테크노타워 2층 202호 (마곡동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -480,14 +492,14 @@
     {
       "name": "대홍훠궈샤브샤브",
       "slug": "대홍훠궈샤브샤브-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 공항대로 269-15, 힐스테이트에코마곡 2층 212호 (마곡동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -508,23 +520,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 공항대로 269-15, 힐스테이트에코마곡 2층 212호 (마곡동)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "금미담",
       "slug": "금미담-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 양천로 564, 1층 112~115호 (등촌동, 1동 두산위브센티움)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -545,23 +559,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 양천로 564, 1층 112~115호 (등촌동, 1동 두산위브센티움)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "유림 (가양/공항대로)",
       "slug": "유림-가양-공항대로-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 공항대로71길 5, 1,2층 (염창동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -582,9 +598,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 공항대로71길 5, 1,2층 (염창동)",
+          "business_type": "한식"
         }
       }
     },
@@ -665,14 +683,14 @@
     {
       "name": "발산한우진곱창",
       "slug": "발산한우진곱창-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 강서로 395, 플레이스에이치 1층 109~110호 (마곡동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -693,9 +711,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 강서로 395, 플레이스에이치 1층 109~110호 (마곡동)",
+          "business_type": "한식"
         }
       }
     },
@@ -776,14 +796,14 @@
     {
       "name": "잘살아보세",
       "slug": "잘살아보세-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 화곡로56길 21 (화곡동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -804,23 +824,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 화곡로56길 21 (화곡동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "원조나주곰탕",
       "slug": "원조나주곰탕-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 양천로14길 10, 1층 (방화동, 2동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -841,9 +863,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 양천로14길 10, 1층 (방화동, 2동)",
+          "business_type": "한식"
         }
       }
     },
@@ -887,14 +911,14 @@
     {
       "name": "조연탄 까치산역점",
       "slug": "조연탄-까치산역점-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 강서로5가길 8-8, 1층 (화곡동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -915,23 +939,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 강서로5가길 8-8, 1층 (화곡동)",
+          "business_type": "정종/대포집/소주방"
         }
       }
     },
     {
       "name": "통큰 해물탕",
       "slug": "통큰-해물탕-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 화곡로 416, 가양역 더스카이밸리5차 지식산업센터 2층 211~214호 (등촌동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -952,9 +978,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 화곡로 416, 가양역 더스카이밸리5차 지식산업센터 2층 211~214호 (등촌동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1072,14 +1100,14 @@
     {
       "name": "유림",
       "slug": "유림-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 공항대로71길 5, 1,2층 (염창동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1100,9 +1128,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 공항대로71길 5, 1,2층 (염창동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1183,14 +1213,14 @@
     {
       "name": "고성막국수",
       "slug": "고성막국수-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 방화대로49길 6-7, 1층 (방화동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 12.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1211,23 +1241,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 방화대로49길 6-7, 1층 (방화동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "띠아낭",
       "slug": "띠아낭-seoul-gangseo",
-      "addr": null,
+      "addr": "서울특별시 강서구 화곡로64길 72, 1층 (등촌동, 1동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 13.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1248,9 +1280,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강서구 화곡로64길 72, 1층 (등촌동, 1동)",
+          "business_type": "일식"
         }
       }
     },

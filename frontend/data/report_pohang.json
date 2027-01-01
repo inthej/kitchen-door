@@ -1,14 +1,14 @@
 {
   "region_slug": "pohang",
   "region_name_ko": "포항시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 153,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -719,15 +719,15 @@
     {
       "name": "수향회식당",
       "slug": "수향회식당-pohang",
-      "addr": null,
+      "addr": "서울특별시 성동구 성수이로10길 14, 1층 105호 (성수동2가, 에이스하이엔드 성수타워)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna"
       ],
       "ai_count": 2,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -749,9 +749,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성동구 성수이로10길 14, 1층 105호 (성수동2가, 에이스하이엔드 성수타워)",
+          "business_type": "중국식"
         }
       }
     },
@@ -1911,14 +1913,14 @@
     {
       "name": "시락",
       "slug": "시락-pohang",
-      "addr": "경상북도 포항시 남구 오천읍 냉천로302번길 42(1층)",
+      "addr": "서울특별시 종로구 새문안로5가길 28, 지하1층 115호 (적선동, 광화문플래티늄)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1940,9 +1942,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 새문안로5가길 28, 지하1층 115호 (적선동, 광화문플래티늄)",
+          "business_type": "한식"
         }
       }
     },
@@ -2952,14 +2956,14 @@
     {
       "name": "소반식당",
       "slug": "소반식당-pohang",
-      "addr": null,
+      "addr": "서울특별시 중구 마른내로 13, 고려빌딩 2층 (저동2가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2980,9 +2984,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 마른내로 13, 고려빌딩 2층 (저동2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -3026,14 +3032,14 @@
     {
       "name": "마츠",
       "slug": "마츠-pohang",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 373-1, 1층 (동자동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3054,9 +3060,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 373-1, 1층 (동자동)",
+          "business_type": "일식"
         }
       }
     },
@@ -3398,14 +3406,14 @@
     {
       "name": "할매식당",
       "slug": "할매식당-pohang",
-      "addr": "경상북도 포항시 북구 중앙상가2길 16-1(1층 남빈동)",
+      "addr": "서울특별시 중랑구 공릉로 82 (묵동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3427,23 +3435,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중랑구 공릉로 82 (묵동)",
+          "business_type": "복어취급"
         }
       }
     },
     {
       "name": "우리식당",
       "slug": "우리식당-pohang",
-      "addr": null,
+      "addr": "서울특별시 중구 충무로9길 29, 1층 (을지로3가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3464,9 +3474,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 충무로9길 29, 1층 (을지로3가)",
+          "business_type": "호프/통닭"
         }
       }
     },
@@ -4629,7 +4641,7 @@
     {
       "name": "삼형제횟집",
       "slug": "삼형제횟집-pohang",
-      "addr": null,
+      "addr": "서울특별시 서대문구 남가좌동 2-1",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4658,8 +4670,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 서대문구 남가좌동 2-1",
+          "business_type": "정종/대포집/소주방"
         }
       }
     },
@@ -5037,14 +5051,14 @@
     {
       "name": "코지하우스 포항남구점",
       "slug": "코지하우스-포항남구점-pohang",
-      "addr": null,
+      "addr": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5065,9 +5079,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5592,14 +5608,14 @@
     {
       "name": "등촌샤브칼국수",
       "slug": "등촌샤브칼국수-pohang",
-      "addr": null,
+      "addr": "서울특별시 관악구 신림로 309, 2층 (신림동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 12.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5620,9 +5636,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 관악구 신림로 309, 2층 (신림동)",
+          "business_type": "한식"
         }
       }
     },

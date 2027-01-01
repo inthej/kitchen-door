@@ -1,28 +1,28 @@
 {
   "region_slug": "seoul-geumcheon",
   "region_name_ko": "금천구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 38,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
       "name": "가산물갈비&즉석소불고기",
       "slug": "가산물갈비-즉석소불고기-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 가산디지털1로 128, 에스티엑스브이타워 1층 110호 (가산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -44,24 +44,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산디지털1로 128, 에스티엑스브이타워 1층 110호 (가산동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "참숯구이육향 가산디지털단지점",
       "slug": "참숯구이육향-가산디지털단지점-seoul-geumcheon",
-      "addr": "서울특별시 금천구 가산디지털1로 225(에이스 가산 포휴 1층 105,106,107호 가산동)",
+      "addr": "서울특별시 금천구 가산디지털1로 225, 에이스 가산 포휴 1층 105,106,107호 (가산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 3.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -84,9 +86,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산디지털1로 225, 에이스 가산 포휴 1층 105,106,107호 (가산동)",
+          "business_type": "한식"
         }
       }
     },
@@ -208,14 +212,14 @@
     {
       "name": "두껍삼 가산디지털단지역점",
       "slug": "두껍삼-가산디지털단지역점-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 가산디지털1로 168, 우림라이온스밸리 A동 2층 219A호 (가산동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -236,9 +240,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산디지털1로 168, 우림라이온스밸리 A동 2층 219A호 (가산동)",
+          "business_type": "식육(숯불구이)"
         }
       }
     },
@@ -282,14 +288,14 @@
     {
       "name": "동동국밥",
       "slug": "동동국밥-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 가산디지털1로 196, 에이스테크노타워10차 1층 102호 (가산동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -310,23 +316,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산디지털1로 196, 에이스테크노타워10차 1층 102호 (가산동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "동남집",
       "slug": "동남집-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 디지털로9길 99 (가산동, 스타밸리 지상1층 105,106호)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -347,23 +355,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 디지털로9길 99 (가산동, 스타밸리 지상1층 105,106호)",
+          "business_type": "호프/통닭"
         }
       }
     },
     {
       "name": "강기와 가산점",
       "slug": "강기와-가산점-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 디지털로9길 99, 지상1층 108 일부호 (가산동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -384,9 +394,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 디지털로9길 99, 지상1층 108 일부호 (가산동)",
+          "business_type": "한식"
         }
       }
     },
@@ -541,14 +553,14 @@
     {
       "name": "의령메밀 가산점",
       "slug": "의령메밀-가산점-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 벚꽃로 244, 벽산디지털밸리5차 106호 (가산동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -569,16 +581,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 벚꽃로 244, 벽산디지털밸리5차 106호 (가산동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "도원",
       "slug": "도원-seoul-geumcheon",
-      "addr": "서울특별시 강남구 테헤란로 113, 목화밀라트 지하1층 B101호 (역삼동)",
+      "addr": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -609,22 +623,22 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 테헤란로 113, 목화밀라트 지하1층 B101호 (역삼동)",
-          "business_type": "일식"
+          "address": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "가산곱창",
       "slug": "가산곱창-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 가산로 142, 지상1층 일부호 (가산동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -645,23 +659,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산로 142, 지상1층 일부호 (가산동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "육뜸",
       "slug": "육뜸-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 벚꽃로40길 8, 201호 (가산동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -682,9 +698,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 벚꽃로40길 8, 201호 (가산동)",
+          "business_type": "한식"
         }
       }
     },
@@ -728,14 +746,14 @@
     {
       "name": "엄마손칼국수김밥",
       "slug": "엄마손칼국수김밥-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 가산디지털2로 136 (가산동,승일벤처타워 104호 (가산디지털2길65))",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -756,23 +774,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산디지털2로 136 (가산동,승일벤처타워 104호 (가산디지털2길65))",
+          "business_type": "분식"
         }
       }
     },
     {
       "name": "한우마당",
       "slug": "한우마당-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 벚꽃로 298, 대륭포스트타워6차 지하1층 109호 (가산동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -793,16 +813,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 벚꽃로 298, 대륭포스트타워6차 지하1층 109호 (가산동)",
+          "business_type": "식육(숯불구이)"
         }
       }
     },
     {
       "name": "의령메밀집",
       "slug": "의령메밀집-seoul-geumcheon",
-      "addr": "서울특별시 송파구 백제고분로45길 36, 1층 (송파동)",
+      "addr": "서울특별시 금천구 벚꽃로 244, 벽산디지털밸리5차 106호 (가산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -833,7 +855,7 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 송파구 백제고분로45길 36, 1층 (송파동)",
+          "address": "서울특별시 금천구 벚꽃로 244, 벽산디지털밸리5차 106호 (가산동)",
           "business_type": "한식"
         }
       }
@@ -841,14 +863,14 @@
     {
       "name": "갓포소",
       "slug": "갓포소-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 가산디지털2로 144, 지상1층 106호 (가산동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -869,9 +891,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산디지털2로 144, 지상1층 106호 (가산동)",
+          "business_type": "일식"
         }
       }
     },
@@ -915,14 +939,14 @@
     {
       "name": "가산구로곱창",
       "slug": "가산구로곱창-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 가산디지털2로 142-14 (가산동, 지상1층)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -943,9 +967,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산디지털2로 142-14 (가산동, 지상1층)",
+          "business_type": "한식"
         }
       }
     },
@@ -1063,14 +1089,14 @@
     {
       "name": "스시이찌 가산점",
       "slug": "스시이찌-가산점-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 가산디지털1로 204, 1층 114호, 115호 (가산동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1091,23 +1117,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산디지털1로 204, 1층 114호, 115호 (가산동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "박가부대 가산대륭6차점",
       "slug": "박가부대-가산대륭6차점-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 벚꽃로 298, 대륭포스트타워6차 지하1층 B117호 (가산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1128,9 +1156,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 벚꽃로 298, 대륭포스트타워6차 지하1층 B117호 (가산동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1212,14 +1242,14 @@
     {
       "name": "국수나무 가산DK점",
       "slug": "국수나무-가산dk점-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 가산디지털2로 144, 현대테라타워 가산디케이 1층 116호 (가산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -1240,23 +1270,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2026-11-26",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산디지털2로 144, 현대테라타워 가산디케이 1층 116호 (가산동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "양은이네 가산디지털단지역점",
       "slug": "양은이네-가산디지털단지역점-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 가산디지털1로 168, A동 205호 (가산동, 우림라이온스밸리)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1277,23 +1309,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산디지털1로 168, A동 205호 (가산동, 우림라이온스밸리)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "진영면옥",
       "slug": "진영면옥-seoul-geumcheon",
-      "addr": null,
+      "addr": "서울특별시 금천구 가산로 22-5, 지하1층 (독산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1314,9 +1348,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산로 22-5, 지하1층 (독산동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1398,14 +1434,14 @@
     {
       "name": "손정보쌈 가산디지털단지역점",
       "slug": "손정보쌈-가산디지털단지역점-seoul-geumcheon",
-      "addr": "서울특별시 금천구 가산디지털1로 165(가산비지니스센터 \"GBC\"105호 가산동)",
+      "addr": "서울특별시 금천구 가산디지털1로 165, 가산비지니스센터 \"GBC\"105호 (가산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 13.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1427,9 +1463,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 가산디지털1로 165, 가산비지니스센터 \"GBC\"105호 (가산동)",
+          "business_type": "중국식"
         }
       }
     }

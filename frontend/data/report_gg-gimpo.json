@@ -1,14 +1,14 @@
 {
   "region_slug": "gg-gimpo",
   "region_name_ko": "김포시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 131,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -222,7 +222,7 @@
     {
       "name": "띠디",
       "slug": "띠디-gg-gimpo",
-      "addr": null,
+      "addr": "서울특별시 종로구 종로3길 17, D타워 1층 112,113호 (청진동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -255,8 +255,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로3길 17, D타워 1층 112,113호 (청진동)",
+          "business_type": "기타"
         }
       }
     },
@@ -425,7 +427,7 @@
     {
       "name": "신간짬뽕",
       "slug": "신간짬뽕-gg-gimpo",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview",
@@ -433,8 +435,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -457,9 +459,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -857,15 +861,15 @@
     {
       "name": "코지하우스 김포풍무점",
       "slug": "코지하우스-김포풍무점-gg-gimpo",
-      "addr": null,
+      "addr": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -887,9 +891,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 을지로32길 24, 제3공구 169,179호 (오장동)",
+          "business_type": "한식"
         }
       }
     },
@@ -974,15 +980,15 @@
     {
       "name": "도원반점 김포구래 직영점",
       "slug": "도원반점-김포구래-직영점-gg-gimpo",
-      "addr": null,
+      "addr": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1004,9 +1010,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -2817,7 +2825,7 @@
     {
       "name": "태양 김포통진점",
       "slug": "태양-김포통진점-gg-gimpo",
-      "addr": null,
+      "addr": "서울특별시 용산구 신계동 3-3 (지하1층)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2846,8 +2854,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 신계동 3-3 (지하1층)",
+          "business_type": "분식"
         }
       }
     },
@@ -3488,14 +3498,14 @@
     {
       "name": "도원중식뷔페 김포 구래점",
       "slug": "도원중식뷔페-김포-구래점-gg-gimpo",
-      "addr": null,
+      "addr": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3516,9 +3526,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 금천구 디지털로9길 46, 이앤씨드림타워7차 2층 제202, 제203호 (가산동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -4869,14 +4881,14 @@
     {
       "name": "신대박집",
       "slug": "신대박집-gg-gimpo",
-      "addr": "경기도 김포시 월곶면 군하로 135(3호)",
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 16.0,
-      "score": 45,
-      "grade": "ORANGE",
+      "score": 75,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -4899,9 +4911,11 @@
           "address": "경기도 김포시 김포한강4로 530(우승프라자 1층 106~107호 구래동)"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },

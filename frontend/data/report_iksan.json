@@ -1,14 +1,14 @@
 {
   "region_slug": "iksan",
   "region_name_ko": "익산시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 121,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -61,7 +61,7 @@
     {
       "name": "신동양",
       "slug": "신동양-iksan",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -71,8 +71,8 @@
       ],
       "ai_count": 5,
       "mean_rank": 1.6,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -97,9 +97,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -870,7 +872,7 @@
     {
       "name": "화원반점",
       "slug": "화원반점-iksan",
-      "addr": null,
+      "addr": "서울특별시 광진구 능동로16길 56-6, 지하1층 (화양동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -901,8 +903,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 능동로16길 56-6, 지하1층 (화양동)",
+          "business_type": "분식"
         }
       }
     },
@@ -1630,14 +1634,14 @@
     {
       "name": "토속식당",
       "slug": "토속식당-iksan",
-      "addr": null,
+      "addr": "서울특별시 종로구 자하문로5길 4 (체부동,지상1층)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1658,9 +1662,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 자하문로5길 4 (체부동,지상1층)",
+          "business_type": "분식"
         }
       }
     },
@@ -2227,7 +2233,7 @@
     {
       "name": "야래향",
       "slug": "야래향-iksan",
-      "addr": null,
+      "addr": "서울특별시 용산구 도원동 28 삼성래미안상가 109호",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2256,8 +2262,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 도원동 28 삼성래미안상가 109호",
+          "business_type": "중국식"
         }
       }
     },
@@ -2379,14 +2387,14 @@
     {
       "name": "남원추어탕 (송학동)",
       "slug": "남원추어탕-송학동-iksan",
-      "addr": null,
+      "addr": "서울특별시 성북구 보문로 167 (삼선동5가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2407,9 +2415,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 성북구 보문로 167 (삼선동5가)",
+          "business_type": "한식"
         }
       }
     },
@@ -3158,14 +3168,14 @@
     {
       "name": "도야짬뽕",
       "slug": "도야짬뽕-iksan",
-      "addr": null,
+      "addr": "서울특별시 강동구 구천면로100길 4, 1층 (상일동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3186,9 +3196,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 구천면로100길 4, 1층 (상일동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3715,14 +3727,14 @@
     {
       "name": "신동꽃게장",
       "slug": "신동꽃게장-iksan",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3743,9 +3755,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -3863,7 +3877,7 @@
     {
       "name": "우정식당",
       "slug": "우정식당-iksan",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 서대문구 북가좌동 371-12",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3894,7 +3908,7 @@
           "status": "unknown",
           "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "address": "서울특별시 서대문구 북가좌동 371-12",
           "business_type": "한식"
         }
       }
@@ -4462,14 +4476,14 @@
     {
       "name": "유신제면소(익산역 1층)",
       "slug": "유신제면소-익산역-1층-iksan",
-      "addr": "전북특별자치도 익산시 익산대로 153(1층 창인동2가, 익산역)",
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 12.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4491,9 +4505,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4537,7 +4553,7 @@
     {
       "name": "조선옥",
       "slug": "조선옥-iksan",
-      "addr": null,
+      "addr": "서울특별시 중구 명동2가 54-16",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4566,8 +4582,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 명동2가 54-16",
+          "business_type": "한식"
         }
       }
     },

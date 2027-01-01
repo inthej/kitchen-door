@@ -1,14 +1,14 @@
 {
   "region_slug": "daegu",
   "region_name_ko": "대구광역시",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 233,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -626,15 +626,15 @@
     {
       "name": "리안",
       "slug": "리안-daegu",
-      "addr": null,
+      "addr": "서울특별시 종로구 대명1길 25, 지상 2층 (명륜4가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna"
       ],
       "ai_count": 2,
       "mean_rank": 1.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -656,9 +656,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 대명1길 25, 지상 2층 (명륜4가)",
+          "business_type": "한식"
         }
       }
     },
@@ -975,15 +977,15 @@
     {
       "name": "서양면옥",
       "slug": "서양면옥-daegu",
-      "addr": null,
+      "addr": "서울특별시 종로구 율곡로8길 45, 1층 (와룡동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 3.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1005,9 +1007,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 율곡로8길 45, 1층 (와룡동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2614,14 +2618,14 @@
     {
       "name": "멜 (MELL)",
       "slug": "멜-mell-daegu",
-      "addr": "대구광역시 동구 이노밸리로 322(대구혁신도시 비젼스퀘어2 1층 141호 신서동)",
+      "addr": "서울특별시 종로구 종로3길 17, D타워 4층 404호 (청진동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 45,
-      "grade": "ORANGE",
+      "score": 75,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -2644,9 +2648,11 @@
           "address": "대구광역시 달서구 서당로7길 89(1층 신당동)"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 종로3길 17, D타워 4층 404호 (청진동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -4109,14 +4115,14 @@
     {
       "name": "신신반점",
       "slug": "신신반점-daegu",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4137,9 +4143,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -4294,14 +4302,14 @@
     {
       "name": "오마카세 오사이초밥 대구동성로점",
       "slug": "오마카세-오사이초밥-대구동성로점-daegu",
-      "addr": null,
+      "addr": "서울특별시 광진구 군자로 14, 1층 (화양동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4322,23 +4330,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 군자로 14, 1층 (화양동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "스시소라 대구범어점",
       "slug": "스시소라-대구범어점-daegu",
-      "addr": null,
+      "addr": "서울특별시 종로구 우정국로 26, 센트로폴리스 201호 (공평동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4359,9 +4369,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 우정국로 26, 센트로폴리스 201호 (공평동)",
+          "business_type": "일식"
         }
       }
     },
@@ -5003,14 +5015,14 @@
     {
       "name": "함바소갈비 신암본점",
       "slug": "함바소갈비-신암본점-daegu",
-      "addr": "대구광역시 동구 신성로 17(1층 신암동)",
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5032,9 +5044,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5115,14 +5129,14 @@
     {
       "name": "스시201 신천점",
       "slug": "스시201-신천점-daegu",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5143,9 +5157,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -6713,14 +6729,14 @@
     {
       "name": "오디너리하우스",
       "slug": "오디너리하우스-daegu",
-      "addr": null,
+      "addr": "서울특별시 중구 수표로 48-17, 2,3층 (을지로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6741,9 +6757,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 수표로 48-17, 2,3층 (을지로3가)",
+          "business_type": "기타"
         }
       }
     },

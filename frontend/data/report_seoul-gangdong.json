@@ -1,28 +1,28 @@
 {
   "region_slug": "seoul-gangdong",
   "region_name_ko": "강동구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 58,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
       "name": "신주옥미 길동직영점",
       "slug": "신주옥미-길동직영점-seoul-gangdong",
-      "addr": "서울특별시 강동구 양재대로 1459(대진빌딩 1층 102호 길동)",
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 7.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -45,24 +45,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "라온정 한상 샤브칼국수 올림픽공원 둔촌본점",
       "slug": "라온정-한상-샤브칼국수-올림픽공원-둔촌본점-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 성안로 61, 토성빌딩 1층 102,103호 (성내동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -84,9 +86,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 성안로 61, 토성빌딩 1층 102,103호 (성내동)",
+          "business_type": "한식"
         }
       }
     },
@@ -209,14 +213,14 @@
     {
       "name": "안녕식당",
       "slug": "안녕식당-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 천호대로159길 53 (천호동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -237,9 +241,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 천호대로159길 53 (천호동)",
+          "business_type": "일식"
         }
       }
     },
@@ -283,14 +289,14 @@
     {
       "name": "화로상회 천호점",
       "slug": "화로상회-천호점-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 천호대로157길 18, 201호 (천호동,2층)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -311,23 +317,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 천호대로157길 18, 201호 (천호동,2층)",
+          "business_type": "식육(숯불구이)"
         }
       }
     },
     {
       "name": "보성갈비",
       "slug": "보성갈비-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 양재대로89가길 14, 1층 (성내동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -348,9 +356,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 양재대로89가길 14, 1층 (성내동)",
+          "business_type": "식육(숯불구이)"
         }
       }
     },
@@ -394,14 +404,14 @@
     {
       "name": "둔촌순대국",
       "slug": "둔촌순대국-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 풍성로65길 80, 1층 (둔촌동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -422,23 +432,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 풍성로65길 80, 1층 (둔촌동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "보돌미역 강동ECT점",
       "slug": "보돌미역-강동ect점-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 천호대로 1077, B1층 105호 (천호동, 래미안강동팰리스)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -459,9 +471,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 천호대로 1077, B1층 105호 (천호동, 래미안강동팰리스)",
+          "business_type": "한식"
         }
       }
     },
@@ -505,14 +519,14 @@
     {
       "name": "고품격대패 천호직영점",
       "slug": "고품격대패-천호직영점-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 천중로 32, 1층 103호 (천호동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -533,23 +547,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 천중로 32, 1층 103호 (천호동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "다람",
       "slug": "다람-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 양재대로85길 29, 유봉빌딩 1층 (성내동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -570,9 +586,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 양재대로85길 29, 유봉빌딩 1층 (성내동)",
+          "business_type": "한식"
         }
       }
     },
@@ -616,14 +634,14 @@
     {
       "name": "형제기사식당",
       "slug": "형제기사식당-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 성안로 186 (길동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -644,9 +662,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 성안로 186 (길동)",
+          "business_type": "한식"
         }
       }
     },
@@ -727,7 +747,7 @@
     {
       "name": "상일식당",
       "slug": "상일식당-seoul-gangdong",
-      "addr": "서울특별시 강동구 고덕로 391(1층 B호 고덕동)",
+      "addr": "서울특별시 강동구 상일동 457-1",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -757,22 +777,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상일동 457-1",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "동신면가",
       "slug": "동신면가-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -793,9 +815,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
@@ -841,14 +865,14 @@
     {
       "name": "쭉삼이",
       "slug": "쭉삼이-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 천호대로158길 8 (성내동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -869,9 +893,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 천호대로158길 8 (성내동)",
+          "business_type": "한식"
         }
       }
     },
@@ -918,14 +944,14 @@
     {
       "name": "명인대동양평해장국",
       "slug": "명인대동양평해장국-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 성안로 172, 102동 101,102,103호 (길동, 한빛아파트)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -946,9 +972,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 성안로 172, 102동 101,102,103호 (길동, 한빛아파트)",
+          "business_type": "한식"
         }
       }
     },
@@ -992,14 +1020,14 @@
     {
       "name": "신식당",
       "slug": "신식당-seoul-gangdong",
-      "addr": "서울특별시 강동구 풍성로61길 44(1층 둔촌동)",
+      "addr": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1021,23 +1049,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 상암로4길 7, 다경비즈텔 1층 101호 (암사동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "대팔이네",
       "slug": "대팔이네-seoul-gangdong",
-      "addr": "서울특별시 강동구 구천면로24길 20-9(1층 천호동)",
+      "addr": "서울특별시 강동구 구천면로24길 20-9, 1층 (천호동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1059,9 +1089,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 구천면로24길 20-9, 1층 (천호동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1253,14 +1285,14 @@
     {
       "name": "놉스 천호점",
       "slug": "놉스-천호점-seoul-gangdong",
-      "addr": "서울특별시 강동구 천호대로 1024(힐스테이트 천호역 젠트리스 지1층 B101~B108호 성내동)",
+      "addr": "서울특별시 강동구 천호대로 1024, 힐스테이트 천호역 젠트리스 지1층 B101~B108호 (성내동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1282,9 +1314,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 천호대로 1024, 힐스테이트 천호역 젠트리스 지1층 B101~B108호 (성내동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -1328,14 +1362,14 @@
     {
       "name": "도야짬뽕 상일점",
       "slug": "도야짬뽕-상일점-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 구천면로100길 4, 1층 (상일동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1356,23 +1390,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 구천면로100길 4, 1층 (상일동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "봉래면옥",
       "slug": "봉래면옥-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 명일로 200-16 (길동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1393,9 +1429,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 명일로 200-16 (길동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1591,14 +1629,14 @@
     {
       "name": "으뜸횟집",
       "slug": "으뜸횟집-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 양재대로122가길 39, 1층 (길동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1619,9 +1657,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 양재대로122가길 39, 1층 (길동)",
+          "business_type": "횟집"
         }
       }
     },
@@ -1741,14 +1781,14 @@
     {
       "name": "꿀꿀진순대",
       "slug": "꿀꿀진순대-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 양재대로103길 70, 강동아너스빌 1층 101,102호 (성내동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1769,23 +1809,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 양재대로103길 70, 강동아너스빌 1층 101,102호 (성내동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "함경면옥",
       "slug": "함경면옥-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 강동대로 215 (성내동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1806,23 +1848,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 강동대로 215 (성내동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "미테이블 올림픽공원직영점",
       "slug": "미테이블-올림픽공원직영점-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 성안로 24, 해성빌딩 1층 102호 (성내동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1843,23 +1887,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 성안로 24, 해성빌딩 1층 102호 (성내동)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "고모네원조콩탕황태탕",
       "slug": "고모네원조콩탕황태탕-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 풍성로57길 13 (성내동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1880,23 +1926,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 풍성로57길 13 (성내동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "평양만두집",
       "slug": "평양만두집-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 성내로 14 (성내동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 11.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1917,9 +1965,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 성내로 14 (성내동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1963,14 +2013,14 @@
     {
       "name": "스시하모니",
       "slug": "스시하모니-seoul-gangdong",
-      "addr": null,
+      "addr": "서울특별시 강동구 천호옛14길 10, 2층 일부호 (성내동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 13.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1991,9 +2041,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강동구 천호옛14길 10, 2층 일부호 (성내동)",
+          "business_type": "일식"
         }
       }
     },

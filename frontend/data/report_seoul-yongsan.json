@@ -1,20 +1,20 @@
 {
   "region_slug": "seoul-yongsan",
   "region_name_ko": "용산구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 198,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
       "name": "심퍼티쿠시 용산점",
       "slug": "심퍼티쿠시-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로52길 17-3, 1층 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -25,8 +25,8 @@
       ],
       "ai_count": 10,
       "mean_rank": 3.2,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -52,16 +52,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로52길 17-3, 1층 (한강로2가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "판코네",
       "slug": "판코네-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로40가길 7, 풍양빌딩 1층 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -71,8 +73,8 @@
       ],
       "ai_count": 6,
       "mean_rank": 2.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -97,9 +99,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로40가길 7, 풍양빌딩 1층 (한강로2가)",
+          "business_type": "경양식"
         }
       }
     },
@@ -190,7 +194,7 @@
     {
       "name": "섬집",
       "slug": "섬집-seoul-yongsan",
-      "addr": "서울특별시 용산구 한강대로14길 8(2,3,4층 한강로3가)",
+      "addr": "서울특별시 용산구 한강대로14길 8, 2,3,4층 (한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -199,8 +203,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 4.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -225,16 +229,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로14길 8, 2,3,4층 (한강로3가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "몽탄",
       "slug": "몽탄-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 백범로99길 50 (한강로1가,(지상1,2층))",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna",
@@ -243,8 +249,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 5.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -268,16 +274,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 백범로99길 50 (한강로1가,(지상1,2층))",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "신류 용산점",
       "slug": "신류-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B104-1호 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -286,8 +294,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 5.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -311,16 +319,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B104-1호 (한강로2가)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "평양집",
       "slug": "평양집-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 186 (한강로1가,(지상2층))",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -328,8 +338,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 6.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -352,16 +362,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 186 (한강로1가,(지상2층))",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "죠죠 용산점",
       "slug": "죠죠-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 135, 1층,2층 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -370,8 +382,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 6.75,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -395,9 +407,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 135, 1층,2층 (한강로2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -447,7 +461,7 @@
     {
       "name": "쇼니노",
       "slug": "쇼니노-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로21길 17-18, 1층 (한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -456,8 +470,8 @@
       ],
       "ai_count": 4,
       "mean_rank": 8.75,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -481,16 +495,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로21길 17-18, 1층 (한강로3가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "남영돈",
       "slug": "남영돈-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 이태원동 119-23 이태원로 일원(녹사평역 교차로~이태원역 1번출구 앞까지)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview",
@@ -523,8 +539,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이태원동 119-23 이태원로 일원(녹사평역 교차로~이태원역 1번출구 앞까지)",
+          "business_type": "기타"
         }
       }
     },
@@ -572,15 +590,15 @@
     {
       "name": "중화객잔 수",
       "slug": "중화객잔-수-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로48길 17-6, 1층 (한강로2가)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 3,
       "mean_rank": 3.33,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -602,16 +620,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로48길 17-6, 1층 (한강로2가)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "오제제 신용산점",
       "slug": "오제제-신용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B106-8호 (한강로2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview",
@@ -619,8 +639,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 3.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -643,24 +663,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B106-8호 (한강로2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "이태리이층집",
       "slug": "이태리이층집-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로48길 15, 2층 (한강로2가)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 3,
       "mean_rank": 3.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -682,16 +704,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로48길 15, 2층 (한강로2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "로마의 향기",
       "slug": "로마의-향기-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로50길 15, 한강빌리지1 2층 202, 203호 (한강로2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna",
@@ -699,8 +723,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -723,16 +747,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로50길 15, 한강빌리지1 2층 202, 203호 (한강로2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "스시이젠",
       "slug": "스시이젠-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 95, 지하2층 B247호 (한강로2가, 래미안용산 더 센트럴)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -740,8 +766,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 6.67,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -764,24 +790,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 95, 지하2층 B247호 (한강로2가, 래미안용산 더 센트럴)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "선채 용산",
       "slug": "선채-용산-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로52길 29-10, 지1층 (한강로1가)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -803,24 +831,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로52길 29-10, 지1층 (한강로1가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "쌤쌤쌤",
       "slug": "쌤쌤쌤-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로50길 25, 1층 (한강로2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -842,16 +872,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로50길 25, 1층 (한강로2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "태양 용산점",
       "slug": "태양-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 신계동 3-3 (지하1층)",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-mode"
@@ -882,8 +914,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 신계동 3-3 (지하1층)",
+          "business_type": "분식"
         }
       }
     },
@@ -928,15 +962,15 @@
     {
       "name": "텐쿠라",
       "slug": "텐쿠라-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로15길 9 (한강로3가,(지상1층))",
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 1.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -958,24 +992,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로15길 9 (한강로3가,(지상1층))",
+          "business_type": "통닭(치킨)"
         }
       }
     },
     {
       "name": "미쁘동",
       "slug": "미쁘동-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 130-1, 1, 2층 (한강로2가)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -997,9 +1033,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 130-1, 1, 2층 (한강로2가)",
+          "business_type": "일식"
         }
       }
     },
@@ -1046,15 +1084,15 @@
     {
       "name": "주도락 (신용산본점)",
       "slug": "주도락-신용산본점-seoul-yongsan",
-      "addr": "서울특별시 강남구 강남대로96길 18, 지상1층 101호 (역삼동)",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 2.0,
-      "score": 85,
-      "grade": "GREEN",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -1076,11 +1114,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로96길 18, 지상1층 101호 (역삼동)",
-          "business_type": "경양식"
+          "status": "unknown",
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1126,15 +1162,15 @@
     {
       "name": "TAA",
       "slug": "taa-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로62길 45-11, 1층 (한강로1가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna"
       ],
       "ai_count": 2,
       "mean_rank": 3.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1156,24 +1192,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로62길 45-11, 1층 (한강로1가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "야상해",
       "slug": "야상해-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 이태원로23길 6, 1층 (이태원동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna"
       ],
       "ai_count": 2,
       "mean_rank": 3.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1195,9 +1233,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이태원로23길 6, 1층 (이태원동)",
+          "business_type": "기타"
         }
       }
     },
@@ -1243,15 +1283,15 @@
     {
       "name": "모담 이태원점",
       "slug": "모담-이태원점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 장문로 23, 몬드리안 서울 이태원 지하1층 (이태원동)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1273,24 +1313,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 장문로 23, 몬드리안 서울 이태원 지하1층 (이태원동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "카토 용산",
       "slug": "카토-용산-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로7길 22-7, 1층 (한강로3가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1312,24 +1354,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로7길 22-7, 1층 (한강로3가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "에펠",
       "slug": "에펠-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 138 (한강로2가, 지상1층)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1351,24 +1395,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 138 (한강로2가, 지상1층)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "열해",
       "slug": "열해-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 이촌로 248 (이촌동,(한강맨션 21동 201호))",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna"
       ],
       "ai_count": 2,
       "mean_rank": 4.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1390,24 +1436,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이촌로 248 (이촌동,(한강맨션 21동 201호))",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "간혹 양식주점",
       "slug": "간혹-양식주점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 이태원로16길 14, 1층 (이태원동)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 2,
       "mean_rank": 4.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1429,24 +1477,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이태원로16길 14, 1층 (이태원동)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "도야집",
       "slug": "도야집-seoul-yongsan",
-      "addr": "서울특별시 용산구 한강대로52길 27(1층 한강로1가)",
+      "addr": "서울특별시 용산구 한강대로52길 27, 1층 (한강로1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 5.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1469,9 +1519,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로52길 27, 1층 (한강로1가)",
+          "business_type": "한식"
         }
       }
     },
@@ -1517,14 +1569,14 @@
     {
       "name": "타파코파",
       "slug": "타파코파-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로54길 29, 지하1층, 1층 (한강로1가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 2,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1545,24 +1597,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로54길 29, 지하1층, 1층 (한강로1가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "먼치",
       "slug": "먼치-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로38가길 7-26, 지상1층 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1584,24 +1638,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로38가길 7-26, 지상1층 (한강로2가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "르프리크",
       "slug": "르프리크-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 37, 1층 104,105호 (한강로3가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 5.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1623,24 +1679,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 37, 1층 104,105호 (한강로3가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "다르계",
       "slug": "다르계-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로62길 55, 1층 (한강로1가)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 5.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1662,23 +1720,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로62길 55, 1층 (한강로1가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "미토",
       "slug": "미토-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로42길 7, 1,2층 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 2,
       "mean_rank": 5.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1699,24 +1759,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로42길 7, 1,2층 (한강로2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "당스",
       "slug": "당스-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로7길 23-5, 1층 (한강로3가)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 5.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1738,24 +1800,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로7길 23-5, 1층 (한강로3가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "양인환대",
       "slug": "양인환대-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로40길 14, 지상1층 101호 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1777,24 +1841,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로40길 14, 지상1층 101호 (한강로2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "쥬에",
       "slug": "쥬에-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 독서당로 124-7, 지하1,지상1,2층 (한남동)",
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1816,24 +1882,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 독서당로 124-7, 지하1,지상1,2층 (한남동)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "세밀",
       "slug": "세밀-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로46길 25, 101호 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 6.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1855,24 +1923,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로46길 25, 101호 (한강로2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "명화원",
       "slug": "명화원-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 202 (한강로1가,(지상1층))",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 6.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1894,24 +1964,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 202 (한강로1가,(지상1층))",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "능동미나리",
       "slug": "능동미나리-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로40길 28, 1,2층 (한강로2가)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1933,9 +2005,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로40길 28, 1,2층 (한강로2가)",
+          "business_type": "일식"
         }
       }
     },
@@ -2059,14 +2133,14 @@
     {
       "name": "오스테리아 오르조",
       "slug": "오스테리아-오르조-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한남대로20길 47, 지상2층 (한남동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 2,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2087,24 +2161,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한남대로20길 47, 지상2층 (한남동)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "기꾸참치",
       "slug": "기꾸참치-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 새창로 213-12 (한강로2가,(2층) 현대하이엘204호)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2126,24 +2202,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 새창로 213-12 (한강로2가,(2층) 현대하이엘204호)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "더기와 용산점",
       "slug": "더기와-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2165,23 +2243,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "웅장",
       "slug": "웅장-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 원효로58길 8, 1층 (원효로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 2,
       "mean_rank": 10.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2202,9 +2282,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 원효로58길 8, 1층 (원효로2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -2248,14 +2330,14 @@
     {
       "name": "고산식육점",
       "slug": "고산식육점-seoul-yongsan",
-      "addr": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)",
+      "addr": "서울특별시 용산구 한강대로40길 18-5, 1,2층 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2277,9 +2359,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로40길 18-5, 1,2층 (한강로2가)",
+          "business_type": "한식"
         }
       }
     },
@@ -2360,7 +2444,7 @@
     {
       "name": "쌈밥정식 담",
       "slug": "쌈밥정식-담-seoul-yongsan",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2389,24 +2473,22 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "난포 한남",
       "slug": "난포-한남-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 이태원로49길 18, 지1,1층 (한남동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2427,23 +2509,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이태원로49길 18, 지1,1층 (한남동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "한남동자리 한남점",
       "slug": "한남동자리-한남점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 이태원로54길 5-5, 지상1층 (한남동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2464,23 +2548,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이태원로54길 5-5, 지상1층 (한남동)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "핌피",
       "slug": "핌피-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 녹사평대로40길 46, 지상1층 (이태원동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2501,23 +2587,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 녹사평대로40길 46, 지상1층 (이태원동)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "용머리식육",
       "slug": "용머리식육-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로44길 2-1, 1층 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2538,9 +2626,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로44길 2-1, 1층 (한강로2가)",
+          "business_type": "식육(숯불구이)"
         }
       }
     },
@@ -2585,14 +2675,14 @@
     {
       "name": "오제제",
       "slug": "오제제-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B106-8호 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2613,23 +2703,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B106-8호 (한강로2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "카츠신보",
       "slug": "카츠신보-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로40길 9-8, 1층 (한강로2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2650,9 +2742,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로40길 9-8, 1층 (한강로2가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
@@ -2696,14 +2790,14 @@
     {
       "name": "다움",
       "slug": "다움-seoul-yongsan",
-      "addr": "서울특별시 용산구 한강대로40길 26(복십자의원 1층 한강로2가)",
+      "addr": "서울특별시 용산구 한강대로14가길 8, 1층 (한강로3가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2725,23 +2819,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로14가길 8, 1층 (한강로3가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "용산들",
       "slug": "용산들-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로14가길 22, 지상1층 (한강로3가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2762,23 +2858,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로14가길 22, 지상1층 (한강로3가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "멜팅팟",
       "slug": "멜팅팟-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로62나길 13, 2층 (한강로1가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2799,16 +2897,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로62나길 13, 2층 (한강로1가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "일일향 (한강대로40길 26 2층 매장)",
       "slug": "일일향-한강대로40길-26-2층-매장-seoul-yongsan",
-      "addr": "서울특별시 강남구 봉은사로 616, 삼성1동 주민센터 (삼성동)",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2837,10 +2937,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 봉은사로 616, 삼성1동 주민센터 (삼성동)",
-          "business_type": "기타"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2921,14 +3019,14 @@
     {
       "name": "태용불고기",
       "slug": "태용불고기-seoul-yongsan",
-      "addr": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)",
+      "addr": "서울특별시 용산구 한강대로15길 33-20, 1층 (한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2950,9 +3048,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로15길 33-20, 1층 (한강로3가)",
+          "business_type": "한식"
         }
       }
     },
@@ -3034,7 +3134,7 @@
     {
       "name": "무샤",
       "slug": "무샤-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 서빙고로 17, 용산센트럴파크 해링턴스퀘어 1층 18, 19호 (한강로3가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3063,22 +3163,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 서빙고로 17, 용산센트럴파크 해링턴스퀘어 1층 18, 19호 (한강로3가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "산동",
       "slug": "산동-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로39길 5, 1층 (한강로2가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3099,16 +3201,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로39길 5, 1층 (한강로2가)",
+          "business_type": "분식"
         }
       }
     },
     {
       "name": "무샤 하루네",
       "slug": "무샤-하루네-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 서빙고로 17, 용산센트럴파크 해링턴스퀘어 1층 18, 19호 (한강로3가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3137,15 +3241,17 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 서빙고로 17, 용산센트럴파크 해링턴스퀘어 1층 18, 19호 (한강로3가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "육칼",
       "slug": "육칼-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로80길 11-47, 지상1,2층 (남영동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3174,22 +3280,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로80길 11-47, 지상1,2층 (남영동)",
+          "business_type": "정종/대포집/소주방"
         }
       }
     },
     {
       "name": "풍성한 만나",
       "slug": "풍성한-만나-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로52길 7-10 (한강로2가,(지상1층))",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3210,9 +3318,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로52길 7-10 (한강로2가,(지상1층))",
+          "business_type": "한식"
         }
       }
     },
@@ -3256,7 +3366,7 @@
     {
       "name": "기와",
       "slug": "기와-seoul-yongsan",
-      "addr": "서울특별시 마포구 독막로3길 25, 1,2층 (서교동)",
+      "addr": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3287,22 +3397,22 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 마포구 독막로3길 25, 1,2층 (서교동)",
-          "business_type": "기타"
+          "address": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "데이릿 용산점",
       "slug": "데이릿-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로44길 6, 2층 (한강로2가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3323,23 +3433,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로44길 6, 2층 (한강로2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "오스테리아 이아드",
       "slug": "오스테리아-이아드-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로21길 17-7, 2층 (한강로3가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3360,9 +3472,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로21길 17-7, 2층 (한강로3가)",
+          "business_type": "한식"
         }
       }
     },
@@ -3406,7 +3520,7 @@
     {
       "name": "일일향 용리단길점",
       "slug": "일일향-용리단길점-seoul-yongsan",
-      "addr": "서울특별시 강남구 봉은사로 616, 삼성1동 주민센터 (삼성동)",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3435,10 +3549,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 봉은사로 616, 삼성1동 주민센터 (삼성동)",
-          "business_type": "기타"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -3482,14 +3594,14 @@
     {
       "name": "오르노 용산점",
       "slug": "오르노-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로7길 19, 1층 (한강로3가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3510,23 +3622,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로7길 19, 1층 (한강로3가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "당스 DANSE",
       "slug": "당스-danse-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로7길 23-5, 1층 (한강로3가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3547,23 +3661,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로7길 23-5, 1층 (한강로3가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "백옥 용산",
       "slug": "백옥-용산-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로10길 11-76, 2층 (한강로3가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3584,9 +3700,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로10길 11-76, 2층 (한강로3가)",
+          "business_type": "한식"
         }
       }
     },
@@ -3668,14 +3786,14 @@
     {
       "name": "호코 숙대입구점",
       "slug": "호코-숙대입구점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 청파로47길 52, 명신프라자 201호 (청파동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3696,9 +3814,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 청파로47길 52, 명신프라자 201호 (청파동2가)",
+          "business_type": "일식"
         }
       }
     },
@@ -3742,14 +3862,14 @@
     {
       "name": "필경재",
       "slug": "필경재-seoul-yongsan",
-      "addr": "서울특별시 강남구 광평로 205 (수서동)",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 85,
-      "grade": "GREEN",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -3770,11 +3890,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 광평로 205 (수서동)",
-          "business_type": "한식"
+          "status": "unknown",
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -3818,14 +3936,14 @@
     {
       "name": "도온 숙대입구점",
       "slug": "도온-숙대입구점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 두텁바위로 43, 용암빌딩 1층 (후암동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3846,23 +3964,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 두텁바위로 43, 용암빌딩 1층 (후암동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "비켈드 스테이크하우스",
       "slug": "비켈드-스테이크하우스-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 37, 3층 302,303,304호 (한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -3883,9 +4003,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2026-09-07",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 37, 3층 302,303,304호 (한강로3가)",
+          "business_type": "경양식"
         }
       }
     },
@@ -3929,14 +4051,14 @@
     {
       "name": "구구구",
       "slug": "구구구-seoul-yongsan",
-      "addr": "서울특별시 용산구 한강대로23길 55(아이파크몰 4층 한강로3가)",
+      "addr": "서울특별시 용산구 한강대로23길 55, 아이파크몰 4층 (한강로3가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3958,9 +4080,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로23길 55, 아이파크몰 4층 (한강로3가)",
+          "business_type": "경양식"
         }
       }
     },
@@ -4005,7 +4129,7 @@
     {
       "name": "차알",
       "slug": "차알-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B104-1호 (한강로2가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4034,22 +4158,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B104-1호 (한강로2가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "중화요리연 숙대입구점",
       "slug": "중화요리연-숙대입구점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 청파로47길 57, 2층, 3층 (청파동3가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4070,23 +4196,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 청파로47길 57, 2층, 3층 (청파동3가)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "드포레",
       "slug": "드포레-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로15길 8-3, 1층 (한강로3가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4107,9 +4235,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로15길 8-3, 1층 (한강로3가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
@@ -4153,14 +4283,14 @@
     {
       "name": "테디뵈르하우스",
       "slug": "테디뵈르하우스-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로40가길 42, 1층 (한강로2가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -4181,23 +4311,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2024-02-16",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로40가길 42, 1층 (한강로2가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "스모크타운 이태원점",
       "slug": "스모크타운-이태원점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 이태원로27나길 40, 지하4층 B401호 (이태원동, 준아트빌)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4218,23 +4350,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이태원로27나길 40, 지하4층 B401호 (이태원동, 준아트빌)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "스시사이",
       "slug": "스시사이-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 이촌로64길 26, 2층 (이촌동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -4255,23 +4389,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2026-06-25",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이촌로64길 26, 2층 (이촌동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "열해 (이촌동)",
       "slug": "열해-이촌동-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 이촌로 248 (이촌동,(한강맨션 21동 201호))",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4292,23 +4428,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이촌로 248 (이촌동,(한강맨션 21동 201호))",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "마츠도 서울역점",
       "slug": "마츠도-서울역점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 373-1, 1층 (동자동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4329,23 +4467,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 373-1, 1층 (동자동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "진작다이닝 용산점",
       "slug": "진작다이닝-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 B1층 B106-6호 (한강로2가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4366,16 +4506,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 B1층 B106-6호 (한강로2가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "몽숲",
       "slug": "몽숲-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로21길 17-7, 1층 (한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4404,22 +4546,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로21길 17-7, 1층 (한강로3가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "일미집",
       "slug": "일미집-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 후암로 1-1 (후암동,(지상1층))",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4440,23 +4584,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 후암로 1-1 (후암동,(지상1층))",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "오일제",
       "slug": "오일제-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로62다길 29, 1층 좌측호 (한강로1가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4477,9 +4623,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로62다길 29, 1층 좌측호 (한강로1가)",
+          "business_type": "한식"
         }
       }
     },
@@ -4635,7 +4783,7 @@
     {
       "name": "매화",
       "slug": "매화-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 원효로41길 53 (원효로3가, 1-33 지상1층 103호)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4664,22 +4812,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 원효로41길 53 (원효로3가, 1-33 지상1층 103호)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "도원스타일 서울역점",
       "slug": "도원스타일-서울역점-seoul-yongsan",
-      "addr": "서울특별시 용산구 한강대로 405(서울역 4층 301호 동자동)",
+      "addr": "서울특별시 용산구 한강대로 405, 서울역 4층 301호 (동자동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4701,9 +4851,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 405, 서울역 4층 301호 (동자동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -4747,7 +4899,7 @@
     {
       "name": "마음집",
       "slug": "마음집-seoul-yongsan",
-      "addr": "서울특별시 마포구 백범로31길 7, 근린생활시설(획지1)동 1층 112호 (공덕동, 공덕SK리더스뷰)",
+      "addr": "서울특별시 용산구 한강대로 37, 202호 (한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4778,8 +4930,8 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 마포구 백범로31길 7, 근린생활시설(획지1)동 1층 112호 (공덕동, 공덕SK리더스뷰)",
-          "business_type": "한식"
+          "address": "서울특별시 용산구 한강대로 37, 202호 (한강로3가)",
+          "business_type": "경양식"
         }
       }
     },
@@ -4823,14 +4975,14 @@
     {
       "name": "쿠촐로 서울",
       "slug": "쿠촐로-서울-seoul-yongsan",
-      "addr": "서울특별시 용산구 한강대로 100(아모레퍼시픽 2층 203-1호 한강로2가)",
+      "addr": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 2층 203-1호 (한강로2가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4852,23 +5004,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 2층 203-1호 (한강로2가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "드포레 와인&비스트로 용산점",
       "slug": "드포레-와인-비스트로-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로15길 8-3, 1층 (한강로3가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4889,23 +5043,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로15길 8-3, 1층 (한강로3가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "양식문화",
       "slug": "양식문화-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로76길 11-4 (남영동,(지상1층))",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4926,9 +5082,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로76길 11-4 (남영동,(지상1층))",
+          "business_type": "경양식"
         }
       }
     },
@@ -4972,14 +5130,14 @@
     {
       "name": "용문해장국",
       "slug": "용문해장국-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 용문동 25-22",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -5000,9 +5158,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 1997-10-24",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 용문동 25-22",
+          "business_type": "한식"
         }
       }
     },
@@ -5046,14 +5206,14 @@
     {
       "name": "마라쿠시 용산본점",
       "slug": "마라쿠시-용산본점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 이태원로4길 26, 제1호 1층호 (한강로1가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5074,23 +5234,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이태원로4길 26, 제1호 1층호 (한강로1가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "핫피엔도",
       "slug": "핫피엔도-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로54길 12, 2층 201, 202호 (한강로2가)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5111,16 +5273,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로54길 12, 2층 201, 202호 (한강로2가)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "주식",
       "slug": "주식-seoul-yongsan",
-      "addr": "서울특별시 강남구 도산대로12길 7, 지하1층 (논현동)",
+      "addr": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B106-8호 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5152,7 +5316,7 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 도산대로12길 7, 지하1층 (논현동)",
+          "address": "서울특별시 용산구 한강대로 100, 아모레퍼시픽 지하1층 B106-8호 (한강로2가)",
           "business_type": "일식"
         }
       }
@@ -5160,14 +5324,14 @@
     {
       "name": "해방식당",
       "slug": "해방식당-seoul-yongsan",
-      "addr": "서울특별시 용산구 소월로20길 23(씨호 1층 용산동2가)",
+      "addr": "서울특별시 용산구 신흥로22길 5, 1층 (용산동2가)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5189,9 +5353,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 신흥로22길 5, 1층 (용산동2가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
@@ -5235,14 +5401,14 @@
     {
       "name": "단박왕돈까스",
       "slug": "단박왕돈까스-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 문배동 11-29 용산이안아파트 103동 101,102,103호",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -5263,9 +5429,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2013-01-10",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 문배동 11-29 용산이안아파트 103동 101,102,103호",
+          "business_type": "경양식"
         }
       }
     },
@@ -5309,14 +5477,14 @@
     {
       "name": "정",
       "slug": "정-seoul-yongsan",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 용산구 청파로 269-1, 2층 (청파동3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5338,10 +5506,10 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "address": "서울특별시 용산구 청파로 269-1, 2층 (청파동3가)",
           "business_type": "한식"
         }
       }
@@ -5349,14 +5517,14 @@
     {
       "name": "차이나룸 몬드리안호텔점",
       "slug": "차이나룸-몬드리안호텔점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 장문로 23, 몬드리안 서울 이태원 2층 (이태원동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5377,9 +5545,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 장문로 23, 몬드리안 서울 이태원 2층 (이태원동)",
+          "business_type": "중국식"
         }
       }
     },
@@ -5424,14 +5594,14 @@
     {
       "name": "내추럴하이",
       "slug": "내추럴하이-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 녹사평대로 248, 1층 (이태원동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5452,9 +5622,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 녹사평대로 248, 1층 (이태원동)",
+          "business_type": "기타"
         }
       }
     },
@@ -5535,14 +5707,14 @@
     {
       "name": "밀레브",
       "slug": "밀레브-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 유엔빌리지길 72, 지하1~지상1층 (한남동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5563,9 +5735,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 유엔빌리지길 72, 지하1~지상1층 (한남동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -5720,7 +5894,7 @@
     {
       "name": "온기정 (용산아이파크몰점)",
       "slug": "온기정-용산아이파크몰점-seoul-yongsan",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 용산구 한남대로 91(지하2층 한남동, 나인원 한남)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -5750,10 +5924,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -5797,14 +5969,14 @@
     {
       "name": "후라토식당 용산점",
       "slug": "후라토식당-용산점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로30길 25, 1층 B102호 (한강로2가, 아스테리움 용산)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5825,23 +5997,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로30길 25, 1층 B102호 (한강로2가, 아스테리움 용산)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "새벽집",
       "slug": "새벽집-seoul-yongsan",
-      "addr": "서울특별시 강남구 도산대로101길 6, 지하1층, 지상1층 (청담동)",
+      "addr": "서울특별시 용산구 보광로60길 22 (이태원동,(지상1층))",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5862,25 +6036,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 도산대로101길 6, 지하1층, 지상1층 (청담동)",
-          "business_type": "한식"
+          "address": "서울특별시 용산구 보광로60길 22 (이태원동,(지상1층))",
+          "business_type": "분식"
         }
       }
     },
     {
       "name": "서리재 용산아이파크몰점",
       "slug": "서리재-용산아이파크몰점-seoul-yongsan",
-      "addr": "서울특별시 용산구 한강대로23길 55(용산역 7층 한강로3가)",
+      "addr": "서울특별시 용산구 한강대로23길 55, 용산역 7층 (한강로3가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5902,9 +6076,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로23길 55, 용산역 7층 (한강로3가)",
+          "business_type": "한식"
         }
       }
     },
@@ -5948,14 +6124,14 @@
     {
       "name": "마니록",
       "slug": "마니록-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한남대로21길 18, 지하1층 (한남동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5976,23 +6152,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한남대로21길 18, 지하1층 (한남동)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "핌피 이태원",
       "slug": "핌피-이태원-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 녹사평대로40길 46, 지상1층 (이태원동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6013,9 +6191,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 녹사평대로40길 46, 지상1층 (이태원동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -6059,7 +6239,7 @@
     {
       "name": "야래향",
       "slug": "야래향-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 도원동 28 삼성래미안상가 109호",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -6088,22 +6268,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 도원동 28 삼성래미안상가 109호",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "방방",
       "slug": "방방-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 신흥로 99-7, 내제 1,2층 (용산동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6124,23 +6306,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 신흥로 99-7, 내제 1,2층 (용산동2가)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "국립중앙박물관",
       "slug": "국립중앙박물관-seoul-yongsan",
-      "addr": "서울특별시 용산구 서빙고로 137(국립중앙박물관 1층 용산동6가)",
+      "addr": "서울특별시 용산구 서빙고로 137, 국립중앙박물관 서관 3층 (용산동6가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6162,23 +6346,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 서빙고로 137, 국립중앙박물관 서관 3층 (용산동6가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "오스테리아 안나",
       "slug": "오스테리아-안나-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 녹사평대로 210-7, 3,4층 (이태원동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6199,209 +6385,23 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 녹사평대로 210-7, 3,4층 (이태원동)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
     {
       "name": "유잔",
       "slug": "유잔-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 162-2, 3층 (한강로1가)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
-      "sections": {
-        "ai": {
-          "status": "info",
-          "detail": "1개 AI 모델 · 1번 언급",
-          "models": [
-            "serpapi/naver-ai-overview"
-          ],
-          "question_count": 1
-        },
-        "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
-        },
-        "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
-        },
-        "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
-        }
-      }
-    },
-    {
-      "name": "문배동육칼 본점",
-      "slug": "문배동육칼-본점-seoul-yongsan",
-      "addr": null,
-      "ai_models": [
-        "anthropic/claude-haiku-5.5"
-      ],
-      "ai_count": 1,
-      "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
-      "sections": {
-        "ai": {
-          "status": "info",
-          "detail": "1개 AI 모델 · 1번 언급",
-          "models": [
-            "anthropic/claude-haiku-5.5"
-          ],
-          "question_count": 1
-        },
-        "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
-        },
-        "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
-        },
-        "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
-        }
-      }
-    },
-    {
-      "name": "고두리 용산점",
-      "slug": "고두리-용산점-seoul-yongsan",
-      "addr": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)",
-      "ai_models": [
-        "serpapi/naver-ai-overview"
-      ],
-      "ai_count": 1,
-      "mean_rank": 8.0,
-      "score": 70,
-      "grade": "YELLOW",
-      "sections": {
-        "ai": {
-          "status": "info",
-          "detail": "1개 AI 모델 · 1번 언급",
-          "models": [
-            "serpapi/naver-ai-overview"
-          ],
-          "question_count": 1
-        },
-        "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004",
-          "address": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)"
-        },
-        "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
-        },
-        "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
-        }
-      }
-    },
-    {
-      "name": "초이다이닝 (신용산)",
-      "slug": "초이다이닝-신용산-seoul-yongsan",
-      "addr": "서울특별시 강남구 봉은사로2길 7, 지상2층 202호 (역삼동)",
-      "ai_models": [
-        "anthropic/claude-haiku-5.5"
-      ],
-      "ai_count": 1,
-      "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
-      "sections": {
-        "ai": {
-          "status": "info",
-          "detail": "1개 AI 모델 · 1번 언급",
-          "models": [
-            "anthropic/claude-haiku-5.5"
-          ],
-          "question_count": 1
-        },
-        "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
-        },
-        "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
-        },
-        "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 봉은사로2길 7, 지상2층 202호 (역삼동)",
-          "business_type": "일식"
-        }
-      }
-    },
-    {
-      "name": "만애옥 용산 한남직영점",
-      "slug": "만애옥-용산-한남직영점-seoul-yongsan",
-      "addr": null,
-      "ai_models": [
-        "serpapi/naver-ai-mode"
-      ],
-      "ai_count": 1,
-      "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
-      "sections": {
-        "ai": {
-          "status": "info",
-          "detail": "1개 AI 모델 · 1번 언급",
-          "models": [
-            "serpapi/naver-ai-mode"
-          ],
-          "question_count": 1
-        },
-        "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
-        },
-        "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
-        },
-        "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
-        }
-      }
-    },
-    {
-      "name": "태양",
-      "slug": "태양-seoul-yongsan",
-      "addr": "서울특별시 강남구 강남대로122길 16, 지상1층 (논현동)",
-      "ai_models": [
-        "serpapi/naver-ai-overview"
-      ],
-      "ai_count": 1,
-      "mean_rank": 8.0,
       "score": 85,
       "grade": "GREEN",
       "sections": {
@@ -6427,17 +6427,96 @@
           "status": "ok",
           "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로122길 16, 지상1층 (논현동)",
+          "address": "서울특별시 용산구 한강대로 162-2, 3층 (한강로1가)",
+          "business_type": "일식"
+        }
+      }
+    },
+    {
+      "name": "문배동육칼 본점",
+      "slug": "문배동육칼-본점-seoul-yongsan",
+      "addr": "서울특별시 용산구 백범로90길 50 (문배동,(지상1층))",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 85,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 백범로90길 50 (문배동,(지상1층))",
           "business_type": "한식"
         }
       }
     },
     {
-      "name": "한강공원",
-      "slug": "한강공원-seoul-yongsan",
+      "name": "고두리 용산점",
+      "slug": "고두리-용산점-seoul-yongsan",
+      "addr": "서울특별시 용산구 한강대로39길 10, 1층 (한강로2가)",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 100,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 용산구 한강대로23길 55(아이파크몰 더센터 5층 한강로3가)"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로39길 10, 1층 (한강로2가)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "초이다이닝 (신용산)",
+      "slug": "초이다이닝-신용산-seoul-yongsan",
       "addr": null,
       "ai_models": [
-        "google/gemini-3.5-flash-lite"
+        "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
@@ -6448,7 +6527,7 @@
           "status": "info",
           "detail": "1개 AI 모델 · 1번 언급",
           "models": [
-            "google/gemini-3.5-flash-lite"
+            "anthropic/claude-haiku-5.5"
           ],
           "question_count": 1
         },
@@ -6470,53 +6549,16 @@
       }
     },
     {
-      "name": "빌라드블루 해방촌",
-      "slug": "빌라드블루-해방촌-seoul-yongsan",
-      "addr": null,
-      "ai_models": [
-        "serpapi/google-ai-overview"
-      ],
-      "ai_count": 1,
-      "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
-      "sections": {
-        "ai": {
-          "status": "info",
-          "detail": "1개 AI 모델 · 1번 언급",
-          "models": [
-            "serpapi/google-ai-overview"
-          ],
-          "question_count": 1
-        },
-        "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
-        },
-        "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
-          "source": "식약처 I2630"
-        },
-        "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
-        }
-      }
-    },
-    {
-      "name": "무우키",
-      "slug": "무우키-seoul-yongsan",
-      "addr": null,
+      "name": "만애옥 용산 한남직영점",
+      "slug": "만애옥-용산-한남직영점-seoul-yongsan",
+      "addr": "서울특별시 용산구 대사관로 58, H639 2층 (한남동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6537,9 +6579,167 @@
           "source": "식약처 I2630"
         },
         "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 대사관로 58, H639 2층 (한남동)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "태양",
+      "slug": "태양-seoul-yongsan",
+      "addr": "서울특별시 용산구 신계동 3-3 (지하1층)",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 신계동 3-3 (지하1층)",
+          "business_type": "분식"
+        }
+      }
+    },
+    {
+      "name": "한강공원",
+      "slug": "한강공원-seoul-yongsan",
+      "addr": "서울특별시 용산구 한강북자전거길 1775, 2층 (이촌동)",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 85,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강북자전거길 1775, 2층 (이촌동)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "빌라드블루 해방촌",
+      "slug": "빌라드블루-해방촌-seoul-yongsan",
+      "addr": "서울특별시 용산구 신흥로22길 5, 1층 (용산동2가)",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 85,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 신흥로22길 5, 1층 (용산동2가)",
+          "business_type": "외국음식전문점(인도,태국등)"
+        }
+      }
+    },
+    {
+      "name": "무우키",
+      "slug": "무우키-seoul-yongsan",
+      "addr": "서울특별시 용산구 한강대로50길 24, 2층 (한강로2가)",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 85,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로50길 24, 2층 (한강로2가)",
+          "business_type": "경양식"
         }
       }
     },
@@ -6696,14 +6896,14 @@
     {
       "name": "바통",
       "slug": "바통-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로15길 33, 1층 (한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6724,9 +6924,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로15길 33, 1층 (한강로3가)",
+          "business_type": "경양식"
         }
       }
     },
@@ -6882,7 +7084,7 @@
     {
       "name": "진미식당",
       "slug": "진미식당-seoul-yongsan",
-      "addr": "서울특별시 마포구 홍익로3길 15 (서교동)",
+      "addr": "서울특별시 용산구 새창로14길 19 (용문동, 35-12 지상1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6914,7 +7116,7 @@
           "status": "unknown",
           "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
+          "address": "서울특별시 용산구 새창로14길 19 (용문동, 35-12 지상1층)",
           "business_type": "한식"
         }
       }
@@ -6922,14 +7124,14 @@
     {
       "name": "옹시미 서울역점",
       "slug": "옹시미-서울역점-seoul-yongsan",
-      "addr": "서울특별시 마포구 월드컵북로4길 59, 지층 (동교동)",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 85,
-      "grade": "GREEN",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -6950,11 +7152,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 마포구 월드컵북로4길 59, 지층 (동교동)",
-          "business_type": "기타"
+          "status": "unknown",
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -6999,14 +7199,14 @@
     {
       "name": "수라면가",
       "slug": "수라면가-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 95, 지하2층 B260호 (한강로2가, 래미안용산 더 센트럴)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -7027,23 +7227,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2026-03-24",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 95, 지하2층 B260호 (한강로2가, 래미안용산 더 센트럴)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "기마이",
       "slug": "기마이-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로48길 17-3 (한강로2가,(지상1층))",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 11.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -7064,9 +7266,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로48길 17-3 (한강로2가,(지상1층))",
+          "business_type": "한식"
         }
       }
     },
@@ -7147,14 +7351,14 @@
     {
       "name": "나무와",
       "slug": "나무와-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 이촌로75길 12 (이촌동,(지상2층))",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 12.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -7175,23 +7379,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이촌로75길 12 (이촌동,(지상2층))",
+          "business_type": "까페"
         }
       }
     },
     {
       "name": "쟈니덤플링",
       "slug": "쟈니덤플링-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 보광로59길 5, 3층 (이태원동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 12.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -7212,23 +7418,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 보광로59길 5, 3층 (이태원동)",
+          "business_type": "중국식"
         }
       }
     },
     {
       "name": "하베스트남산",
       "slug": "하베스트남산-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 소월로44가길 7 (이태원동, 258-202 지상2층 )",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 13.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -7249,9 +7457,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 소월로44가길 7 (이태원동, 258-202 지상2층 )",
+          "business_type": "까페"
         }
       }
     },
@@ -7295,14 +7505,14 @@
     {
       "name": "파브리키친",
       "slug": "파브리키친-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로15길 23-6, 1층 (한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 14.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -7323,23 +7533,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2026-07-15",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로15길 23-6, 1층 (한강로3가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "주상",
       "slug": "주상-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로52길 25-5, 요한빌딩 지하1층 (한강로2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 14.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -7360,23 +7572,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로52길 25-5, 요한빌딩 지하1층 (한강로2가)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "오봉집 숙대입구점",
       "slug": "오봉집-숙대입구점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로 274, 1층 (남영동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 15.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -7397,23 +7611,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로 274, 1층 (남영동)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "네이버즈",
       "slug": "네이버즈-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 신흥로 99, 지하1층,1층,2층 (용산동2가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 16.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -7434,23 +7650,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 신흥로 99, 지하1층,1층,2층 (용산동2가)",
+          "business_type": "경양식"
         }
       }
     },
     {
       "name": "경성빵공장 카스테라점",
       "slug": "경성빵공장-카스테라점-seoul-yongsan",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로23길 55, 용산역 4층 (한강로3가)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 17.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -7471,16 +7689,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2024-10-17",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로23길 55, 용산역 4층 (한강로3가)",
+          "business_type": "기타"
         }
       }
     },
     {
       "name": "동빙고",
       "slug": "동빙고-seoul-yongsan",
-      "addr": "서울특별시 용산구 장문로 12(동빙고동, 10-8외1필지 남도빌딩 지상1,2층일부)",
+      "addr": "서울특별시 용산구 이촌로 319, 현대아파트 라동 114호 (이촌동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7510,8 +7730,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 이촌로 319, 현대아파트 라동 114호 (이촌동)",
+          "business_type": "한식"
         }
       }
     },

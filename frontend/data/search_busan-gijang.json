@@ -1,7 +1,7 @@
 {
   "region_slug": "busan-gijang",
   "region_name_ko": "기장군",
-  "updated_at": "2027-01-01T14:35:05+09:00",
+  "updated_at": "2027-01-02T06:26:45+09:00",
   "count": 263,
   "source": "식약처 C004 위생등급 보유 식당 (AI 추천·행정처분 매칭 포함)",
   "restaurants": [
@@ -585,8 +585,12 @@
       "hygiene_to": "20281123",
       "hygiene_state": "정상",
       "ai_count": 0,
-      "has_sanction": false,
-      "sanction": null
+      "has_sanction": true,
+      "sanction": {
+        "type": "영업소폐쇄",
+        "date": "20260319",
+        "org": "충청남도 천안시 서북구"
+      }
     },
     {
       "name": "로얄스낵(송정동핫도그)",

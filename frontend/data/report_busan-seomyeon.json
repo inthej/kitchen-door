@@ -1,14 +1,14 @@
 {
   "region_slug": "busan-seomyeon",
   "region_name_ko": "부산진구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 185,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -98,7 +98,7 @@
     {
       "name": "바오하우스",
       "slug": "바오하우스-busan-seomyeon",
-      "addr": null,
+      "addr": "서울특별시 종로구 삼일대로17길 15 (관철동,지상1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -108,8 +108,8 @@
       ],
       "ai_count": 5,
       "mean_rank": 5.2,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -134,9 +134,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 삼일대로17길 15 (관철동,지상1층)",
+          "business_type": "한식"
         }
       }
     },
@@ -2784,14 +2786,14 @@
     {
       "name": "서가앤쿡 부산 서면 삼정타워점",
       "slug": "서가앤쿡-부산-서면-삼정타워점-busan-seomyeon",
-      "addr": null,
+      "addr": "서울특별시 용산구 백범로99길 40, 101동 109호 (한강로2가, 용산 베르디움 프렌즈)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2812,9 +2814,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 백범로99길 40, 101동 109호 (한강로2가, 용산 베르디움 프렌즈)",
+          "business_type": "한식"
         }
       }
     },
@@ -2858,14 +2862,14 @@
     {
       "name": "후토카츠",
       "slug": "후토카츠-busan-seomyeon",
-      "addr": null,
+      "addr": "서울특별시 광진구 동일로24길 98, 2층 (화양동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2886,9 +2890,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 동일로24길 98, 2층 (화양동)",
+          "business_type": "일식"
         }
       }
     },
@@ -3265,14 +3271,14 @@
     {
       "name": "청기와타운 서면점",
       "slug": "청기와타운-서면점-busan-seomyeon",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3293,9 +3299,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
+          "business_type": "한식"
         }
       }
     },
@@ -4009,14 +4017,14 @@
     {
       "name": "시골집",
       "slug": "시골집-busan-seomyeon",
-      "addr": null,
+      "addr": "서울특별시 중구 동호로34길 5-1, 1층 (을지로5가)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -4037,9 +4045,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 중구 동호로34길 5-1, 1층 (을지로5가)",
+          "business_type": "한식"
         }
       }
     },
@@ -5126,14 +5136,14 @@
     {
       "name": "멘지",
       "slug": "멘지-busan-seomyeon",
-      "addr": null,
+      "addr": "서울특별시 광진구 능동로13길 15, 2층 (화양동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -5154,9 +5164,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 광진구 능동로13길 15, 2층 (화양동)",
+          "business_type": "외국음식전문점(인도,태국등)"
         }
       }
     },
@@ -6572,14 +6584,14 @@
     {
       "name": "이네",
       "slug": "이네-busan-seomyeon",
-      "addr": null,
+      "addr": "서울특별시 종로구 돈화문로11나길 26-5, 1층 (익선동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6600,9 +6612,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 종로구 돈화문로11나길 26-5, 1층 (익선동)",
+          "business_type": "한식"
         }
       }
     },
@@ -6795,7 +6809,7 @@
     {
       "name": "사리원냉면",
       "slug": "사리원냉면-busan-seomyeon",
-      "addr": null,
+      "addr": "서울특별시 영등포구 당산동1가 79-5",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6824,8 +6838,10 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 영등포구 당산동1가 79-5",
+          "business_type": "한식"
         }
       }
     },
@@ -6906,14 +6922,14 @@
     {
       "name": "마당쇠 껍데기와 소금구이 (본점)",
       "slug": "마당쇠-껍데기와-소금구이-본점-busan-seomyeon",
-      "addr": null,
+      "addr": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 13.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -6934,9 +6950,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 용산구 한강대로21나길 40 (한강로3가, 40-712 지상1층)",
+          "business_type": "한식"
         }
       }
     },

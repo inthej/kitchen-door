@@ -1,8 +1,8 @@
 {
   "region_slug": "gg-bucheon",
   "region_name_ko": "부천시",
-  "updated_at": "2027-01-01T14:35:05+09:00",
-  "count": 635,
+  "updated_at": "2027-01-02T06:26:45+09:00",
+  "count": 634,
   "source": "식약처 C004 위생등급 보유 식당 (AI 추천·행정처분 매칭 포함)",
   "restaurants": [
     {
@@ -1029,17 +1029,6 @@
       "sanction": null
     },
     {
-      "name": "더벤티카페(theventi coffee)",
-      "addr": "경기도 부천시 오정구 소사로 701(성산빌딩 1층 일부호 원종동)",
-      "hygiene_lv": "적합",
-      "hygiene_from": "20260911",
-      "hygiene_to": "20290910",
-      "hygiene_state": "정상",
-      "ai_count": 0,
-      "has_sanction": false,
-      "sanction": null
-    },
-    {
       "name": "더카페부천뉴코아1층점",
       "addr": "경기도 부천시 원미구 송내대로 239(상동, 1108,1180-1호)",
       "hygiene_lv": "적합",
@@ -1465,8 +1454,12 @@
       "hygiene_to": "20290411",
       "hygiene_state": "정상",
       "ai_count": 0,
-      "has_sanction": false,
-      "sanction": null
+      "has_sanction": true,
+      "sanction": {
+        "type": "영업소폐쇄",
+        "date": "20260319",
+        "org": "충청남도 천안시 서북구"
+      }
     },
     {
       "name": "로고스카페",

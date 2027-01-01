@@ -1,14 +1,14 @@
 {
   "region_slug": "seoul-guro",
   "region_name_ko": "구로구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 47,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
@@ -96,15 +96,15 @@
     {
       "name": "만족오향족발 구로디지털역점",
       "slug": "만족오향족발-구로디지털역점-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 디지털로32길 97-16 (구로동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -126,9 +126,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 디지털로32길 97-16 (구로동)",
+          "business_type": "한식"
         }
       }
     },
@@ -248,14 +250,14 @@
     {
       "name": "문전성시",
       "slug": "문전성시-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 디지털로32길 87, 1층 (구로동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -276,23 +278,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 디지털로32길 87, 1층 (구로동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "브런치빈 신도림점",
       "slug": "브런치빈-신도림점-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 경인로67길 23, 3층 310호 (신도림동, 신도림2차푸르지오)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -313,9 +317,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 경인로67길 23, 3층 310호 (신도림동, 신도림2차푸르지오)",
+          "business_type": "패밀리레스트랑"
         }
       }
     },
@@ -359,14 +365,14 @@
     {
       "name": "복성루 샤부샤부성",
       "slug": "복성루-샤부샤부성-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 디지털로32길 97-27 (구로동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -387,23 +393,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 디지털로32길 97-27 (구로동)",
+          "business_type": "호프/통닭"
         }
       }
     },
     {
       "name": "진미명가",
       "slug": "진미명가-seoul-guro",
-      "addr": "서울특별시 마포구 홍익로3길 15 (서교동)",
+      "addr": "서울특별시 구로구 도림로 49-3 (구로동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -424,10 +432,10 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
+          "address": "서울특별시 구로구 도림로 49-3 (구로동)",
           "business_type": "한식"
         }
       }
@@ -435,14 +443,14 @@
     {
       "name": "씨즐",
       "slug": "씨즐-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 경인로63길 11, 신도림 크라운빌2 오피스텔 1층 110,111호 (신도림동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -463,9 +471,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 경인로63길 11, 신도림 크라운빌2 오피스텔 1층 110,111호 (신도림동)",
+          "business_type": "경양식"
         }
       }
     },
@@ -694,14 +704,14 @@
     {
       "name": "부대찌개대사관 구로디지털본점",
       "slug": "부대찌개대사관-구로디지털본점-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 디지털로33길 12, 104호 (구로동, 우림이비지센터 2차)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -722,23 +732,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 디지털로33길 12, 104호 (구로동, 우림이비지센터 2차)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "호코 구로직영점",
       "slug": "호코-구로직영점-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 디지털로 272, 한신아이티타워 1층 109-2호 (구로동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -759,9 +771,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 디지털로 272, 한신아이티타워 1층 109-2호 (구로동)",
+          "business_type": "일식"
         }
       }
     },
@@ -805,14 +819,14 @@
     {
       "name": "야끼니꾸 춘센 신도림",
       "slug": "야끼니꾸-춘센-신도림-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 공원로8길 11, 삼운빌딩 1층 (구로동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -833,9 +847,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 공원로8길 11, 삼운빌딩 1층 (구로동)",
+          "business_type": "기타"
         }
       }
     },
@@ -879,14 +895,14 @@
     {
       "name": "봉카츠",
       "slug": "봉카츠-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 디지털로33길 55, 이앤씨벤처드림타워2차 1층 104호 (구로동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -907,23 +923,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 디지털로33길 55, 이앤씨벤처드림타워2차 1층 104호 (구로동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "솔솥 구로지밸리점",
       "slug": "솔솥-구로지밸리점-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 디지털로 300, 지밸리비즈플라자 2층 8호 (구로동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -944,16 +962,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 디지털로 300, 지밸리비즈플라자 2층 8호 (구로동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "박정미 닭갈비",
       "slug": "박정미-닭갈비-seoul-guro",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -982,24 +1002,22 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "소담촌 구로역점",
       "slug": "소담촌-구로역점-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 구로중앙로 134, 지상2층 (구로동, 신구로자이나인스에비뉴)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1020,9 +1038,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 구로중앙로 134, 지상2층 (구로동, 신구로자이나인스에비뉴)",
+          "business_type": "한식"
         }
       }
     },
@@ -1103,14 +1123,14 @@
     {
       "name": "구로한우정육식당",
       "slug": "구로한우정육식당-seoul-guro",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 구로구 디지털로 288, 대륭포스트타워1차 1층 102, 102-1호 (구로동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1131,10 +1151,10 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "address": "서울특별시 구로구 디지털로 288, 대륭포스트타워1차 1층 102, 102-1호 (구로동)",
           "business_type": "한식"
         }
       }
@@ -1179,14 +1199,14 @@
     {
       "name": "라꾸긴",
       "slug": "라꾸긴-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 가마산로 268 (구로동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1207,9 +1227,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 가마산로 268 (구로동)",
+          "business_type": "일식"
         }
       }
     },
@@ -1366,14 +1388,14 @@
     {
       "name": "무니골식당",
       "slug": "무니골식당-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 구로동로28길 17, 1층 (구로동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1394,9 +1416,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 구로동로28길 17, 1층 (구로동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1478,14 +1502,14 @@
     {
       "name": "샤브올데이 서울고척점",
       "slug": "샤브올데이-서울고척점-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 경인로 393-7, 일이삼전자타운 1층 101~102, 120~124, 141~144 제외호 (고척동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1506,23 +1530,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 경인로 393-7, 일이삼전자타운 1층 101~102, 120~124, 141~144 제외호 (고척동)",
+          "business_type": "뷔페식"
         }
       }
     },
     {
       "name": "얌샘김밥",
       "slug": "얌샘김밥-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 구일로10길 27, SK허브수 B동 109호 (구로동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 11.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1543,9 +1569,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 구일로10길 27, SK허브수 B동 109호 (구로동)",
+          "business_type": "분식"
         }
       }
     },
@@ -1663,14 +1691,14 @@
     {
       "name": "쿠우쿠우 구로점",
       "slug": "쿠우쿠우-구로점-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 중앙로1길 36, 2001아울렛 3동 7층 (고척동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 15.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1691,23 +1719,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 중앙로1길 36, 2001아울렛 3동 7층 (고척동)",
+          "business_type": "패밀리레스트랑"
         }
       }
     },
     {
       "name": "청이",
       "slug": "청이-seoul-guro",
-      "addr": null,
+      "addr": "서울특별시 구로구 경인로47길 50 (고척동, 2층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 16.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1728,9 +1758,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 구로구 경인로47길 50 (고척동, 2층)",
+          "business_type": "중국식"
         }
       }
     },

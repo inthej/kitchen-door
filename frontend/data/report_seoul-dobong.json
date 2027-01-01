@@ -1,28 +1,28 @@
 {
   "region_slug": "seoul-dobong",
   "region_name_ko": "도봉구",
-  "updated_at": "2027-01-01T20:37:31+09:00",
+  "updated_at": "2027-01-02T06:26:06+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 45,
   "source_counts": {
     "mfds_i2630": 2433,
     "mfds_c004": 47658,
-    "localdata": 340
+    "localdata": 1855
   },
   "restaurants": [
     {
       "name": "산아래주막",
       "slug": "산아래주막-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉산길 65-17, 바동 지상1층 68호 (도봉동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -44,9 +44,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉산길 65-17, 바동 지상1층 68호 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
@@ -209,15 +211,15 @@
     {
       "name": "무수옥",
       "slug": "무수옥-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉로165길 15 (도봉동,(지하1층,지상1층))",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 2,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -239,24 +241,26 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로165길 15 (도봉동,(지하1층,지상1층))",
+          "business_type": "식육(숯불구이)"
         }
       }
     },
     {
       "name": "메종드쌍문",
       "slug": "메종드쌍문-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 해등로 158-1, 1층 (쌍문동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
       ],
       "ai_count": 2,
       "mean_rank": 9.5,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -278,9 +282,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 해등로 158-1, 1층 (쌍문동)",
+          "business_type": "기타"
         }
       }
     },
@@ -363,14 +369,14 @@
     {
       "name": "도봉산두부",
       "slug": "도봉산두부-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉산길 73, 라동 1층 60,61호 (도봉동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -391,23 +397,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉산길 73, 라동 1층 60,61호 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "엄마손가마솥순두부",
       "slug": "엄마손가마솥순두부-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉산4가길 10 (도봉동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -428,23 +436,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉산4가길 10 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "화통소금구이",
       "slug": "화통소금구이-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 노해로67길 2 (창동,지상1층 북측)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -465,16 +475,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 노해로67길 2 (창동,지상1층 북측)",
+          "business_type": "식육(숯불구이)"
         }
       }
     },
     {
       "name": "정성고등어 쌍문점",
       "slug": "정성고등어-쌍문점-seoul-dobong",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -503,10 +515,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -587,14 +597,14 @@
     {
       "name": "태림산채정식",
       "slug": "태림산채정식-seoul-dobong",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 도봉구 노해로60길 32 (쌍문동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -615,10 +625,10 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "address": "서울특별시 도봉구 노해로60길 32 (쌍문동)",
           "business_type": "한식"
         }
       }
@@ -626,14 +636,14 @@
     {
       "name": "목포홍탁",
       "slug": "목포홍탁-seoul-dobong",
-      "addr": "서울특별시 마포구 고산7길 23 (노고산동, 1층)",
+      "addr": "서울특별시 도봉구 방학로6길 28, 1층 102호 (방학동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -654,10 +664,10 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 마포구 고산7길 23 (노고산동, 1층)",
+          "address": "서울특별시 도봉구 방학로6길 28, 1층 102호 (방학동)",
           "business_type": "한식"
         }
       }
@@ -776,14 +786,14 @@
     {
       "name": "임사부중화요리몽콕 창동점",
       "slug": "임사부중화요리몽콕-창동점-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉로136가길 4, 109호 (창동, 창동리더스빌딩)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -804,23 +814,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로136가길 4, 109호 (창동, 창동리더스빌딩)",
+          "business_type": "김밥(도시락)"
         }
       }
     },
     {
       "name": "손짱카레",
       "slug": "손짱카레-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도당로29길 16 (방학동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -841,23 +853,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도당로29길 16 (방학동)",
+          "business_type": "일식"
         }
       }
     },
     {
       "name": "콩사랑두부",
       "slug": "콩사랑두부-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉산4길 10, 지하1,지상2,3층 (도봉동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -878,9 +892,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉산4길 10, 지하1,지상2,3층 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
@@ -924,7 +940,7 @@
     {
       "name": "섭생정식 창동본점",
       "slug": "섭생정식-창동본점-seoul-dobong",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -953,24 +969,22 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
     {
       "name": "태능칼국수집",
       "slug": "태능칼국수집-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉로164길 16-1, 1층 (도봉동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -991,9 +1005,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로164길 16-1, 1층 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1074,7 +1090,7 @@
     {
       "name": "자매식당",
       "slug": "자매식당-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉로156길 13, 1층 (도봉동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1103,22 +1119,24 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로156길 13, 1층 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "황금정원",
       "slug": "황금정원-seoul-dobong",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": "서울특별시 도봉구 방학로 312 (방학동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1139,10 +1157,10 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "status": "ok",
+          "detail": "영업/정상",
           "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "address": "서울특별시 도봉구 방학로 312 (방학동)",
           "business_type": "한식"
         }
       }
@@ -1150,14 +1168,14 @@
     {
       "name": "빕스 방학점",
       "slug": "빕스-방학점-seoul-dobong",
-      "addr": "서울특별시 도봉구 도봉로 684(방학역 모비우스스퀘어 9층 방학동)",
+      "addr": "서울특별시 도봉구 도봉로 684, 방학역 모비우스스퀘어 9층 (방학동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1179,9 +1197,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로 684, 방학역 모비우스스퀘어 9층 (방학동)",
+          "business_type": "패밀리레스트랑"
         }
       }
     },
@@ -1225,14 +1245,14 @@
     {
       "name": "삼오집",
       "slug": "삼오집-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 도봉로165길 6, 지상1층 (도봉동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1253,9 +1273,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로165길 6, 지상1층 (도봉동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1299,14 +1321,14 @@
     {
       "name": "산도토리임자탕",
       "slug": "산도토리임자탕-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 덕릉로60길 13 (창동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1327,9 +1349,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 덕릉로60길 13 (창동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1410,14 +1434,14 @@
     {
       "name": "일심해장국",
       "slug": "일심해장국-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 방학로 204 (방학동,지상1층)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1438,23 +1462,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 방학로 204 (방학동,지상1층)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "애슐리퀸즈 창동씨드큐브점",
       "slug": "애슐리퀸즈-창동씨드큐브점-seoul-dobong",
-      "addr": "서울특별시 도봉구 마들로13길 61(씨드큐브 창동 3층 301-1,2호 창동)",
+      "addr": "서울특별시 도봉구 마들로13길 61, 씨드큐브 창동 3층 301-1,2호 (창동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1476,23 +1502,25 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 마들로13길 61, 씨드큐브 창동 3층 301-1,2호 (창동)",
+          "business_type": "뷔페식"
         }
       }
     },
     {
       "name": "요리왕",
       "slug": "요리왕-seoul-dobong",
-      "addr": null,
+      "addr": "서울특별시 도봉구 덕릉로59마길 18 (창동,(지상1층))",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1513,9 +1541,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 덕릉로59마길 18 (창동,(지상1층))",
+          "business_type": "중국식"
         }
       }
     },
@@ -1559,14 +1589,14 @@
     {
       "name": "담가화로구이 창동점",
       "slug": "담가화로구이-창동점-seoul-dobong",
-      "addr": "서울특별시 도봉구 도봉로 604(에이치큐브병원 1층 창동)",
+      "addr": "서울특별시 도봉구 도봉로 604, 에이치큐브병원 1층 (창동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1588,16 +1618,18 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "공식 영업 정보를 찾지 못했어요",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 도봉구 도봉로 604, 에이치큐브병원 1층 (창동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "섭생정식",
       "slug": "섭생정식-seoul-dobong",
-      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1626,10 +1658,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1673,7 +1703,7 @@
     {
       "name": "목포항회센터",
       "slug": "목포항회센터-seoul-dobong",
-      "addr": "서울특별시 마포구 고산7길 23 (노고산동, 1층)",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1702,10 +1732,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
-          "source": "행정안전부 공공데이터",
-          "address": "서울특별시 마포구 고산7길 23 (노고산동, 1층)",
-          "business_type": "한식"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     }

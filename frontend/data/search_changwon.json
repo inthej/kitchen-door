@@ -1,7 +1,7 @@
 {
   "region_slug": "changwon",
   "region_name_ko": "창원시",
-  "updated_at": "2027-01-01T14:35:05+09:00",
+  "updated_at": "2027-01-02T06:26:45+09:00",
   "count": 684,
   "source": "식약처 C004 위생등급 보유 식당 (AI 추천·행정처분 매칭 포함)",
   "restaurants": [
@@ -4930,8 +4930,12 @@
       "hygiene_to": "20281015",
       "hygiene_state": "정상",
       "ai_count": 0,
-      "has_sanction": false,
-      "sanction": null
+      "has_sanction": true,
+      "sanction": {
+        "type": "영업소폐쇄",
+        "date": "20250416",
+        "org": "경기도 양주시"
+      }
     },
     {
       "name": "오렌지덕(orange duck)",
