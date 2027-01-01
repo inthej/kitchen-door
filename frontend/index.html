@@ -758,17 +758,59 @@
     border: 4px solid var(--door-shadow);
     border-radius: 80px 80px 10px 10px;
     transform-origin: left center;
-    animation: doorOpen 0.9s cubic-bezier(0.5, 0, 0.3, 1) forwards;
     box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    transform: perspective(600px) rotateY(0deg);
+  }
+  .door-panel.knocking {
+    animation: doorKnock 0.7s cubic-bezier(.36,.07,.19,.97) both;
+  }
+  .door-panel.opening {
+    animation: doorOpen 0.9s cubic-bezier(0.5, 0, 0.3, 1) forwards;
   }
   .door-panel::after {
     content: ""; position: absolute; right: 16px; top: 140px;
     width: 10px; height: 10px; border-radius: 50%;
     background: #FFD166; box-shadow: 0 0 0 3px var(--door-shadow);
   }
+  /* 노크 — 문이 좌우로 '똑똑똑' 3번 미세 흔들림 */
+  @keyframes doorKnock {
+    0%, 100% { transform: perspective(600px) rotateY(0deg) translateX(0); }
+    16%  { transform: perspective(600px) rotateY(-2deg) translateX(-4px); }
+    33%  { transform: perspective(600px) rotateY(0deg) translateX(2px); }
+    50%  { transform: perspective(600px) rotateY(-2deg) translateX(-4px); }
+    66%  { transform: perspective(600px) rotateY(0deg) translateX(2px); }
+    83%  { transform: perspective(600px) rotateY(-2deg) translateX(-4px); }
+  }
   @keyframes doorOpen {
     0% { transform: perspective(600px) rotateY(0deg); }
     100% { transform: perspective(600px) rotateY(-110deg); }
+  }
+  /* 노크 시 울림 파동 — 우측 손잡이 부근에서 방사 */
+  .knock-wave {
+    position: absolute; right: 8px; top: 132px; width: 26px; height: 26px;
+    border-radius: 50%; border: 2px solid #FFD166;
+    opacity: 0; pointer-events: none;
+  }
+  .door-panel.knocking ~ .knock-wave {
+    animation: knockWave 0.7s ease-out both;
+  }
+  @keyframes knockWave {
+    0%   { opacity: 0.9; transform: scale(0.4); }
+    100% { opacity: 0;   transform: scale(2.6); }
+  }
+  /* 노크 텍스트 */
+  .knock-label {
+    position: absolute; left: 50%; bottom: -44px; transform: translateX(-50%);
+    color: #FFD166; font-size: 14px; font-weight: 800; letter-spacing: 0.04em;
+    opacity: 0; white-space: nowrap;
+  }
+  .door-panel.knocking ~ .knock-label {
+    animation: knockLabel 0.7s ease-out both;
+  }
+  @keyframes knockLabel {
+    0% { opacity: 0; transform: translateX(-50%) translateY(4px); }
+    30%, 80% { opacity: 1; transform: translateX(-50%) translateY(0); }
+    100% { opacity: 0; transform: translateX(-50%) translateY(-4px); }
   }
 
   /* ========== 탭 ========== */
@@ -1056,7 +1098,11 @@
 </div>
 
 <div class="door-open-wrap hide" id="door-animate">
-  <div class="door-stage"><div class="door-panel"></div></div>
+  <div class="door-stage">
+    <div class="door-panel"></div>
+    <div class="knock-wave"></div>
+    <div class="knock-label">똑 · 똑 · 똑</div>
+  </div>
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
@@ -1973,14 +2019,31 @@ function openReport(rest, withAnim = true) {
   currentRest = rest;
   const renderFn = () => { renderReport(rest); show("view-report"); updateReportNav(); };
   if (!withAnim) { renderFn(); return; }
+
   const anim = document.getElementById("door-animate");
-  anim.classList.remove("hide");
   const panel = anim.querySelector(".door-panel");
-  panel.style.animation = "none"; void panel.offsetWidth; panel.style.animation = "";
+  anim.classList.remove("hide");
+
+  // 1단계: 노크 (문 흔들림·음파·똑똑똑 라벨)
+  panel.classList.remove("opening", "knocking");
+  void panel.offsetWidth;  // reflow
+  panel.classList.add("knocking");
+
+  // 햅틱 피드백 — 지원 브라우저에서만 (3번 짧게)
+  try { navigator.vibrate?.([30, 80, 30, 80, 30]); } catch {}
+
+  // 2단계: 노크 끝난 뒤 문 열림
+  setTimeout(() => {
+    panel.classList.remove("knocking");
+    void panel.offsetWidth;
+    panel.classList.add("opening");
+  }, 700);
+
+  // 3단계: 문 열림 끝나면 리포트 표시
   setTimeout(() => {
     anim.classList.add("hide");
     renderFn();
-  }, 950);
+  }, 1650);
 }
 
 // 현재 탭(list/search) 기준으로 이전/다음 가게 네비
