@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-mapo",
   "region_name_ko": "마포구",
-  "updated_at": "2027-01-01T14:40:38+09:00",
+  "updated_at": "2027-01-01T15:53:15+09:00",
   "label": "live",
   "count": 70,
   "source_counts": {
@@ -21,8 +21,8 @@
       ],
       "ai_count": 5,
       "mean_rank": 1.8,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -41,14 +41,14 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20260609)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -88,7 +88,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 새창로 8-1 (도화동,1층)",
           "business_type": "호프/통닭"
         }
@@ -130,7 +130,7 @@
         "status": {
           "status": "bad",
           "detail": "폐업 · 폐업일 2025-06-30",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 토정로 312, 마포옥 1층 (용강동)",
           "business_type": "기타"
         }
@@ -158,19 +158,19 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "warn",
-          "detail": "영업정지 (20261217)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "bad",
           "detail": "폐업 · 폐업일 2025-11-04",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
           "business_type": "한식"
         }
@@ -211,8 +211,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -225,8 +225,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 6.33,
-      "score": 60,
-      "grade": "YELLOW",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -243,14 +243,14 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20261002)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 토정로 318 (용강동, 영우빌딩1층일부)",
           "business_type": "한식"
         }
@@ -290,7 +290,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 동교로46길 27, 1,2층 (연남동)",
           "business_type": "한식"
         }
@@ -305,7 +305,7 @@
       ],
       "ai_count": 2,
       "mean_rank": 3.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -318,8 +318,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -330,7 +330,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 마포대로 173 (공덕동, 현대하이엘빌딩B123,124,125,126호)",
           "business_type": "한식"
         }
@@ -344,7 +344,7 @@
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 45,
+      "score": 55,
       "grade": "ORANGE",
       "sections": {
         "ai": {
@@ -356,19 +356,19 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20260319)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -392,19 +392,19 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "warn",
-          "detail": "영업정지 (20270101)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -439,8 +439,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -453,8 +453,8 @@
       ],
       "ai_count": 2,
       "mean_rank": 6.5,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -466,8 +466,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -477,8 +477,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -515,8 +515,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -529,7 +529,7 @@
       ],
       "ai_count": 2,
       "mean_rank": 6.5,
-      "score": 45,
+      "score": 55,
       "grade": "ORANGE",
       "sections": {
         "ai": {
@@ -542,19 +542,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20250711)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -591,8 +591,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -605,8 +605,8 @@
       ],
       "ai_count": 2,
       "mean_rank": 8.5,
-      "score": 60,
-      "grade": "YELLOW",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -623,14 +623,14 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업허가·등록취소 (20260106)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 새창로 6, 1,2층 (도화동)",
           "business_type": "한식"
         }
@@ -668,7 +668,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 방울내로 82 (망원동)",
           "business_type": "한식"
         }
@@ -706,7 +706,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 도화길 29, 1,2층 (도화동)",
           "business_type": "한식"
         }
@@ -744,7 +744,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 와우산로 71, 1,2층 (서교동)",
           "business_type": "한식"
         }
@@ -782,7 +782,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 도화길 29, 1,2층 (도화동)",
           "business_type": "한식"
         }
@@ -820,7 +820,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 도화길 20-4 (도화동, 1층)",
           "business_type": "한식"
         }
@@ -834,8 +834,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -846,8 +846,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -857,8 +857,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -870,7 +870,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -882,8 +882,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -894,7 +894,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 성암로 267 (주)문화방송 지하1층 104,105,106,107호 (상암동)",
           "business_type": "한식"
         }
@@ -932,7 +932,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 독막로 291-5, 지층일부~1층101호 (염리동)",
           "business_type": "기타"
         }
@@ -970,7 +970,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 동교로 162 (서교동)",
           "business_type": "한식"
         }
@@ -1007,8 +1007,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1043,8 +1043,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1056,7 +1056,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -1068,8 +1068,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1080,7 +1080,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 독막로3길 25, 1,2층 (서교동)",
           "business_type": "기타"
         }
@@ -1117,8 +1117,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1154,7 +1154,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 도화길 14-1 (도화동, 1층좌측)",
           "business_type": "분식"
         }
@@ -1192,7 +1192,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 포은로 63, PA63빌딩 2층 202호 (망원동)",
           "business_type": "기타"
         }
@@ -1230,7 +1230,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 독막로 76 (상수동, 1층일부)",
           "business_type": "한식"
         }
@@ -1268,7 +1268,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 도화길 12-3 (도화동)",
           "business_type": "한식"
         }
@@ -1282,7 +1282,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -1294,8 +1294,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1306,7 +1306,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 월드컵북로 173, 1층 (성산동)",
           "business_type": "중국식"
         }
@@ -1343,8 +1343,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1380,7 +1380,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 양화로19길 2, 1층 (동교동)",
           "business_type": "한식"
         }
@@ -1394,8 +1394,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 60,
-      "grade": "YELLOW",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1411,14 +1411,14 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20261002)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 동교로38안길 22, 1층 (연남동)",
           "business_type": "기타"
         }
@@ -1455,8 +1455,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1492,7 +1492,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 도화길 46 (도화동)",
           "business_type": "한식"
         }
@@ -1506,7 +1506,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 5,
+      "score": 30,
       "grade": "RED",
       "sections": {
         "ai": {
@@ -1523,14 +1523,14 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업허가·등록취소 (20260106)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "bad",
           "detail": "폐업 · 폐업일 2025-06-30",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 토정로 312, 마포옥 1층 (용강동)",
           "business_type": "기타"
         }
@@ -1544,7 +1544,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 20,
+      "score": 30,
       "grade": "RED",
       "sections": {
         "ai": {
@@ -1556,19 +1556,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20250718)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "bad",
           "detail": "폐업 · 폐업일 2013-05-03",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 고산7길 23 (노고산동, 1층)",
           "business_type": "한식"
         }
@@ -1606,7 +1606,7 @@
         "status": {
           "status": "bad",
           "detail": "폐업 · 폐업일 2019-03-25",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 마포대로12길 30, 1층 (공덕동)",
           "business_type": "한식"
         }
@@ -1644,7 +1644,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 백범로 18, 미화빌딩 지1층 (노고산동)",
           "business_type": "한식"
         }
@@ -1682,7 +1682,7 @@
         "status": {
           "status": "bad",
           "detail": "폐업 · 폐업일 2012-04-18",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 도화동 159-1 2층",
           "business_type": "한식"
         }
@@ -1696,8 +1696,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -1708,8 +1708,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1719,8 +1719,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1732,8 +1732,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 60,
-      "grade": "YELLOW",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1749,14 +1749,14 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20260609)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 망원로 96 (망원동)",
           "business_type": "한식"
         }
@@ -1794,7 +1794,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 마포대로4가길 54, 지상1층 (마포동)",
           "business_type": "한식"
         }
@@ -1808,7 +1808,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 45,
+      "score": 55,
       "grade": "ORANGE",
       "sections": {
         "ai": {
@@ -1820,19 +1820,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20261002)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1868,7 +1868,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 독막로 311, 재화스퀘어 지하1층 B111호 (염리동)",
           "business_type": "한식"
         }
@@ -1905,8 +1905,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1942,7 +1942,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 마포대로 20 (마포동)",
           "business_type": "중국식"
         }
@@ -1980,7 +1980,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 망원로 82, 1층 (망원동)",
           "business_type": "기타"
         }
@@ -1994,7 +1994,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -2006,8 +2006,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2018,7 +2018,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 양화로6길 57-13, 지1층 (서교동, 동궁빌리지)",
           "business_type": "한식"
         }
@@ -2032,7 +2032,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 45,
+      "score": 55,
       "grade": "ORANGE",
       "sections": {
         "ai": {
@@ -2044,19 +2044,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20261002)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2068,8 +2068,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 75,
-      "grade": "YELLOW",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2080,19 +2080,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20260818)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 백범로31길 7, 근린생활시설(획지1)동 1층 112호 (공덕동, 공덕SK리더스뷰)",
           "business_type": "한식"
         }
@@ -2130,7 +2130,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 성미산로 196 (연남동, 상암빌딩1층일부)",
           "business_type": "중국식"
         }
@@ -2168,7 +2168,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 포은로8길 22, 1층 (망원동)",
           "business_type": "기타"
         }
@@ -2205,8 +2205,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2242,7 +2242,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 어울마당로 136-16 (서교동, 지하1층)",
           "business_type": "까페"
         }
@@ -2280,7 +2280,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 월드컵북로 233 (성산동, 시영상가 215호)",
           "business_type": "한식"
         }
@@ -2318,7 +2318,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 홍익로 13-4 (서교동)",
           "business_type": "기타"
         }
@@ -2332,7 +2332,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -2344,8 +2344,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2356,7 +2356,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 만리재로 19, 공덕시장 1층 (공덕동)",
           "business_type": "한식"
         }
@@ -2393,8 +2393,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2430,7 +2430,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 월드컵북로4길 59, 지층 (동교동)",
           "business_type": "기타"
         }
@@ -2468,7 +2468,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 도화2길 3 (도화동,1층)",
           "business_type": "한식"
         }
@@ -2505,8 +2505,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2518,8 +2518,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 75,
-      "grade": "YELLOW",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2530,19 +2530,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (폐업(자진))",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20250109)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 잔다리로6길 36, 동천빌딩 2,3층 (서교동)",
           "business_type": "한식"
         }
@@ -2580,7 +2580,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 토정로9길 2, 6,7층 (상수동)",
           "business_type": "한식"
         }
@@ -2618,7 +2618,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 백범로 170, 101동 1층 (공덕동, 공덕더샵아파트)",
           "business_type": "한식"
         }
@@ -2632,8 +2632,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 13.0,
-      "score": 60,
-      "grade": "YELLOW",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2649,14 +2649,14 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20250109)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 마포대로16길 9, 1,2층 (아현동)",
           "business_type": "한식"
         }

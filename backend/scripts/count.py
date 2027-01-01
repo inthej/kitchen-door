@@ -950,8 +950,9 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
                 idx.setdefault(n, []).append(row)
         return idx
 
-    i2630_idx = index_by_name(i2630, MFDS_FIELDS["I2630"]["name"])
-    c004_idx = index_by_name(c004, MFDS_FIELDS["C004"]["name"])
+    # 전국 인덱스 (지역 매핑 없는 경우 fallback) + 이름 인덱스 (LOCALDATA 만)
+    i2630_idx_all = index_by_name(i2630, MFDS_FIELDS["I2630"]["name"])
+    c004_idx_all = index_by_name(c004, MFDS_FIELDS["C004"]["name"])
     ld_idx = index_by_name(localdata, "BPLC_NM")
 
     def best(norm: str, names: list[str], threshold: int = 85) -> dict | None:
@@ -962,11 +963,27 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
             return hit[0]
         return None
 
+    def region_scoped_idx(rows: list[dict], name_field: str, addr_field: str, keywords: list[str]) -> dict[str, list[dict]]:
+        """현재 지역 주소(prefix)에 해당하는 식당만 이름 인덱스로 구성."""
+        if not keywords:
+            return index_by_name(rows, name_field)
+        filtered = [r for r in rows if any((r.get(addr_field) or "").startswith(k) for k in keywords)]
+        return index_by_name(filtered, name_field)
+
     # 지역별 엔티티 수집 및 점수 계산
     now_iso = dt.datetime.now(dt.UTC).astimezone(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="seconds")
     for region_slug in region_slugs:
         region_meta = genrank["regions"].get(region_slug, {})
         results = genrank["results"].get(region_slug, {}).get("results", [])
+
+        # 지역 주소 범위 내로 위생등급·처분 인덱스 좁힘 — 타 지역 동명 가게 오매칭 방지
+        region_keywords = REGION_ADDR_KEYWORDS.get(region_slug, [])
+        if region_keywords:
+            c004_idx = region_scoped_idx(c004, MFDS_FIELDS["C004"]["name"], MFDS_FIELDS["C004"]["addr"], region_keywords)
+            i2630_idx = region_scoped_idx(i2630, MFDS_FIELDS["I2630"]["name"], MFDS_FIELDS["I2630"]["addr"], region_keywords)
+        else:
+            c004_idx = c004_idx_all
+            i2630_idx = i2630_idx_all
 
         # 엔티티별로 어떤 질문·모델·추천 횟수 집계
         entities: dict[str, dict] = {}

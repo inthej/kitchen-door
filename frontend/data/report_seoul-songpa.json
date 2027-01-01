@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-songpa",
   "region_name_ko": "송파구",
-  "updated_at": "2027-01-01T14:40:38+09:00",
+  "updated_at": "2027-01-01T15:53:15+09:00",
   "label": "live",
   "count": 72,
   "source_counts": {
@@ -21,8 +21,8 @@
       ],
       "ai_count": 5,
       "mean_rank": 2.2,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -36,8 +36,8 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -47,8 +47,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -62,8 +62,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 3.33,
-      "score": 75,
-      "grade": "YELLOW",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -76,19 +76,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20250711)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 송파대로49길 64, 101호 (석촌동, 레이크캐슬)",
           "business_type": "한식"
         }
@@ -104,7 +104,7 @@
       ],
       "ai_count": 3,
       "mean_rank": 3.67,
-      "score": 20,
+      "score": 30,
       "grade": "RED",
       "sections": {
         "ai": {
@@ -118,19 +118,19 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20250711)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "bad",
           "detail": "폐업 · 폐업일 2022-06-23",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 송파대로22길 11, 1,2층 (문정동)",
           "business_type": "한식"
         }
@@ -170,7 +170,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 삼학사로 71, 1,2층 (삼전동)",
           "business_type": "한식"
         }
@@ -185,7 +185,7 @@
       ],
       "ai_count": 2,
       "mean_rank": 2.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -198,8 +198,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -210,7 +210,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 송파대로47길 1, 동보빌딩 1층 (석촌동)",
           "business_type": "기타"
         }
@@ -224,7 +224,7 @@
       ],
       "ai_count": 2,
       "mean_rank": 2.5,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -236,8 +236,8 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -248,7 +248,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 위례성대로 48, 반도빌딩 1층 102호 (방이동)",
           "business_type": "한식"
         }
@@ -287,8 +287,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -301,7 +301,7 @@
       ],
       "ai_count": 2,
       "mean_rank": 8.0,
-      "score": 45,
+      "score": 55,
       "grade": "ORANGE",
       "sections": {
         "ai": {
@@ -314,19 +314,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20250711)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -362,7 +362,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 강남구 광평로 205 (수서동)",
           "business_type": "한식"
         }
@@ -388,19 +388,19 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "warn",
-          "detail": "영업정지 (20261217)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "bad",
           "detail": "폐업 · 폐업일 2025-11-04",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
           "business_type": "한식"
         }
@@ -414,7 +414,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -426,8 +426,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -438,7 +438,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 가락로 98, 림스빌딩 1층 (석촌동)",
           "business_type": "일식"
         }
@@ -452,8 +452,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -464,8 +464,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -475,8 +475,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -512,7 +512,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 오금로18길 5, 1층 101호 (송파동)",
           "business_type": "외국음식전문점(인도,태국등)"
         }
@@ -550,7 +550,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 위례성대로 92 (방이동,1층)",
           "business_type": "한식"
         }
@@ -564,8 +564,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -581,14 +581,14 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20260515)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -600,7 +600,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -612,8 +612,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -624,7 +624,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 송이로23길 4, 티제이빌딩 1층 (가락동)",
           "business_type": "한식"
         }
@@ -661,8 +661,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -697,8 +697,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -734,7 +734,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 오금로16길 10-8, 1층 101호 (송파동)",
           "business_type": "일식"
         }
@@ -772,7 +772,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 송파대로28길 32, 101,102,103,105-1,213,214,215호 (가락동, 현진올림피아OP)",
           "business_type": "한식"
         }
@@ -809,8 +809,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -822,7 +822,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -834,8 +834,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -846,7 +846,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 석촌호수로 204, 지상1,2층 (석촌동)",
           "business_type": "한식"
         }
@@ -883,8 +883,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -896,7 +896,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 45,
+      "score": 55,
       "grade": "ORANGE",
       "sections": {
         "ai": {
@@ -908,19 +908,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20250109)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -956,7 +956,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 올림픽로 300, 롯데백화점 에비뉴엘 월드타워점 6층 (신천동)",
           "business_type": "중국식"
         }
@@ -994,7 +994,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 백제고분로41길 12-9, 1.2층 (송파동)",
           "business_type": "중국식"
         }
@@ -1008,8 +1008,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -1020,8 +1020,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1031,8 +1031,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1044,8 +1044,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -1056,8 +1056,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1067,8 +1067,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1103,8 +1103,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1140,7 +1140,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 오금로13길 6, 지상1층 (방이동)",
           "business_type": "한식"
         }
@@ -1154,7 +1154,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 5,
+      "score": 30,
       "grade": "RED",
       "sections": {
         "ai": {
@@ -1171,14 +1171,14 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20260121)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "bad",
           "detail": "폐업 · 폐업일 2014-07-21",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 올림픽로 145, 지하1층 A-59호 (잠실동, 리센츠상가 )",
           "business_type": "기타"
         }
@@ -1216,7 +1216,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 올림픽로 300, 롯데월드몰 6층 (신천동)",
           "business_type": "한식"
         }
@@ -1254,7 +1254,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 백제고분로42길 6-24, 1층 (송파동)",
           "business_type": "한식"
         }
@@ -1292,7 +1292,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 백제고분로45길 23, 1층 (송파동)",
           "business_type": "일식"
         }
@@ -1329,8 +1329,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1365,8 +1365,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1378,7 +1378,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 45,
+      "score": 55,
       "grade": "ORANGE",
       "sections": {
         "ai": {
@@ -1390,19 +1390,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20250808)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1437,8 +1437,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1474,7 +1474,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 위례광장로 290, 상가동 1층 107호 (장지동, 위례중앙푸르지오2단지)",
           "business_type": "한식"
         }
@@ -1512,7 +1512,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 양재대로71길 28-22 (방이동)",
           "business_type": "기타"
         }
@@ -1526,8 +1526,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 75,
-      "grade": "YELLOW",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -1538,19 +1538,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20261002)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 백제고분로33길 16, 1층 102호 (석촌동)",
           "business_type": "한식"
         }
@@ -1564,8 +1564,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -1576,8 +1576,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1587,8 +1587,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1623,8 +1623,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1636,7 +1636,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -1648,8 +1648,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1660,7 +1660,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 가락로 114, 신우빌딩 1층 102호 (석촌동)",
           "business_type": "한식"
         }
@@ -1698,7 +1698,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 동남로18길 40 (가락동, 103.104.118.120호)",
           "business_type": "분식"
         }
@@ -1712,7 +1712,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -1724,8 +1724,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1736,7 +1736,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 백제고분로45길 36, 1층 (송파동)",
           "business_type": "한식"
         }
@@ -1750,8 +1750,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -1762,8 +1762,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1773,8 +1773,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1809,8 +1809,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1822,7 +1822,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -1834,8 +1834,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1846,7 +1846,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 잠실로 209, KT송파타워 지하1층 B105호 (신천동)",
           "business_type": "일식"
         }
@@ -1860,7 +1860,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -1872,8 +1872,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1884,7 +1884,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 송이로17길 60, 지상1층 (가락동)",
           "business_type": "한식"
         }
@@ -1922,7 +1922,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 백제고분로41길 10, 지상1층 (송파동)",
           "business_type": "한식"
         }
@@ -1959,8 +1959,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -1995,8 +1995,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2008,8 +2008,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -2020,8 +2020,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2031,8 +2031,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2044,7 +2044,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -2056,8 +2056,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2068,7 +2068,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 백제고분로40길 35-15, 1층 (석촌동)",
           "business_type": "중국식"
         }
@@ -2082,7 +2082,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -2094,8 +2094,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2106,7 +2106,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 위례성대로 48, 반도빌딩 1층 102호 (방이동)",
           "business_type": "한식"
         }
@@ -2143,8 +2143,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2156,8 +2156,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 45,
-      "grade": "ORANGE",
+      "score": 30,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -2168,8 +2168,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2180,7 +2180,7 @@
         "status": {
           "status": "bad",
           "detail": "폐업 · 폐업일 1998-08-18",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 마천동 301-5",
           "business_type": "한식"
         }
@@ -2194,7 +2194,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 8.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -2206,8 +2206,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2218,7 +2218,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 송파대로43길 15, 1층 (석촌동)",
           "business_type": "한식"
         }
@@ -2255,8 +2255,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2268,7 +2268,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 100,
+      "score": 85,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -2280,8 +2280,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2292,7 +2292,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 가락로 114, 신우빌딩 1층 102호 (석촌동)",
           "business_type": "한식"
         }
@@ -2306,8 +2306,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 9.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -2318,8 +2318,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2329,8 +2329,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2342,7 +2342,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 5,
+      "score": 30,
       "grade": "RED",
       "sections": {
         "ai": {
@@ -2359,14 +2359,14 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20260317)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "bad",
           "detail": "폐업 · 폐업일 2022-12-26",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 가락로 259, 1층 103호 (방이동, 금성빌라)",
           "business_type": "한식"
         }
@@ -2380,8 +2380,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -2392,8 +2392,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2403,8 +2403,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2416,8 +2416,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 10.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -2428,8 +2428,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2439,8 +2439,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2476,7 +2476,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 잠실로 209, KT송파타워 지하1층 108호 (신천동)",
           "business_type": "복어취급"
         }
@@ -2513,8 +2513,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2549,8 +2549,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2562,8 +2562,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 12.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -2579,14 +2579,14 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "bad",
-          "detail": "영업소폐쇄 (20260515)",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2622,7 +2622,7 @@
         "status": {
           "status": "ok",
           "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
+          "source": "행정안전부 공공데이터",
           "address": "서울특별시 송파구 송파대로 345, 근린생활시설1A동 1056호 (가락동, 헬리오시티)",
           "business_type": "분식"
         }
@@ -2659,8 +2659,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     },
@@ -2672,8 +2672,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 15.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -2684,8 +2684,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "ok_low",
-          "detail": "위생등급 '적합' (정상)",
+          "status": "unknown",
+          "detail": "위생등급 미지정",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2695,8 +2695,8 @@
         },
         "status": {
           "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "detail": "공식 영업 정보를 찾지 못했어요",
+          "source": "행정안전부 공공데이터"
         }
       }
     }
