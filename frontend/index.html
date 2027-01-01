@@ -1505,7 +1505,15 @@ async function goList() {
     }
     listVisibleCount = 30;  // 지역 바뀌면 리셋
     renderList();
-    // 탭 배지 — 맞은편 탭 개수를 미리 프리페치해서 표시
+    // 탭 배지 — 현재 탭(AI) + 맞은편 탭(위생) 둘 다 현재 지역 기준으로 갱신
+    ["tab-ai-badge","tab-ai-badge2"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = currentReport?.count ?? currentReport?.restaurants?.length ?? 0;
+    });
+    ["tab-search-badge","tab-search-badge2"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = 0;  // 프리페치 오기 전 초기화 (이전 지역 수 잔상 제거)
+    });
     if (currentRegion.search_file) {
       fetchJSON(`./data/${currentRegion.search_file}`).then(s => {
         ["tab-search-badge","tab-search-badge2"].forEach(id => {
@@ -1574,12 +1582,21 @@ async function goSearch() {
     }
     searchVisibleCount = 30;  // 지역 바뀌면 리셋
     renderSearch();
-    // 반대 탭 프리페치
+    // 탭 배지 — 현재 탭(위생) + 맞은편 탭(AI) 둘 다 현재 지역 기준으로 갱신
+    const s = window._currentSearch;
+    ["tab-search-badge","tab-search-badge2"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = s?.count ?? s?.restaurants?.length ?? 0;
+    });
+    ["tab-ai-badge","tab-ai-badge2"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = 0;  // 프리페치 오기 전 초기화 (이전 지역 수 잔상 제거)
+    });
     if (currentRegion.report_file) {
       fetchJSON(`./data/${currentRegion.report_file}`).then(r => {
         ["tab-ai-badge","tab-ai-badge2"].forEach(id => {
           const el = document.getElementById(id);
-          if (el) el.textContent = r?.count || 0;
+          if (el) el.textContent = r?.count ?? r?.restaurants?.length ?? 0;
         });
       }).catch(() => {});
     }
