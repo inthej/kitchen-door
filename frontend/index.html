@@ -1336,7 +1336,7 @@ function renderRegionGrid() {
   //  없으면 실제 데이터 기반 (강원·충청·전라·경상)
   let displayList;
   if (cityMeta.fixed) {
-    // fixed 리스트 기준 (시군구만). '전체' 칩은 혼동 있어 제거 — 광역시 sido slug 데이터 는 숨김.
+    // 시군구만 — '전체' 칩 없음 (구 25개가 이미 보이므로 중복)
     displayList = cityMeta.fixed.map(([slug, name, hint]) => ({ slug, name, hint, dataEntry: dataMap.get(slug) }));
   } else {
     // fixed 없는 시도 (강원·충청 etc 실제로 fixed 있음, fallback 만 — sido 칩 숨김)

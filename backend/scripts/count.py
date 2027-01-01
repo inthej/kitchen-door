@@ -1095,17 +1095,9 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
         grand_verified += v
         per_region_stats[slug] = {"total": len(rs), "ghost": g, "verified": v}
 
-    # 광역시도 level 측정 없는 서울·경기만 시군구 합쳐 가상 '전체' (강원/충청/전라/경상은 GenRank 에 부분만 있어 오해 소지 — 미제공)
-    virtual_sido_groups = {
-        "seoul-all": {
-            "name_ko": "서울 전체",
-            "match": lambda s: s.startswith("seoul-") and s != "seoul-all",
-        },
-        "gg-all": {
-            "name_ko": "경기 전체",
-            "match": lambda s: s.startswith("gg-") and s != "gg-all",
-        },
-    }
+    # 가상 '전체' 합산 리포트 — 현재 비활성 (구 리스트 만으로 충분, 혼동 방지)
+    # 나중에 필요하면 seoul-all / gg-all 다시 활성화.
+    virtual_sido_groups = {}
     virtual_slugs = []
     for vslug, meta in virtual_sido_groups.items():
         child_slugs = [s for s in region_slugs if meta["match"](s)]
@@ -1168,13 +1160,13 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
         }
         for slug in region_slugs
     ]
-    # 가상 sido (seoul-all, gg-all) 추가 — 검색 인덱스는 없음
+    # 가상 sido (seoul-all, gg-all) — 검색 인덱스도 합산해서 만듦
     for vslug, vname in virtual_slugs:
         region_entries.append({
             "slug": vslug,
             "name_ko": vname,
             "report_file": f"report_{vslug}.json",
-            "search_file": None,
+            "search_file": f"search_{vslug}.json",
             "stats": per_region_stats.get(vslug, {}),
             "virtual_sido": True,
         })
@@ -1282,6 +1274,43 @@ REGION_ADDR_KEYWORDS: dict[str, list[str]] = {
 }
 
 
+def _build_virtual_search(vslug: str, vname: str, child_slugs: list[str], now_iso: str) -> None:
+    """virtual sido search 파일 — 자식 지역 search_*.json 합치기 (이름 중복 제거, ai_count 합산)."""
+    merged: dict[str, dict] = {}
+    for cs in child_slugs:
+        cp = FRONTEND_DATA / f"search_{cs}.json"
+        if not cp.exists():
+            continue
+        cr = json.loads(cp.read_text(encoding="utf-8"))
+        for x in cr.get("restaurants", []):
+            key = (x.get("name") or "").strip()
+            if not key:
+                continue
+            if key in merged:
+                merged[key]["ai_count"] = merged[key].get("ai_count", 0) + x.get("ai_count", 0)
+                if x.get("has_sanction"):
+                    merged[key]["has_sanction"] = True
+                    merged[key]["sanction"] = x.get("sanction") or merged[key].get("sanction")
+            else:
+                merged[key] = dict(x)
+    all_list = list(merged.values())
+    all_list.sort(key=lambda r: (-r.get("ai_count", 0), r.get("name", "")))
+    out = {
+        "region_slug": vslug,
+        "region_name_ko": vname,
+        "updated_at": now_iso,
+        "count": len(all_list),
+        "source": f"{vname} — 자식 시군구 위생등급 식당 합산",
+        "restaurants": all_list,
+    }
+    (FRONTEND_DATA / f"search_{vslug}.json").write_text(
+        json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    ai_n = sum(1 for r in all_list if r.get("ai_count", 0) > 0)
+    san_n = sum(1 for r in all_list if r.get("has_sanction"))
+    print(f"  [가상 검색] {vslug} ({vname}): {len(all_list)}곳 합산 | AI 포함 {ai_n} | 처분 {san_n}")
+
+
 def export_search_indexes(date: str, label: str, region_slugs: tuple[str, ...]) -> None:
     """지역별 search_<region>.json 생성 — '동네 검색' 탭용.
     C004 위생등급 보유 식당을 주소 prefix 로 지역별 분리 + AI 추천·처분 매칭 정보 첨부.
@@ -1371,6 +1400,8 @@ def export_search_indexes(date: str, label: str, region_slugs: tuple[str, ...]) 
         print(
             f"  [검색 {region_slug}] {len(restaurants)}곳 | AI 추천 포함 {ai_in_search} | 처분 있음 {sanction_in_search}  →  {out_path.name}"
         )
+
+    # 가상 '전체' 합산 검색 — 현재 비활성 (구 리스트 만으로 충분)
 
 
 # ---------- 엔트리 ----------
