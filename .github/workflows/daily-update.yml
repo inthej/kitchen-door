@@ -1,0 +1,71 @@
+name: daily-update
+
+# 매일 KST 자정(= UTC 15:00)에 실행.
+# 수동 실행(workflow_dispatch)도 지원.
+on:
+  schedule:
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+    inputs:
+      regions:
+        description: "조사할 GenRank region slug (콤마 구분)"
+        required: false
+        default: "seoul-gangnam,seoul-mapo,busan-seomyeon,incheon-songdo"
+      mfds_filter:
+        description: "식약처 주소 필터 (정규식)"
+        required: false
+        default: "서울|부산|인천"
+      label:
+        description: "데이터 라벨"
+        required: false
+        default: "live"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    env:
+      GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+      FOODSAFETY_API_KEY: ${{ secrets.FOODSAFETY_API_KEY }}
+      DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+      PYTHONIOENCODING: utf-8
+      PYTHONUNBUFFERED: "1"
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          version: "0.14.0"
+          enable-cache: true
+
+      - name: Setup Python 3.12
+        run: uv python install 3.12
+
+      - name: Install dependencies
+        working-directory: backend
+        run: uv sync --frozen
+
+      - name: Fetch GenRank + MFDS + LOCALDATA and compute X-ray
+        run: |
+          uv run --project backend backend/scripts/count.py all \
+            --label "${{ github.event.inputs.label || 'live' }}" \
+            --regions "${{ github.event.inputs.regions || 'seoul-gangnam,seoul-mapo,busan-seomyeon,incheon-songdo' }}" \
+            --mfds-filter "${{ github.event.inputs.mfds_filter || '서울|부산|인천' }}"
+
+      - name: Commit and push updated reports
+        run: |
+          git config user.name "kitchen-door-bot"
+          git config user.email "noreply@github.com"
+          git add frontend/data/
+          if git diff --staged --quiet; then
+            echo "변경 없음 — 커밋 건너뜀"
+          else
+            git commit -m "chore(data): 일일 X-레이 리포트 자동 갱신 ($(TZ=Asia/Seoul date +'%Y-%m-%d'))"
+            git push
+          fi

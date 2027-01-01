@@ -697,6 +697,244 @@ def match_and_summarize(date: str, label: str, region_slugs: tuple[str, ...]) ->
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 
 
+# ---------- 파트 D: X-레이 점수 계산 + 프론트용 리포트 내보내기 ----------
+# frontend/data/report_<region>.json 으로 내보내서 프론트가 fetch 로 바로 읽음.
+
+FRONTEND_DATA = ROOT / "frontend" / "data"
+
+# 섹션별 상태 → 종합점수 가감치 (기준점 60 + 합산, 0~100 클램프)
+SCORE_WEIGHTS = {
+    "hygiene": {"ok_high": 25, "ok_mid": 20, "ok_low": 15, "bad": -15, "unknown": 0},
+    "sanction": {"ok": 5, "warn": -10, "bad": -20, "unknown": 0},
+    "status": {"ok": 20, "warn": -15, "bad": -35, "unknown": -10},
+}
+
+
+def _ld_status_kind(ld_row: dict) -> tuple[str, str]:
+    """LOCALDATA 영업상태 → (status_key, detail 문구)"""
+    s = (ld_row.get("SALS_STTS_NM") or "").strip()
+    if "폐업" in s:
+        return "bad", f"{s} · 폐업일 {ld_row.get('CLSBIZ_YMD','')}"
+    if "정지" in s or "휴업" in s:
+        return "warn", s
+    if "정상" in s or "영업" in s:
+        return "ok", s
+    return "unknown", "영업상태 확인 불가"
+
+
+def _hygiene_kind(c_row: dict) -> tuple[str, str]:
+    """C004 위생등급 → (status_key, detail)"""
+    lv = (c_row.get("HG_ASGN_LV") or "").strip()
+    state = (c_row.get("CLSBIZ_DVS_CD_NM") or "").strip()
+    if "매우우수" in lv:
+        return "ok_high", f"위생등급 '매우우수' ({state})"
+    if "우수" in lv:
+        return "ok_mid", f"위생등급 '우수' ({state})"
+    if "좋음" in lv or "적합" in lv:
+        return "ok_low", f"위생등급 '{lv}' ({state})"
+    if "취소" in state:
+        return "bad", f"등급 지정 취소 ({state})"
+    return "unknown", "위생등급 미지정"
+
+
+def _sanction_kind(i_row: dict) -> tuple[str, str]:
+    """I2630 처분 → (status_key, detail)"""
+    typ = (i_row.get("DSPS_TYPECD_NM") or "").strip()
+    start = (i_row.get("DSPS_BGNDT") or "").strip()
+    if not typ:
+        return "ok", "공개 중인 처분 기록 없음"
+    if "폐쇄" in typ or "취소" in typ:
+        return "bad", f"{typ} ({start})"
+    if "정지" in typ:
+        return "warn", f"{typ} ({start})"
+    return "warn", f"{typ} ({start})"
+
+
+def _compute_score(sections: dict) -> tuple[int, str]:
+    """기준점 60 + 섹션 가중치 합산 → (점수 0-100, 등급)"""
+    score = 60
+    for sec_key, info in sections.items():
+        if sec_key == "ai":
+            continue
+        w = SCORE_WEIGHTS.get(sec_key, {})
+        score += w.get(info["status"], 0)
+    score = max(0, min(100, score))
+    if score >= 85:
+        grade = "GREEN"
+    elif score >= 60:
+        grade = "YELLOW"
+    elif score >= 40:
+        grade = "ORANGE"
+    else:
+        grade = "RED"
+    return score, grade
+
+
+def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None:
+    """지역별 frontend/data/report_<region>_<label>.json 생성.
+    match 단계가 이미 돌았다고 가정 (지수·LOCALDATA·MFDS 파일 존재).
+    """
+    FRONTEND_DATA.mkdir(parents=True, exist_ok=True)
+    genrank = json.loads((DATA / f"genrank_{label}_{date}.json").read_text(encoding="utf-8"))
+    i2630 = json.loads((DATA / f"mfds_i2630_{label}_{date}.json").read_text(encoding="utf-8"))
+    c004 = json.loads((DATA / f"mfds_c004_{label}_{date}.json").read_text(encoding="utf-8"))
+    ld_path = DATA / f"localdata_{label}_{date}.json"
+    localdata = json.loads(ld_path.read_text(encoding="utf-8")) if ld_path.exists() else []
+
+    # name 정규화 인덱스
+    def index_by_name(rows, name_field):
+        idx: dict[str, list[dict]] = {}
+        for row in rows:
+            n = normalize_name(row.get(name_field, ""))
+            if n:
+                idx.setdefault(n, []).append(row)
+        return idx
+
+    i2630_idx = index_by_name(i2630, MFDS_FIELDS["I2630"]["name"])
+    c004_idx = index_by_name(c004, MFDS_FIELDS["C004"]["name"])
+    ld_idx = index_by_name(localdata, "BPLC_NM")
+
+    def best(norm: str, names: list[str], threshold: int = 85) -> dict | None:
+        if not names:
+            return None
+        hit = process.extractOne(norm, names, scorer=fuzz.WRatio)
+        if hit and hit[1] >= threshold:
+            return hit[0]
+        return None
+
+    # 지역별 엔티티 수집 및 점수 계산
+    now_iso = dt.datetime.now(dt.UTC).astimezone(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="seconds")
+    for region_slug in region_slugs:
+        region_meta = genrank["regions"].get(region_slug, {})
+        results = genrank["results"].get(region_slug, {}).get("results", [])
+
+        # 엔티티별로 어떤 질문·모델·추천 횟수 집계
+        entities: dict[str, dict] = {}
+        for result in results:
+            q_text = result.get("question", {}).get("text", "")
+            for resp in result.get("responses", []):
+                model_name = resp.get("model_id", "")
+                for ent in resp.get("entities", []) or []:
+                    key = ent.get("id") or ent.get("slug") or ent.get("name")
+                    if not key:
+                        continue
+                    if key not in entities:
+                        entities[key] = {
+                            "name": ent.get("name"),
+                            "slug": ent.get("slug"),
+                            "rank_sum": 0,
+                            "count": 0,
+                            "models": set(),
+                            "questions": set(),
+                        }
+                    entities[key]["count"] += 1
+                    entities[key]["rank_sum"] += ent.get("rank") or 0
+                    if model_name:
+                        entities[key]["models"].add(model_name)
+                    if q_text:
+                        entities[key]["questions"].add(q_text)
+
+        restaurants = []
+        for ent in entities.values():
+            norm = normalize_name(ent["name"] or "")
+            sections: dict[str, dict] = {}
+
+            # AI 섹션 (정보 표시용, 점수 반영 X)
+            sections["ai"] = {
+                "status": "info",
+                "detail": f"{len(ent['models'])}개 AI 모델 · {ent['count']}번 언급",
+                "models": sorted(ent["models"]),
+                "question_count": len(ent["questions"]),
+            }
+
+            # 위생등급
+            c_name = best(norm, list(c004_idx.keys()))
+            if c_name:
+                c_row = c004_idx[c_name][0]
+                kind, detail = _hygiene_kind(c_row)
+                sections["hygiene"] = {"status": kind, "detail": detail, "source": "식약처 C004"}
+            else:
+                sections["hygiene"] = {"status": "unknown", "detail": "위생등급 미지정", "source": "식약처 C004"}
+
+            # 처분
+            i_name = best(norm, list(i2630_idx.keys()))
+            if i_name:
+                i_row = i2630_idx[i_name][0]
+                kind, detail = _sanction_kind(i_row)
+                sections["sanction"] = {"status": kind, "detail": detail, "source": "식약처 I2630"}
+            else:
+                sections["sanction"] = {"status": "ok", "detail": "공개 중인 처분 기록 없음", "source": "식약처 I2630"}
+
+            # 영업상태 / 폐업
+            l_name = best(norm, list(ld_idx.keys()))
+            if l_name:
+                l_row = ld_idx[l_name][0]
+                kind, detail = _ld_status_kind(l_row)
+                sections["status"] = {
+                    "status": kind,
+                    "detail": detail,
+                    "source": "행안부 LOCALDATA",
+                    "address": l_row.get("ROAD_NM_ADDR") or l_row.get("LOTNO_ADDR"),
+                    "business_type": l_row.get("BZSTAT_SE_NM"),
+                }
+            else:
+                sections["status"] = {"status": "unknown", "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)", "source": "행안부 LOCALDATA"}
+
+            score, grade = _compute_score(sections)
+            restaurants.append({
+                "name": ent["name"],
+                "slug": ent["slug"],
+                "ai_models": sorted(ent["models"]),
+                "ai_count": ent["count"],
+                "mean_rank": round(ent["rank_sum"] / ent["count"], 2) if ent["count"] else None,
+                "score": score,
+                "grade": grade,
+                "sections": sections,
+            })
+
+        restaurants.sort(key=lambda r: (-r["ai_count"], r.get("mean_rank") or 999))
+
+        out = {
+            "region_slug": region_slug,
+            "region_name_ko": region_meta.get("name_ko", region_slug),
+            "updated_at": now_iso,
+            "label": label,
+            "count": len(restaurants),
+            "source_counts": {
+                "mfds_i2630": len(i2630),
+                "mfds_c004": len(c004),
+                "localdata": len(localdata),
+            },
+            "restaurants": restaurants,
+        }
+        out_path = FRONTEND_DATA / f"report_{region_slug}.json"
+        out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+        ghost = sum(1 for r in restaurants if r["sections"].get("status", {}).get("status") == "bad")
+        verified = sum(1 for r in restaurants if r["sections"].get("hygiene", {}).get("status", "").startswith("ok"))
+        print(
+            f"  [{region_slug}] {len(restaurants)}곳 | 평균점수 "
+            f"{round(sum(r['score'] for r in restaurants)/len(restaurants), 1) if restaurants else 0} "
+            f"| 유령 {ghost} | 위생등급 {verified}  →  {out_path.name}"
+        )
+
+    # 전체 인덱스 (프론트 '지역 선택' 화면용)
+    index_out = {
+        "updated_at": now_iso,
+        "regions": [
+            {
+                "slug": slug,
+                "name_ko": genrank["regions"].get(slug, {}).get("name_ko", slug),
+                "report_file": f"report_{slug}.json",
+            }
+            for slug in region_slugs
+        ],
+    }
+    (FRONTEND_DATA / "index.json").write_text(
+        json.dumps(index_out, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    print(f"  index → {FRONTEND_DATA / 'index.json'}")
+
+
 # ---------- 엔트리 ----------
 
 
@@ -707,7 +945,7 @@ def main() -> None:
         "step",
         nargs="?",
         default="all",
-        choices=["all", "genrank", "mfds", "localdata", "match"],
+        choices=["all", "genrank", "mfds", "localdata", "match", "report"],
     )
     parser.add_argument("--date", default=today_kst(), help="YYYY-MM-DD (기본: 오늘 KST)")
     parser.add_argument(
@@ -737,6 +975,8 @@ def main() -> None:
         fetch_localdata(args.date, args.label, region_slugs)
     if args.step in ("all", "match"):
         match_and_summarize(args.date, args.label, region_slugs)
+    if args.step in ("all", "report"):
+        export_reports(args.date, args.label, region_slugs)
 
 
 if __name__ == "__main__":
