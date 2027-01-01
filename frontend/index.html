@@ -1333,8 +1333,14 @@ function renderRegionGrid() {
   //  없으면 실제 데이터 기반 (강원·충청·전라·경상)
   let displayList;
   if (cityMeta.fixed) {
-    // 시군구만 — '전체' 칩 없음 (구 25개가 이미 보이므로 중복)
     displayList = cityMeta.fixed.map(([slug, name, hint]) => ({ slug, name, hint, dataEntry: dataMap.get(slug) }));
+    // 정렬: 데이터 있는 것(AI 추천) 먼저 → 그 안에서 가나다순 → 그 뒤 데이터 없는 것도 가나다순
+    displayList.sort((a, b) => {
+      const aHasAI = !!a.dataEntry?.report_file;
+      const bHasAI = !!b.dataEntry?.report_file;
+      if (aHasAI !== bHasAI) return aHasAI ? -1 : 1;
+      return (a.name || "").localeCompare(b.name || "", "ko");
+    });
   } else {
     // fixed 없는 시도 (강원·충청 etc 실제로 fixed 있음, fallback 만 — sido 칩 숨김)
     const arr = [...dataMap.values()]
