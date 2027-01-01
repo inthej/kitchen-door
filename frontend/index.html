@@ -215,6 +215,21 @@
     flex: 0 0 auto;
   }
 
+  /* 지역 선택 영역 — 로드 끝날 때까지 통째로 숨김, 준비되면 한 번에 페이드인 */
+  .region-picker { position: relative; min-height: 120px; }
+  .region-picker-loading {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 36px 16px; color: var(--ink-ghost); font-weight: 600; font-size: 13px;
+  }
+  .region-picker-content {
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.35s ease-out;
+  }
+  .region-picker.ready .region-picker-content {
+    opacity: 1; pointer-events: auto;
+  }
+  .region-picker.ready .region-picker-loading { display: none; }
+
   /* 히어로 상단 통계 배너 — 1줄 간결형 */
   .stat-banner {
     display: flex; align-items: center; justify-content: center;
@@ -931,16 +946,20 @@
       <span class="sub" id="regions-sub">AI 추천 기반</span>
     </div>
 
-    <!-- 시·도 탭 -->
-    <div class="city-bar" id="city-bar">
-      <div class="load-box" style="padding:8px;"><span class="spinner"></span>불러오는 중</div>
+    <!-- 지역 선택 영역 — 로딩 끝날 때까지 한 덩어리로 숨겼다가 한꺼번에 보여줌 -->
+    <div class="region-picker" id="region-picker">
+      <div class="region-picker-loading" id="region-picker-loading">
+        <span class="spinner"></span>지역 준비 중…
+      </div>
+      <div class="region-picker-content" id="region-picker-content" aria-hidden="true">
+        <!-- 시·도 탭 -->
+        <div class="city-bar" id="city-bar"></div>
+        <!-- 시군구 컨텍스트 레이블 (시/구 경계 구분) -->
+        <div class="region-section-label" id="region-section-label"></div>
+        <!-- 시군구 그리드 -->
+        <div class="region-grid" id="region-grid"></div>
+      </div>
     </div>
-
-    <!-- 시군구 컨텍스트 레이블 (시/구 경계 구분) -->
-    <div class="region-section-label" id="region-section-label"></div>
-
-    <!-- 시군구 그리드 -->
-    <div class="region-grid" id="region-grid"></div>
 
     <!-- 선택된 지역 요약 -->
     <div class="region-summary hide" id="region-summary">
@@ -1160,6 +1179,11 @@ async function boot() {
     renderCityBar();
     renderRegionGrid();
     renderStatBanner();
+    // 한 번에 보여주기 — 시·도 탭과 시군구 그리드가 따로 덜거덕 뜨는 느낌 제거
+    const picker = document.getElementById("region-picker");
+    const content = document.getElementById("region-picker-content");
+    if (picker) picker.classList.add("ready");
+    if (content) content.setAttribute("aria-hidden", "false");
     // 초기 해시 있으면 해당 지역·식당으로 딥링크 진입
     if (location.hash && location.hash !== "#/" && location.hash !== "#") {
       routeFromHash();
@@ -1177,12 +1201,15 @@ async function boot() {
   }
 }
 function showLoadError(msg) {
-  document.getElementById("city-bar").innerHTML = "";
-  document.getElementById("region-grid").innerHTML =
-    `<div class="load-box" style="grid-column:1/-1;color:var(--bad)">${msg}
-      <br/><br/>
-      <button class="btn" onclick="boot()" style="padding:8px 14px">다시 시도</button>
-    </div>`;
+  // 에러 상태에선 로딩 스피너 자리에 에러 메시지 표시 (region-grid 하단 X)
+  const loadingEl = document.getElementById("region-picker-loading");
+  if (loadingEl) {
+    loadingEl.innerHTML =
+      `<div style="color:var(--bad);text-align:center;padding:20px 0;">
+         <div style="margin-bottom:12px">${msg}</div>
+         <button class="btn" onclick="boot()" style="padding:8px 14px">다시 시도</button>
+       </div>`;
+  }
 }
 
 // 오프라인/온라인 리스너
