@@ -1,13 +1,13 @@
 {
   "region_slug": "seoul-mapo",
   "region_name_ko": "마포구",
-  "updated_at": "2027-01-01T11:37:12+09:00",
+  "updated_at": "2027-01-01T12:46:16+09:00",
   "label": "live",
   "count": 70,
   "source_counts": {
-    "mfds_i2630": 703,
-    "mfds_c004": 15577,
-    "localdata": 567
+    "mfds_i2630": 906,
+    "mfds_c004": 18178,
+    "localdata": 340
   },
   "restaurants": [
     {
@@ -145,8 +145,8 @@
       ],
       "ai_count": 3,
       "mean_rank": 4.33,
-      "score": 45,
-      "grade": "ORANGE",
+      "score": 20,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -163,8 +163,8 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260515)",
           "source": "식약처 I2630"
         },
         "status": {

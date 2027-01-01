@@ -1,13 +1,13 @@
 {
   "region_slug": "seoul-gangnam",
   "region_name_ko": "강남구",
-  "updated_at": "2027-01-01T11:37:12+09:00",
+  "updated_at": "2027-01-01T12:46:16+09:00",
   "label": "live",
   "count": 212,
   "source_counts": {
-    "mfds_i2630": 703,
-    "mfds_c004": 15577,
-    "localdata": 567
+    "mfds_i2630": 906,
+    "mfds_c004": 18178,
+    "localdata": 340
   },
   "restaurants": [
     {
@@ -985,8 +985,8 @@
       ],
       "ai_count": 2,
       "mean_rank": 3.0,
-      "score": 30,
-      "grade": "RED",
+      "score": 45,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -998,8 +998,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1023,8 +1023,8 @@
       ],
       "ai_count": 2,
       "mean_rank": 3.0,
-      "score": 60,
-      "grade": "YELLOW",
+      "score": 45,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -1036,8 +1036,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -1046,11 +1046,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
-          "address": "인천광역시 연수구 해돋이로 114, 서운프라자 1층 일부(106일부)호 (송도동)",
-          "business_type": "한식"
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
         }
       }
     },
@@ -1178,7 +1176,7 @@
       ],
       "ai_count": 2,
       "mean_rank": 4.0,
-      "score": 85,
+      "score": 100,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -1190,8 +1188,8 @@
           "question_count": 2
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -3790,8 +3788,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 45,
-      "grade": "ORANGE",
+      "score": 20,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -3807,8 +3805,8 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251110)",
           "source": "식약처 I2630"
         },
         "status": {
@@ -4160,8 +4158,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 4.0,
-      "score": 85,
-      "grade": "GREEN",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -4182,11 +4180,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
-          "address": "인천광역시 연수구 해돋이로 114, 서운프라자 1층 일부(106일부)호 (송도동)",
-          "business_type": "한식"
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
         }
       }
     },
@@ -4902,8 +4898,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 5.0,
-      "score": 85,
-      "grade": "GREEN",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -4924,11 +4920,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
-          "address": "인천광역시 연수구 해돋이로 114, 서운프라자 1층 일부(106일부)호 (송도동)",
-          "business_type": "한식"
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
         }
       }
     },
@@ -5198,8 +5192,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 100,
-      "grade": "GREEN",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -5220,11 +5214,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
-          "address": "인천광역시 연수구 해돋이로 114, 서운프라자 1층 일부(106일부)호 (송도동)",
-          "business_type": "한식"
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
         }
       }
     },
@@ -7636,8 +7628,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 14.0,
-      "score": 45,
-      "grade": "ORANGE",
+      "score": 20,
+      "grade": "RED",
       "sections": {
         "ai": {
           "status": "info",
@@ -7653,8 +7645,8 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "ok",
-          "detail": "공개 중인 처분 기록 없음",
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260515)",
           "source": "식약처 I2630"
         },
         "status": {
