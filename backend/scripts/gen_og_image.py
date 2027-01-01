@@ -73,20 +73,22 @@ def make() -> None:
     # 서브
     sub_font = get_font(24)
     d.text((70, 370), "ChatGPT · Claude · Gemini 추천을 공공데이터로 X-레이.", fill=(90, 82, 74), font=sub_font, anchor="lt")
-    d.text((70, 406), "위생등급 · 행정처분 · 영업 신고 공공기록과 대조.", fill=(90, 82, 74), font=sub_font, anchor="lt")
+    d.text((70, 406), "위생등급 · 행정처분 · 영업상태 · 💀 유령 식당 탐지.", fill=(90, 82, 74), font=sub_font, anchor="lt")
 
-    # 데이터 출처 박스 (수치 단정 문구 제거)
+    # 핵심 수치 박스
     box_x, box_y = 70, 470
     box_w, box_h = 560, 110
     d.rounded_rectangle([box_x, box_y, box_x + box_w, box_y + box_h], radius=20, fill="white", outline=(233, 226, 215), width=1)
     small_font = get_font(14, bold=True)
-    d.text((box_x + 22, box_y + 22), "쓰는 공공데이터", fill=(138, 130, 120), font=small_font, anchor="lt")
+    d.text((box_x + 22, box_y + 22), "2026-12-31 실측", fill=(138, 130, 120), font=small_font, anchor="lt")
     box_title_font = get_font(22, bold=True)
-    d.text((box_x + 22, box_y + 60), "GenRank · 식약처 · 행정안전부", fill=(26, 24, 22), font=box_title_font, anchor="lt")
+    d.text((box_x + 22, box_y + 60), "강남·마포·서면 AI 추천 467곳 중", fill=(26, 24, 22), font=box_title_font, anchor="lt")
+    big_red = get_font(40, bold=True)
+    d.text((box_x + box_w - 22, box_y + 55), "💀 25곳", fill=(232, 90, 79), font=big_red, anchor="rt")
 
     # 푸터
     foot_font = get_font(15)
-    d.text((70, 605), "출처: GenRank.com · 식품안전나라 · 행정안전부", fill=(138, 130, 120), font=foot_font, anchor="ls")
+    d.text((70, 605), "출처: GenRank.com · 식약처 · 행안부 LOCALDATA", fill=(138, 130, 120), font=foot_font, anchor="ls")
 
     # 우측 문 일러스트 (단순 직사각형 + 둥근 위쪽)
     door_x, door_y = 870, 130
