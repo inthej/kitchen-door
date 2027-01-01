@@ -530,6 +530,31 @@
     100% { transform: perspective(600px) rotateY(-110deg); }
   }
 
+  /* ========== 탭 ========== */
+  .tabs {
+    display: flex; gap: 4px; padding: 4px;
+    background: var(--bg-soft); border: 1px solid var(--line);
+    border-radius: 12px; margin-bottom: 16px;
+  }
+  .tab {
+    flex: 1; padding: 9px 12px; border: none; background: transparent;
+    font-size: 13.5px; font-weight: 700; color: var(--ink-soft);
+    border-radius: 8px; cursor: pointer; font-family: inherit;
+    letter-spacing: -0.01em;
+    transition: background 0.15s, color 0.15s;
+  }
+  .tab:hover { color: var(--ink); }
+  .tab.active {
+    background: var(--card); color: var(--ink);
+    box-shadow: var(--shadow-xs);
+  }
+  .tab .tab-badge {
+    display: inline-block; margin-left: 4px;
+    font-size: 10px; background: var(--accent); color: #fff;
+    padding: 1px 6px; border-radius: 999px; font-weight: 700;
+    vertical-align: 1px;
+  }
+
   /* 페이지 전환 · 리스트 stagger */
   .view {
     animation: viewIn 0.32s cubic-bezier(.4,0,.2,1);
@@ -621,7 +646,10 @@
       <div class="load-box" style="grid-column: 1/-1;"><span class="spinner"></span>지역 불러오는 중…</div>
     </div>
 
-    <button class="btn accent block" style="margin-top:16px;" onclick="goList()" id="go-list-btn">AI 추천 받아보기 →</button>
+    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:16px;">
+      <button class="btn accent block" onclick="goList()" id="go-list-btn">🤖 AI 추천 X-레이</button>
+      <button class="btn block" onclick="goSearch()" id="go-search-btn">🔎 동네 식당 검색</button>
+    </div>
 
     <div class="how-card">
       <h4>🔍 X-레이에 쓰는 공공데이터</h4>
@@ -642,12 +670,18 @@
     </div>
   </section>
 
-  <!-- ========== 리스트 ========== -->
+  <!-- ========== 리스트 (AI 추천 X-레이) ========== -->
   <section id="view-list" class="view hide">
     <div class="back-row"><button class="ghost" onclick="goHome()">← 처음으로</button></div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" onclick="switchTab('list')" role="tab">🤖 AI 추천 <span class="tab-badge" id="tab-ai-badge">0</span></button>
+      <button class="tab" onclick="switchTab('search')" role="tab">🔎 동네 검색 <span class="tab-badge" id="tab-search-badge">0</span></button>
+    </div>
+
     <div class="section-title">
       <h2 id="list-title">강남 맛집</h2>
-      <span class="sub" id="list-sub">GenRank 측정</span>
+      <span class="sub" id="list-sub">GenRank 측정 결과</span>
     </div>
 
     <div class="stats-strip" id="stats-strip"></div>
@@ -667,6 +701,40 @@
     <div class="footer-note">
       "주방 문 열어 봐" 버튼을 누르면 공공데이터 X-레이 리포트가 열립니다.<br/>
       <span id="list-meta"></span>
+    </div>
+  </section>
+
+  <!-- ========== 동네 식당 검색 ========== -->
+  <section id="view-search" class="view hide">
+    <div class="back-row"><button class="ghost" onclick="goHome()">← 처음으로</button></div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab" onclick="switchTab('list')" role="tab">🤖 AI 추천 <span class="tab-badge" id="tab-ai-badge2">0</span></button>
+      <button class="tab active" onclick="switchTab('search')" role="tab">🔎 동네 검색 <span class="tab-badge" id="tab-search-badge2">0</span></button>
+    </div>
+
+    <div class="section-title">
+      <h2 id="search-title">강남구 위생등급 식당</h2>
+      <span class="sub">식약처 검증</span>
+    </div>
+
+    <div class="stats-strip" id="search-stats"></div>
+
+    <div style="display:flex;gap:8px;margin-bottom:10px;">
+      <input type="search" id="sq" placeholder="🔎 식당 이름·주소 검색"
+             oninput="renderSearch()"
+             style="flex:1;padding:11px 13px;border:1.5px solid var(--line);border-radius:12px;font-size:14px;background:var(--card);" />
+      <button class="btn" id="sanction-toggle" onclick="toggleSanctionOnly()"
+              style="padding:11px 13px;font-size:12px;" title="처분 받은 식당만 보기">⚠️ 처분만</button>
+    </div>
+
+    <div id="search-body">
+      <div class="load-box"><span class="spinner"></span>동네 식당 인덱스 받는 중…</div>
+    </div>
+
+    <div class="footer-note">
+      식약처 위생등급 지정 현황에 등록된 식당 중 해당 자치구 주소를 가진 곳.<br/>
+      AI 추천 식당과 겹치는 경우 배지로 표시됩니다.
     </div>
   </section>
 
@@ -834,8 +902,16 @@ function show(id) {
 }
 function goHome() { show("view-home"); }
 
+let currentTab = "list";
+function switchTab(tab) {
+  currentTab = tab;
+  if (tab === "search") goSearch();
+  else goList();
+}
+
 async function goList() {
   if (!currentRegion) { alert("지역을 고르세요"); return; }
+  currentTab = "list";
   show("view-list");
   document.getElementById("list-title").textContent =
     `${currentRegion.name_ko} 맛집 — AI 추천`;
@@ -850,6 +926,16 @@ async function goList() {
       return;
     }
     renderList();
+    // 탭 배지 — 맞은편 탭 개수를 미리 프리페치해서 표시
+    if (currentRegion.search_file) {
+      fetchJSON(`./data/${currentRegion.search_file}`).then(s => {
+        ["tab-search-badge","tab-search-badge2"].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = s?.count || 0;
+        });
+        window._currentSearch = s;
+      }).catch(() => {});
+    }
   } catch (e) {
     const msg = e.name === "AbortError"
       ? "응답이 느립니다. 잠시 후 다시 시도해주세요."
@@ -860,6 +946,166 @@ async function goList() {
         <button class="btn" onclick="goList()" style="padding:8px 14px">다시 시도</button>
       </div>`;
   }
+}
+
+// ============ 동네 검색 탭 ============
+let showSanctionOnly = false;
+function toggleSanctionOnly() {
+  showSanctionOnly = !showSanctionOnly;
+  const btn = document.getElementById("sanction-toggle");
+  btn.style.background = showSanctionOnly ? "var(--bad)" : "";
+  btn.style.color = showSanctionOnly ? "#fff" : "";
+  btn.style.borderColor = showSanctionOnly ? "var(--bad)" : "";
+  renderSearch();
+}
+
+async function goSearch() {
+  if (!currentRegion) { alert("지역을 고르세요"); return; }
+  currentTab = "search";
+  show("view-search");
+  document.getElementById("search-title").textContent =
+    `${currentRegion.name_ko} 위생등급 식당`;
+  document.getElementById("search-stats").innerHTML = "";
+  document.getElementById("search-body").innerHTML =
+    `<div class="load-box"><span class="spinner"></span>${currentRegion.name_ko} 식당 인덱스 받는 중…</div>`;
+
+  try {
+    const url = `./data/${currentRegion.search_file || ('search_' + currentRegion.slug + '.json')}`;
+    window._currentSearch = await fetchJSON(url);
+    if (!window._currentSearch?.restaurants?.length) {
+      document.getElementById("search-body").innerHTML =
+        `<div class="load-box">이 지역 위생등급 데이터가 아직 없어요.</div>`;
+      return;
+    }
+    renderSearch();
+    // 반대 탭 프리페치
+    if (currentRegion.report_file) {
+      fetchJSON(`./data/${currentRegion.report_file}`).then(r => {
+        ["tab-ai-badge","tab-ai-badge2"].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = r?.count || 0;
+        });
+      }).catch(() => {});
+    }
+  } catch (e) {
+    document.getElementById("search-body").innerHTML =
+      `<div class="load-box" style="color:var(--bad)">검색 인덱스 로드 실패: ${e.message}
+        <br/><br/>
+        <button class="btn" onclick="goSearch()" style="padding:8px 14px">다시 시도</button>
+      </div>`;
+  }
+}
+
+function renderSearch() {
+  const s = window._currentSearch;
+  if (!s) return;
+
+  // 통계
+  const aiCrossN = s.restaurants.filter(r => r.ai_count > 0).length;
+  const sanctionN = s.restaurants.filter(r => r.has_sanction).length;
+  document.getElementById("search-stats").innerHTML = `
+    <div class="stat"><div class="num">${s.count}</div><div class="lbl">위생등급 식당</div></div>
+    <div class="stat verified"><div class="num">${aiCrossN}</div><div class="lbl">🤖 AI 도 추천</div></div>
+    <div class="stat ghost"><div class="num">${sanctionN}</div><div class="lbl">⚠️ 처분 이력</div></div>
+  `;
+
+  const q = (document.getElementById("sq")?.value || "").trim().toLowerCase();
+  let list = s.restaurants;
+  if (showSanctionOnly) list = list.filter(x => x.has_sanction);
+  if (q) list = list.filter(x =>
+    (x.name || "").toLowerCase().includes(q) ||
+    (x.addr || "").toLowerCase().includes(q)
+  );
+  const MAX = 40;
+  const shown = list.slice(0, MAX);
+
+  const body = document.getElementById("search-body");
+  if (!shown.length) {
+    body.innerHTML = `<div class="load-box">조건에 맞는 식당이 없어요 ${q ? '("'+q+'")' : ''}</div>`;
+    return;
+  }
+  body.innerHTML = '<div class="rest-list" id="search-rest-list"></div>'
+    + (list.length > MAX ? `<div class="muted" style="text-align:center;margin-top:10px;font-size:12px;">${MAX}곳만 표시 · 검색으로 좁혀보세요</div>` : '');
+  const ul = body.querySelector("#search-rest-list");
+  shown.forEach((rest, i) => {
+    const el = document.createElement("div");
+    const isBad = rest.has_sanction;
+    el.className = "rest" + (isBad ? " is-bad" : "");
+    const badges = [];
+    if (rest.ai_count > 0) badges.push(`<span class="ai-pill" style="background:var(--accent-soft);color:var(--accent-dk);border-color:#FBD9CE;">🤖 AI ${rest.ai_count}번</span>`);
+    if (rest.hygiene_lv) badges.push(`<span class="ai-pill" style="background:var(--good-soft);color:var(--good);border-color:#BBF7D0;">🏅 ${rest.hygiene_lv}</span>`);
+    if (isBad) badges.push(`<span class="ai-pill" style="background:var(--bad-soft);color:var(--bad);border-color:#FECACA;">⚠️ 처분</span>`);
+    el.innerHTML = `
+      <div class="no">${i+1}</div>
+      <div class="main">
+        <div class="name">${rest.name}</div>
+        <div class="sub2">${(rest.addr || "").replace(/^[^ ]+ [^ ]+ /, "")}</div>
+        <div class="ai-bar">${badges.join("")}</div>
+      </div>
+      <button class="door-btn">문 열어 봐</button>
+    `;
+    el.onclick = () => openSearchReport(rest);
+    ul.appendChild(el);
+  });
+}
+
+function openSearchReport(rest) {
+  // 검색 탭에서 선택된 식당 → 간이 리포트 (report 형태와 호환되게 변환)
+  const converted = {
+    name: rest.name,
+    slug: null,
+    ai_models: [],
+    ai_count: rest.ai_count || 0,
+    mean_rank: null,
+    score: calcSimpleScore(rest),
+    grade: calcSimpleGrade(rest),
+    sections: {
+      ai: {
+        status: "info",
+        detail: rest.ai_count > 0 ? `AI 추천 ${rest.ai_count}번 언급` : "AI 추천에는 포함 안 됨",
+      },
+      hygiene: {
+        status: /매우우수/.test(rest.hygiene_lv||"") ? "ok_high" : /우수/.test(rest.hygiene_lv||"") ? "ok_mid" : "ok_low",
+        detail: `위생등급 '${rest.hygiene_lv||"없음"}' (${rest.hygiene_state||""}) · ${rest.hygiene_from||""}~${rest.hygiene_to||""}`,
+        source: "식약처 C004",
+      },
+      sanction: rest.has_sanction
+        ? {
+            status: /폐쇄|취소/.test(rest.sanction?.type||"") ? "bad" : /정지/.test(rest.sanction?.type||"") ? "warn" : "warn",
+            detail: `${rest.sanction?.type||""} (${rest.sanction?.date||""}, ${rest.sanction?.org||""})`,
+            source: "식약처 I2630",
+          }
+        : { status: "ok", detail: "공개 중인 처분 기록 없음", source: "식약처 I2630" },
+      status: {
+        status: "unknown",
+        detail: "영업상태는 AI 추천 리스트 매칭 시에만 확인 (LOCALDATA)",
+        source: "행안부 LOCALDATA",
+        address: rest.addr,
+      },
+    },
+  };
+  openReport(converted);
+}
+function calcSimpleScore(rest) {
+  let s = 60;
+  const lv = rest.hygiene_lv || "";
+  if (/매우우수/.test(lv)) s += 25;
+  else if (/우수/.test(lv)) s += 20;
+  else if (/좋음|적합/.test(lv)) s += 15;
+  if (rest.has_sanction) {
+    const t = rest.sanction?.type || "";
+    if (/폐쇄|취소/.test(t)) s -= 20;
+    else if (/정지/.test(t)) s -= 10;
+    else s -= 5;
+  } else s += 5;
+  return Math.max(0, Math.min(100, s));
+}
+function calcSimpleGrade(rest) {
+  const s = calcSimpleScore(rest);
+  if (s >= 85) return "GREEN";
+  if (s >= 60) return "YELLOW";
+  if (s >= 40) return "ORANGE";
+  return "RED";
 }
 
 let showGhostOnly = false;

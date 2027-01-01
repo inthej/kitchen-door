@@ -390,22 +390,78 @@ LOCALDATA_DAILY_LIMIT = 3000   # 일일 트래픽 한도
 # GenRank region slug → LOCALDATA 개방자치단체코드(OPN_ATMY_GRP_CD)
 # 2027-01-01 탐색 결과 (코드는 LOCALDATA 자체 체계)
 LOCALDATA_REGION_CODES: dict[str, int] = {
-    "seoul-gangnam": 3220000,      # 강남구
-    "seoul-mapo": 3130000,         # 마포구
-    "seoul-songpa": 3230000,       # 송파구
-    "seoul-gangdong": 3240000,     # 강동구
-    "seoul-seocho": None,          # 미탐색
-    "seoul-jongno": None,
-    "seoul-jung": None,
-    "seoul-yongsan": None,
-    "incheon-songdo": 3520000,     # 연수구 (송도 포함)
-    "incheon-bupyeong": 3540000,   # 부평구
-    "incheon-namdong": 3530000,    # 남동구
-    "incheon-gyeyang": 3550000,    # 계양구
-    "busan-seomyeon": 3290000,     # 부산진구 (서면 포함)
-    "busan-haeundae": 3330000,     # 해운대구
-    "busan-jung": 3250000,         # 부산 중구
-    # incheon sido-level 은 시군구로 쪼개야 함
+    # 서울 25구 (전체 매핑 완료, 2027-01-01)
+    "seoul-jongno":         3000000,
+    "seoul-jung":           3010000,
+    "seoul-yongsan":        3020000,
+    "seoul-seongdong":      3030000,
+    "seoul-gwangjin":       3040000,
+    "seoul-dongdaemun":     3050000,
+    "seoul-jungnang":       3060000,
+    "seoul-seongbuk":       3070000,
+    "seoul-gangbuk":        3080000,
+    "seoul-dobong":         3090000,
+    "seoul-nowon":          3100000,
+    "seoul-eunpyeong":      3110000,
+    "seoul-seodaemun":      3120000,
+    "seoul-mapo":           3130000,
+    "seoul-yangcheon":      3140000,
+    "seoul-gangseo":        3150000,
+    "seoul-guro":           3160000,
+    "seoul-geumcheon":      3170000,
+    "seoul-yeongdeungpo":   3180000,
+    "seoul-dongjak":        3190000,
+    "seoul-gwanak":         3200000,
+    "seoul-seocho":         3210000,
+    "seoul-gangnam":        3220000,
+    "seoul-songpa":         3230000,
+    "seoul-gangdong":       3240000,
+
+    # 부산
+    "busan-jung":           3250000,
+    "busan-seo":            3260000,
+    "busan-dong":           3270000,
+    "busan-yeongdo":        3280000,
+    "busan-seomyeon":       3290000,   # 부산진구 (서면)
+    "busan-dongnae":        3300000,
+    "busan-nam":            3310000,
+    "busan-buk":            3320000,
+    "busan-haeundae":       3330000,
+    # 3340000 은 샘플에서 주소 없어 추정만 (saha?)
+    "busan-gangseo":        3360000,
+    "busan-yeonje":         3370000,
+    "busan-suyeong":        3380000,
+    "busan-sasang":         3390000,
+
+    # 대구
+    "daegu-dong":           3420000,
+    "daegu-seo":            3430000,
+    "daegu-buk":            3450000,
+    "daegu-suseong":        3460000,
+    "daegu-dalseo":         3470000,
+    "daegu-dalseong":       3480000,
+
+    # 인천
+    "incheon-songdo":       3520000,  # 연수구 (송도)
+    "incheon-namdong":      3530000,
+    "incheon-bupyeong":     3540000,
+    "incheon-gyeyang":      3550000,
+    "incheon-ganghwa":      3570000,
+    "incheon-ongjin":       3580000,
+
+    # 대전
+    "daejeon-dong":         3640000,
+    "daejeon-jung":         3650000,
+    "daejeon-seo":          3660000,
+    "daejeon-yuseong":      3670000,
+    "daejeon-daedeok":      3680000,
+
+    # 울산
+    "ulsan-jung":           3690000,
+    "ulsan-nam":            3700000,
+    "ulsan-dong":           3710000,
+    "ulsan-buk":            3720000,
+    "ulsan-ulju":           3730000,
 }
 
 
@@ -942,6 +998,7 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
                 "slug": slug,
                 "name_ko": genrank["regions"].get(slug, {}).get("name_ko", slug),
                 "report_file": f"report_{slug}.json",
+                "search_file": f"search_{slug}.json",
             }
             for slug in region_slugs
         ],
@@ -950,6 +1007,133 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
         json.dumps(index_out, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print(f"  index → {FRONTEND_DATA / 'index.json'}")
+
+
+# 자치단체명 → 주소 prefix 매핑 (search_index 용)
+# GenRank region slug → 식약처 주소 매칭 키워드 (복수 가능)
+REGION_ADDR_KEYWORDS: dict[str, list[str]] = {
+    "seoul-jongno":        ["서울특별시 종로구"],
+    "seoul-jung":          ["서울특별시 중구"],
+    "seoul-yongsan":       ["서울특별시 용산구"],
+    "seoul-seongdong":     ["서울특별시 성동구"],
+    "seoul-gwangjin":      ["서울특별시 광진구"],
+    "seoul-dongdaemun":    ["서울특별시 동대문구"],
+    "seoul-jungnang":      ["서울특별시 중랑구"],
+    "seoul-seongbuk":      ["서울특별시 성북구"],
+    "seoul-gangbuk":       ["서울특별시 강북구"],
+    "seoul-dobong":        ["서울특별시 도봉구"],
+    "seoul-nowon":         ["서울특별시 노원구"],
+    "seoul-eunpyeong":     ["서울특별시 은평구"],
+    "seoul-seodaemun":     ["서울특별시 서대문구"],
+    "seoul-mapo":          ["서울특별시 마포구"],
+    "seoul-yangcheon":     ["서울특별시 양천구"],
+    "seoul-gangseo":       ["서울특별시 강서구"],
+    "seoul-guro":          ["서울특별시 구로구"],
+    "seoul-geumcheon":     ["서울특별시 금천구"],
+    "seoul-yeongdeungpo":  ["서울특별시 영등포구"],
+    "seoul-dongjak":       ["서울특별시 동작구"],
+    "seoul-gwanak":        ["서울특별시 관악구"],
+    "seoul-seocho":        ["서울특별시 서초구"],
+    "seoul-gangnam":       ["서울특별시 강남구"],
+    "seoul-songpa":        ["서울특별시 송파구"],
+    "seoul-gangdong":      ["서울특별시 강동구"],
+    "busan-seomyeon":      ["부산광역시 부산진구"],
+    "busan-haeundae":      ["부산광역시 해운대구"],
+    "incheon-songdo":      ["인천광역시 연수구"],
+    "incheon-bupyeong":    ["인천광역시 부평구"],
+    "daegu-suseong":       ["대구광역시 수성구"],
+}
+
+
+def export_search_indexes(date: str, label: str, region_slugs: tuple[str, ...]) -> None:
+    """지역별 search_<region>.json 생성 — '동네 검색' 탭용.
+    C004 위생등급 보유 식당을 주소 prefix 로 지역별 분리 + AI 추천·처분 매칭 정보 첨부.
+    """
+    FRONTEND_DATA.mkdir(parents=True, exist_ok=True)
+    c004 = json.loads((DATA / f"mfds_c004_{label}_{date}.json").read_text(encoding="utf-8"))
+    i2630 = json.loads((DATA / f"mfds_i2630_{label}_{date}.json").read_text(encoding="utf-8"))
+    genrank = json.loads((DATA / f"genrank_{label}_{date}.json").read_text(encoding="utf-8"))
+
+    # I2630 처분 인덱스 (이름 정규화 → 원본)
+    sanction_idx: dict[str, dict] = {}
+    for row in i2630:
+        n = normalize_name(row.get("PRCSCITYPOINT_BSSHNM", ""))
+        if n:
+            sanction_idx[n] = row  # 같은 이름 여러 건이면 최신 것이 덮어씀
+
+    now_iso = dt.datetime.now(dt.UTC).astimezone(dt.timezone(dt.timedelta(hours=9))).isoformat(timespec="seconds")
+
+    for region_slug in region_slugs:
+        keywords = REGION_ADDR_KEYWORDS.get(region_slug)
+        if not keywords:
+            print(f"  [검색 인덱스] {region_slug}: REGION_ADDR_KEYWORDS 매핑 없음 — 건너뜀")
+            continue
+
+        # AI 추천 엔티티 (있으면 배지 표시)
+        ai_names: set[str] = set()
+        ai_count_by_name: dict[str, int] = {}
+        for result in genrank["results"].get(region_slug, {}).get("results", []):
+            for resp in result.get("responses", []):
+                for ent in resp.get("entities", []) or []:
+                    nm = ent.get("name")
+                    if nm:
+                        norm = normalize_name(nm)
+                        ai_names.add(norm)
+                        ai_count_by_name[norm] = ai_count_by_name.get(norm, 0) + 1
+
+        # C004 위생등급 식당 중 이 지역 주소 시작하는 것만
+        restaurants = []
+        seen_norm: set[str] = set()
+        for row in c004:
+            addr = row.get("ADDR", "") or ""
+            if not any(addr.startswith(k) for k in keywords):
+                continue
+            name = row.get("BSSH_NM", "") or ""
+            norm = normalize_name(name)
+            if not norm or norm in seen_norm:
+                continue
+            seen_norm.add(norm)
+
+            # 처분 매칭
+            sanction_hit = sanction_idx.get(norm)
+            sanction_detail = None
+            if sanction_hit:
+                sanction_detail = {
+                    "type": sanction_hit.get("DSPS_TYPECD_NM"),
+                    "date": sanction_hit.get("DSPS_BGNDT"),
+                    "org": sanction_hit.get("DSPS_INSTTCD_NM"),
+                }
+
+            restaurants.append({
+                "name": name,
+                "addr": addr,
+                "hygiene_lv": row.get("HG_ASGN_LV"),
+                "hygiene_from": row.get("ASGN_FROM"),
+                "hygiene_to": row.get("ASGN_TO"),
+                "hygiene_state": row.get("CLSBIZ_DVS_CD_NM"),
+                "ai_count": ai_count_by_name.get(norm, 0),
+                "has_sanction": bool(sanction_hit),
+                "sanction": sanction_detail,
+            })
+
+        # AI 추천 언급 많은 순 → 이름 오름차순
+        restaurants.sort(key=lambda r: (-r["ai_count"], r["name"]))
+
+        out = {
+            "region_slug": region_slug,
+            "region_name_ko": genrank["regions"].get(region_slug, {}).get("name_ko", region_slug),
+            "updated_at": now_iso,
+            "count": len(restaurants),
+            "source": "식약처 C004 위생등급 보유 식당 (AI 추천·행정처분 매칭 포함)",
+            "restaurants": restaurants,
+        }
+        out_path = FRONTEND_DATA / f"search_{region_slug}.json"
+        out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+        ai_in_search = sum(1 for r in restaurants if r["ai_count"] > 0)
+        sanction_in_search = sum(1 for r in restaurants if r["has_sanction"])
+        print(
+            f"  [검색 {region_slug}] {len(restaurants)}곳 | AI 추천 포함 {ai_in_search} | 처분 있음 {sanction_in_search}  →  {out_path.name}"
+        )
 
 
 # ---------- 엔트리 ----------
@@ -962,7 +1146,7 @@ def main() -> None:
         "step",
         nargs="?",
         default="all",
-        choices=["all", "genrank", "mfds", "localdata", "match", "report"],
+        choices=["all", "genrank", "mfds", "localdata", "match", "report", "search"],
     )
     parser.add_argument("--date", default=today_kst(), help="YYYY-MM-DD (기본: 오늘 KST)")
     parser.add_argument(
@@ -994,6 +1178,8 @@ def main() -> None:
         match_and_summarize(args.date, args.label, region_slugs)
     if args.step in ("all", "report"):
         export_reports(args.date, args.label, region_slugs)
+    if args.step in ("all", "search"):
+        export_search_indexes(args.date, args.label, region_slugs)
 
 
 if __name__ == "__main__":
