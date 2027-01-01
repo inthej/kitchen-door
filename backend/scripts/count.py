@@ -313,11 +313,28 @@ def mfds_fetch_service(service: str, date: str, label: str, addr_filter: str) ->
             start = page
             end = page + page_size - 1
             url = f"{MFDS_BASE}/{api_key}/{service}/json/{start}/{end}"
-            try:
-                r = client.get(url, timeout=60.0)
-            except httpx.HTTPError as e:
-                print(f"[식약처 {service}] 요청 오류 ({redact_url(str(e))})")
-                raise
+            # 식약처 서버는 해외 IP 에서 간헐 타임아웃 → 최대 5번 재시도
+            r = None
+            last_exc = None
+            for attempt in range(5):
+                try:
+                    r = client.get(url, timeout=120.0)
+                    break
+                except (httpx.ReadTimeout, httpx.ConnectTimeout, httpx.RemoteProtocolError, httpx.ReadError) as e:
+                    last_exc = e
+                    wait = min(30, 2 ** attempt)
+                    print(
+                        f"[식약처 {service}] 타임아웃/연결오류 page={page} "
+                        f"(시도 {attempt+1}/5) — {wait}s 대기"
+                    )
+                    time.sleep(wait)
+                except httpx.HTTPError as e:
+                    # 다른 종류 에러는 즉시 실패
+                    print(f"[식약처 {service}] 요청 오류 ({type(e).__name__})")
+                    raise
+            if r is None:
+                print(f"[식약처 {service}] 5회 재시도 실패 — 해외 IP 차단 가능성")
+                raise last_exc or RuntimeError("식약처 API 응답 없음")
             if r.status_code != 200:
                 print(f"[식약처 {service}] HTTP {r.status_code}")
                 r.raise_for_status()
