@@ -40,13 +40,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -79,13 +79,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -118,13 +118,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -132,7 +132,7 @@
     {
       "name": "빕스 목동41타워점",
       "slug": "빕스-목동41타워점-seoul-yangcheon",
-      "addr": null,
+      "addr": "서울특별시 양천구 목동동로 293(현대41타워 40~41층 목동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -158,13 +158,13 @@
           "address": "서울특별시 양천구 목동동로 293(현대41타워 40~41층 목동)"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -172,7 +172,7 @@
     {
       "name": "아웃백스테이크하우스 목동점",
       "slug": "아웃백스테이크하우스-목동점-seoul-yangcheon",
-      "addr": null,
+      "addr": "서울특별시 양천구 목동동로 293(현대41타워 3층 3-01호 목동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
@@ -192,18 +192,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 양천구 목동동로 293(현대41타워 3층 3-01호 목동)"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -234,13 +235,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -271,13 +272,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -285,7 +286,7 @@
     {
       "name": "오목식당",
       "slug": "오목식당-seoul-yangcheon",
-      "addr": null,
+      "addr": "서울특별시 양천구 오목로 321-1(서경빌딩 1층 101호 목동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -303,18 +304,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 양천구 오목로 321-1(서경빌딩 1층 101호 목동)"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -345,13 +347,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -382,13 +384,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -419,13 +421,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -456,13 +458,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -493,13 +495,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -530,13 +532,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -567,13 +569,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -604,13 +606,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -641,13 +643,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -678,13 +680,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -715,13 +717,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -752,13 +754,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -789,13 +791,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -826,13 +828,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -863,13 +865,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -877,7 +879,7 @@
     {
       "name": "해봉정육 목동점",
       "slug": "해봉정육-목동점-seoul-yangcheon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -900,14 +902,16 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -937,13 +941,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -974,13 +978,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -988,7 +992,7 @@
     {
       "name": "정돈 현대백화점 목동점",
       "slug": "정돈-현대백화점-목동점-seoul-yangcheon",
-      "addr": null,
+      "addr": "서울특별시 양천구 목동동로 257(지하 2층 목동, 현대하이페리온)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1012,13 +1016,13 @@
           "address": "서울특별시 양천구 목동동로 257(지하 2층 목동, 현대하이페리온)"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1026,7 +1030,7 @@
     {
       "name": "리정원 오목교점",
       "slug": "리정원-오목교점-seoul-yangcheon",
-      "addr": null,
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1049,14 +1053,16 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1086,13 +1092,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1123,13 +1129,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1160,13 +1166,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1197,13 +1203,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1234,13 +1240,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1271,13 +1277,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1308,13 +1314,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1345,13 +1351,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1382,13 +1388,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1419,13 +1425,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1456,13 +1462,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1493,13 +1499,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1530,13 +1536,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1544,7 +1550,7 @@
     {
       "name": "빕스 목동점",
       "slug": "빕스-목동점-seoul-yangcheon",
-      "addr": null,
+      "addr": "서울특별시 양천구 목동동로 293(현대41타워 40~41층 목동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1562,18 +1568,19 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
-          "source": "식약처 C004"
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004",
+          "address": "서울특별시 양천구 목동동로 293(현대41타워 40~41층 목동)"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1604,13 +1611,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1641,13 +1648,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1678,13 +1685,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1715,13 +1722,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1729,7 +1736,7 @@
     {
       "name": "진미식당",
       "slug": "진미식당-seoul-yangcheon",
-      "addr": null,
+      "addr": "서울특별시 마포구 홍익로3길 15 (서교동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1752,21 +1759,23 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
-          "source": "행정안전부 공공데이터"
+          "detail": "폐업 기록 후보 있으나 이름 매칭 불확실 — 수동 확인 필요",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
+          "business_type": "한식"
         }
       }
     },
     {
       "name": "필경재",
       "slug": "필경재-seoul-yangcheon",
-      "addr": null,
+      "addr": "서울특별시 강남구 광평로 205 (수서동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1789,14 +1798,16 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "영업 상태 대조 전",
-          "source": "행정안전부 공공데이터"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행정안전부 공공데이터",
+          "address": "서울특별시 강남구 광평로 205 (수서동)",
+          "business_type": "한식"
         }
       }
     },
@@ -1826,13 +1837,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
@@ -1863,13 +1874,13 @@
           "source": "식약처 C004"
         },
         "sanction": {
-          "status": "unknown",
-          "detail": "처분 기록 대조 전",
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
           "source": "식약처 I2630"
         },
         "status": {
           "status": "unknown",
-          "detail": "영업 상태 대조 전",
+          "detail": "공식 영업 정보를 찾지 못했어요",
           "source": "행정안전부 공공데이터"
         }
       }
