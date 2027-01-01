@@ -746,6 +746,7 @@
   .rest {
     animation: restIn 0.36s cubic-bezier(.4,0,.2,1) backwards;
   }
+  .rest.no-anim { animation: none; }
   .rest:nth-child(1) { animation-delay: 20ms; }
   .rest:nth-child(2) { animation-delay: 60ms; }
   .rest:nth-child(3) { animation-delay: 100ms; }
@@ -1512,7 +1513,7 @@ function setSearchFilter(mode) {
 }
 function showMoreSearch() {
   searchVisibleCount += 30;
-  renderSearch();
+  renderSearch(true);
 }
 
 async function goSearch() {
@@ -1566,7 +1567,7 @@ async function goSearch() {
   }
 }
 
-function renderSearch() {
+function renderSearch(appendMode = false) {
   const s = window._currentSearch;
   if (!s) return;
 
@@ -1607,22 +1608,33 @@ function renderSearch() {
     return;
   }
   const hasMore = list.length > searchVisibleCount;
-  body.innerHTML = '<div class="rest-list" id="search-rest-list"></div>'
-    + (hasMore
+  const moreHTML = (hasMore
       ? `<button class="btn block" style="margin-top:14px;" onclick="showMoreSearch()">⬇ 다음 ${Math.min(30, list.length - searchVisibleCount)}곳 더 보기
           <span class="muted" style="margin-left:6px;font-weight:500;font-size:12px;">(${searchVisibleCount} / ${list.length})</span></button>`
       : (list.length > 30 ? `<div class="muted" style="text-align:center;margin-top:14px;font-size:12px;">— 전체 ${list.length}곳 끝 —</div>` : ''));
-  const ul = body.querySelector("#search-rest-list");
-  shown.forEach((rest, i) => {
+  let ul;
+  let startIdx = 0;
+  if (appendMode) {
+    ul = body.querySelector("#search-rest-list");
+    const existingWrap = body.querySelector("#search-more-wrap");
+    if (existingWrap) existingWrap.remove();
+    startIdx = ul ? ul.children.length : 0;
+  } else {
+    body.innerHTML = '<div class="rest-list" id="search-rest-list"></div>';
+    ul = body.querySelector("#search-rest-list");
+  }
+  if (!ul) { body.innerHTML = '<div class="rest-list" id="search-rest-list"></div>'; ul = body.querySelector("#search-rest-list"); startIdx = 0; }
+  const toRender = appendMode ? shown.slice(startIdx) : shown;
+  toRender.forEach((rest, i) => {
     const el = document.createElement("div");
     const isBad = rest.has_sanction;
-    el.className = "rest" + (isBad ? " is-bad" : "");
+    el.className = "rest" + (isBad ? " is-bad" : "") + (appendMode ? " no-anim" : "");
     const badges = [];
     if (rest.ai_count > 0) badges.push(`<span class="ai-pill" style="background:var(--accent-soft);color:var(--accent-dk);border-color:#FBD9CE;">🤖 AI ${rest.ai_count}번</span>`);
     if (rest.hygiene_lv) badges.push(`<span class="ai-pill" style="background:var(--good-soft);color:var(--good);border-color:#BBF7D0;">🏅 ${rest.hygiene_lv}</span>`);
     if (isBad) badges.push(`<span class="ai-pill" style="background:var(--bad-soft);color:var(--bad);border-color:#FECACA;">⚠️ 처분</span>`);
     el.innerHTML = `
-      <div class="no">${i+1}</div>
+      <div class="no">${(appendMode ? startIdx : 0) + i + 1}</div>
       <div class="main">
         <div class="name">${rest.name}</div>
         <div class="sub2">${(rest.addr || "").replace(/^[^ ]+ [^ ]+ /, "")}</div>
@@ -1633,6 +1645,10 @@ function renderSearch() {
     el.onclick = () => openSearchReport(rest);
     ul.appendChild(el);
   });
+  const wrap = document.createElement("div");
+  wrap.id = "search-more-wrap";
+  wrap.innerHTML = moreHTML;
+  body.appendChild(wrap);
 }
 
 function openSearchReport(rest) {
@@ -1708,7 +1724,7 @@ function setListFilter(mode) {
 }
 function showMoreList() {
   listVisibleCount += 30;
-  renderList();
+  renderList(true);  // appendMode
 }
 
 function renderList() {
@@ -1751,19 +1767,33 @@ function renderList() {
     return;
   }
   const hasMore = list.length > listVisibleCount;
-  body.innerHTML = '<div class="rest-list" id="rest-list"></div>'
-    + (hasMore
+  const moreHTML = (hasMore
       ? `<button class="btn block" style="margin-top:14px;" onclick="showMoreList()">⬇ 다음 ${Math.min(30, list.length - listVisibleCount)}곳 더 보기
           <span class="muted" style="margin-left:6px;font-weight:500;font-size:12px;">(${listVisibleCount} / ${list.length})</span></button>`
       : (list.length > 30 ? `<div class="muted" style="text-align:center;margin-top:14px;font-size:12px;">— 전체 ${list.length}곳 끝 —</div>` : ''));
+  // appendMode: 기존 DOM 유지 + 새 항목만 뒤에 추가 (애니메이션 재생·깜빡임 없음)
+  let ul;
+  let startIdx = 0;
+  if (appendMode) {
+    ul = body.querySelector("#rest-list");
+    const existingButton = body.querySelector("#more-btn-wrap");
+    if (existingButton) existingButton.remove();
+    startIdx = ul ? ul.children.length : 0;
+  } else {
+    body.innerHTML = '<div class="rest-list" id="rest-list"></div>';
+    ul = body.querySelector("#rest-list");
+  }
+  if (!ul) { body.innerHTML = '<div class="rest-list" id="rest-list"></div>'; ul = body.querySelector("#rest-list"); startIdx = 0; }
   const ul = body.querySelector("#rest-list");
-  shown.forEach((rest, i) => {
+  // append 모드: startIdx 부터만 추가; 전체 모드: 전부 새로
+  const toRender = appendMode ? shown.slice(startIdx) : shown;
+  toRender.forEach((rest, i) => {
     const el = document.createElement("div");
     const isBad = rest.sections.status?.status === "bad";
-    el.className = "rest" + (isBad ? " is-bad" : "");
+    el.className = "rest" + (isBad ? " is-bad" : "") + (appendMode ? " no-anim" : "");
     const aiModels = (rest.ai_models || []).map(shortModel).slice(0, 3);
     el.innerHTML = `
-      <div class="no">${i+1}</div>
+      <div class="no">${(appendMode ? startIdx : 0) + i + 1}</div>
       <div class="main">
         <div class="name">${rest.name} ${isBad ? '<span style="color:var(--bad);font-size:11px;">💀</span>' : ''}</div>
         <div class="sub2">AI ${rest.ai_count}번 언급 · 평균 순위 ${rest.mean_rank ?? "?"}</div>
@@ -1777,6 +1807,11 @@ function renderList() {
     el.onclick = () => openReport(rest);
     ul.appendChild(el);
   });
+  // 더보기 버튼/끝 메시지 삽입 (ul 뒤에)
+  const wrap = document.createElement("div");
+  wrap.id = "more-btn-wrap";
+  wrap.innerHTML = moreHTML;
+  body.appendChild(wrap);
 
   const updated = new Date(r.updated_at);
   document.getElementById("list-meta").innerHTML =
