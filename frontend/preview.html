@@ -358,7 +358,7 @@
 
     <div class="cta-row">
       <button class="btn" onclick="goList()">🔁 다른 집 열어보기</button>
-      <button class="btn accent" onclick="alert('공유 PNG 저장은 다음 단계에서 지원 (html2canvas)')">📤 저장·공유</button>
+      <button class="btn accent" onclick="saveShareCard()" id="share-btn">📤 저장·공유</button>
     </div>
 
     <div class="footer-note">
@@ -373,6 +373,7 @@
   <div class="door-stage"><div class="door-panel"></div></div>
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script>
 // ============ 섹션 메타 (표시용 — API status 는 이미 계산됨) ============
 const SECTION_META = {
@@ -609,6 +610,64 @@ function renderReport(r) {
   if (r.slug) {
     document.getElementById("genrank-link").href =
       `https://www.genrank.com/ko-kr/places-dining/${r.slug}`;
+  }
+}
+
+// ============ 공유 카드 저장 (Web Share API 우선, 아니면 다운로드) ============
+async function saveShareCard() {
+  if (!currentRest) return;
+  const btn = document.getElementById("share-btn");
+  const oldText = btn.textContent;
+  btn.disabled = true; btn.textContent = "🖼 만드는 중…";
+  try {
+    const card = document.getElementById("share-card");
+    // html2canvas 로 캡처 (scale 2x for retina)
+    const canvas = await html2canvas(card, {
+      backgroundColor: null,
+      scale: 2,
+      logging: false,
+      useCORS: true,
+    });
+    const blob = await new Promise(res => canvas.toBlob(res, "image/png"));
+    if (!blob) throw new Error("PNG 변환 실패");
+    const safeName = (currentRest.name || "restaurant").replace(/[^\w가-힣]+/g, "_").slice(0, 30);
+    const filename = `jubangmoon_${safeName}.png`;
+    const file = new File([blob], filename, { type: "image/png" });
+
+    // Web Share API (모바일에서 공유 시트 뜸)
+    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+      try {
+        await navigator.share({
+          files: [file],
+          title: `주방문 X-레이: ${currentRest.name}`,
+          text: `${currentRest.name} · ${currentRest.score}점 · 주방문 X-레이 리포트`,
+        });
+        btn.textContent = "✅ 공유됨";
+        setTimeout(() => { btn.textContent = oldText; btn.disabled = false; }, 1500);
+        return;
+      } catch (err) {
+        // 사용자 취소는 에러 아님
+        if (err.name === "AbortError") {
+          btn.textContent = oldText; btn.disabled = false;
+          return;
+        }
+        // 다른 오류는 fallback 으로
+      }
+    }
+
+    // Fallback: 파일 다운로드
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url; a.download = filename;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    btn.textContent = "✅ 저장됨";
+    setTimeout(() => { btn.textContent = oldText; btn.disabled = false; }, 1500);
+  } catch (e) {
+    console.error(e);
+    btn.textContent = "⚠️ 실패";
+    alert("공유 카드 만들기 실패: " + e.message);
+    setTimeout(() => { btn.textContent = oldText; btn.disabled = false; }, 2000);
   }
 }
 
