@@ -18,7 +18,7 @@
 <meta property="og:site_name" content="주방문" />
 <meta property="og:url" content="https://kitchen-door.vercel.app/" />
 <meta property="og:title" content="주방문 — AI가 추천한 맛집, 진짜 믿을만한가?" />
-<meta property="og:description" content="ChatGPT·Claude·Gemini가 추천한 맛집 중 이미 폐업한 유령 식당을 공공데이터로 탐지합니다. 공모전 실측: 강남·마포·서면 467곳 중 25곳 유령." />
+<meta property="og:description" content="ChatGPT·Claude·Gemini가 추천한 맛집을 위생등급·행정처분·영업 신고 등 공공데이터와 대조해 X-레이 리포트를 보여줍니다." />
 <meta property="og:locale" content="ko_KR" />
 <meta property="og:image" content="https://kitchen-door.vercel.app/og-image.png" />
 <meta property="og:image:type" content="image/png" />
@@ -847,7 +847,7 @@
     <div class="hero">
       <div class="stat-banner" id="stat-banner">
         <span class="dot"></span>
-        <span>전국 AI 추천 <span class="hl" id="banner-total">—</span>곳 중 <span class="hl" id="banner-ghost">—</span>곳 유령 탐지</span>
+        <span>AI 추천 식당 <span class="hl" id="banner-total">—</span>곳의 공공기록을 대조하는 중</span>
       </div>
       <div class="door-scene">
         <div class="door-illu"></div>
@@ -1037,8 +1037,8 @@ const SECTION_META = {
   status:   { title: "영업 상태",         icon: "🟢", order: 3 },
 };
 const STATE_TEXT = {
-  info: "정보", ok: "통과", ok_high: "최상", ok_mid: "상", ok_low: "양호",
-  warn: "주의", bad: "위험", unknown: "확인불가",
+  info: "정보", ok: "확인", ok_high: "매우우수", ok_mid: "우수", ok_low: "양호",
+  warn: "주의", bad: "위험", unknown: "대조 전",
 };
 
 // ============ 상태 ============
@@ -1482,7 +1482,6 @@ function renderStatBanner() {
   const t = regionsIndex?.totals;
   if (!t) return;
   document.getElementById("banner-total").textContent = t.ai_restaurants?.toLocaleString() || "—";
-  document.getElementById("banner-ghost").textContent = t.ghost_restaurants?.toLocaleString() || "—";
 }
 
 function show(id) {
@@ -2128,7 +2127,7 @@ function buildSectionDetail(key, sec, rest) {
     add("등급", sec.detail?.match(/'([^']+)'/)?.[1] || "—");
     add("출처", "식품안전나라");
   } else if (key === "sanction") {
-    add("상태", sec.detail || "공개 중 처분 기록 없음");
+    add("상태", sec.detail || "처분 기록 대조 전");
     add("참고", "공개 기한이 지난 처분은 자동 제외");
     add("출처", "식품안전나라");
   } else if (key === "status") {
