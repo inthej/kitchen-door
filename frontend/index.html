@@ -1962,7 +1962,11 @@ function renderReport(r) {
 
   // AI 요약
   document.getElementById("ai-summary").innerHTML =
-    `<span>🤖 ${r.ai_models.length}개 모델 추천</span><span>·</span><span>총 ${r.ai_count}번</span>`;
+    (r.ai_models?.length
+      ? `<span>🤖 ${r.ai_models.length}개 모델 추천</span><span>·</span><span>총 ${r.ai_count}번</span>`
+      : (r.ai_count > 0
+          ? `<span>🤖 AI ${r.ai_count}번 언급</span>`
+          : `<span>AI 추천에는 포함 안 됨</span>`));
 
   // 섹션들 — 탭 시 펼침
   const box = document.getElementById("rpt-sections");
