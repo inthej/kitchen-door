@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#E85A4F" />
-<meta name="format-detection" content="telephone=no" />
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
 <title>주방문 — AI 추천 식당 X-레이 리포트</title>
 <meta name="description" content="ChatGPT·Claude·Gemini가 추천한 맛집이 진짜인지 공공데이터(위생등급·처분·영업상태)로 X-레이. 이미 폐업한 유령 식당도 탐지." />
 <meta name="keywords" content="AI 추천 맛집, 유령 식당, 위생등급, GenRank, 식약처, 공공데이터, 주방문, ChatGPT 맛집" />
@@ -96,6 +96,13 @@
     -moz-osx-font-smoothing: grayscale;
   }
   ::selection { background: var(--accent); color: #fff; }
+  /* iOS Safari 가 숫자·주소·전화 자동으로 파란 링크로 바꾸는 것 방지 */
+  button, button *, .rest, .rest *, .stat, .stat *, .region-chip, .region-chip *,
+  .city-pill, .city-pill *, .tab, .tab * {
+    color: inherit;
+  }
+  button { color: var(--ink); }
+  a { -webkit-text-decoration-skip: objects; }
   .app {
     max-width: 480px; margin: 0 auto; padding: 20px 20px 80px;
     min-height: 100dvh; display: flex; flex-direction: column;
