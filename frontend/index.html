@@ -1336,25 +1336,17 @@ function renderRegionGrid() {
   //  없으면 실제 데이터 기반 (강원·충청·전라·경상)
   let displayList;
   if (cityMeta.fixed) {
-    // fixed 리스트 기준 (seoul-all, gg-all 가상 '전체' 는 제외 — 위생등급 검색 없어 혼동)
+    // fixed 리스트 기준 (시군구만). '전체' 칩은 혼동 있어 제거 — 광역시 sido slug 데이터 는 숨김.
     displayList = cityMeta.fixed.map(([slug, name, hint]) => ({ slug, name, hint, dataEntry: dataMap.get(slug) }));
-    // 단, 광역시 sido slug (busan/incheon/... 는 실 데이터) 는 '전체' 칩으로 맨 앞에 추가
-    const sidoEntry = dataMap.get(cityMeta.key);
-    if (sidoEntry) {
-      displayList.unshift({ slug: cityMeta.key, name: "전체", hint: cityMeta.name + " 광역", dataEntry: sidoEntry });
-    }
   } else {
-    // sido 레벨 우선 + 나머지 알파벳
-    const arr = [...dataMap.values()].sort((a, b) => {
-      const as = isSidoSlug(a.slug) ? 0 : 1;
-      const bs = isSidoSlug(b.slug) ? 0 : 1;
-      if (as !== bs) return as - bs;
-      return (a.name_ko || "").localeCompare(b.name_ko || "");
-    });
+    // fixed 없는 시도 (강원·충청 etc 실제로 fixed 있음, fallback 만 — sido 칩 숨김)
+    const arr = [...dataMap.values()]
+      .filter(r => !isSidoSlug(r.slug))
+      .sort((a, b) => (a.name_ko || "").localeCompare(b.name_ko || ""));
     displayList = arr.map(r => ({
       slug: r.slug,
-      name: isSidoSlug(r.slug) ? "전체" : guCountyName(r),
-      hint: isSidoSlug(r.slug) ? `${cityOfSlug(r.slug).name} 광역` : prettyRegionHint(r.slug),
+      name: guCountyName(r),
+      hint: prettyRegionHint(r.slug),
       dataEntry: r,
     }));
   }
