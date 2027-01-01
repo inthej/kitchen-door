@@ -2046,21 +2046,19 @@ function buildSectionDetail(key, sec, rest) {
     add("언급 질문 수", sec.question_count);
     const models = (sec.models || []).map(m => `<span class="m">${shortModel(m)}</span>`).join("");
     if (models) rows.push(`<div class="detail-row"><span class="k">참여 AI</span><div class="detail-models">${models}</div></div>`);
-    if (rest.slug) {
-      rows.push(linkRow("GenRank 에서", `https://www.genrank.com/ko-kr/places-dining/${rest.slug}`, "이 식당 자세히 보기"));
-    }
+    rows.push(linkRow("출처", "https://www.genrank.com", "GenRank.com 바로가기"));
   } else if (key === "hygiene") {
     add("등급", sec.detail?.match(/'([^']+)'/)?.[1] || "—");
-    rows.push(linkRow("식품안전나라", "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/foodHygieneRating.do?menu_grp=MENU_NEW01&menu_no=2884", "위생등급 식당 검색"));
+    rows.push(linkRow("출처", "https://www.foodsafetykorea.go.kr/", "식품안전나라 바로가기"));
   } else if (key === "sanction") {
     add("상태", sec.detail || "공개 중 처분 기록 없음");
     rows.push(`<div class="detail-row"><span class="k">참고</span><span class="v">공개 기한이 지난 처분은 자동 제외</span></div>`);
-    rows.push(linkRow("식품안전나라", "https://www.foodsafetykorea.go.kr/portal/board/boardDetail.do", "행정처분 내역 조회"));
+    rows.push(linkRow("출처", "https://www.foodsafetykorea.go.kr/", "식품안전나라 바로가기"));
   } else if (key === "status") {
     if (sec.address) add("주소", sec.address);
     if (sec.business_type) add("업종", sec.business_type);
     add("영업상태", sec.detail);
-    rows.push(linkRow("LOCALDATA", "https://www.localdata.go.kr", "영업 허가 정보 조회"));
+    rows.push(linkRow("출처", "https://www.localdata.go.kr/", "LOCALDATA 바로가기"));
   }
   return rows.join("");
 }
