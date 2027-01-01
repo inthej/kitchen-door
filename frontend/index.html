@@ -1346,8 +1346,9 @@ function renderSearch() {
   const hasMore = list.length > searchVisibleCount;
   body.innerHTML = '<div class="rest-list" id="search-rest-list"></div>'
     + (hasMore
-      ? `<button class="btn block" style="margin-top:14px;" onclick="showMoreSearch()">+ ${Math.min(30, list.length - searchVisibleCount)}곳 더 보기 <span class="muted" style="margin-left:6px;font-weight:500;font-size:12px;">(전체 ${list.length})</span></button>`
-      : (list.length > 30 ? `<div class="muted" style="text-align:center;margin-top:10px;font-size:12px;">전체 ${list.length}곳 표시됨</div>` : ''));
+      ? `<button class="btn block" style="margin-top:14px;" onclick="showMoreSearch()">⬇ 다음 ${Math.min(30, list.length - searchVisibleCount)}곳 더 보기
+          <span class="muted" style="margin-left:6px;font-weight:500;font-size:12px;">(${searchVisibleCount} / ${list.length})</span></button>`
+      : (list.length > 30 ? `<div class="muted" style="text-align:center;margin-top:14px;font-size:12px;">— 전체 ${list.length}곳 끝 —</div>` : ''));
   const ul = body.querySelector("#search-rest-list");
   shown.forEach((rest, i) => {
     const el = document.createElement("div");
@@ -1489,8 +1490,9 @@ function renderList() {
   const hasMore = list.length > listVisibleCount;
   body.innerHTML = '<div class="rest-list" id="rest-list"></div>'
     + (hasMore
-      ? `<button class="btn block" style="margin-top:14px;" onclick="showMoreList()">+ ${Math.min(30, list.length - listVisibleCount)}곳 더 보기 <span class="muted" style="margin-left:6px;font-weight:500;font-size:12px;">(전체 ${list.length})</span></button>`
-      : (list.length > 30 ? `<div class="muted" style="text-align:center;margin-top:10px;font-size:12px;">전체 ${list.length}곳 표시됨</div>` : ''));
+      ? `<button class="btn block" style="margin-top:14px;" onclick="showMoreList()">⬇ 다음 ${Math.min(30, list.length - listVisibleCount)}곳 더 보기
+          <span class="muted" style="margin-left:6px;font-weight:500;font-size:12px;">(${listVisibleCount} / ${list.length})</span></button>`
+      : (list.length > 30 ? `<div class="muted" style="text-align:center;margin-top:14px;font-size:12px;">— 전체 ${list.length}곳 끝 —</div>` : ''));
   const ul = body.querySelector("#rest-list");
   shown.forEach((rest, i) => {
     const el = document.createElement("div");
