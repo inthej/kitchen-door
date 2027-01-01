@@ -2032,6 +2032,8 @@ async function saveShareCard() {
 function buildSectionDetail(key, sec, rest) {
   const rows = [];
   const add = (k, v) => v && rows.push(`<div class="detail-row"><span class="k">${k}</span><span class="v">${v}</span></div>`);
+  const linkRow = (label, url, text) =>
+    `<div class="detail-row"><span class="k">${label}</span><a class="v" href="${url}" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;font-weight:600;">${text} ↗</a></div>`;
 
   if (key === "ai") {
     add("AI 모델 수", (sec.models || []).length);
@@ -2041,23 +2043,20 @@ function buildSectionDetail(key, sec, rest) {
     const models = (sec.models || []).map(m => `<span class="m">${shortModel(m)}</span>`).join("");
     if (models) rows.push(`<div class="detail-row"><span class="k">참여 AI</span><div class="detail-models">${models}</div></div>`);
     if (rest.slug) {
-      rows.push(`<div class="detail-row"><span class="k">GenRank 링크</span><a class="v" href="https://www.genrank.com/ko-kr/places-dining/${rest.slug}" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;">원본 보기 →</a></div>`);
+      rows.push(linkRow("GenRank 에서", `https://www.genrank.com/ko-kr/places-dining/${rest.slug}`, "이 식당 자세히 보기"));
     }
   } else if (key === "hygiene") {
     add("등급", sec.detail?.match(/'([^']+)'/)?.[1] || "—");
-    add("데이터", "식약처 C004 위생등급 지정 현황");
-    rows.push(`<div class="detail-row"><span class="k">참고</span><a class="v" href="https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=C004" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;">API 문서 →</a></div>`);
+    rows.push(linkRow("식품안전나라", "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/foodHygieneRating.do?menu_grp=MENU_NEW01&menu_no=2884", "위생등급 식당 검색"));
   } else if (key === "sanction") {
     add("상태", sec.detail || "공개 중 처분 기록 없음");
-    add("데이터", "식약처 I2630 행정처분결과(식품접객업)");
-    rows.push(`<div class="detail-row"><span class="k">참고</span><a class="v" href="https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I2630" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;">API 문서 →</a></div>`);
-    rows.push(`<div class="detail-row"><span class="k">공개 기한</span><span class="v">공개 기한이 지난 건 자동 제외</span></div>`);
+    rows.push(`<div class="detail-row"><span class="k">참고</span><span class="v">공개 기한이 지난 처분은 자동 제외</span></div>`);
+    rows.push(linkRow("식품안전나라", "https://www.foodsafetykorea.go.kr/portal/board/boardDetail.do", "행정처분 내역 조회"));
   } else if (key === "status") {
     if (sec.address) add("주소", sec.address);
     if (sec.business_type) add("업종", sec.business_type);
     add("영업상태", sec.detail);
-    add("데이터", "행안부 LOCALDATA 일반음식점 조회서비스");
-    rows.push(`<div class="detail-row"><span class="k">참고</span><a class="v" href="https://www.data.go.kr/data/15154916/openapi.do" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline;">공공데이터포털 →</a></div>`);
+    rows.push(linkRow("LOCALDATA", "https://www.localdata.go.kr", "영업 허가 정보 조회"));
   }
   return rows.join("");
 }
