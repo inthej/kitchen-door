@@ -578,7 +578,17 @@
     font-weight: 600; letter-spacing: 0.02em;
   }
 
-  .cta-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; }
+  .rpt-nav {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px;
+  }
+  .rpt-nav .btn {
+    padding: 11px 10px; font-size: 13.5px; font-weight: 700;
+  }
+  .rpt-nav .btn:disabled {
+    opacity: 0.4; cursor: not-allowed;
+  }
+
+  .cta-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
   .footer-note {
     margin-top: 28px; text-align: center; color: var(--ink-ghost);
     font-size: 11px; line-height: 1.7; font-weight: 500;
@@ -870,8 +880,14 @@
       </div>
     </div>
 
+    <!-- 이전/다음 가게 네비게이션 (연속 탐험용) -->
+    <div class="rpt-nav" id="rpt-nav">
+      <button class="btn" onclick="navPrev()" id="prev-btn">← 이전 가게</button>
+      <button class="btn" onclick="navNext()" id="next-btn">다음 가게 →</button>
+    </div>
+
     <div class="cta-row">
-      <button class="btn" onclick="goList()">🔁 다른 집 열어보기</button>
+      <button class="btn" onclick="goList()">🔁 리스트로</button>
       <button class="btn accent" onclick="saveShareCard()" id="share-btn">📤 저장·공유</button>
     </div>
 
@@ -1266,6 +1282,7 @@ function renderSearch() {
 
 function openSearchReport(rest) {
   // 검색 탭에서 선택된 식당 → 간이 리포트 (report 형태와 호환되게 변환)
+  window._currentSearchRest = rest;
   const converted = {
     name: rest.name,
     slug: null,
@@ -1299,7 +1316,10 @@ function openSearchReport(rest) {
       },
     },
   };
-  openReport(converted);
+  // 같은 탭 내 이전/다음 네비 시에는 문 애니 skip (UX 빠르게)
+  const skipAnim = !!window._searchNavFast;
+  window._searchNavFast = false;
+  openReport(converted, !skipAnim);
 }
 function calcSimpleScore(rest) {
   let s = 60;
@@ -1404,17 +1424,67 @@ function shortModel(m) {
   return m.split("/").pop();
 }
 
-function openReport(rest) {
+// openReport: 리포트 열기 (door open 애니메이션 포함)
+// withAnim=false 면 이전/다음 네비 시 빠른 전환
+function openReport(rest, withAnim = true) {
   currentRest = rest;
+  const renderFn = () => { renderReport(rest); show("view-report"); updateReportNav(); };
+  if (!withAnim) { renderFn(); return; }
   const anim = document.getElementById("door-animate");
   anim.classList.remove("hide");
   const panel = anim.querySelector(".door-panel");
   panel.style.animation = "none"; void panel.offsetWidth; panel.style.animation = "";
   setTimeout(() => {
     anim.classList.add("hide");
-    renderReport(rest);
-    show("view-report");
+    renderFn();
   }, 950);
+}
+
+// 현재 탭(list/search) 기준으로 이전/다음 가게 네비
+function currentRestList() {
+  if (currentTab === "search" && window._currentSearch?.restaurants) {
+    return {
+      list: window._currentSearch.restaurants,
+      open: r => { window._searchNavFast = true; openSearchReport(r); },
+      nameKey: r => r.name,
+      currentName: window._currentSearchRest?.name || currentRest?.name,
+    };
+  }
+  if (currentTab === "list" && currentReport?.restaurants) {
+    return {
+      list: currentReport.restaurants,
+      open: r => openReport(r, false),
+      nameKey: r => r.name,
+      currentName: currentRest?.name,
+    };
+  }
+  return { list: [], open: null, nameKey: () => "", currentName: "" };
+}
+function findCurrentIdx() {
+  const { list, nameKey, currentName } = currentRestList();
+  if (!currentName || !list.length) return -1;
+  return list.findIndex(r => nameKey(r) === currentName);
+}
+function updateReportNav() {
+  const { list } = currentRestList();
+  const idx = findCurrentIdx();
+  const prev = document.getElementById("prev-btn");
+  const next = document.getElementById("next-btn");
+  if (!list.length || idx < 0) { prev.disabled = true; next.disabled = true; return; }
+  prev.disabled = idx <= 0;
+  next.disabled = idx >= list.length - 1;
+  prev.textContent = idx <= 0 ? "← 처음" : `← ${list[idx-1].name.slice(0,10)}`;
+  next.textContent = idx >= list.length - 1 ? "끝 →" : `${list[idx+1].name.slice(0,10)} →`;
+}
+function navPrev() {
+  const { list, open } = currentRestList();
+  const idx = findCurrentIdx();
+  if (idx > 0 && open) open(list[idx-1]);
+}
+function navNext() {
+  const { list, open } = currentRestList();
+  const idx = findCurrentIdx();
+  if (idx >= 0 && idx < list.length - 1 && open) open(list[idx+1]);
 }
 
 function renderReport(r) {
