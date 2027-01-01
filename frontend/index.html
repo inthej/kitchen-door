@@ -2046,19 +2046,19 @@ function buildSectionDetail(key, sec, rest) {
     add("언급 질문 수", sec.question_count);
     const models = (sec.models || []).map(m => `<span class="m">${shortModel(m)}</span>`).join("");
     if (models) rows.push(`<div class="detail-row"><span class="k">참여 AI</span><div class="detail-models">${models}</div></div>`);
-    rows.push(linkRow("출처", "https://www.genrank.com", "GenRank.com 바로가기"));
+    add("출처", "GenRank.com");
   } else if (key === "hygiene") {
     add("등급", sec.detail?.match(/'([^']+)'/)?.[1] || "—");
-    rows.push(linkRow("출처", "https://www.foodsafetykorea.go.kr/", "식품안전나라 바로가기"));
+    add("출처", "식품안전나라");
   } else if (key === "sanction") {
     add("상태", sec.detail || "공개 중 처분 기록 없음");
-    rows.push(`<div class="detail-row"><span class="k">참고</span><span class="v">공개 기한이 지난 처분은 자동 제외</span></div>`);
-    rows.push(linkRow("출처", "https://www.foodsafetykorea.go.kr/", "식품안전나라 바로가기"));
+    add("참고", "공개 기한이 지난 처분은 자동 제외");
+    add("출처", "식품안전나라");
   } else if (key === "status") {
     if (sec.address) add("주소", sec.address);
     if (sec.business_type) add("업종", sec.business_type);
     add("영업상태", sec.detail);
-    rows.push(linkRow("출처", "https://www.localdata.go.kr/", "LOCALDATA 바로가기"));
+    add("출처", "행정안전부 LOCALDATA");
   }
   return rows.join("");
 }
