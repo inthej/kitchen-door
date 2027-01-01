@@ -1,80 +1,176 @@
 {
-  "updated_at": "2027-01-01T12:46:16+09:00",
+  "updated_at": "2027-01-01T13:12:05+09:00",
+  "totals": {
+    "regions": 15,
+    "ai_restaurants": 1955,
+    "ghost_restaurants": 41,
+    "verified_hygiene": 525
+  },
   "regions": [
     {
       "slug": "seoul-gangnam",
       "name_ko": "강남구",
-      "report_file": "report_seoul-gangnam.json"
+      "report_file": "report_seoul-gangnam.json",
+      "search_file": "search_seoul-gangnam.json",
+      "stats": {
+        "total": 212,
+        "ghost": 16,
+        "verified": 50
+      }
     },
     {
       "slug": "seoul-mapo",
       "name_ko": "마포구",
-      "report_file": "report_seoul-mapo.json"
+      "report_file": "report_seoul-mapo.json",
+      "search_file": "search_seoul-mapo.json",
+      "stats": {
+        "total": 70,
+        "ghost": 6,
+        "verified": 12
+      }
     },
     {
       "slug": "seoul-songpa",
       "name_ko": "송파구",
-      "report_file": "report_seoul-songpa.json"
+      "report_file": "report_seoul-songpa.json",
+      "search_file": "search_seoul-songpa.json",
+      "stats": {
+        "total": 72,
+        "ghost": 5,
+        "verified": 26
+      }
     },
     {
       "slug": "seoul-gangdong",
       "name_ko": "강동구",
-      "report_file": "report_seoul-gangdong.json"
+      "report_file": "report_seoul-gangdong.json",
+      "search_file": "search_seoul-gangdong.json",
+      "stats": {
+        "total": 58,
+        "ghost": 0,
+        "verified": 11
+      }
     },
     {
       "slug": "seoul-yongsan",
       "name_ko": "용산구",
-      "report_file": "report_seoul-yongsan.json"
+      "report_file": "report_seoul-yongsan.json",
+      "search_file": "search_seoul-yongsan.json",
+      "stats": {
+        "total": 198,
+        "ghost": 4,
+        "verified": 50
+      }
     },
     {
       "slug": "seoul-seocho",
       "name_ko": "서초구",
-      "report_file": "report_seoul-seocho.json"
+      "report_file": "report_seoul-seocho.json",
+      "search_file": "search_seoul-seocho.json",
+      "stats": {
+        "total": 50,
+        "ghost": 0,
+        "verified": 9
+      }
     },
     {
       "slug": "seoul-jongno",
       "name_ko": "종로구",
-      "report_file": "report_seoul-jongno.json"
+      "report_file": "report_seoul-jongno.json",
+      "search_file": "search_seoul-jongno.json",
+      "stats": {
+        "total": 185,
+        "ghost": 4,
+        "verified": 43
+      }
     },
     {
       "slug": "seoul-jung",
       "name_ko": "중구",
-      "report_file": "report_seoul-jung.json"
+      "report_file": "report_seoul-jung.json",
+      "search_file": "search_seoul-jung.json",
+      "stats": {
+        "total": 162,
+        "ghost": 1,
+        "verified": 29
+      }
     },
     {
       "slug": "seoul-yeongdeungpo",
       "name_ko": "영등포구",
-      "report_file": "report_seoul-yeongdeungpo.json"
+      "report_file": "report_seoul-yeongdeungpo.json",
+      "search_file": "search_seoul-yeongdeungpo.json",
+      "stats": {
+        "total": 96,
+        "ghost": 1,
+        "verified": 28
+      }
     },
     {
       "slug": "seoul-seongdong",
       "name_ko": "성동구",
-      "report_file": "report_seoul-seongdong.json"
+      "report_file": "report_seoul-seongdong.json",
+      "search_file": "search_seoul-seongdong.json",
+      "stats": {
+        "total": 175,
+        "ghost": 1,
+        "verified": 35
+      }
     },
     {
       "slug": "busan-seomyeon",
       "name_ko": "부산진구",
-      "report_file": "report_busan-seomyeon.json"
+      "report_file": "report_busan-seomyeon.json",
+      "search_file": "search_busan-seomyeon.json",
+      "stats": {
+        "total": 185,
+        "ghost": 1,
+        "verified": 43
+      }
     },
     {
       "slug": "busan-haeundae",
       "name_ko": "해운대구",
-      "report_file": "report_busan-haeundae.json"
+      "report_file": "report_busan-haeundae.json",
+      "search_file": "search_busan-haeundae.json",
+      "stats": {
+        "total": 144,
+        "ghost": 0,
+        "verified": 57
+      }
     },
     {
       "slug": "incheon-songdo",
       "name_ko": "연수구",
-      "report_file": "report_incheon-songdo.json"
+      "report_file": "report_incheon-songdo.json",
+      "search_file": "search_incheon-songdo.json",
+      "stats": {
+        "total": 148,
+        "ghost": 0,
+        "verified": 77
+      }
     },
     {
       "slug": "incheon-bupyeong",
       "name_ko": "부평구",
-      "report_file": "report_incheon-bupyeong.json"
+      "report_file": "report_incheon-bupyeong.json",
+      "search_file": "search_incheon-bupyeong.json",
+      "stats": {
+        "total": 121,
+        "ghost": 0,
+        "verified": 38
+      }
     },
     {
       "slug": "daegu-suseong",
       "name_ko": "수성구",
-      "report_file": "report_daegu-suseong.json"
+      "report_file": "report_daegu-suseong.json",
+      "search_file": "search_daegu-suseong.json",
+      "stats": {
+        "total": 79,
+        "ghost": 2,
+        "verified": 17
+      }
     }
   ]
 }
