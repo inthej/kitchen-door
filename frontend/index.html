@@ -1727,7 +1727,7 @@ function showMoreList() {
   renderList(true);  // appendMode
 }
 
-function renderList() {
+function renderList(appendMode = false) {
   const r = currentReport;
   if (!r) return;
 
