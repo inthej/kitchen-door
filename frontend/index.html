@@ -230,24 +230,78 @@
     50% { opacity: 0.9; }
   }
 
-  /* ========== 지역 선택 ========== */
+  /* ========== 지역 선택 (2단계: 시도 → 시군구) ========== */
+  .city-bar {
+    display: flex; gap: 6px; margin-top: 10px;
+    overflow-x: auto; -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+  .city-bar::-webkit-scrollbar { display: none; }
+  .city-pill {
+    flex: 0 0 auto;
+    padding: 9px 14px; border-radius: 999px;
+    border: 1.5px solid var(--line); background: var(--card);
+    font-size: 13.5px; font-weight: 700; color: var(--ink-soft);
+    cursor: pointer; font-family: inherit;
+    letter-spacing: -0.01em; white-space: nowrap;
+    transition: all 0.15s;
+    display: inline-flex; align-items: center; gap: 4px;
+  }
+  .city-pill .count {
+    font-size: 10px; font-weight: 700; opacity: 0.6;
+    background: var(--line); padding: 1px 6px; border-radius: 999px;
+  }
+  .city-pill:hover { border-color: var(--ink-ghost); }
+  .city-pill.active {
+    background: var(--ink); color: #fff; border-color: var(--ink);
+  }
+  .city-pill.active .count { background: rgba(255,255,255,0.18); color: #fff; opacity: 0.95; }
+
   .region-grid {
-    display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 10px;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px;
   }
   .region-chip {
-    padding: 14px 10px; border-radius: var(--radius); border: 1.5px solid var(--line);
-    background: var(--card); font-size: 14.5px; font-weight: 600;
+    padding: 12px 8px; border-radius: var(--radius); border: 1.5px solid var(--line);
+    background: var(--card); font-size: 13.5px; font-weight: 700;
     cursor: pointer; text-align: center;
     transition: transform 0.12s, border-color 0.15s, background 0.15s, box-shadow 0.15s;
-    font-family: inherit;
+    font-family: inherit; letter-spacing: -0.02em;
+    position: relative;
   }
-  .region-chip:hover { border-color: var(--ink-ghost); }
+  .region-chip .meta {
+    display: block; font-size: 10.5px; color: var(--ink-ghost);
+    margin-top: 3px; font-weight: 600;
+  }
+  .region-chip:hover { border-color: var(--ink-ghost); transform: translateY(-1px); }
   .region-chip.active {
     border-color: var(--accent); background: var(--accent-soft);
     color: var(--accent-dk);
-    box-shadow: 0 4px 14px -6px rgba(232,90,79,0.35);
+    box-shadow: 0 6px 18px -8px rgba(232,90,79,0.45);
     transform: translateY(-1px);
   }
+  .region-chip.active .meta { color: var(--accent-dk); opacity: 0.8; }
+  .region-chip.ghost-badge::after {
+    content: ""; position: absolute; top: 6px; right: 6px;
+    width: 6px; height: 6px; border-radius: 50%; background: var(--bad);
+    box-shadow: 0 0 0 2px var(--card);
+  }
+
+  .region-summary {
+    margin-top: 14px; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: var(--radius);
+    display: flex; align-items: center; gap: 10px;
+    font-size: 13px;
+  }
+  .region-summary .r-flag {
+    flex: 0 0 auto; display: inline-flex; padding: 3px 9px;
+    background: var(--accent-soft); color: var(--accent-dk);
+    border-radius: 999px; font-size: 11px; font-weight: 800;
+    letter-spacing: 0.02em;
+  }
+  .region-summary .r-name { font-weight: 800; font-size: 15px; letter-spacing: -0.02em; }
+  .region-summary .r-stats { margin-left: auto; color: var(--ink-soft); font-size: 12px; font-weight: 600; }
 
   /* ========== how-card ========== */
   .how-card {
@@ -642,12 +696,24 @@
       <h2>어느 동네 가봐?</h2>
       <span class="sub" id="regions-sub">AI 추천 기반</span>
     </div>
-    <div class="region-grid" id="region-grid">
-      <div class="load-box" style="grid-column: 1/-1;"><span class="spinner"></span>지역 불러오는 중…</div>
+
+    <!-- 시·도 탭 -->
+    <div class="city-bar" id="city-bar">
+      <div class="load-box" style="padding:8px;"><span class="spinner"></span>불러오는 중</div>
+    </div>
+
+    <!-- 시군구 그리드 -->
+    <div class="region-grid" id="region-grid"></div>
+
+    <!-- 선택된 지역 요약 -->
+    <div class="region-summary hide" id="region-summary">
+      <span class="r-flag" id="summary-flag">SEOUL</span>
+      <span class="r-name" id="summary-name">강남구</span>
+      <span class="r-stats" id="summary-stats"></span>
     </div>
 
     <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:16px;">
-      <button class="btn accent block" onclick="goList()" id="go-list-btn">🤖 AI 추천 X-레이</button>
+      <button class="btn accent block" onclick="goList()" id="go-list-btn">🤖 AI 추천 검색</button>
       <button class="btn block" onclick="goSearch()" id="go-search-btn">🔎 동네 식당 검색</button>
     </div>
 
@@ -675,7 +741,7 @@
     <div class="back-row"><button class="ghost" onclick="goHome()">← 처음으로</button></div>
 
     <div class="tabs" role="tablist">
-      <button class="tab active" onclick="switchTab('list')" role="tab">🤖 AI 추천 <span class="tab-badge" id="tab-ai-badge">0</span></button>
+      <button class="tab active" onclick="switchTab('list')" role="tab">🤖 AI 추천 검색 <span class="tab-badge" id="tab-ai-badge">0</span></button>
       <button class="tab" onclick="switchTab('search')" role="tab">🔎 동네 검색 <span class="tab-badge" id="tab-search-badge">0</span></button>
     </div>
 
@@ -709,7 +775,7 @@
     <div class="back-row"><button class="ghost" onclick="goHome()">← 처음으로</button></div>
 
     <div class="tabs" role="tablist">
-      <button class="tab" onclick="switchTab('list')" role="tab">🤖 AI 추천 <span class="tab-badge" id="tab-ai-badge2">0</span></button>
+      <button class="tab" onclick="switchTab('list')" role="tab">🤖 AI 추천 검색 <span class="tab-badge" id="tab-ai-badge2">0</span></button>
       <button class="tab active" onclick="switchTab('search')" role="tab">🔎 동네 검색 <span class="tab-badge" id="tab-search-badge2">0</span></button>
     </div>
 
@@ -840,6 +906,7 @@ async function boot() {
       showLoadError("등록된 지역이 없습니다. 데이터 수집을 먼저 진행해주세요.");
       return;
     }
+    renderCityBar();
     renderRegionGrid();
     const d = new Date(regionsIndex.updated_at || "");
     if (!isNaN(d)) {
@@ -854,6 +921,7 @@ async function boot() {
   }
 }
 function showLoadError(msg) {
+  document.getElementById("city-bar").innerHTML = "";
   document.getElementById("region-grid").innerHTML =
     `<div class="load-box" style="grid-column:1/-1;color:var(--bad)">${msg}
       <br/><br/>
@@ -866,33 +934,123 @@ window.addEventListener("online", () => {
   if (!regionsIndex) boot();
 });
 
+// ============ 시·도 → 시군구 2단계 선택 ============
+const CITY_META = [
+  { key: "seoul",   name: "서울",   emoji: "🏙", flag: "SEOUL" },
+  { key: "busan",   name: "부산",   emoji: "🌊", flag: "BUSAN" },
+  { key: "incheon", name: "인천",   emoji: "🌉", flag: "INCHEON" },
+  { key: "daegu",   name: "대구",   emoji: "🏯", flag: "DAEGU" },
+  { key: "daejeon", name: "대전",   emoji: "🏛", flag: "DAEJEON" },
+  { key: "ulsan",   name: "울산",   emoji: "⛰",  flag: "ULSAN" },
+  { key: "gwangju", name: "광주",   emoji: "🌳", flag: "GWANGJU" },
+  { key: "jeju",    name: "제주",   emoji: "🍊", flag: "JEJU" },
+];
+// slug 를 시도 key 로 매핑
+function cityKeyOfSlug(slug) {
+  const m = CITY_META.find(c => slug.startsWith(c.key + "-"));
+  return m ? m.key : "etc";
+}
+function cityOfSlug(slug) {
+  return CITY_META.find(c => c.key === cityKeyOfSlug(slug)) || { name: "기타", flag: "ETC" };
+}
+// 시군구 이름만 뽑기 (예: "연수구")
+function guCountyName(r) {
+  const nm = r.name_ko || r.slug;
+  // 괄호 포함된 경우 괄호 빼기
+  return nm.replace(/\s*\(.*\)$/, "");
+}
+// "서울 강남구" 풀 표시
+function regionFullName(r) {
+  if (!r) return "";
+  const city = cityOfSlug(r.slug);
+  return `${city.name} ${guCountyName(r)}`;
+}
+
+let currentCity = null;  // 선택된 시·도 key
+
+function renderCityBar() {
+  const bar = document.getElementById("city-bar");
+  bar.innerHTML = "";
+  // 데이터에 존재하는 시도만 표시, 각 시도별 지역 수
+  const cities = new Map();
+  for (const r of regionsIndex.regions) {
+    const ck = cityKeyOfSlug(r.slug);
+    cities.set(ck, (cities.get(ck) || 0) + 1);
+  }
+  for (const meta of CITY_META) {
+    if (!cities.has(meta.key)) continue;
+    const cnt = cities.get(meta.key);
+    const el = document.createElement("button");
+    el.className = "city-pill" + (currentCity === meta.key ? " active" : "");
+    el.innerHTML = `${meta.emoji} ${meta.name} <span class="count">${cnt}</span>`;
+    el.onclick = () => {
+      currentCity = meta.key;
+      document.querySelectorAll(".city-pill").forEach(c => c.classList.remove("active"));
+      el.classList.add("active");
+      renderRegionGrid();
+    };
+    bar.appendChild(el);
+  }
+  // 기본: 첫 시도 선택
+  if (!currentCity && bar.children.length) {
+    currentCity = bar.children[0].querySelector(".count") ? CITY_META.find(c => cities.has(c.key))?.key : null;
+    if (!currentCity) currentCity = [...cities.keys()][0];
+    bar.children[0].classList.add("active");
+  }
+}
+
 function renderRegionGrid() {
   const grid = document.getElementById("region-grid");
   grid.innerHTML = "";
-  for (const r of regionsIndex.regions) {
-    const el = document.createElement("div");
+  const filtered = regionsIndex.regions.filter(r => cityKeyOfSlug(r.slug) === currentCity);
+  // 현재 선택 지역이 이 시도에 없으면 첫 지역으로 리셋
+  if (!currentRegion || cityKeyOfSlug(currentRegion.slug) !== currentCity) {
+    currentRegion = filtered[0] || null;
+  }
+  for (const r of filtered) {
+    const el = document.createElement("button");
     el.className = "region-chip" + (currentRegion?.slug === r.slug ? " active" : "");
-    el.textContent = regionEmoji(r.slug) + " " + r.name_ko;
+    el.innerHTML = `${guCountyName(r)}<span class="meta">${prettyRegionHint(r.slug)}</span>`;
     el.onclick = () => {
       currentRegion = r;
       document.querySelectorAll(".region-chip").forEach(c => c.classList.remove("active"));
       el.classList.add("active");
+      updateRegionSummary();
     };
     grid.appendChild(el);
   }
-  // 기본 첫 지역
-  if (regionsIndex.regions.length && !currentRegion) {
-    currentRegion = regionsIndex.regions[0];
-    grid.children[0].classList.add("active");
-  }
+  updateRegionSummary();
 }
-function regionEmoji(slug) {
-  if (slug.startsWith("seoul-gangnam")) return "🏙";
-  if (slug.startsWith("seoul-mapo")) return "🎶";
-  if (slug.startsWith("seoul-")) return "🏙";
-  if (slug.startsWith("incheon-")) return "🌉";
-  if (slug.startsWith("busan-")) return "🌊";
-  return "📍";
+// 시군구 칩 보조 텍스트 — 잘 알려진 핫스팟
+function prettyRegionHint(slug) {
+  const hints = {
+    "incheon-songdo": "송도",
+    "busan-seomyeon": "서면",
+    "seoul-mapo": "홍대 근처",
+    "seoul-jongno": "광화문",
+    "seoul-yongsan": "이태원·한남",
+    "seoul-gangnam": "강남역",
+    "seoul-seocho": "서래마을",
+    "seoul-seongdong": "성수",
+    "seoul-yeongdeungpo": "여의도",
+    "busan-haeundae": "해운대",
+    "daegu-suseong": "수성못",
+    "incheon-bupyeong": "부평역",
+    "seoul-jung": "명동·을지로",
+    "seoul-songpa": "잠실",
+    "seoul-gangdong": "천호",
+  };
+  return hints[slug] || "";
+}
+
+function updateRegionSummary() {
+  const sum = document.getElementById("region-summary");
+  if (!currentRegion) { sum.classList.add("hide"); return; }
+  sum.classList.remove("hide");
+  const city = cityOfSlug(currentRegion.slug);
+  document.getElementById("summary-flag").textContent = city.flag;
+  document.getElementById("summary-name").textContent = regionFullName(currentRegion);
+  document.getElementById("summary-stats").textContent = prettyRegionHint(currentRegion.slug) || "";
 }
 
 function show(id) {
@@ -914,10 +1072,10 @@ async function goList() {
   currentTab = "list";
   show("view-list");
   document.getElementById("list-title").textContent =
-    `${currentRegion.name_ko} 맛집 — AI 추천`;
+    `${regionFullName(currentRegion)} · AI 추천 맛집`;
   document.getElementById("stats-strip").innerHTML = "";
   document.getElementById("list-body").innerHTML =
-    `<div class="load-box"><span class="spinner"></span>${currentRegion.name_ko} 리포트 받는 중…</div>`;
+    `<div class="load-box"><span class="spinner"></span>${regionFullName(currentRegion)} 리포트 받는 중…</div>`;
   try {
     currentReport = await fetchJSON(`./data/${currentRegion.report_file}`);
     if (!currentReport?.restaurants?.length) {
@@ -964,10 +1122,10 @@ async function goSearch() {
   currentTab = "search";
   show("view-search");
   document.getElementById("search-title").textContent =
-    `${currentRegion.name_ko} 위생등급 식당`;
+    `${regionFullName(currentRegion)} · 위생등급 식당`;
   document.getElementById("search-stats").innerHTML = "";
   document.getElementById("search-body").innerHTML =
-    `<div class="load-box"><span class="spinner"></span>${currentRegion.name_ko} 식당 인덱스 받는 중…</div>`;
+    `<div class="load-box"><span class="spinner"></span>${regionFullName(currentRegion)} 식당 인덱스 받는 중…</div>`;
 
   try {
     const url = `./data/${currentRegion.search_file || ('search_' + currentRegion.slug + '.json')}`;
