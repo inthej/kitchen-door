@@ -2274,15 +2274,25 @@ function findCurrentIdx() {
   return list.findIndex(r => nameKey(r) === currentName);
 }
 function updateReportNav() {
-  const { list } = currentRestList();
-  const idx = findCurrentIdx();
+  // 이전/다음 버튼은 현재 HTML 에 없음 — 노드 있으면만 갱신 (null TypeError 방지)
   const prev = document.getElementById("prev-btn");
   const next = document.getElementById("next-btn");
-  if (!list.length || idx < 0) { prev.disabled = true; next.disabled = true; return; }
-  prev.disabled = idx <= 0;
-  next.disabled = idx >= list.length - 1;
-  prev.textContent = idx <= 0 ? "← 처음" : `← ${list[idx-1].name.slice(0,10)}`;
-  next.textContent = idx >= list.length - 1 ? "끝 →" : `${list[idx+1].name.slice(0,10)} →`;
+  if (!prev && !next) return;
+  const { list } = currentRestList();
+  const idx = findCurrentIdx();
+  if (!list.length || idx < 0) {
+    if (prev) prev.disabled = true;
+    if (next) next.disabled = true;
+    return;
+  }
+  if (prev) {
+    prev.disabled = idx <= 0;
+    prev.textContent = idx <= 0 ? "← 처음" : `← ${list[idx-1].name.slice(0,10)}`;
+  }
+  if (next) {
+    next.disabled = idx >= list.length - 1;
+    next.textContent = idx >= list.length - 1 ? "끝 →" : `${list[idx+1].name.slice(0,10)} →`;
+  }
 }
 function navPrev() {
   const { list, open } = currentRestList();
