@@ -55,9 +55,11 @@ DEFAULT_LABEL = "incheon"
 DEFAULT_MFDS_FILTER = "인천"
 CATEGORY_KEY = "places-dining"
 
-# 하루 100 한도 (일반 키). 이걸 넘을 것 같으면 중단하고 사람에게 물어본다.
-GENRANK_DAILY_LIMIT = 100
-GENRANK_MIN_INTERVAL_S = 6.1  # 분당 10회 = 6초 간격
+# 공모전 개발 트랙 키 기준 — 분당 30회 / 하루 1,000회 / 월 10,000회.
+# (일요일엔 일반 키 수준으로 낮아짐: 분당 10, 하루 100.
+#  일반 키면 GENRANK_MIN_INTERVAL_S=6.1, GENRANK_DAILY_LIMIT=100 로 조정할 것.)
+GENRANK_DAILY_LIMIT = 1000
+GENRANK_MIN_INTERVAL_S = 2.1  # 분당 30회 = 2초 간격
 
 # AI 답에서 셀 키워드 — "위생이나 처분을 말한 답이 몇 편인지"
 HYGIENE_KEYWORDS = (
