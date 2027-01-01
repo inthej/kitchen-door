@@ -1941,7 +1941,12 @@ function renderReport(r) {
     r.name + (r.sections.status?.status === "bad"
       ? ' <span style="color:var(--bad);font-size:16px;">💀</span>'
       : '');
-  const addr = r.sections.status?.address || "";
+  // 주소: 상위 addr > status > hygiene > sanction 순으로 fallback
+  const addr = r.addr
+    || r.sections?.status?.address
+    || r.sections?.hygiene?.address
+    || r.sections?.sanction?.address
+    || "";
   document.getElementById("rpt-addr").textContent = addr;
 
   // 점수 링 (카운트업 애니메이션)

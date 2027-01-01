@@ -1025,24 +1025,27 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
             }
 
             # 위생등급
+            c_row = None
             c_name = best(norm, list(c004_idx.keys()))
             if c_name:
                 c_row = c004_idx[c_name][0]
                 kind, detail = _hygiene_kind(c_row)
-                sections["hygiene"] = {"status": kind, "detail": detail, "source": "식약처 C004"}
+                sections["hygiene"] = {"status": kind, "detail": detail, "source": "식약처 C004", "address": c_row.get("ADDR")}
             else:
                 sections["hygiene"] = {"status": "unknown", "detail": "위생등급 미지정", "source": "식약처 C004"}
 
             # 처분
+            i_row = None
             i_name = best(norm, list(i2630_idx.keys()))
             if i_name:
                 i_row = i2630_idx[i_name][0]
                 kind, detail = _sanction_kind(i_row)
-                sections["sanction"] = {"status": kind, "detail": detail, "source": "식약처 I2630"}
+                sections["sanction"] = {"status": kind, "detail": detail, "source": "식약처 I2630", "address": i_row.get("ADDR")}
             else:
                 sections["sanction"] = {"status": "ok", "detail": "공개 중인 처분 기록 없음", "source": "식약처 I2630"}
 
             # 영업상태 / 폐업
+            l_row = None
             l_name = best(norm, list(ld_idx.keys()))
             if l_name:
                 l_row = ld_idx[l_name][0]
@@ -1057,10 +1060,18 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
             else:
                 sections["status"] = {"status": "unknown", "detail": "공식 영업 정보를 찾지 못했어요", "source": "행정안전부 공공데이터"}
 
+            # 식당 대표 주소 — LOCALDATA(도로명) > C004 > I2630 순
+            best_addr = (
+                sections["status"].get("address")
+                or (c_row.get("ADDR") if c_row else None)
+                or (i_row.get("ADDR") if i_row else None)
+            )
+
             score, grade = _compute_score(sections)
             restaurants.append({
                 "name": ent["name"],
                 "slug": ent["slug"],
+                "addr": best_addr,
                 "ai_models": sorted(ent["models"]),
                 "ai_count": ent["count"],
                 "mean_rank": round(ent["rank_sum"] / ent["count"], 2) if ent["count"] else None,

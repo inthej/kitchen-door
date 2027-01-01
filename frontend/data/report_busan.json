@@ -1,7 +1,7 @@
 {
   "region_slug": "busan",
   "region_name_ko": "부산광역시",
-  "updated_at": "2027-01-01T15:53:15+09:00",
+  "updated_at": "2027-01-01T15:58:43+09:00",
   "label": "live",
   "count": 219,
   "source_counts": {
@@ -13,6 +13,7 @@
     {
       "name": "화국반점",
       "slug": "화국반점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -53,6 +54,7 @@
     {
       "name": "스미스씨네농장",
       "slug": "스미스씨네농장-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
@@ -91,6 +93,7 @@
     {
       "name": "판나",
       "slug": "판나-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna",
@@ -131,6 +134,7 @@
     {
       "name": "신발원",
       "slug": "신발원-busan",
+      "addr": "부산광역시 동구 대영로243번길 64(초량동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -154,7 +158,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 동구 대영로243번길 64(초량동)"
         },
         "sanction": {
           "status": "ok",
@@ -171,6 +176,7 @@
     {
       "name": "노이",
       "slug": "노이-busan",
+      "addr": "부산광역시 연제구 종합운동장로 7(홈플러스아시아드점 지하2층 거제동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview",
@@ -194,7 +200,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 연제구 종합운동장로 7(홈플러스아시아드점 지하2층 거제동)"
         },
         "sanction": {
           "status": "ok",
@@ -211,6 +218,7 @@
     {
       "name": "홍성방",
       "slug": "홍성방-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview",
@@ -251,6 +259,7 @@
     {
       "name": "해운대암소갈비집",
       "slug": "해운대암소갈비집-busan",
+      "addr": "부산광역시 해운대구 해운대해변로 333(1,2층 중동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna"
@@ -272,7 +281,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 해운대구 해운대해변로 333(1,2층 중동)"
         },
         "sanction": {
           "status": "ok",
@@ -289,6 +299,7 @@
     {
       "name": "해목 해운대점",
       "slug": "해목-해운대점-busan",
+      "addr": "서울특별시 강남구 선릉로145길 14, 1,2층 (논현동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview",
@@ -331,6 +342,7 @@
     {
       "name": "페이센동",
       "slug": "페이센동-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna",
@@ -371,6 +383,7 @@
     {
       "name": "나가하마 만게츠",
       "slug": "나가하마-만게츠-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -411,6 +424,7 @@
     {
       "name": "이재모피자 본점",
       "slug": "이재모피자-본점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-overview"
@@ -449,6 +463,7 @@
     {
       "name": "한끼맛있다 서면점",
       "slug": "한끼맛있다-서면점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
@@ -487,6 +502,7 @@
     {
       "name": "해목",
       "slug": "해목-busan",
+      "addr": "서울특별시 강남구 선릉로145길 14, 1,2층 (논현동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -527,6 +543,7 @@
     {
       "name": "다온 한정식",
       "slug": "다온-한정식-busan",
+      "addr": "부산광역시 부산진구 중앙대로 672(삼정타워 4층 부전동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -548,7 +565,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 부산진구 중앙대로 672(삼정타워 4층 부전동)"
         },
         "sanction": {
           "status": "ok",
@@ -565,6 +583,7 @@
     {
       "name": "시골밥상풍원장",
       "slug": "시골밥상풍원장-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -603,6 +622,7 @@
     {
       "name": "합천식당",
       "slug": "합천식당-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -639,6 +659,7 @@
     {
       "name": "톤쇼우",
       "slug": "톤쇼우-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -677,6 +698,7 @@
     {
       "name": "옥생관",
       "slug": "옥생관-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -715,6 +737,7 @@
     {
       "name": "전포양옥",
       "slug": "전포양옥-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
@@ -753,6 +776,7 @@
     {
       "name": "야스마루",
       "slug": "야스마루-busan",
+      "addr": "부산광역시 기장군 기장읍 기장해안로 267-7(클리퍼A동 1층)",
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -774,7 +798,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 기장군 기장읍 기장해안로 267-7(클리퍼A동 1층)"
         },
         "sanction": {
           "status": "ok",
@@ -791,6 +816,7 @@
     {
       "name": "송정호 일식",
       "slug": "송정호-일식-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
@@ -829,6 +855,7 @@
     {
       "name": "코르 파스타바",
       "slug": "코르-파스타바-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -867,6 +894,7 @@
     {
       "name": "아미산",
       "slug": "아미산-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
@@ -905,6 +933,7 @@
     {
       "name": "부산명물횟집",
       "slug": "부산명물횟집-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -943,6 +972,7 @@
     {
       "name": "태백관",
       "slug": "태백관-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -981,6 +1011,7 @@
     {
       "name": "캐치테이블",
       "slug": "캐치테이블-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -1019,6 +1050,7 @@
     {
       "name": "초량밀면",
       "slug": "초량밀면-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna"
@@ -1057,6 +1089,7 @@
     {
       "name": "팔레드신",
       "slug": "팔레드신-busan",
+      "addr": "부산광역시 해운대구 해운대해변로 292(그랜드 조선 부산 지상5층 중동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
@@ -1078,7 +1111,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 해운대구 해운대해변로 292(그랜드 조선 부산 지상5층 중동)"
         },
         "sanction": {
           "status": "ok",
@@ -1095,6 +1129,7 @@
     {
       "name": "올바릇식당 (기장본점)",
       "slug": "올바릇식당-기장본점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
@@ -1133,6 +1168,7 @@
     {
       "name": "네이버 예약",
       "slug": "네이버-예약-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/naver-ai-mode"
@@ -1171,6 +1207,7 @@
     {
       "name": "내당(內堂)",
       "slug": "내당-內堂-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1207,6 +1244,7 @@
     {
       "name": "가야밀면",
       "slug": "가야밀면-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1243,6 +1281,7 @@
     {
       "name": "송정3대국밥",
       "slug": "송정3대국밥-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1279,6 +1318,7 @@
     {
       "name": "본전돼지국밥",
       "slug": "본전돼지국밥-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1315,6 +1355,7 @@
     {
       "name": "수변최고돼지국밥 본점",
       "slug": "수변최고돼지국밥-본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1351,6 +1392,7 @@
     {
       "name": "기장명품대게",
       "slug": "기장명품대게-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1387,6 +1429,7 @@
     {
       "name": "송정삼대국밥",
       "slug": "송정삼대국밥-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1423,6 +1466,7 @@
     {
       "name": "합천국밥집",
       "slug": "합천국밥집-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1459,6 +1503,7 @@
     {
       "name": "향택 전포점",
       "slug": "향택-전포점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1495,6 +1540,7 @@
     {
       "name": "옛마당",
       "slug": "옛마당-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1531,6 +1577,7 @@
     {
       "name": "남포동 만주성",
       "slug": "남포동-만주성-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1567,6 +1614,7 @@
     {
       "name": "린선다이닝 서면본점",
       "slug": "린선다이닝-서면본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1603,6 +1651,7 @@
     {
       "name": "동양카츠 부산 해운대점",
       "slug": "동양카츠-부산-해운대점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1639,6 +1688,7 @@
     {
       "name": "다이도코로 광안리본점",
       "slug": "다이도코로-광안리본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1675,6 +1725,7 @@
     {
       "name": "조리사의 집",
       "slug": "조리사의-집-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1711,6 +1762,7 @@
     {
       "name": "푸실",
       "slug": "푸실-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1747,6 +1799,7 @@
     {
       "name": "수영돼지국밥",
       "slug": "수영돼지국밥-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1783,6 +1836,7 @@
     {
       "name": "마산식당",
       "slug": "마산식당-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1819,6 +1873,7 @@
     {
       "name": "거대돼지국밥",
       "slug": "거대돼지국밥-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1855,6 +1910,7 @@
     {
       "name": "설야멱",
       "slug": "설야멱-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1891,6 +1947,7 @@
     {
       "name": "포항돼지국밥(포항 뒤재국밥)",
       "slug": "포항돼지국밥-포항-뒤재국밥-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1927,6 +1984,7 @@
     {
       "name": "탐복",
       "slug": "탐복-busan",
+      "addr": "부산광역시 해운대구 송정광어골로 80(지하1층 일부호 송정동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1946,7 +2004,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 해운대구 송정광어골로 80(지하1층 일부호 송정동)"
         },
         "sanction": {
           "status": "ok",
@@ -1963,6 +2022,7 @@
     {
       "name": "동암떡갈비",
       "slug": "동암떡갈비-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1999,6 +2059,7 @@
     {
       "name": "보신회관 기장점",
       "slug": "보신회관-기장점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2035,6 +2096,7 @@
     {
       "name": "동화반점",
       "slug": "동화반점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2071,6 +2133,7 @@
     {
       "name": "동래 다래성",
       "slug": "동래-다래성-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2107,6 +2170,7 @@
     {
       "name": "앵그리웍 조리기능장의집",
       "slug": "앵그리웍-조리기능장의집-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2143,6 +2207,7 @@
     {
       "name": "홍유단 사상점",
       "slug": "홍유단-사상점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2179,6 +2244,7 @@
     {
       "name": "부산대 스시심타카이",
       "slug": "부산대-스시심타카이-busan",
+      "addr": "부산광역시 동래구 충렬대로 197(명륜동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2198,7 +2264,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 동래구 충렬대로 197(명륜동)"
         },
         "sanction": {
           "status": "ok",
@@ -2215,6 +2282,7 @@
     {
       "name": "미즈 장승진",
       "slug": "미즈-장승진-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2251,6 +2319,7 @@
     {
       "name": "소연옥 전포동본점",
       "slug": "소연옥-전포동본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2287,6 +2356,7 @@
     {
       "name": "오마카세 해(海)",
       "slug": "오마카세-해-海-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2323,6 +2393,7 @@
     {
       "name": "도형민식당 전포점",
       "slug": "도형민식당-전포점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2359,6 +2430,7 @@
     {
       "name": "루카 파스타하우스",
       "slug": "루카-파스타하우스-busan",
+      "addr": "부산광역시 기장군 기장읍 기장해안로 267-7(클리퍼A동 1층)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2378,7 +2450,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 기장군 기장읍 기장해안로 267-7(클리퍼A동 1층)"
         },
         "sanction": {
           "status": "ok",
@@ -2395,6 +2468,7 @@
     {
       "name": "파스타빌라",
       "slug": "파스타빌라-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2431,6 +2505,7 @@
     {
       "name": "피클스",
       "slug": "피클스-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2467,6 +2542,7 @@
     {
       "name": "주앙",
       "slug": "주앙-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2503,6 +2579,7 @@
     {
       "name": "수변최고돼지국밥 (광안리점)",
       "slug": "수변최고돼지국밥-광안리점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2539,6 +2616,7 @@
     {
       "name": "수복돼지국밥",
       "slug": "수복돼지국밥-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2575,6 +2653,7 @@
     {
       "name": "개미집",
       "slug": "개미집-busan",
+      "addr": "부산광역시 기장군 기장읍 기장해안로 147(3층 A320호 롯데몰동부산점)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2594,7 +2673,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (폐업(자진))",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 기장군 기장읍 기장해안로 147(3층 A320호 롯데몰동부산점)"
         },
         "sanction": {
           "status": "ok",
@@ -2611,6 +2691,7 @@
     {
       "name": "60년 전통 할매국밥",
       "slug": "60년-전통-할매국밥-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2647,6 +2728,7 @@
     {
       "name": "정백담오리 광안리본점",
       "slug": "정백담오리-광안리본점-busan",
+      "addr": "부산광역시 수영구 광남로 162(1~2층 민락동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2666,7 +2748,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 수영구 광남로 162(1~2층 민락동)"
         },
         "sanction": {
           "status": "ok",
@@ -2683,6 +2766,7 @@
     {
       "name": "할매가야밀면",
       "slug": "할매가야밀면-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2719,6 +2803,7 @@
     {
       "name": "남포삼계탕",
       "slug": "남포삼계탕-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2755,6 +2840,7 @@
     {
       "name": "초량가야밀면",
       "slug": "초량가야밀면-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2791,6 +2877,7 @@
     {
       "name": "청담 (한정식)",
       "slug": "청담-한정식-busan",
+      "addr": "서울특별시 강남구 선릉로152길 11, 지상1층 (청담동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2810,7 +2897,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 해운대구 센텀남대로 59(우동, 롯데백화점지상6층일부)"
         },
         "sanction": {
           "status": "ok",
@@ -2829,6 +2917,7 @@
     {
       "name": "청산1954 광안리본점",
       "slug": "청산1954-광안리본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2865,6 +2954,7 @@
     {
       "name": "일상정찬",
       "slug": "일상정찬-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2901,6 +2991,7 @@
     {
       "name": "거창반점",
       "slug": "거창반점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2937,6 +3028,7 @@
     {
       "name": "부우사안",
       "slug": "부우사안-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2973,6 +3065,7 @@
     {
       "name": "원향재",
       "slug": "원향재-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3009,6 +3102,7 @@
     {
       "name": "연춘",
       "slug": "연춘-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3045,6 +3139,7 @@
     {
       "name": "보문각 양정동",
       "slug": "보문각-양정동-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3081,6 +3176,7 @@
     {
       "name": "지즈",
       "slug": "지즈-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3117,6 +3213,7 @@
     {
       "name": "사까에",
       "slug": "사까에-busan",
+      "addr": "부산광역시 해운대구 해운대해변로 296(중동, 3층)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3136,7 +3233,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 해운대구 해운대해변로 296(중동, 3층)"
         },
         "sanction": {
           "status": "ok",
@@ -3153,6 +3251,7 @@
     {
       "name": "카츠키친 프리미엄",
       "slug": "카츠키친-프리미엄-busan",
+      "addr": "부산광역시 동구 범일로 125(현대백화점 부산점 지하 2층 범일동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3172,7 +3271,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 동구 범일로 125(현대백화점 부산점 지하 2층 범일동)"
         },
         "sanction": {
           "status": "ok",
@@ -3189,6 +3289,7 @@
     {
       "name": "부센동",
       "slug": "부센동-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3225,6 +3326,7 @@
     {
       "name": "쿠마자케",
       "slug": "쿠마자케-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3261,6 +3363,7 @@
     {
       "name": "토오루",
       "slug": "토오루-busan",
+      "addr": "부산광역시 기장군 기장읍 기장해안로 267-7(클리퍼A동 1층)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3280,7 +3383,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 기장군 기장읍 기장해안로 267-7(클리퍼A동 1층)"
         },
         "sanction": {
           "status": "ok",
@@ -3297,6 +3401,7 @@
     {
       "name": "나랑히요",
       "slug": "나랑히요-busan",
+      "addr": "부산광역시 부산진구 중앙대로680번가길 75(지상1층 부전동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3321,7 +3426,8 @@
         "sanction": {
           "status": "bad",
           "detail": "영업소폐쇄 (20260121)",
-          "source": "식약처 I2630"
+          "source": "식약처 I2630",
+          "address": "부산광역시 부산진구 중앙대로680번가길 75(지상1층 부전동)"
         },
         "status": {
           "status": "unknown",
@@ -3333,6 +3439,7 @@
     {
       "name": "파크 하얏트 부산",
       "slug": "파크-하얏트-부산-busan",
+      "addr": "부산광역시 해운대구 마린시티1로 51(우동, 파크하얏트호텔지하1층)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3352,7 +3459,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 해운대구 마린시티1로 51(우동, 파크하얏트호텔지하1층)"
         },
         "sanction": {
           "status": "ok",
@@ -3369,6 +3477,7 @@
     {
       "name": "209St",
       "slug": "209st-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3405,6 +3514,7 @@
     {
       "name": "주앙 서면전포점",
       "slug": "주앙-서면전포점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3441,6 +3551,7 @@
     {
       "name": "미포집",
       "slug": "미포집-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3477,6 +3588,7 @@
     {
       "name": "개금밀면",
       "slug": "개금밀면-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3513,6 +3625,7 @@
     {
       "name": "뫼밀집",
       "slug": "뫼밀집-busan",
+      "addr": "부산광역시 해운대구 마린시티3로 23(벽산이오렌지프라자 2층 238호 우동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3532,7 +3645,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 해운대구 마린시티3로 23(벽산이오렌지프라자 2층 238호 우동)"
         },
         "sanction": {
           "status": "ok",
@@ -3549,6 +3663,7 @@
     {
       "name": "해운대 횟집",
       "slug": "해운대-횟집-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3585,6 +3700,7 @@
     {
       "name": "자갈치시장",
       "slug": "자갈치시장-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3621,6 +3737,7 @@
     {
       "name": "배종관 동래삼계탕",
       "slug": "배종관-동래삼계탕-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3657,6 +3774,7 @@
     {
       "name": "밀양순대돼지국밥 부산본점",
       "slug": "밀양순대돼지국밥-부산본점-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3693,6 +3811,7 @@
     {
       "name": "석화한정식",
       "slug": "석화한정식-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3729,6 +3848,7 @@
     {
       "name": "그늘집 전포점",
       "slug": "그늘집-전포점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3765,6 +3885,7 @@
     {
       "name": "부산에 뜬 고등어",
       "slug": "부산에-뜬-고등어-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3801,6 +3922,7 @@
     {
       "name": "홍유단 서면",
       "slug": "홍유단-서면-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3837,6 +3959,7 @@
     {
       "name": "대호 중화식당 명지본점",
       "slug": "대호-중화식당-명지본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3873,6 +3996,7 @@
     {
       "name": "카츠텐시",
       "slug": "카츠텐시-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3909,6 +4033,7 @@
     {
       "name": "삼국",
       "slug": "삼국-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3945,6 +4070,7 @@
     {
       "name": "라멘 무카게야 광안본점",
       "slug": "라멘-무카게야-광안본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3981,6 +4107,7 @@
     {
       "name": "우나요시",
       "slug": "우나요시-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4017,6 +4144,7 @@
     {
       "name": "매드포갈릭 롯데백화점 부산본점",
       "slug": "매드포갈릭-롯데백화점-부산본점-busan",
+      "addr": "부산광역시 부산진구 가야대로 772(롯데백화점부산본점 9층 부전동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4036,7 +4164,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 부산진구 가야대로 772(롯데백화점부산본점 9층 부전동)"
         },
         "sanction": {
           "status": "ok",
@@ -4053,6 +4182,7 @@
     {
       "name": "다이닝룸",
       "slug": "다이닝룸-busan",
+      "addr": "부산광역시 해운대구 마린시티1로 51(우동, 파크하얏트부산 지상32층일부)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4072,7 +4202,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 해운대구 마린시티1로 51(우동, 파크하얏트부산 지상32층일부)"
         },
         "sanction": {
           "status": "ok",
@@ -4089,6 +4220,7 @@
     {
       "name": "쁘레고",
       "slug": "쁘레고-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -4125,6 +4257,7 @@
     {
       "name": "태리식당",
       "slug": "태리식당-busan",
+      "addr": "부산광역시 북구 학사로17번가길 6(1층 화명동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4144,7 +4277,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (폐업(자진))",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 북구 학사로17번가길 6(1층 화명동)"
         },
         "sanction": {
           "status": "ok",
@@ -4161,6 +4295,7 @@
     {
       "name": "그라치에 전포점",
       "slug": "그라치에-전포점-busan",
+      "addr": "부산광역시 부산진구 동천로24번길 4(1층 전포동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4180,7 +4315,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 부산진구 동천로24번길 4(1층 전포동)"
         },
         "sanction": {
           "status": "ok",
@@ -4197,6 +4333,7 @@
     {
       "name": "초원밀면",
       "slug": "초원밀면-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4233,6 +4370,7 @@
     {
       "name": "온탄",
       "slug": "온탄-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4269,6 +4407,7 @@
     {
       "name": "이태리 상점",
       "slug": "이태리-상점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4305,6 +4444,7 @@
     {
       "name": "18번완당집",
       "slug": "18번완당집-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4341,6 +4481,7 @@
     {
       "name": "개미집 본점",
       "slug": "개미집-본점-busan",
+      "addr": "부산광역시 기장군 기장읍 기장해안로 147(3층 A320호 롯데몰동부산점)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -4360,7 +4501,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (폐업(자진))",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 기장군 기장읍 기장해안로 147(3층 A320호 롯데몰동부산점)"
         },
         "sanction": {
           "status": "ok",
@@ -4377,6 +4519,7 @@
     {
       "name": "정식당 부산 정관본점",
       "slug": "정식당-부산-정관본점-busan",
+      "addr": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4415,6 +4558,7 @@
     {
       "name": "콩밭에",
       "slug": "콩밭에-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4451,6 +4595,7 @@
     {
       "name": "마가만두",
       "slug": "마가만두-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4487,6 +4632,7 @@
     {
       "name": "좌동 송씨반점",
       "slug": "좌동-송씨반점-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -4523,6 +4669,7 @@
     {
       "name": "진화라락 시청본점",
       "slug": "진화라락-시청본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4559,6 +4706,7 @@
     {
       "name": "동삼동불짬뽕",
       "slug": "동삼동불짬뽕-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4595,6 +4743,7 @@
     {
       "name": "카츠 김선도",
       "slug": "카츠-김선도-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4631,6 +4780,7 @@
     {
       "name": "정바다",
       "slug": "정바다-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4667,6 +4817,7 @@
     {
       "name": "하데나",
       "slug": "하데나-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4703,6 +4854,7 @@
     {
       "name": "모리쵸",
       "slug": "모리쵸-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4739,6 +4891,7 @@
     {
       "name": "롯데호텔 부산 블루헤이븐",
       "slug": "롯데호텔-부산-블루헤이븐-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4775,6 +4928,7 @@
     {
       "name": "리빙룸",
       "slug": "리빙룸-busan",
+      "addr": "부산광역시 해운대구 마린시티1로 51(우동, 파크하얏트부산 지상31층일부)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4794,7 +4948,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 해운대구 마린시티1로 51(우동, 파크하얏트부산 지상31층일부)"
         },
         "sanction": {
           "status": "ok",
@@ -4811,6 +4966,7 @@
     {
       "name": "해쉬 남포직영점",
       "slug": "해쉬-남포직영점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4847,6 +5003,7 @@
     {
       "name": "속씨원한 대구탕",
       "slug": "속씨원한-대구탕-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4883,6 +5040,7 @@
     {
       "name": "미포집 (해운대본점)",
       "slug": "미포집-해운대본점-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4919,6 +5077,7 @@
     {
       "name": "한다솥 기장점",
       "slug": "한다솥-기장점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4955,6 +5114,7 @@
     {
       "name": "신라스테이",
       "slug": "신라스테이-busan",
+      "addr": "부산광역시 해운대구 해운대로570번길 46(우동, 신라스테이 1층일부)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4974,7 +5134,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (폐업(자진))",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 해운대구 해운대로570번길 46(우동, 신라스테이 1층일부)"
         },
         "sanction": {
           "status": "ok",
@@ -4991,6 +5152,7 @@
     {
       "name": "해운대 우정갈비",
       "slug": "해운대-우정갈비-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5027,6 +5189,7 @@
     {
       "name": "안동보리밥",
       "slug": "안동보리밥-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5063,6 +5226,7 @@
     {
       "name": "화덕연밥 하단본점",
       "slug": "화덕연밥-하단본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5099,6 +5263,7 @@
     {
       "name": "문출래된장",
       "slug": "문출래된장-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5135,6 +5300,7 @@
     {
       "name": "뉴러우멘관즈",
       "slug": "뉴러우멘관즈-busan",
+      "addr": "부산광역시 부산진구 중앙대로 672(삼정타워 5층 502호 부전동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5154,7 +5320,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 부산진구 중앙대로 672(삼정타워 5층 502호 부전동)"
         },
         "sanction": {
           "status": "ok",
@@ -5171,6 +5338,7 @@
     {
       "name": "바오하우스",
       "slug": "바오하우스-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -5207,6 +5375,7 @@
     {
       "name": "복성반점",
       "slug": "복성반점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5243,6 +5412,7 @@
     {
       "name": "장춘향",
       "slug": "장춘향-busan",
+      "addr": "부산광역시 동구 중앙대로179번길 9(2층 초량동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5267,7 +5437,8 @@
         "sanction": {
           "status": "bad",
           "detail": "영업소폐쇄 (20250922)",
-          "source": "식약처 I2630"
+          "source": "식약처 I2630",
+          "address": "부산광역시 동구 중앙대로179번길 9(2층 초량동)"
         },
         "status": {
           "status": "unknown",
@@ -5279,6 +5450,7 @@
     {
       "name": "천상일식",
       "slug": "천상일식-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5315,6 +5487,7 @@
     {
       "name": "스시아카",
       "slug": "스시아카-busan",
+      "addr": "부산광역시 동래구 충렬대로 197(명륜동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5334,7 +5507,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 동래구 충렬대로 197(명륜동)"
         },
         "sanction": {
           "status": "ok",
@@ -5351,6 +5525,7 @@
     {
       "name": "고향연화",
       "slug": "고향연화-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5387,6 +5562,7 @@
     {
       "name": "오스테리아 어부",
       "slug": "오스테리아-어부-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -5423,6 +5599,7 @@
     {
       "name": "매드독스 광안리점",
       "slug": "매드독스-광안리점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5459,6 +5636,7 @@
     {
       "name": "물찬제비",
       "slug": "물찬제비-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5495,6 +5673,7 @@
     {
       "name": "스톤스트리트",
       "slug": "스톤스트리트-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5531,6 +5710,7 @@
     {
       "name": "램바란스 프리미엄 광안본점",
       "slug": "램바란스-프리미엄-광안본점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5567,6 +5747,7 @@
     {
       "name": "금수복국 (해운대본점)",
       "slug": "금수복국-해운대본점-busan",
+      "addr": "서울특별시 송파구 잠실로 209, KT송파타워 지하1층 108호 (신천동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -5586,7 +5767,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 부산진구 가야대로 772(롯데백화점부산본점 9층 부전동)"
         },
         "sanction": {
           "status": "ok",
@@ -5605,6 +5787,7 @@
     {
       "name": "다리집",
       "slug": "다리집-busan",
+      "addr": "서울특별시 마포구 잔다리로6길 36, 동천빌딩 2,3층 (서교동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5624,7 +5807,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (폐업(자진))",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 동래구 사직로 45(사직야구장 2층 B10호 사직동)"
         },
         "sanction": {
           "status": "ok",
@@ -5643,6 +5827,7 @@
     {
       "name": "대게하우스 기장본점",
       "slug": "대게하우스-기장본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5679,6 +5864,7 @@
     {
       "name": "삼진어묵",
       "slug": "삼진어묵-busan",
+      "addr": "부산광역시 동구 중앙대로214번길 7(초량동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5698,7 +5884,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 동구 중앙대로214번길 7(초량동)"
         },
         "sanction": {
           "status": "ok",
@@ -5715,6 +5902,7 @@
     {
       "name": "규우정",
       "slug": "규우정-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5751,6 +5939,7 @@
     {
       "name": "동래할매파전",
       "slug": "동래할매파전-busan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -5787,6 +5976,7 @@
     {
       "name": "연미가 범일본점",
       "slug": "연미가-범일본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5823,6 +6013,7 @@
     {
       "name": "뜸 오시리아본점",
       "slug": "뜸-오시리아본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5859,6 +6050,7 @@
     {
       "name": "이낙에산다 부산역직영점",
       "slug": "이낙에산다-부산역직영점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5895,6 +6087,7 @@
     {
       "name": "동운반점",
       "slug": "동운반점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5931,6 +6124,7 @@
     {
       "name": "장만옥",
       "slug": "장만옥-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5967,6 +6161,7 @@
     {
       "name": "갓포현 서면",
       "slug": "갓포현-서면-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6003,6 +6198,7 @@
     {
       "name": "디에이블 광안점",
       "slug": "디에이블-광안점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6039,6 +6235,7 @@
     {
       "name": "피오또",
       "slug": "피오또-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -6075,6 +6272,7 @@
     {
       "name": "PUSIL 광안리",
       "slug": "pusil-광안리-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -6111,6 +6309,7 @@
     {
       "name": "광안리 언양불고기부산집",
       "slug": "광안리-언양불고기부산집-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6147,6 +6346,7 @@
     {
       "name": "이재모피자",
       "slug": "이재모피자-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -6183,6 +6383,7 @@
     {
       "name": "장지녕간장게장 기장연화리점",
       "slug": "장지녕간장게장-기장연화리점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -6219,6 +6420,7 @@
     {
       "name": "느린식당",
       "slug": "느린식당-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -6255,6 +6457,7 @@
     {
       "name": "목향",
       "slug": "목향-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -6291,6 +6494,7 @@
     {
       "name": "술고당",
       "slug": "술고당-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -6327,6 +6531,7 @@
     {
       "name": "양복점 부산서면점",
       "slug": "양복점-부산서면점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6363,6 +6568,7 @@
     {
       "name": "하이디라오 부산역점",
       "slug": "하이디라오-부산역점-busan",
+      "addr": "부산광역시 동구 중앙대로 175(1~3층 초량동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -6382,7 +6588,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 동구 중앙대로 175(1~3층 초량동)"
         },
         "sanction": {
           "status": "ok",
@@ -6399,6 +6606,7 @@
     {
       "name": "아오모리",
       "slug": "아오모리-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6435,6 +6643,7 @@
     {
       "name": "부엌간 해운대점",
       "slug": "부엌간-해운대점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6471,6 +6680,7 @@
     {
       "name": "소금",
       "slug": "소금-busan",
+      "addr": "서울특별시 송파구 백제고분로33길 16, 1층 102호 (석촌동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -6509,6 +6719,7 @@
     {
       "name": "아르프 영도",
       "slug": "아르프-영도-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -6545,6 +6756,7 @@
     {
       "name": "엑스트라마일",
       "slug": "엑스트라마일-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -6581,6 +6793,7 @@
     {
       "name": "부원장칼국수",
       "slug": "부원장칼국수-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -6617,6 +6830,7 @@
     {
       "name": "꺼먹동네",
       "slug": "꺼먹동네-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6653,6 +6867,7 @@
     {
       "name": "소공간",
       "slug": "소공간-busan",
+      "addr": "부산광역시 연제구 월드컵대로 157(문선빌딩 1층 연산동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -6677,7 +6892,8 @@
         "sanction": {
           "status": "bad",
           "detail": "영업소폐쇄 (20260430)",
-          "source": "식약처 I2630"
+          "source": "식약처 I2630",
+          "address": "부산광역시 연제구 월드컵대로 157(문선빌딩 1층 연산동)"
         },
         "status": {
           "status": "unknown",
@@ -6689,6 +6905,7 @@
     {
       "name": "한다솥 해리단길점",
       "slug": "한다솥-해리단길점-busan",
+      "addr": "부산광역시 해운대구 센텀3로 20(우동, 센텀호텔 202호)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -6713,7 +6930,8 @@
         "sanction": {
           "status": "bad",
           "detail": "영업소폐쇄 (20251231)",
-          "source": "식약처 I2630"
+          "source": "식약처 I2630",
+          "address": "부산광역시 해운대구 센텀3로 20(우동, 센텀호텔 202호)"
         },
         "status": {
           "status": "unknown",
@@ -6725,6 +6943,7 @@
     {
       "name": "제줏간 부산서면점",
       "slug": "제줏간-부산서면점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -6761,6 +6980,7 @@
     {
       "name": "소림각",
       "slug": "소림각-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -6797,6 +7017,7 @@
     {
       "name": "공담 명륜동 생면 파스타",
       "slug": "공담-명륜동-생면-파스타-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6833,6 +7054,7 @@
     {
       "name": "디노이 레스토랑",
       "slug": "디노이-레스토랑-busan",
+      "addr": "부산광역시 부산진구 중앙대로680번가길 75(지상1층 부전동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -6857,7 +7079,8 @@
         "sanction": {
           "status": "bad",
           "detail": "영업소폐쇄 (20260121)",
-          "source": "식약처 I2630"
+          "source": "식약처 I2630",
+          "address": "부산광역시 부산진구 중앙대로680번가길 75(지상1층 부전동)"
         },
         "status": {
           "status": "unknown",
@@ -6869,6 +7092,7 @@
     {
       "name": "할매회무침",
       "slug": "할매회무침-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -6905,6 +7129,7 @@
     {
       "name": "원조 짚불 곰장어 기장 외가집",
       "slug": "원조-짚불-곰장어-기장-외가집-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6941,6 +7166,7 @@
     {
       "name": "창근 전포점",
       "slug": "창근-전포점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -6977,6 +7203,7 @@
     {
       "name": "만우장",
       "slug": "만우장-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -7013,6 +7240,7 @@
     {
       "name": "송씨반점 해운대본점",
       "slug": "송씨반점-해운대본점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -7049,6 +7277,7 @@
     {
       "name": "갓덴스시",
       "slug": "갓덴스시-busan",
+      "addr": "부산광역시 동래구 충렬대로 197(명륜동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7068,7 +7297,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 동래구 충렬대로 197(명륜동)"
         },
         "sanction": {
           "status": "ok",
@@ -7085,6 +7315,7 @@
     {
       "name": "마이페이보릿보틀 광안점",
       "slug": "마이페이보릿보틀-광안점-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -7121,6 +7352,7 @@
     {
       "name": "백화양곱창",
       "slug": "백화양곱창-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7157,6 +7389,7 @@
     {
       "name": "깡통시장",
       "slug": "깡통시장-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -7193,6 +7426,7 @@
     {
       "name": "용이네탕슉",
       "slug": "용이네탕슉-busan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -7229,6 +7463,7 @@
     {
       "name": "이또이스시 전포동본점",
       "slug": "이또이스시-전포동본점-busan",
+      "addr": "부산광역시 동래구 충렬대로 197(명륜동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7248,7 +7483,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 동래구 충렬대로 197(명륜동)"
         },
         "sanction": {
           "status": "ok",
@@ -7265,6 +7501,7 @@
     {
       "name": "EU 피자&파스타 서면 본점",
       "slug": "eu-피자-파스타-서면-본점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7301,6 +7538,7 @@
     {
       "name": "부평족발골목",
       "slug": "부평족발골목-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -7337,6 +7575,7 @@
     {
       "name": "초량밀면 미포점",
       "slug": "초량밀면-미포점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7373,6 +7612,7 @@
     {
       "name": "스시미르네",
       "slug": "스시미르네-busan",
+      "addr": "부산광역시 동래구 충렬대로 197(명륜동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7392,7 +7632,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 동래구 충렬대로 197(명륜동)"
         },
         "sanction": {
           "status": "ok",
@@ -7409,6 +7650,7 @@
     {
       "name": "흥부네화덕",
       "slug": "흥부네화덕-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7445,6 +7687,7 @@
     {
       "name": "내호냉면",
       "slug": "내호냉면-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7481,6 +7724,7 @@
     {
       "name": "기장손칼국수",
       "slug": "기장손칼국수-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -7517,6 +7761,7 @@
     {
       "name": "거대갈비",
       "slug": "거대갈비-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7553,6 +7798,7 @@
     {
       "name": "자야손칼국수",
       "slug": "자야손칼국수-busan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -7589,6 +7835,7 @@
     {
       "name": "예이제(해운대)",
       "slug": "예이제-해운대-busan",
+      "addr": "부산광역시 해운대구 해운대해변로298번길 29(중동, 해운대푸르지오씨디 210~216호)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7608,7 +7855,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 해운대구 해운대해변로298번길 29(중동, 해운대푸르지오씨디 210~216호)"
         },
         "sanction": {
           "status": "ok",
@@ -7625,6 +7873,7 @@
     {
       "name": "다이도코로",
       "slug": "다이도코로-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7661,6 +7910,7 @@
     {
       "name": "해변짚불곰장어",
       "slug": "해변짚불곰장어-busan",
+      "addr": "부산광역시 해운대구 달맞이길62번길 28(중동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7685,7 +7935,8 @@
         "sanction": {
           "status": "bad",
           "detail": "영업허가·등록취소 (20250605)",
-          "source": "식약처 I2630"
+          "source": "식약처 I2630",
+          "address": "부산광역시 해운대구 달맞이길62번길 28(중동)"
         },
         "status": {
           "status": "unknown",
@@ -7697,6 +7948,7 @@
     {
       "name": "진수밥상(부산진구 서면 인근)",
       "slug": "진수밥상-부산진구-서면-인근-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7733,6 +7985,7 @@
     {
       "name": "덴",
       "slug": "덴-busan",
+      "addr": "부산광역시 연제구 법원남로9번길 17(연제청년창업나래센터 2층 일부호 거제동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7752,7 +8005,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 연제구 법원남로9번길 17(연제청년창업나래센터 2층 일부호 거제동)"
         },
         "sanction": {
           "status": "ok",
@@ -7769,6 +8023,7 @@
     {
       "name": "우미 海味",
       "slug": "우미-海味-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7805,6 +8060,7 @@
     {
       "name": "이가네 떡볶이(국제시장 내)",
       "slug": "이가네-떡볶이-국제시장-내-busan",
+      "addr": "부산광역시 부산진구 가야대로 772(지하2층 부전동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7824,7 +8080,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (폐업(자진))",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 부산진구 가야대로 772(지하2층 부전동)"
         },
         "sanction": {
           "status": "ok",
@@ -7841,6 +8098,7 @@
     {
       "name": "노는바다",
       "slug": "노는바다-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7877,6 +8135,7 @@
     {
       "name": "요코 본점",
       "slug": "요코-본점-busan",
+      "addr": "부산광역시 북구 의성로122번길 50(1층 덕천동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7896,7 +8155,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "부산광역시 북구 의성로122번길 50(1층 덕천동)"
         },
         "sanction": {
           "status": "ok",
@@ -7913,6 +8173,7 @@
     {
       "name": "카가와식당 해리단길점",
       "slug": "카가와식당-해리단길점-busan",
+      "addr": "부산광역시 해운대구 센텀3로 20(우동, 센텀호텔 202호)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -7937,7 +8198,8 @@
         "sanction": {
           "status": "bad",
           "detail": "영업소폐쇄 (20251231)",
-          "source": "식약처 I2630"
+          "source": "식약처 I2630",
+          "address": "부산광역시 해운대구 센텀3로 20(우동, 센텀호텔 202호)"
         },
         "status": {
           "status": "unknown",
@@ -7949,6 +8211,7 @@
     {
       "name": "긴자 해운대마린시티점",
       "slug": "긴자-해운대마린시티점-busan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],

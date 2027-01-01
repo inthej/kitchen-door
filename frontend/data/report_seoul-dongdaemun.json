@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-dongdaemun",
   "region_name_ko": "동대문구",
-  "updated_at": "2027-01-01T15:53:15+09:00",
+  "updated_at": "2027-01-01T15:58:43+09:00",
   "label": "live",
   "count": 43,
   "source_counts": {
@@ -13,6 +13,7 @@
     {
       "name": "혜성칼국수",
       "slug": "혜성칼국수-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -55,6 +56,7 @@
     {
       "name": "호감해장",
       "slug": "호감해장-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-mode",
@@ -95,6 +97,7 @@
     {
       "name": "경동연탄돼지갈비",
       "slug": "경동연탄돼지갈비-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview",
@@ -135,6 +138,7 @@
     {
       "name": "다퍼줘",
       "slug": "다퍼줘-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview",
@@ -175,6 +179,7 @@
     {
       "name": "홍릉족발",
       "slug": "홍릉족발-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -213,6 +218,7 @@
     {
       "name": "홍두깨손칼국수 청량리점",
       "slug": "홍두깨손칼국수-청량리점-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -251,6 +257,7 @@
     {
       "name": "월매네 남원추어탕",
       "slug": "월매네-남원추어탕-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -289,6 +296,7 @@
     {
       "name": "봄담아 청량리점",
       "slug": "봄담아-청량리점-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
@@ -327,6 +335,7 @@
     {
       "name": "남원통닭",
       "slug": "남원통닭-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
@@ -365,6 +374,7 @@
     {
       "name": "광주식당",
       "slug": "광주식당-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -401,6 +411,7 @@
     {
       "name": "서울뼈구이매운족발",
       "slug": "서울뼈구이매운족발-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -437,6 +448,7 @@
     {
       "name": "더몰트하우스 청량리역점",
       "slug": "더몰트하우스-청량리역점-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -473,6 +485,7 @@
     {
       "name": "새벽집 (청담동)",
       "slug": "새벽집-청담동-seoul-dongdaemun",
+      "addr": "서울특별시 강남구 도산대로101길 6, 지하1층, 지상1층 (청담동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -511,6 +524,7 @@
     {
       "name": "고향집",
       "slug": "고향집-seoul-dongdaemun",
+      "addr": "서울특별시 강남구 언주로134길 17, 지상1층 (논현동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -549,6 +563,7 @@
     {
       "name": "독립밀방 청량리",
       "slug": "독립밀방-청량리-seoul-dongdaemun",
+      "addr": "서울특별시 동대문구 왕산로 214(청량리역,롯데백화점 3층 308호 전농동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -568,7 +583,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 동대문구 왕산로 214(청량리역,롯데백화점 3층 308호 전농동)"
         },
         "sanction": {
           "status": "ok",
@@ -585,6 +601,7 @@
     {
       "name": "짬뽕명가",
       "slug": "짬뽕명가-seoul-dongdaemun",
+      "addr": "서울특별시 동대문구 왕산로 214(전농동,지하2층 롯데백화점 내)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -604,7 +621,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 동대문구 왕산로 214(전농동,지하2층 롯데백화점 내)"
         },
         "sanction": {
           "status": "ok",
@@ -621,6 +639,7 @@
     {
       "name": "청량리할머니냉면",
       "slug": "청량리할머니냉면-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -657,6 +676,7 @@
     {
       "name": "신홍러우 롯데백화점 청량리점",
       "slug": "신홍러우-롯데백화점-청량리점-seoul-dongdaemun",
+      "addr": "서울특별시 동대문구 왕산로 214(전농동,7층)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -676,7 +696,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 동대문구 왕산로 214(전농동,7층)"
         },
         "sanction": {
           "status": "ok",
@@ -693,6 +714,7 @@
     {
       "name": "오늘은해물찜 손칼국수 답십리점",
       "slug": "오늘은해물찜-손칼국수-답십리점-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -729,6 +751,7 @@
     {
       "name": "은하곱창",
       "slug": "은하곱창-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -765,6 +788,7 @@
     {
       "name": "봄담아",
       "slug": "봄담아-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -801,6 +825,7 @@
     {
       "name": "오장동함흥냉면",
       "slug": "오장동함흥냉면-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -837,6 +862,7 @@
     {
       "name": "청량리 통닭골목",
       "slug": "청량리-통닭골목-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -873,6 +899,7 @@
     {
       "name": "우육팔칠",
       "slug": "우육팔칠-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -909,6 +936,7 @@
     {
       "name": "꽃게장집",
       "slug": "꽃게장집-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -945,6 +973,7 @@
     {
       "name": "청량리 골목식당",
       "slug": "청량리-골목식당-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -981,6 +1010,7 @@
     {
       "name": "현덕",
       "slug": "현덕-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1017,6 +1047,7 @@
     {
       "name": "현대통닭",
       "slug": "현대통닭-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1053,6 +1084,7 @@
     {
       "name": "청량호프 누룽지통닭",
       "slug": "청량호프-누룽지통닭-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1089,6 +1121,7 @@
     {
       "name": "시카고왕돈까스",
       "slug": "시카고왕돈까스-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1125,6 +1158,7 @@
     {
       "name": "담솥 청량리역점",
       "slug": "담솥-청량리역점-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1161,6 +1195,7 @@
     {
       "name": "라멘짱 청량리점",
       "slug": "라멘짱-청량리점-seoul-dongdaemun",
+      "addr": "서울특별시 동대문구 왕산로 214(청량리역,롯데백화점 3층 316호 전농동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1180,7 +1215,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 동대문구 왕산로 214(청량리역,롯데백화점 3층 316호 전농동)"
         },
         "sanction": {
           "status": "ok",
@@ -1197,6 +1233,7 @@
     {
       "name": "홍능족발",
       "slug": "홍능족발-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1233,6 +1270,7 @@
     {
       "name": "청량리고향집",
       "slug": "청량리고향집-seoul-dongdaemun",
+      "addr": "서울특별시 강남구 언주로134길 17, 지상1층 (논현동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1271,6 +1309,7 @@
     {
       "name": "진주회관",
       "slug": "진주회관-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1307,6 +1346,7 @@
     {
       "name": "경돈 (청량리본점)",
       "slug": "경돈-청량리본점-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1343,6 +1383,7 @@
     {
       "name": "호우섬 청량리역점",
       "slug": "호우섬-청량리역점-seoul-dongdaemun",
+      "addr": "서울특별시 동대문구 왕산로 214(청량리역,롯데백화점 3층 310호 전농동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1362,7 +1403,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 동대문구 왕산로 214(청량리역,롯데백화점 3층 310호 전농동)"
         },
         "sanction": {
           "status": "ok",
@@ -1379,6 +1421,7 @@
     {
       "name": "암파스타레 롯데백화점 청량리점",
       "slug": "암파스타레-롯데백화점-청량리점-seoul-dongdaemun",
+      "addr": "서울특별시 동대문구 왕산로 214(청량리역,롯데백화점 7층 전농동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1398,7 +1441,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 동대문구 왕산로 214(청량리역,롯데백화점 7층 전농동)"
         },
         "sanction": {
           "status": "ok",
@@ -1415,6 +1459,7 @@
     {
       "name": "스타벅스 경동1960점",
       "slug": "스타벅스-경동1960점-seoul-dongdaemun",
+      "addr": "서울특별시 동대문구 고산자로36길 3(경동시장  본관3, 4층 제기동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1434,7 +1479,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 동대문구 고산자로36길 3(경동시장  본관3, 4층 제기동)"
         },
         "sanction": {
           "status": "ok",
@@ -1451,6 +1497,7 @@
     {
       "name": "최원석의 돼지한판&서해쭈꾸미",
       "slug": "최원석의-돼지한판-서해쭈꾸미-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1487,6 +1534,7 @@
     {
       "name": "양마담 청량리점",
       "slug": "양마담-청량리점-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1523,6 +1571,7 @@
     {
       "name": "한사발포차",
       "slug": "한사발포차-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1559,6 +1608,7 @@
     {
       "name": "황해도순대",
       "slug": "황해도순대-seoul-dongdaemun",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],

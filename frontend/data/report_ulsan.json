@@ -1,7 +1,7 @@
 {
   "region_slug": "ulsan",
   "region_name_ko": "울산광역시",
-  "updated_at": "2027-01-01T15:53:15+09:00",
+  "updated_at": "2027-01-01T15:58:43+09:00",
   "label": "live",
   "count": 187,
   "source_counts": {
@@ -13,6 +13,7 @@
     {
       "name": "함양집",
       "slug": "함양집-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -55,6 +56,7 @@
     {
       "name": "언양기와집불고기",
       "slug": "언양기와집불고기-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -97,6 +99,7 @@
     {
       "name": "하동식당 (동구 일산동)",
       "slug": "하동식당-동구-일산동-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -137,6 +140,7 @@
     {
       "name": "헤이다이닝",
       "slug": "헤이다이닝-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "openai/gpt-6-luna",
@@ -179,6 +183,7 @@
     {
       "name": "스시카이키",
       "slug": "스시카이키-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -219,6 +224,7 @@
     {
       "name": "손가",
       "slug": "손가-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -259,6 +265,7 @@
     {
       "name": "시바스시",
       "slug": "시바스시-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview",
@@ -299,6 +306,7 @@
     {
       "name": "마왕다이닝",
       "slug": "마왕다이닝-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna",
@@ -339,6 +347,7 @@
     {
       "name": "덕클",
       "slug": "덕클-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -377,6 +386,7 @@
     {
       "name": "나사리식당",
       "slug": "나사리식당-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -417,6 +427,7 @@
     {
       "name": "자카란다",
       "slug": "자카란다-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview",
@@ -457,6 +468,7 @@
     {
       "name": "복산돈까스",
       "slug": "복산돈까스-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
@@ -495,6 +507,7 @@
     {
       "name": "옵주방 울산삼산점",
       "slug": "옵주방-울산삼산점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -531,6 +544,7 @@
     {
       "name": "도동산방",
       "slug": "도동산방-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -569,6 +583,7 @@
     {
       "name": "라피콜라 이탈리아",
       "slug": "라피콜라-이탈리아-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/google-ai-overview"
@@ -607,6 +622,7 @@
     {
       "name": "히히헤호",
       "slug": "히히헤호-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-overview"
@@ -645,6 +661,7 @@
     {
       "name": "경복궁",
       "slug": "경복궁-ulsan",
+      "addr": "울산광역시 남구 산업로 595(2~3층 삼산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -666,7 +683,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 남구 산업로 595(2~3층 삼산동)"
         },
         "sanction": {
           "status": "ok",
@@ -683,6 +701,7 @@
     {
       "name": "구첩식당 울산삼산본점",
       "slug": "구첩식당-울산삼산본점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
@@ -721,6 +740,7 @@
     {
       "name": "서생이화",
       "slug": "서생이화-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
@@ -759,6 +779,7 @@
     {
       "name": "천손짜장",
       "slug": "천손짜장-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-overview"
@@ -797,6 +818,7 @@
     {
       "name": "938 동구점",
       "slug": "938-동구점-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-mode"
@@ -835,6 +857,7 @@
     {
       "name": "덕수파스타 울산삼산",
       "slug": "덕수파스타-울산삼산-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
@@ -873,6 +896,7 @@
     {
       "name": "사나래 울산본점",
       "slug": "사나래-울산본점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
@@ -911,6 +935,7 @@
     {
       "name": "울산솥집",
       "slug": "울산솥집-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -947,6 +972,7 @@
     {
       "name": "게스트로",
       "slug": "게스트로-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -985,6 +1011,7 @@
     {
       "name": "아키라",
       "slug": "아키라-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1021,6 +1048,7 @@
     {
       "name": "아웃백스테이크하우스 울산삼산점",
       "slug": "아웃백스테이크하우스-울산삼산점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
@@ -1059,6 +1087,7 @@
     {
       "name": "서양식당",
       "slug": "서양식당-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/google-ai-overview"
@@ -1097,6 +1126,7 @@
     {
       "name": "오스레시피",
       "slug": "오스레시피-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
@@ -1135,6 +1165,7 @@
     {
       "name": "리아노",
       "slug": "리아노-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
@@ -1173,6 +1204,7 @@
     {
       "name": "비단미미",
       "slug": "비단미미-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna"
@@ -1211,6 +1243,7 @@
     {
       "name": "기린식당",
       "slug": "기린식당-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
@@ -1249,6 +1282,7 @@
     {
       "name": "일식당 해",
       "slug": "일식당-해-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
@@ -1287,6 +1321,7 @@
     {
       "name": "예나르",
       "slug": "예나르-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-mode"
@@ -1325,6 +1360,7 @@
     {
       "name": "디비디비딥",
       "slug": "디비디비딥-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode",
         "serpapi/naver-ai-overview"
@@ -1363,6 +1399,7 @@
     {
       "name": "봄경",
       "slug": "봄경-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -1401,6 +1438,7 @@
     {
       "name": "짬뽕정 달동본점",
       "slug": "짬뽕정-달동본점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
@@ -1439,6 +1477,7 @@
     {
       "name": "율리정",
       "slug": "율리정-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1475,6 +1514,7 @@
     {
       "name": "신생원",
       "slug": "신생원-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1511,6 +1551,7 @@
     {
       "name": "샨시",
       "slug": "샨시-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1547,6 +1588,7 @@
     {
       "name": "화공 (삼산점)",
       "slug": "화공-삼산점-ulsan",
+      "addr": "울산광역시 중구 종가로 313(타워더모스트 우정혁신도시 1층 126호 우정동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1566,7 +1608,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 중구 종가로 313(타워더모스트 우정혁신도시 1층 126호 우정동)"
         },
         "sanction": {
           "status": "ok",
@@ -1583,6 +1626,7 @@
     {
       "name": "라이짜",
       "slug": "라이짜-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1619,6 +1663,7 @@
     {
       "name": "다이닝펍 비그레이",
       "slug": "다이닝펍-비그레이-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1655,6 +1700,7 @@
     {
       "name": "센시(SENSI)",
       "slug": "센시-sensi-ulsan",
+      "addr": "울산광역시 남구 왕생로77번길 9(1층 달동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1674,7 +1720,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 남구 왕생로77번길 9(1층 달동)"
         },
         "sanction": {
           "status": "ok",
@@ -1691,6 +1738,7 @@
     {
       "name": "스시코우",
       "slug": "스시코우-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1727,6 +1775,7 @@
     {
       "name": "스시센동",
       "slug": "스시센동-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1763,6 +1812,7 @@
     {
       "name": "시로마츠",
       "slug": "시로마츠-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1799,6 +1849,7 @@
     {
       "name": "돋질로",
       "slug": "돋질로-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1835,6 +1886,7 @@
     {
       "name": "언양진미불고기",
       "slug": "언양진미불고기-ulsan",
+      "addr": "울산광역시 울주군 삼남면 중평로 33",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1854,7 +1906,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 울주군 삼남면 중평로 33"
         },
         "sanction": {
           "status": "ok",
@@ -1871,6 +1924,7 @@
     {
       "name": "영안반점",
       "slug": "영안반점-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1907,6 +1961,7 @@
     {
       "name": "중식당 정원장",
       "slug": "중식당-정원장-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1943,6 +1998,7 @@
     {
       "name": "삼성관",
       "slug": "삼성관-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1979,6 +2035,7 @@
     {
       "name": "핏어팻",
       "slug": "핏어팻-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2015,6 +2072,7 @@
     {
       "name": "삼산가든",
       "slug": "삼산가든-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2051,6 +2109,7 @@
     {
       "name": "헤이다이닝 울산삼산점",
       "slug": "헤이다이닝-울산삼산점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2087,6 +2146,7 @@
     {
       "name": "삿뽀로 울산점",
       "slug": "삿뽀로-울산점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2123,6 +2183,7 @@
     {
       "name": "스시대옥",
       "slug": "스시대옥-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2159,6 +2220,7 @@
     {
       "name": "울산은하수",
       "slug": "울산은하수-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2195,6 +2257,7 @@
     {
       "name": "벅수골",
       "slug": "벅수골-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2231,6 +2294,7 @@
     {
       "name": "맨날국수 태화강직영점",
       "slug": "맨날국수-태화강직영점-ulsan",
+      "addr": "울산광역시 울주군 언양읍 경부고속도로 44(언양휴게소 1층)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2250,7 +2314,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 울주군 언양읍 경부고속도로 44(언양휴게소 1층)"
         },
         "sanction": {
           "status": "ok",
@@ -2267,6 +2332,7 @@
     {
       "name": "두투미 본점",
       "slug": "두투미-본점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2303,6 +2369,7 @@
     {
       "name": "원도심1번가",
       "slug": "원도심1번가-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2339,6 +2406,7 @@
     {
       "name": "차일품한정식",
       "slug": "차일품한정식-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2375,6 +2443,7 @@
     {
       "name": "보석돌",
       "slug": "보석돌-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2411,6 +2480,7 @@
     {
       "name": "미도가 울산삼산점",
       "slug": "미도가-울산삼산점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2447,6 +2517,7 @@
     {
       "name": "라오",
       "slug": "라오-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2483,6 +2554,7 @@
     {
       "name": "구룡중화요리",
       "slug": "구룡중화요리-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2519,6 +2591,7 @@
     {
       "name": "중화용호 울산삼산본점",
       "slug": "중화용호-울산삼산본점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2555,6 +2628,7 @@
     {
       "name": "중화용호",
       "slug": "중화용호-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2591,6 +2665,7 @@
     {
       "name": "사이먼스테이크 롯데백화점 울산점",
       "slug": "사이먼스테이크-롯데백화점-울산점-ulsan",
+      "addr": "울산광역시 남구 삼산로 288(롯데백화점, 울산고속버스터미널 8층 삼산동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2610,7 +2685,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 남구 삼산로 288(롯데백화점, 울산고속버스터미널 8층 삼산동)"
         },
         "sanction": {
           "status": "ok",
@@ -2627,6 +2703,7 @@
     {
       "name": "사이먼스테이크",
       "slug": "사이먼스테이크-ulsan",
+      "addr": "울산광역시 남구 삼산로 288(롯데백화점, 울산고속버스터미널 8층 삼산동)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2646,7 +2723,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 남구 삼산로 288(롯데백화점, 울산고속버스터미널 8층 삼산동)"
         },
         "sanction": {
           "status": "ok",
@@ -2663,6 +2741,7 @@
     {
       "name": "센시",
       "slug": "센시-ulsan",
+      "addr": "울산광역시 남구 왕생로77번길 9(1층 달동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2682,7 +2761,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 남구 왕생로77번길 9(1층 달동)"
         },
         "sanction": {
           "status": "ok",
@@ -2699,6 +2779,7 @@
     {
       "name": "수컷웅 울산삼산점",
       "slug": "수컷웅-울산삼산점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2735,6 +2816,7 @@
     {
       "name": "브런치클럽",
       "slug": "브런치클럽-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2771,6 +2853,7 @@
     {
       "name": "표식",
       "slug": "표식-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2807,6 +2890,7 @@
     {
       "name": "달동카츠",
       "slug": "달동카츠-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2843,6 +2927,7 @@
     {
       "name": "나고야 일식",
       "slug": "나고야-일식-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2879,6 +2964,7 @@
     {
       "name": "순례국밥",
       "slug": "순례국밥-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2915,6 +3001,7 @@
     {
       "name": "고래고기원조할매집",
       "slug": "고래고기원조할매집-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2951,6 +3038,7 @@
     {
       "name": "애슐리퀸즈 뉴코아 울산점",
       "slug": "애슐리퀸즈-뉴코아-울산점-ulsan",
+      "addr": "울산광역시 남구 삼산로 217(8층 달동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2970,7 +3058,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 남구 삼산로 217(8층 달동)"
         },
         "sanction": {
           "status": "ok",
@@ -2987,6 +3076,7 @@
     {
       "name": "산생",
       "slug": "산생-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3023,6 +3113,7 @@
     {
       "name": "곤지곤지",
       "slug": "곤지곤지-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3059,6 +3150,7 @@
     {
       "name": "엄마의 정원",
       "slug": "엄마의-정원-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3095,6 +3187,7 @@
     {
       "name": "신얼큰이짬뽕 (본점, 북구)",
       "slug": "신얼큰이짬뽕-본점-북구-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3131,6 +3224,7 @@
     {
       "name": "원가계 울산점",
       "slug": "원가계-울산점-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3167,6 +3261,7 @@
     {
       "name": "상해루",
       "slug": "상해루-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3203,6 +3298,7 @@
     {
       "name": "셔셔 울산삼산본점",
       "slug": "셔셔-울산삼산본점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3239,6 +3335,7 @@
     {
       "name": "원가계",
       "slug": "원가계-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3275,6 +3372,7 @@
     {
       "name": "서가앤쿡 울산무거점",
       "slug": "서가앤쿡-울산무거점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3311,6 +3409,7 @@
     {
       "name": "구세리1937",
       "slug": "구세리1937-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3347,6 +3446,7 @@
     {
       "name": "덕수 파스타",
       "slug": "덕수-파스타-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3383,6 +3483,7 @@
     {
       "name": "스시미즈기와 울산우정혁신도시점",
       "slug": "스시미즈기와-울산우정혁신도시점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3419,6 +3520,7 @@
     {
       "name": "어진화사",
       "slug": "어진화사-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3455,6 +3557,7 @@
     {
       "name": "오이시라멘 삼산본점",
       "slug": "오이시라멘-삼산본점-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3491,6 +3594,7 @@
     {
       "name": "거부돌곱창",
       "slug": "거부돌곱창-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3527,6 +3631,7 @@
     {
       "name": "산전식당",
       "slug": "산전식당-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3563,6 +3668,7 @@
     {
       "name": "꼬갑상회",
       "slug": "꼬갑상회-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3599,6 +3705,7 @@
     {
       "name": "교동면옥 울산삼산점",
       "slug": "교동면옥-울산삼산점-ulsan",
+      "addr": "울산광역시 울주군 삼남읍 강당로 118(1층)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3618,7 +3725,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 울주군 삼남읍 강당로 118(1층)"
         },
         "sanction": {
           "status": "ok",
@@ -3635,6 +3743,7 @@
     {
       "name": "산에는 꽃이 피네",
       "slug": "산에는-꽃이-피네-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3671,6 +3780,7 @@
     {
       "name": "청사포",
       "slug": "청사포-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3707,6 +3817,7 @@
     {
       "name": "오대근짬뽕 진장점",
       "slug": "오대근짬뽕-진장점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3743,6 +3854,7 @@
     {
       "name": "홍리면관",
       "slug": "홍리면관-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3779,6 +3891,7 @@
     {
       "name": "금천면관",
       "slug": "금천면관-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3815,6 +3928,7 @@
     {
       "name": "복만루",
       "slug": "복만루-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3851,6 +3965,7 @@
     {
       "name": "라자냐5F",
       "slug": "라자냐5f-ulsan",
+      "addr": "울산광역시 중구 신기4길 25(1층 태화동)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3870,7 +3985,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 중구 신기4길 25(1층 태화동)"
         },
         "sanction": {
           "status": "ok",
@@ -3887,6 +4003,7 @@
     {
       "name": "마마꾸",
       "slug": "마마꾸-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3923,6 +4040,7 @@
     {
       "name": "갓포이찌",
       "slug": "갓포이찌-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3959,6 +4077,7 @@
     {
       "name": "오사카멘치",
       "slug": "오사카멘치-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3995,6 +4114,7 @@
     {
       "name": "규화일식",
       "slug": "규화일식-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -4031,6 +4151,7 @@
     {
       "name": "만담",
       "slug": "만담-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4067,6 +4188,7 @@
     {
       "name": "윤슬다이닝",
       "slug": "윤슬다이닝-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4103,6 +4225,7 @@
     {
       "name": "상무초밥",
       "slug": "상무초밥-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4139,6 +4262,7 @@
     {
       "name": "원조집",
       "slug": "원조집-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4175,6 +4299,7 @@
     {
       "name": "미진돌곱창",
       "slug": "미진돌곱창-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4211,6 +4336,7 @@
     {
       "name": "착한물고기 태화점",
       "slug": "착한물고기-태화점-ulsan",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -4247,6 +4373,7 @@
     {
       "name": "사시스세소",
       "slug": "사시스세소-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4283,6 +4410,7 @@
     {
       "name": "와비사비 울산 삼산점",
       "slug": "와비사비-울산-삼산점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4319,6 +4447,7 @@
     {
       "name": "이정표추어탕",
       "slug": "이정표추어탕-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4355,6 +4484,7 @@
     {
       "name": "다솥맛집 현대백화점울산점",
       "slug": "다솥맛집-현대백화점울산점-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4391,6 +4521,7 @@
     {
       "name": "담다도가",
       "slug": "담다도가-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4427,6 +4558,7 @@
     {
       "name": "호재래",
       "slug": "호재래-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4463,6 +4595,7 @@
     {
       "name": "중화객잔",
       "slug": "중화객잔-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4499,6 +4632,7 @@
     {
       "name": "부갑일방",
       "slug": "부갑일방-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4535,6 +4669,7 @@
     {
       "name": "연경반점 공업탑",
       "slug": "연경반점-공업탑-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4571,6 +4706,7 @@
     {
       "name": "라라코스트 울산옥동점",
       "slug": "라라코스트-울산옥동점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4607,6 +4743,7 @@
     {
       "name": "Lieto fine (리에또피네)",
       "slug": "lieto-fine-리에또피네-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4643,6 +4780,7 @@
     {
       "name": "마이페이보릿파스타",
       "slug": "마이페이보릿파스타-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4679,6 +4817,7 @@
     {
       "name": "키츠키",
       "slug": "키츠키-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4715,6 +4854,7 @@
     {
       "name": "양산도 울산남구점",
       "slug": "양산도-울산남구점-ulsan",
+      "addr": "울산광역시 남구 삼산로 211(1층 달동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4734,7 +4874,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 남구 삼산로 211(1층 달동)"
         },
         "sanction": {
           "status": "ok",
@@ -4751,6 +4892,7 @@
     {
       "name": "야타이오지상",
       "slug": "야타이오지상-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4787,6 +4929,7 @@
     {
       "name": "스시덴고쿠",
       "slug": "스시덴고쿠-ulsan",
+      "addr": "울산광역시 남구 삼산로 261(현대백화점 12층 삼산동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4806,7 +4949,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 남구 삼산로 261(현대백화점 12층 삼산동)"
         },
         "sanction": {
           "status": "ok",
@@ -4823,6 +4967,7 @@
     {
       "name": "삼호돌곱창",
       "slug": "삼호돌곱창-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4859,6 +5004,7 @@
     {
       "name": "태화강 국가정원",
       "slug": "태화강-국가정원-ulsan",
+      "addr": "울산광역시 중구 태화강국가정원길 231-3(1층 태화동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -4878,7 +5024,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 중구 태화강국가정원길 231-3(1층 태화동)"
         },
         "sanction": {
           "status": "ok",
@@ -4895,6 +5042,7 @@
     {
       "name": "샤브야키 울산중구점",
       "slug": "샤브야키-울산중구점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4931,6 +5079,7 @@
     {
       "name": "삼호정",
       "slug": "삼호정-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4967,6 +5116,7 @@
     {
       "name": "만상식당",
       "slug": "만상식당-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5003,6 +5153,7 @@
     {
       "name": "삼산할매네 반길촌 달동본점",
       "slug": "삼산할매네-반길촌-달동본점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5039,6 +5190,7 @@
     {
       "name": "할범탕수육",
       "slug": "할범탕수육-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5075,6 +5227,7 @@
     {
       "name": "왕재문 본점",
       "slug": "왕재문-본점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5111,6 +5264,7 @@
     {
       "name": "더블핸스테이크 (울산대왕암공원점)",
       "slug": "더블핸스테이크-울산대왕암공원점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5147,6 +5301,7 @@
     {
       "name": "938언양점",
       "slug": "938언양점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5183,6 +5338,7 @@
     {
       "name": "가마메시야 송빈",
       "slug": "가마메시야-송빈-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5219,6 +5375,7 @@
     {
       "name": "요미치",
       "slug": "요미치-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5255,6 +5412,7 @@
     {
       "name": "보교",
       "slug": "보교-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5291,6 +5449,7 @@
     {
       "name": "구첩식당",
       "slug": "구첩식당-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5327,6 +5486,7 @@
     {
       "name": "숯불 닭갈비 삼산점",
       "slug": "숯불-닭갈비-삼산점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5363,6 +5523,7 @@
     {
       "name": "본향산야초",
       "slug": "본향산야초-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5399,6 +5560,7 @@
     {
       "name": "또바기쌈밥",
       "slug": "또바기쌈밥-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5435,6 +5597,7 @@
     {
       "name": "만당",
       "slug": "만당-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5471,6 +5634,7 @@
     {
       "name": "만정 울산달동 본점",
       "slug": "만정-울산달동-본점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5507,6 +5671,7 @@
     {
       "name": "파스타바 뚜이오 Pasta bar Tuio",
       "slug": "파스타바-뚜이오-pasta-bar-tuio-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5543,6 +5708,7 @@
     {
       "name": "셀렉코르크",
       "slug": "셀렉코르크-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5579,6 +5745,7 @@
     {
       "name": "시바스시 울산본점",
       "slug": "시바스시-울산본점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5615,6 +5782,7 @@
     {
       "name": "떡바우횟집",
       "slug": "떡바우횟집-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5651,6 +5819,7 @@
     {
       "name": "옥스스모크앤그릴",
       "slug": "옥스스모크앤그릴-ulsan",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -5687,6 +5856,7 @@
     {
       "name": "살아있네 삼산점",
       "slug": "살아있네-삼산점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5723,6 +5893,7 @@
     {
       "name": "거북이동네 삼산점",
       "slug": "거북이동네-삼산점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5759,6 +5930,7 @@
     {
       "name": "쭈불당 울산시청점",
       "slug": "쭈불당-울산시청점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5795,6 +5967,7 @@
     {
       "name": "동해반점",
       "slug": "동해반점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5831,6 +6004,7 @@
     {
       "name": "천궁",
       "slug": "천궁-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5867,6 +6041,7 @@
     {
       "name": "삼동소바 울산남구점",
       "slug": "삼동소바-울산남구점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5903,6 +6078,7 @@
     {
       "name": "일식 와사비",
       "slug": "일식-와사비-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5939,6 +6115,7 @@
     {
       "name": "소담초밥 울산서부본점",
       "slug": "소담초밥-울산서부본점-ulsan",
+      "addr": "울산광역시 동구 서부로 51(1동 B203호 서부동, 신영 울산 지웰시티 자이 2단지)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5958,7 +6135,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 동구 서부로 51(1동 B203호 서부동, 신영 울산 지웰시티 자이 2단지)"
         },
         "sanction": {
           "status": "ok",
@@ -5975,6 +6153,7 @@
     {
       "name": "수협구내식당",
       "slug": "수협구내식당-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6011,6 +6190,7 @@
     {
       "name": "울산돼지국밥",
       "slug": "울산돼지국밥-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6047,6 +6227,7 @@
     {
       "name": "옥바우집",
       "slug": "옥바우집-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -6083,6 +6264,7 @@
     {
       "name": "옵주방",
       "slug": "옵주방-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6119,6 +6301,7 @@
     {
       "name": "윤우나기",
       "slug": "윤우나기-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6155,6 +6338,7 @@
     {
       "name": "굴촌 풍경채",
       "slug": "굴촌-풍경채-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6191,6 +6375,7 @@
     {
       "name": "오보드나타",
       "slug": "오보드나타-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -6227,6 +6412,7 @@
     {
       "name": "소문난집",
       "slug": "소문난집-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6263,6 +6449,7 @@
     {
       "name": "노아레스토랑",
       "slug": "노아레스토랑-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6299,6 +6486,7 @@
     {
       "name": "소월",
       "slug": "소월-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6335,6 +6523,7 @@
     {
       "name": "조은사랑방",
       "slug": "조은사랑방-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6371,6 +6560,7 @@
     {
       "name": "아니마 울산점",
       "slug": "아니마-울산점-ulsan",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -6407,6 +6597,7 @@
     {
       "name": "만조칼국수",
       "slug": "만조칼국수-ulsan",
+      "addr": "울산광역시 남구 왕생로62번길 19(1층 달동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6426,7 +6617,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 남구 왕생로62번길 19(1층 달동)"
         },
         "sanction": {
           "status": "ok",
@@ -6443,6 +6635,7 @@
     {
       "name": "디오미오",
       "slug": "디오미오-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6479,6 +6672,7 @@
     {
       "name": "장터활어회수산",
       "slug": "장터활어회수산-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6515,6 +6709,7 @@
     {
       "name": "진미식당",
       "slug": "진미식당-ulsan",
+      "addr": "서울특별시 마포구 홍익로3길 15 (서교동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6553,6 +6748,7 @@
     {
       "name": "연어낭자 육전도령",
       "slug": "연어낭자-육전도령-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6589,6 +6785,7 @@
     {
       "name": "본가게장",
       "slug": "본가게장-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6625,6 +6822,7 @@
     {
       "name": "금강수림",
       "slug": "금강수림-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6661,6 +6859,7 @@
     {
       "name": "콜프로스터스 본점",
       "slug": "콜프로스터스-본점-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6697,6 +6896,7 @@
     {
       "name": "정지간 한식뷔페",
       "slug": "정지간-한식뷔페-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6733,6 +6933,7 @@
     {
       "name": "그린마운트",
       "slug": "그린마운트-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6769,6 +6970,7 @@
     {
       "name": "김가네식당",
       "slug": "김가네식당-ulsan",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6805,6 +7007,7 @@
     {
       "name": "카페 수피아",
       "slug": "카페-수피아-ulsan",
+      "addr": "울산광역시 울주군 삼남읍 장제1길 13-11(A, B동 1, 2층)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6824,7 +7027,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "울산광역시 울주군 삼남읍 장제1길 13-11(A, B동 1, 2층)"
         },
         "sanction": {
           "status": "ok",

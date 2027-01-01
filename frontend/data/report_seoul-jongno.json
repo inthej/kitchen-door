@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-jongno",
   "region_name_ko": "종로구",
-  "updated_at": "2027-01-01T15:53:15+09:00",
+  "updated_at": "2027-01-01T15:58:43+09:00",
   "label": "live",
   "count": 185,
   "source_counts": {
@@ -13,6 +13,7 @@
     {
       "name": "익선취향",
       "slug": "익선취향-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -55,6 +56,7 @@
     {
       "name": "일품 광화문점",
       "slug": "일품-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/google-ai-overview",
@@ -97,6 +99,7 @@
     {
       "name": "퍼블릭도원 서순라길점",
       "slug": "퍼블릭도원-서순라길점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview",
@@ -139,6 +142,7 @@
     {
       "name": "이문설농탕",
       "slug": "이문설농탕-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "openai/gpt-6-luna",
@@ -179,6 +183,7 @@
     {
       "name": "부촌육회",
       "slug": "부촌육회-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -219,6 +224,7 @@
     {
       "name": "솥내음 종로인사동점",
       "slug": "솥내음-종로인사동점-seoul-jongno",
+      "addr": "서울특별시 종로구 인사동길 14(지상2층 인사동)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode",
@@ -242,7 +248,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 종로구 인사동길 14(지상2층 인사동)"
         },
         "sanction": {
           "status": "ok",
@@ -259,6 +266,7 @@
     {
       "name": "오죽이네",
       "slug": "오죽이네-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -297,6 +305,7 @@
     {
       "name": "온천집",
       "slug": "온천집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite",
@@ -337,6 +346,7 @@
     {
       "name": "소문난집",
       "slug": "소문난집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-overview"
@@ -375,6 +385,7 @@
     {
       "name": "대련집",
       "slug": "대련집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -413,6 +424,7 @@
     {
       "name": "송암온반 익선본점",
       "slug": "송암온반-익선본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-mode"
@@ -451,6 +463,7 @@
     {
       "name": "콩카세 안국",
       "slug": "콩카세-안국-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-mode"
@@ -489,6 +502,7 @@
     {
       "name": "달리181 광화문점",
       "slug": "달리181-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -525,6 +539,7 @@
     {
       "name": "송전일식",
       "slug": "송전일식-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna",
         "serpapi/naver-ai-overview"
@@ -563,6 +578,7 @@
     {
       "name": "유진식당",
       "slug": "유진식당-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -601,6 +617,7 @@
     {
       "name": "스시소라 종로점",
       "slug": "스시소라-종로점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-overview"
@@ -639,6 +656,7 @@
     {
       "name": "카츠쇼신 종각역센트로폴리스점",
       "slug": "카츠쇼신-종각역센트로폴리스점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -677,6 +695,7 @@
     {
       "name": "올리페페 광화문점",
       "slug": "올리페페-광화문점-seoul-jongno",
+      "addr": "서울특별시 종로구 청계천로 11(청계 한국빌딩 2층 서린동)",
       "ai_models": [
         "serpapi/google-ai-overview",
         "serpapi/naver-ai-mode"
@@ -698,7 +717,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 종로구 청계천로 11(청계 한국빌딩 2층 서린동)"
         },
         "sanction": {
           "status": "ok",
@@ -715,6 +735,7 @@
     {
       "name": "살롱순라 서순라길점",
       "slug": "살롱순라-서순라길점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/naver-ai-mode"
@@ -753,6 +774,7 @@
     {
       "name": "야마야 광화문 디타워점",
       "slug": "야마야-광화문-디타워점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/naver-ai-mode"
@@ -791,6 +813,7 @@
     {
       "name": "순대실록 대학로본점",
       "slug": "순대실록-대학로본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -827,6 +850,7 @@
     {
       "name": "일월카츠",
       "slug": "일월카츠-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/google-ai-overview"
@@ -865,6 +889,7 @@
     {
       "name": "삼해집",
       "slug": "삼해집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite",
         "serpapi/google-ai-overview"
@@ -903,6 +928,7 @@
     {
       "name": "샤오바오우육면 종로본점",
       "slug": "샤오바오우육면-종로본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "serpapi/naver-ai-overview"
@@ -941,6 +967,7 @@
     {
       "name": "자하손만두",
       "slug": "자하손만두-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -977,6 +1004,7 @@
     {
       "name": "뼈탄집",
       "slug": "뼈탄집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1013,6 +1041,7 @@
     {
       "name": "도마 유즈라멘",
       "slug": "도마-유즈라멘-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1049,6 +1078,7 @@
     {
       "name": "도도야",
       "slug": "도도야-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
@@ -1087,6 +1117,7 @@
     {
       "name": "진주육회 2호점 (종로5가)",
       "slug": "진주육회-2호점-종로5가-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1123,6 +1154,7 @@
     {
       "name": "종로돈부리",
       "slug": "종로돈부리-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5",
         "google/gemini-3.5-flash-lite"
@@ -1161,6 +1193,7 @@
     {
       "name": "나누미떡볶이 성대본점",
       "slug": "나누미떡볶이-성대본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1197,6 +1230,7 @@
     {
       "name": "핏제리아오",
       "slug": "핏제리아오-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1233,6 +1267,7 @@
     {
       "name": "계림",
       "slug": "계림-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1269,6 +1304,7 @@
     {
       "name": "진중 우육면관 광화문점",
       "slug": "진중-우육면관-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1305,6 +1341,7 @@
     {
       "name": "고향칼국수",
       "slug": "고향칼국수-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1341,6 +1378,7 @@
     {
       "name": "필경재",
       "slug": "필경재-seoul-jongno",
+      "addr": "서울특별시 강남구 광평로 205 (수서동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1379,6 +1417,7 @@
     {
       "name": "삼봉도담",
       "slug": "삼봉도담-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1415,6 +1454,7 @@
     {
       "name": "토속촌삼계탕",
       "slug": "토속촌삼계탕-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1451,6 +1491,7 @@
     {
       "name": "스시소라",
       "slug": "스시소라-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1487,6 +1528,7 @@
     {
       "name": "사케&다이닝 단",
       "slug": "사케-다이닝-단-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1523,6 +1565,7 @@
     {
       "name": "호시보시",
       "slug": "호시보시-seoul-jongno",
+      "addr": "서울특별시 종로구 종로 33(그랑서울 타워1동 B1층 B113호 청진동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1542,7 +1585,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 종로구 종로 33(그랑서울 타워1동 B1층 B113호 청진동)"
         },
         "sanction": {
           "status": "ok",
@@ -1559,6 +1603,7 @@
     {
       "name": "이치규 광화문점",
       "slug": "이치규-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1595,6 +1640,7 @@
     {
       "name": "이태리총각 익선동점",
       "slug": "이태리총각-익선동점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1631,6 +1677,7 @@
     {
       "name": "독립밀방 익선",
       "slug": "독립밀방-익선-seoul-jongno",
+      "addr": "서울특별시 종로구 돈화문로11나길 30(익선동)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1650,7 +1697,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 종로구 돈화문로11나길 30(익선동)"
         },
         "sanction": {
           "status": "ok",
@@ -1667,6 +1715,7 @@
     {
       "name": "도우룸 광화문점",
       "slug": "도우룸-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1703,6 +1752,7 @@
     {
       "name": "비스트로 쥴라",
       "slug": "비스트로-쥴라-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -1739,6 +1789,7 @@
     {
       "name": "개성만두 궁",
       "slug": "개성만두-궁-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1775,6 +1826,7 @@
     {
       "name": "주유별장 광화문점",
       "slug": "주유별장-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1811,6 +1863,7 @@
     {
       "name": "수정식당",
       "slug": "수정식당-seoul-jongno",
+      "addr": "서울특별시 강남구 신사동 626-21 지상1층",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -1849,6 +1902,7 @@
     {
       "name": "종로 3가 보쌈골목",
       "slug": "종로-3가-보쌈골목-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -1885,6 +1939,7 @@
     {
       "name": "영춘옥",
       "slug": "영춘옥-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -1921,6 +1976,7 @@
     {
       "name": "설이동",
       "slug": "설이동-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -1957,6 +2013,7 @@
     {
       "name": "하녹 서순라길점",
       "slug": "하녹-서순라길점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -1993,6 +2050,7 @@
     {
       "name": "홈코리안퀴진",
       "slug": "홈코리안퀴진-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2029,6 +2087,7 @@
     {
       "name": "스시메르",
       "slug": "스시메르-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2065,6 +2124,7 @@
     {
       "name": "아이소",
       "slug": "아이소-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2101,6 +2161,7 @@
     {
       "name": "니코 키친",
       "slug": "니코-키친-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2137,6 +2198,7 @@
     {
       "name": "돈부리파스타 (익선동)",
       "slug": "돈부리파스타-익선동-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2173,6 +2235,7 @@
     {
       "name": "세컨디포레스트 익선점",
       "slug": "세컨디포레스트-익선점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2209,6 +2272,7 @@
     {
       "name": "헤비 스테이크 안국역점",
       "slug": "헤비-스테이크-안국역점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2245,6 +2309,7 @@
     {
       "name": "찬양집",
       "slug": "찬양집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2281,6 +2346,7 @@
     {
       "name": "계림식당",
       "slug": "계림식당-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2317,6 +2383,7 @@
     {
       "name": "광화문집",
       "slug": "광화문집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2353,6 +2420,7 @@
     {
       "name": "거창숯불쪽갈비 종각본점",
       "slug": "거창숯불쪽갈비-종각본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2389,6 +2457,7 @@
     {
       "name": "반기다 익선",
       "slug": "반기다-익선-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2425,6 +2494,7 @@
     {
       "name": "진미식당",
       "slug": "진미식당-seoul-jongno",
+      "addr": "서울특별시 마포구 홍익로3길 15 (서교동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2463,6 +2533,7 @@
     {
       "name": "삼해주",
       "slug": "삼해주-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2499,6 +2570,7 @@
     {
       "name": "안집",
       "slug": "안집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2535,6 +2607,7 @@
     {
       "name": "맑은곰탕고음 종로",
       "slug": "맑은곰탕고음-종로-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2571,6 +2644,7 @@
     {
       "name": "하녹",
       "slug": "하녹-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2607,6 +2681,7 @@
     {
       "name": "코토코토식당 익선",
       "slug": "코토코토식당-익선-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2643,6 +2718,7 @@
     {
       "name": "동해도 광화문점",
       "slug": "동해도-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2679,6 +2755,7 @@
     {
       "name": "도노베아토",
       "slug": "도노베아토-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -2715,6 +2792,7 @@
     {
       "name": "이스토",
       "slug": "이스토-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -2751,6 +2829,7 @@
     {
       "name": "노우즈 종로 풍경점",
       "slug": "노우즈-종로-풍경점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -2787,6 +2866,7 @@
     {
       "name": "더 멜란지 서순라길점",
       "slug": "더-멜란지-서순라길점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2823,6 +2903,7 @@
     {
       "name": "지오쿠치나 익선",
       "slug": "지오쿠치나-익선-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2859,6 +2940,7 @@
     {
       "name": "까몬 광화문점",
       "slug": "까몬-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -2895,6 +2977,7 @@
     {
       "name": "빠리가옥",
       "slug": "빠리가옥-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -2931,6 +3014,7 @@
     {
       "name": "새벽집",
       "slug": "새벽집-seoul-jongno",
+      "addr": "서울특별시 강남구 도산대로101길 6, 지하1층, 지상1층 (청담동)",
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -2969,6 +3053,7 @@
     {
       "name": "장군굴보쌈",
       "slug": "장군굴보쌈-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3005,6 +3090,7 @@
     {
       "name": "도취 하녹식당",
       "slug": "도취-하녹식당-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3041,6 +3127,7 @@
     {
       "name": "오봉집 종로점",
       "slug": "오봉집-종로점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3077,6 +3164,7 @@
     {
       "name": "인사도담",
       "slug": "인사도담-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3113,6 +3201,7 @@
     {
       "name": "스시소라 광화문점",
       "slug": "스시소라-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3149,6 +3238,7 @@
     {
       "name": "스시키마에",
       "slug": "스시키마에-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3185,6 +3275,7 @@
     {
       "name": "오레노 야끼 종로점",
       "slug": "오레노-야끼-종로점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3221,6 +3312,7 @@
     {
       "name": "종로돈부리 연남",
       "slug": "종로돈부리-연남-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3257,6 +3349,7 @@
     {
       "name": "미도인 대학로",
       "slug": "미도인-대학로-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3293,6 +3386,7 @@
     {
       "name": "파르노 스타필드 그랑서울점",
       "slug": "파르노-스타필드-그랑서울점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3329,6 +3423,7 @@
     {
       "name": "녁 종각",
       "slug": "녁-종각-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3365,6 +3460,7 @@
     {
       "name": "멜팅샵 & 퍼프룸",
       "slug": "멜팅샵-퍼프룸-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3401,6 +3497,7 @@
     {
       "name": "칸다소바 혜화점",
       "slug": "칸다소바-혜화점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3437,6 +3534,7 @@
     {
       "name": "SotNaeEum Jongno Insadong",
       "slug": "sotnaeeum-jongno-insadong-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3473,6 +3571,7 @@
     {
       "name": "후라토식당 경복궁 본점",
       "slug": "후라토식당-경복궁-본점-seoul-jongno",
+      "addr": "서울특별시 종로구 인사동5길 38(관훈동,지하 1층)",
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3492,7 +3591,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 종로구 인사동5길 38(관훈동,지하 1층)"
         },
         "sanction": {
           "status": "ok",
@@ -3509,6 +3609,7 @@
     {
       "name": "방이옥 종로점",
       "slug": "방이옥-종로점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3545,6 +3646,7 @@
     {
       "name": "반궁 종각역점",
       "slug": "반궁-종각역점-seoul-jongno",
+      "addr": "서울특별시 종로구 종로 51(종로타워 지하2층 B202,202-1,214호 종로2가)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -3564,7 +3666,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 종로구 종로 51(종로타워 지하2층 B202,202-1,214호 종로2가)"
         },
         "sanction": {
           "status": "ok",
@@ -3581,6 +3684,7 @@
     {
       "name": "하얀고래 종각본점",
       "slug": "하얀고래-종각본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3617,6 +3721,7 @@
     {
       "name": "월하동",
       "slug": "월하동-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3653,6 +3758,7 @@
     {
       "name": "뚝배기집",
       "slug": "뚝배기집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3689,6 +3795,7 @@
     {
       "name": "이춘복참치",
       "slug": "이춘복참치-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3725,6 +3832,7 @@
     {
       "name": "숙썽수산 종로본점",
       "slug": "숙썽수산-종로본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3761,6 +3869,7 @@
     {
       "name": "멘츠루 종로점",
       "slug": "멘츠루-종로점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3797,6 +3906,7 @@
     {
       "name": "팔오구 코리안 비스트로",
       "slug": "팔오구-코리안-비스트로-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -3833,6 +3943,7 @@
     {
       "name": "녁 (NYUG)",
       "slug": "녁-nyug-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -3869,6 +3980,7 @@
     {
       "name": "쌤쌤쌤 광화문점",
       "slug": "쌤쌤쌤-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -3905,6 +4017,7 @@
     {
       "name": "서양면옥 서순라길점",
       "slug": "서양면옥-서순라길점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -3941,6 +4054,7 @@
     {
       "name": "이다 (IDA)",
       "slug": "이다-ida-seoul-jongno",
+      "addr": "서울특별시 강남구 봉은사로2길 7, 지상2층 202호 (역삼동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -3979,6 +4093,7 @@
     {
       "name": "최부자보쌈",
       "slug": "최부자보쌈-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4015,6 +4130,7 @@
     {
       "name": "초이다이닝 익선점",
       "slug": "초이다이닝-익선점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4051,6 +4167,7 @@
     {
       "name": "더 소와나",
       "slug": "더-소와나-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4087,6 +4204,7 @@
     {
       "name": "참돼짓간 종로본점",
       "slug": "참돼짓간-종로본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4123,6 +4241,7 @@
     {
       "name": "익선애뜻",
       "slug": "익선애뜻-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4159,6 +4278,7 @@
     {
       "name": "안국약방",
       "slug": "안국약방-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4195,6 +4315,7 @@
     {
       "name": "일봉",
       "slug": "일봉-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4231,6 +4352,7 @@
     {
       "name": "쿄코코 (대학로점)",
       "slug": "쿄코코-대학로점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4267,6 +4389,7 @@
     {
       "name": "사토루 더 서촌",
       "slug": "사토루-더-서촌-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4303,6 +4426,7 @@
     {
       "name": "모헤지 종로3가",
       "slug": "모헤지-종로3가-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4339,6 +4463,7 @@
     {
       "name": "틴 서울",
       "slug": "틴-서울-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4375,6 +4500,7 @@
     {
       "name": "종로타워",
       "slug": "종로타워-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4411,6 +4537,7 @@
     {
       "name": "북촌도담",
       "slug": "북촌도담-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4447,6 +4574,7 @@
     {
       "name": "광화문미진",
       "slug": "광화문미진-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4483,6 +4611,7 @@
     {
       "name": "된장예술과술",
       "slug": "된장예술과술-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4519,6 +4648,7 @@
     {
       "name": "솔솥 광화문 경복궁 K-twin점",
       "slug": "솔솥-광화문-경복궁-k-twin점-seoul-jongno",
+      "addr": "서울특별시 종로구 인사동5길 38(관훈동,지하 1층)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4538,7 +4668,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 종로구 인사동5길 38(관훈동,지하 1층)"
         },
         "sanction": {
           "status": "ok",
@@ -4555,6 +4686,7 @@
     {
       "name": "온미관 안국",
       "slug": "온미관-안국-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4591,6 +4723,7 @@
     {
       "name": "시민식당 본점",
       "slug": "시민식당-본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4627,6 +4760,7 @@
     {
       "name": "초이라멘",
       "slug": "초이라멘-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4663,6 +4797,7 @@
     {
       "name": "칸다소바 (종로)",
       "slug": "칸다소바-종로-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4699,6 +4834,7 @@
     {
       "name": "삿뽀로 관훈점",
       "slug": "삿뽀로-관훈점-seoul-jongno",
+      "addr": "서울특별시 종로구 인사동5길 38(관훈동,지하 1층)",
       "ai_models": [
         "openai/gpt-6-luna"
       ],
@@ -4718,7 +4854,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 종로구 인사동5길 38(관훈동,지하 1층)"
         },
         "sanction": {
           "status": "ok",
@@ -4735,6 +4872,7 @@
     {
       "name": "코끼리초밥 광화문점",
       "slug": "코끼리초밥-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4771,6 +4909,7 @@
     {
       "name": "핏제리아오 본점",
       "slug": "핏제리아오-본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -4807,6 +4946,7 @@
     {
       "name": "디타워",
       "slug": "디타워-seoul-jongno",
+      "addr": "서울특별시 종로구 종로3길 17(지상3층 306,307호 청진동, 디타워)",
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4826,7 +4966,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (폐업(자진))",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 종로구 종로3길 17(지상3층 306,307호 청진동, 디타워)"
         },
         "sanction": {
           "status": "ok",
@@ -4843,6 +4984,7 @@
     {
       "name": "이층양옥",
       "slug": "이층양옥-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -4879,6 +5021,7 @@
     {
       "name": "우물집",
       "slug": "우물집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -4915,6 +5058,7 @@
     {
       "name": "곧은",
       "slug": "곧은-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -4951,6 +5095,7 @@
     {
       "name": "황생가칼국수",
       "slug": "황생가칼국수-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -4987,6 +5132,7 @@
     {
       "name": "익선애뜻 IK seon atteut",
       "slug": "익선애뜻-ik-seon-atteut-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5023,6 +5169,7 @@
     {
       "name": "도마 인사동점",
       "slug": "도마-인사동점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5059,6 +5206,7 @@
     {
       "name": "엄용백 돼지구이",
       "slug": "엄용백-돼지구이-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5095,6 +5243,7 @@
     {
       "name": "오레노라멘 인사점",
       "slug": "오레노라멘-인사점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5131,6 +5280,7 @@
     {
       "name": "이춘복참치 (종각점 / YMCA점 등)",
       "slug": "이춘복참치-종각점-ymca점-등-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -5167,6 +5317,7 @@
     {
       "name": "스시산원 궁",
       "slug": "스시산원-궁-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5203,6 +5354,7 @@
     {
       "name": "배수사",
       "slug": "배수사-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5239,6 +5391,7 @@
     {
       "name": "파스타마켓 혜화 본점",
       "slug": "파스타마켓-혜화-본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5275,6 +5428,7 @@
     {
       "name": "심퍼티쿠시 광화문점",
       "slug": "심퍼티쿠시-광화문점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5311,6 +5465,7 @@
     {
       "name": "오빈스",
       "slug": "오빈스-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5347,6 +5502,7 @@
     {
       "name": "청진옥",
       "slug": "청진옥-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5383,6 +5539,7 @@
     {
       "name": "동대문허파집",
       "slug": "동대문허파집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5419,6 +5576,7 @@
     {
       "name": "목석정",
       "slug": "목석정-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5455,6 +5613,7 @@
     {
       "name": "도담1988",
       "slug": "도담1988-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5491,6 +5650,7 @@
     {
       "name": "사발",
       "slug": "사발-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5527,6 +5687,7 @@
     {
       "name": "스시미치루",
       "slug": "스시미치루-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5563,6 +5724,7 @@
     {
       "name": "비텔로소띠",
       "slug": "비텔로소띠-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5599,6 +5761,7 @@
     {
       "name": "서양집 혜화대학로본점",
       "slug": "서양집-혜화대학로본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5635,6 +5798,7 @@
     {
       "name": "방아다리 감자국",
       "slug": "방아다리-감자국-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5671,6 +5835,7 @@
     {
       "name": "우하나 종각역점",
       "slug": "우하나-종각역점-seoul-jongno",
+      "addr": "서울특별시 종로구 종로 33(그랑서울 2층 OA-203호 청진동)",
       "ai_models": [
         "serpapi/google-ai-overview"
       ],
@@ -5690,7 +5855,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 종로구 종로 33(그랑서울 2층 OA-203호 청진동)"
         },
         "sanction": {
           "status": "ok",
@@ -5707,6 +5873,7 @@
     {
       "name": "온따뜻한 솥밥",
       "slug": "온따뜻한-솥밥-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5743,6 +5910,7 @@
     {
       "name": "금금",
       "slug": "금금-seoul-jongno",
+      "addr": "서울특별시 종로구 종로 33(그랑서울 109,110일부,113,114,115호 청진동)",
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5762,7 +5930,8 @@
         "hygiene": {
           "status": "ok_low",
           "detail": "위생등급 '적합' (정상)",
-          "source": "식약처 C004"
+          "source": "식약처 C004",
+          "address": "서울특별시 종로구 종로 33(그랑서울 109,110일부,113,114,115호 청진동)"
         },
         "sanction": {
           "status": "ok",
@@ -5779,6 +5948,7 @@
     {
       "name": "히카리모노 스타필드애비뉴 그랑서울점",
       "slug": "히카리모노-스타필드애비뉴-그랑서울점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5815,6 +5985,7 @@
     {
       "name": "롤링파스타 종로점",
       "slug": "롤링파스타-종로점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5851,6 +6022,7 @@
     {
       "name": "르브와 종로점",
       "slug": "르브와-종로점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-mode"
       ],
@@ -5887,6 +6059,7 @@
     {
       "name": "진주집",
       "slug": "진주집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5923,6 +6096,7 @@
     {
       "name": "옥인23",
       "slug": "옥인23-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -5959,6 +6133,7 @@
     {
       "name": "다운타우너 안국점",
       "slug": "다운타우너-안국점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -5995,6 +6170,7 @@
     {
       "name": "오장동함흥냉면",
       "slug": "오장동함흥냉면-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6031,6 +6207,7 @@
     {
       "name": "육회자매집",
       "slug": "육회자매집-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -6067,6 +6244,7 @@
     {
       "name": "더트커피",
       "slug": "더트커피-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "serpapi/naver-ai-overview"
       ],
@@ -6103,6 +6281,7 @@
     {
       "name": "라쿠엔",
       "slug": "라쿠엔-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6139,6 +6318,7 @@
     {
       "name": "소금집델리 안국",
       "slug": "소금집델리-안국-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6175,6 +6355,7 @@
     {
       "name": "나폴레옹과자점",
       "slug": "나폴레옹과자점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6211,6 +6392,7 @@
     {
       "name": "원조누드치즈김밥",
       "slug": "원조누드치즈김밥-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "google/gemini-3.5-flash-lite"
       ],
@@ -6247,6 +6429,7 @@
     {
       "name": "미도갈비",
       "slug": "미도갈비-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6283,6 +6466,7 @@
     {
       "name": "유소바 안국역점",
       "slug": "유소바-안국역점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6319,6 +6503,7 @@
     {
       "name": "남매등심",
       "slug": "남매등심-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6355,6 +6540,7 @@
     {
       "name": "순희네빈대떡 닭한마리 동대문본점",
       "slug": "순희네빈대떡-닭한마리-동대문본점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6391,6 +6577,7 @@
     {
       "name": "할머니곱창",
       "slug": "할머니곱창-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6427,6 +6614,7 @@
     {
       "name": "한신치킨호프",
       "slug": "한신치킨호프-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6463,6 +6651,7 @@
     {
       "name": "호호식당 익선",
       "slug": "호호식당-익선-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6499,6 +6688,7 @@
     {
       "name": "석암생소금구이 종로익선점",
       "slug": "석암생소금구이-종로익선점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6535,6 +6725,7 @@
     {
       "name": "번지없는주막식당 종로3가",
       "slug": "번지없는주막식당-종로3가-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6571,6 +6762,7 @@
     {
       "name": "오카구라 라멘&이자카야",
       "slug": "오카구라-라멘-이자카야-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6607,6 +6799,7 @@
     {
       "name": "나래함박",
       "slug": "나래함박-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6643,6 +6836,7 @@
     {
       "name": "킨토토 혜화점",
       "slug": "킨토토-혜화점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6679,6 +6873,7 @@
     {
       "name": "후라토식당 혜화점",
       "slug": "후라토식당-혜화점-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
@@ -6715,6 +6910,7 @@
     {
       "name": "뉴욕포차 종로",
       "slug": "뉴욕포차-종로-seoul-jongno",
+      "addr": null,
       "ai_models": [
         "anthropic/claude-haiku-5.5"
       ],
