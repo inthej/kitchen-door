@@ -183,6 +183,38 @@
     font-weight: 500;
   }
 
+  /* 리포트 '같은 동네 위생등급 확인된 곳' 추천 */
+  .nearby-verified {
+    margin-top: 22px; padding: 16px 16px 14px;
+    border-radius: var(--radius-lg);
+    background: #F0FDF4; border: 1.5px solid #BBF7D0;
+  }
+  .nearby-label {
+    font-size: 13px; font-weight: 800; color: #15803D;
+    letter-spacing: -0.015em; margin-bottom: 10px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .nearby-list {
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .nearby-item {
+    display: flex; justify-content: space-between; align-items: center;
+    gap: 10px; padding: 11px 13px; border-radius: 10px;
+    background: #FFF; border: 1px solid #DCFCE7;
+    cursor: pointer; transition: border-color 0.12s, transform 0.12s;
+    font-family: inherit; text-align: left; width: 100%;
+  }
+  .nearby-item:hover { border-color: #86EFAC; transform: translateY(-1px); }
+  .nearby-item .name {
+    font-size: 14px; font-weight: 700; color: var(--ink);
+    letter-spacing: -0.015em;
+  }
+  .nearby-item .lv {
+    font-size: 11px; font-weight: 700; color: #15803D;
+    background: #DCFCE7; padding: 3px 9px; border-radius: 999px;
+    flex: 0 0 auto;
+  }
+
   /* 노크 teaser 카드 — 홈 첫 화면 인터랙션 훅 */
   .teaser {
     margin: 22px 0 12px;
@@ -1034,6 +1066,12 @@
     </div>
 
     <div class="rpt-sections" id="rpt-sections"></div>
+
+    <!-- 같은 동네 위생등급 확인된 식당 추천 (조건부 표시) -->
+    <div class="nearby-verified hide" id="nearby-verified">
+      <div class="nearby-label">🍽 같은 동네, 위생등급이 확인된 곳</div>
+      <div class="nearby-list" id="nearby-list"></div>
+    </div>
 
     <div class="section-title" style="margin-top:22px;">
       <h2 style="font-size:16px;">공유 카드</h2>
@@ -1968,6 +2006,47 @@ function renderList(appendMode = false) {
     `영업상태 ${r.source_counts.localdata}건`;
 }
 
+// 리포트 아래 '같은 동네 위생등급 확인된 곳' 3개 추천
+// 조건: 현재 식당이 처분/폐업 상태 OR 위생등급 미지정일 때만 노출 (깔끔할 땐 숨김)
+function renderNearbyVerified(r) {
+  const container = document.getElementById("nearby-verified");
+  const list = document.getElementById("nearby-list");
+  if (!container || !list) return;
+  list.innerHTML = "";
+
+  const sanction = r.sections?.sanction?.status;
+  const ghost = r.sections?.status?.status === "bad";
+  const hygieneOk = (r.sections?.hygiene?.status || "").startsWith("ok");
+
+  // 위생등급 매칭된 상태면 굳이 '다른 곳' 추천 안 함
+  const shouldRecommend = ghost || ["bad", "warn"].includes(sanction) || !hygieneOk;
+  if (!shouldRecommend || !currentReport?.restaurants?.length) {
+    container.classList.add("hide");
+    return;
+  }
+
+  // 같은 리포트(동네) 에서 위생등급 OK 인 곳 3개 (자기 자신 제외, AI 언급 많은 순)
+  const candidates = currentReport.restaurants
+    .filter(x => x !== r && (x.sections?.hygiene?.status || "").startsWith("ok"))
+    .sort((a, b) => (b.ai_count || 0) - (a.ai_count || 0))
+    .slice(0, 3);
+
+  if (!candidates.length) {
+    container.classList.add("hide");
+    return;
+  }
+
+  for (const c of candidates) {
+    const btn = document.createElement("button");
+    btn.className = "nearby-item";
+    const lv = c.sections?.hygiene?.detail?.match(/'([^']+)'/)?.[1] || "위생등급";
+    btn.innerHTML = `<span class="name">${c.name}</span><span class="lv">${lv}</span>`;
+    btn.onclick = () => { openReport(c, false); };
+    list.appendChild(btn);
+  }
+  container.classList.remove("hide");
+}
+
 function shortModel(m) {
   if (!m) return "?";
   if (m.includes("claude")) return "Claude";
@@ -2107,6 +2186,9 @@ function renderReport(r) {
     };
     box.appendChild(el);
   }
+
+  // 같은 동네 위생등급 확인된 식당 추천 (2-3)
+  renderNearbyVerified(r);
 
   // 공유 카드
   const total = order.filter(k => r.sections[k] && k !== "ai").length;
