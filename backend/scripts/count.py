@@ -1095,7 +1095,7 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
         grand_verified += v
         per_region_stats[slug] = {"total": len(rs), "ghost": g, "verified": v}
 
-    # 서울·경기 같이 sido-level 측정 없는 광역은 시군구 리포트 합쳐 가상 '전체' 만듦
+    # 광역시도 level 측정 없는 서울·경기만 시군구 합쳐 가상 '전체' (강원/충청/전라/경상은 GenRank 에 부분만 있어 오해 소지 — 미제공)
     virtual_sido_groups = {
         "seoul-all": {
             "name_ko": "서울 전체",
