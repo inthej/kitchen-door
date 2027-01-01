@@ -1,85 +1,98 @@
 # 주방문 (jubangmoon)
 
-> **AI가 추천한 식당, 공공데이터 7종으로 X-레이 찍어 드려요.**
+> **AI가 추천한 식당, 공공데이터로 X-레이 찍어 드려요.**
 >
-> AI(ChatGPT·Claude·Gemini·Perplexity)가 추천한 식당 한 곳을 고르면,
-> 위생등급·행정처분·HACCP·폐업·영업상태·식중독 통계·상권 등
-> **공공데이터 8개 소스**를 동시에 조회해 **투명 리포트**를 생성합니다.
+> ChatGPT·Claude·Gemini가 추천한 식당 한 곳을 고르면,
+> **위생등급·행정처분·영업상태** 등 공공데이터로 **투명 리포트**를 생성합니다.
+> AI가 모르는 **이미 폐업한 유령 식당**도 탐지합니다.
 
 GenRank.com 개발·영상 공모전 2027 개발 트랙 출품용.
 자세한 배경·규칙은 [CLAUDE.md](CLAUDE.md) (로컬 전용).
 
 ## 왜 이 앱이 필요한가
 
-- ChatGPT가 추천한 맛집, 알고 보니 **이미 폐업**한 적 있죠?
-- 리뷰·블로그만 믿고 갔다가 **위생 문제**로 실망한 적은?
-- 사람들이 "AI 추천"을 그대로 믿기엔 **검증 레이어**가 부족합니다.
-- 주방문은 공공데이터로 그 검증을 자동으로 해드립니다.
+- ChatGPT가 추천한 맛집, 알고 보니 **이미 폐업**했던 경험?
+- "AI가 추천한 리스트"를 그대로 믿기엔 **검증 레이어**가 부족.
+- 주방문은 공공데이터로 그 검증을 **자동**으로 해드립니다.
 
-## 쓰는 공공데이터 8개 소스
+2026-12-31 실측: 강남·마포·부산 서면 **AI 추천 식당 467곳 중 25곳이 유령 식당**
+(삼원가든·정식당·강남교자 등 유명 맛집 포함).
+
+## 쓰는 공공데이터
 
 | 소스 | 뭘 체크하나 |
 |---|---|
-| **GenRank.com** | 어느 AI가 몇 번·어느 질문에서 이 집을 추천했나 |
-| **식약처 C004** | 위생등급 (매우우수/우수/좋음) 보유 여부 + 유효기간 |
-| **식약처 I2630** | 과거 행정처분 이력 (공개 기한 내만) |
-| **식약처 I0580** | HACCP 인증 보유 여부 |
-| **식약처 I2820** | 폐업 기록 — AI 추천인데 이미 폐업? |
-| **행안부 LOCALDATA** | 현재 영업상태 (정상/휴업/폐업/영업정지) |
-| **서울시·인천시·부산시** | 지역·업종별 식중독 발생 통계 |
-| **소상공인진흥공단** | 상권등급·개업 기간 |
+| **GenRank.com API** | 어느 AI가 몇 번·어느 질문에서 이 집을 추천했나 |
+| **식약처 C004** 위생등급 | "매우우수/우수/좋음" 등급 보유 + 유효기간 |
+| **식약처 I2630** 행정처분 | 영업정지·과태료·시정명령 이력 (공개 기한 내만) |
+| **행안부 LOCALDATA** 일반음식점 | 현재 영업상태 · 폐업일 · 인허가 정보 |
 
 ## 핵심 UX
 
-1. 지역 선택 (강남·마포·송도·서면)
-2. GenRank에서 AI 추천 Top 6 자동 노출
+1. 지역 선택 (강남·마포·부산 서면)
+2. GenRank에서 AI 추천 Top N 자동 노출 (유령 식당엔 💀 표시)
 3. 각 가게에 **"주방 문 열어 봐"** 버튼
-4. 문 열림 애니메이션 → **X-레이 리포트** 공개
-   - 종합 점수 (0~100)
-   - 7개 섹션: 위생·처분·HACCP·폐업·영업·식중독·상권
-   - 각 섹션 상태 (✅ 통과 · ⚠️ 주의 · ❌ 위험 · ❓ 확인불가) + 출처
-5. 공유 카드: "임파스토 X-레이 봤어? 82점" 캡처 공유
-6. 다른 집 바로 열어보기 (지역 1판 = 가게 6-10개 반복 플레이)
+4. 문 열림 애니메이션 → **X-레이 리포트**: 종합 점수(0~100) + 4섹션 상태
+5. 공유 카드 자동 생성 → PNG 저장 / 공유 시트
 
 ## 폴더 구조
 
 ```
-kitchen-door/   (추후 repo rename)
-├── CLAUDE.md          # 프로젝트 배경·API·규칙·할 일 (로컬)
-├── backend/           # FastAPI 서버 (예정) + 데이터 수집 스크립트
+kitchen-door/
+├── CLAUDE.md                       # 프로젝트 배경·규칙 (로컬)
+├── README.md
+├── vercel.json                     # Vercel 정적 배포 설정
+├── .github/workflows/
+│   └── daily-update.yml            # 매일 KST 자정 자동 갱신 (cron)
+├── backend/
 │   ├── pyproject.toml, uv.lock, .python-version
-│   └── scripts/count.py   # GenRank + 식약처 수집
-├── frontend/          # 화면
-│   ├── index.html         # (구) kitchen-door v1 데모 — 참조용
-│   └── preview.html       # 🎯 주방문 X-레이 프리뷰 (바로 플레이 가능)
-├── data/              # 수집 자료 (gitignored)
-└── README.md
+│   └── scripts/count.py            # GenRank + 식약처 + LOCALDATA 수집·점수 계산
+├── frontend/                       # 배포 대상 (Vercel Root Directory)
+│   ├── index.html                  # 주방문 X-레이 앱
+│   ├── legacy-v1.html              # (구) kitchen-door v1 데모
+│   └── data/
+│       ├── index.json
+│       └── report_<region>.json    # 지역별 리포트 (workflow 가 매일 갱신)
+└── data/                           # 로컬 수집 원본 (gitignored)
 ```
 
-## 🎮 지금 바로 플레이
+## 🎮 지금 바로 플레이 (로컬)
 
 ```powershell
-start D:\git\kitchen-door\frontend\preview.html
+cd D:\git\kitchen-door\frontend
+python -m http.server 8000
+# 브라우저: http://localhost:8000
 ```
 
-> 샘플 데이터로 동작. 지역 → AI 추천 리스트 → 가게 "문 열어봐" → X-레이 리포트 → 공유 카드까지 전체 흐름 체험 가능.
+## 🚀 배포 (Vercel, 무료)
 
-## 수집 스크립트
+1. https://vercel.com/new
+2. GitHub 저장소 `inthej/kitchen-door` 선택
+3. **Framework Preset**: `Other`
+4. **Root Directory**: `frontend`
+5. **Build Command / Output Directory**: 비움 (정적 호스팅)
+6. Deploy 클릭 → 30초 내 URL 받음
+
+GitHub main 브랜치에 푸시되면 자동 재배포.
+`.github/workflows/daily-update.yml` 이 매일 KST 자정에 `frontend/data/*.json` 갱신 → Vercel 자동 배포.
+
+## 🔄 수집 스크립트 (수동 실행)
 
 필요: [uv](https://docs.astral.sh/uv/), Python 3.12.
-
-```powershell
-# backend/ 의존성 설치 (최초 1회)
-uv sync --project backend
-
-# 지역별 AI 추천 + 식약처 매칭
-uv run --project backend backend/scripts/count.py
-```
-
-키는 `.env` 에만:
+`.env`:
 ```
 GENRANK_API_KEY=grk_...
 FOODSAFETY_API_KEY=...
+DATA_GO_KR_API_KEY=%2B...
+```
+
+```powershell
+uv sync --project backend
+# 전체 파이프라인 (수집 + 매칭 + 점수 계산 + frontend/data export)
+uv run --project backend backend/scripts/count.py all `
+  --label wider `
+  --regions seoul-gangnam,seoul-mapo,busan-seomyeon,incheon-songdo `
+  --mfds-filter "서울|부산|인천"
 ```
 
 ## 공모전
