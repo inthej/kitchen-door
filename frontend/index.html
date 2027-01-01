@@ -321,6 +321,28 @@
   }
   .region-chip.sido.active .meta { color: rgba(255,255,255,0.85); }
 
+  /* 데이터 없는 칩 (비활성) */
+  .region-chip.disabled {
+    opacity: 0.4; background: var(--bg-soft); cursor: not-allowed;
+    color: var(--ink-ghost);
+  }
+  .region-chip.disabled:hover { transform: none; border-color: var(--line); box-shadow: none; }
+
+  /* 칩 하단 배지 */
+  .region-chip .chip-badges {
+    display: flex; gap: 3px; justify-content: center;
+    margin-top: 5px; font-size: 10px; line-height: 1;
+  }
+  .region-chip .chip-badges .cb {
+    padding: 2px 5px; border-radius: 999px;
+    background: rgba(0,0,0,0.05);
+  }
+  .region-chip.sido .chip-badges .cb { background: rgba(255,255,255,0.18); }
+  .region-chip .chip-badges .cb.off {
+    background: transparent; color: var(--ink-ghost);
+    font-size: 9px; font-weight: 700;
+  }
+
   .region-summary {
     margin-top: 14px; padding: 12px 14px;
     background: var(--card); border: 1px solid var(--line);
@@ -1052,26 +1074,179 @@ window.addEventListener("online", () => {
 });
 
 // ============ 시·도 → 시군구 2단계 선택 ============
-// GenRank slug 규칙:
-//  - 광역시 sido-level: "busan", "incheon", "daegu" 등
-//  - 광역시 산하 구/군: "seoul-gangnam", "busan-haeundae" 등
-//  - 경기: "gg-suwon", "gg-bundang" 등
-//  - 지방 단일 시: "asan", "pohang", "changwon" 등
+// 광역시+서울+경기는 시군구 전체 고정 리스트로 노출 (데이터 없는 건 회색 비활성).
+// 강원·충청·전라·경상은 GenRank 측정 된 시만 표시.
+//
+// fixed 리스트: [{slug, name_ko, hint?}]
+// slug 는 실제 데이터 있는 지역의 slug 와 매칭; 없으면 disabled 칩
+const SEOUL_GU = [
+  ["seoul-jongno","종로구","광화문"],["seoul-jung","중구","명동·을지로"],["seoul-yongsan","용산구","이태원·한남"],
+  ["seoul-seongdong","성동구","성수"],["seoul-gwangjin","광진구","건대"],["seoul-dongdaemun","동대문구","경동시장"],
+  ["seoul-jungnang","중랑구",""],["seoul-seongbuk","성북구","성신여대"],["seoul-gangbuk","강북구",""],
+  ["seoul-dobong","도봉구",""],["seoul-nowon","노원구","노원역"],["seoul-eunpyeong","은평구",""],
+  ["seoul-seodaemun","서대문구","신촌"],["seoul-mapo","마포구","홍대 근처"],["seoul-yangcheon","양천구",""],
+  ["seoul-gangseo","강서구","마곡"],["seoul-guro","구로구","디지털단지"],["seoul-geumcheon","금천구",""],
+  ["seoul-yeongdeungpo","영등포구","여의도"],["seoul-dongjak","동작구","사당"],["seoul-gwanak","관악구","서울대"],
+  ["seoul-seocho","서초구","서래마을"],["seoul-gangnam","강남구","강남역"],["seoul-songpa","송파구","잠실"],
+  ["seoul-gangdong","강동구","천호"],
+];
+const BUSAN_GU = [
+  ["busan-jung","중구",""],["busan-seo","서구",""],["busan-dong","동구",""],["busan-yeongdo","영도구",""],
+  ["busan-seomyeon","부산진구","서면"],["busan-dongnae","동래구",""],["busan-nam","남구",""],["busan-buk","북구",""],
+  ["busan-haeundae","해운대구","해운대"],["busan-saha","사하구",""],["busan-geumjeong","금정구",""],
+  ["busan-gangseo","강서구",""],["busan-yeonje","연제구",""],["busan-suyeong","수영구","광안리"],
+  ["busan-sasang","사상구",""],["busan-gijang","기장군",""],
+];
+const DAEGU_GU = [
+  ["daegu-jung","중구",""],["daegu-dong","동구",""],["daegu-seo","서구",""],["daegu-nam","남구",""],
+  ["daegu-buk","북구",""],["daegu-suseong","수성구","수성못"],["daegu-dalseo","달서구",""],["daegu-dalseong","달성군",""],
+];
+const INCHEON_GU = [
+  ["incheon-jung","중구",""],["incheon-dong","동구",""],["incheon-michuhol","미추홀구",""],
+  ["incheon-yeonsu","연수구","송도"],["incheon-songdo","연수구","송도"],  // alias
+  ["incheon-namdong","남동구","구월동"],["incheon-bupyeong","부평구","부평역"],["incheon-gyeyang","계양구",""],
+  ["incheon-seo","서구","청라"],["incheon-ganghwa","강화군",""],["incheon-ongjin","옹진군",""],
+];
+// 위 alias (연수/송도) 처리: 중복 제거
+const INCHEON_GU_DEDUP = INCHEON_GU.filter((x, i, arr) => arr.findIndex(y => y[0] === x[0]) === i);
+
+const GWANGJU_GU = [
+  ["gwangju-dong","동구",""],["gwangju-seo","서구","상무"],["gwangju-sangmu","서구","상무"],
+  ["gwangju-nam","남구",""],["gwangju-buk","북구",""],["gwangju-gwangsan","광산구",""],
+];
+const GWANGJU_GU_DEDUP = GWANGJU_GU.filter((x, i, arr) => arr.findIndex(y => y[1] === x[1]) === i);
+
+const DAEJEON_GU = [
+  ["daejeon-dong","동구",""],["daejeon-jung","중구",""],
+  ["daejeon-seo","서구","둔산"],["daejeon-dunsan","서구","둔산"],
+  ["daejeon-yuseong","유성구",""],["daejeon-daedeok","대덕구",""],
+];
+const DAEJEON_GU_DEDUP = DAEJEON_GU.filter((x, i, arr) => arr.findIndex(y => y[1] === x[1]) === i);
+
+const ULSAN_GU = [
+  ["ulsan-jung","중구",""],["ulsan-nam","남구",""],["ulsan-dong","동구",""],["ulsan-buk","북구",""],["ulsan-ulju","울주군",""],
+];
+const JEJU_GU = [["jeju-jeju","제주시",""],["jeju-seogwipo","서귀포시",""]];
+
+const GG_SI = [
+  ["gg-suwon","수원시",""],["gg-seongnam","성남시",""],["gg-bundang","성남시 분당구","분당"],
+  ["gg-uijeongbu","의정부시",""],["gg-anyang","안양시",""],["gg-bucheon","부천시",""],
+  ["gg-gwangmyeong","광명시",""],["gg-pyeongtaek","평택시",""],["gg-dongducheon","동두천시",""],
+  ["gg-ansan","안산시",""],["gg-ilsan","고양시","일산"],["gg-gwacheon","과천시",""],
+  ["gg-guri","구리시",""],["gg-namyangju","남양주시",""],["gg-osan","오산시",""],
+  ["gg-siheung","시흥시",""],["gg-gunpo","군포시",""],["gg-uiwang","의왕시",""],
+  ["gg-hanam","하남시",""],["gg-yongin","용인시",""],["gg-paju","파주시",""],
+  ["gg-icheon","이천시",""],["gg-anseong","안성시",""],["gg-gimpo","김포시",""],
+  ["gg-hwaseong","화성시",""],["gg-dongtan","화성시 동탄",""],
+  ["gg-gwangju","광주시",""],["gg-yangju","양주시",""],["gg-pocheon","포천시",""],
+  ["gg-yeoju","여주시",""],["gg-yeoncheon","연천군",""],["gg-gapyeong","가평군",""],["gg-yangpyeong","양평군",""],
+];
+
+// 강원 (18) — GenRank 있음: chuncheon, gangneung, wonju
+const GANGWON_SI = [
+  ["chuncheon","춘천시","도청"],["wonju","원주시",""],["gangneung","강릉시","커피 거리"],
+  ["gangwon-donghae","동해시",""],["gangwon-taebaek","태백시",""],["gangwon-sokcho","속초시",""],
+  ["gangwon-samcheok","삼척시",""],["gangwon-hongcheon","홍천군",""],["gangwon-hoengseong","횡성군",""],
+  ["gangwon-yeongwol","영월군",""],["gangwon-pyeongchang","평창군",""],["gangwon-jeongseon","정선군",""],
+  ["gangwon-cheorwon","철원군",""],["gangwon-hwacheon","화천군",""],["gangwon-yanggu","양구군",""],
+  ["gangwon-inje","인제군",""],["gangwon-goseong","고성군",""],["gangwon-yangyang","양양군",""],
+];
+
+// 충북 (11) — GenRank: cheongju
+const CHUNGBUK_SI = [
+  ["cheongju","청주시","도청"],["chungbuk-chungju","충주시",""],["chungbuk-jecheon","제천시",""],
+  ["chungbuk-boeun","보은군",""],["chungbuk-okcheon","옥천군",""],["chungbuk-yeongdong","영동군",""],
+  ["chungbuk-jincheon","진천군",""],["chungbuk-goesan","괴산군",""],["chungbuk-eumseong","음성군",""],
+  ["chungbuk-danyang","단양군",""],["chungbuk-jeungpyeong","증평군",""],
+];
+
+// 충남 (15) — GenRank: cheonan, asan
+const CHUNGNAM_SI = [
+  ["cheonan","천안시","도청"],["asan","아산시","아산신도시"],
+  ["chungnam-gongju","공주시",""],["chungnam-boryeong","보령시",""],["chungnam-seosan","서산시",""],
+  ["chungnam-nonsan","논산시",""],["chungnam-gyeryong","계룡시",""],["chungnam-dangjin","당진시",""],
+  ["chungnam-geumsan","금산군",""],["chungnam-buyeo","부여군",""],["chungnam-seocheon","서천군",""],
+  ["chungnam-cheongyang","청양군",""],["chungnam-hongseong","홍성군",""],["chungnam-yesan","예산군",""],
+  ["chungnam-taean","태안군",""],
+];
+
+// 전북 (14) — GenRank: jeonju, iksan
+const JEONBUK_SI = [
+  ["jeonju","전주시","한옥마을"],["iksan","익산시",""],
+  ["jeonbuk-gunsan","군산시",""],["jeonbuk-jeongeup","정읍시",""],["jeonbuk-namwon","남원시",""],
+  ["jeonbuk-gimje","김제시",""],["jeonbuk-wanju","완주군",""],["jeonbuk-jinan","진안군",""],
+  ["jeonbuk-muju","무주군",""],["jeonbuk-jangsu","장수군",""],["jeonbuk-imsil","임실군",""],
+  ["jeonbuk-sunchang","순창군",""],["jeonbuk-gochang","고창군",""],["jeonbuk-buan","부안군",""],
+];
+
+// 전남 (22) — GenRank: mokpo, suncheon, yeosu
+const JEONNAM_SI = [
+  ["mokpo","목포시",""],["suncheon","순천시",""],["yeosu","여수시",""],
+  ["jeonnam-naju","나주시",""],["jeonnam-gwangyang","광양시",""],["jeonnam-damyang","담양군",""],
+  ["jeonnam-gokseong","곡성군",""],["jeonnam-gurye","구례군",""],["jeonnam-goheung","고흥군",""],
+  ["jeonnam-boseong","보성군",""],["jeonnam-hwasun","화순군",""],["jeonnam-jangheung","장흥군",""],
+  ["jeonnam-gangjin","강진군",""],["jeonnam-haenam","해남군",""],["jeonnam-yeongam","영암군",""],
+  ["jeonnam-muan","무안군",""],["jeonnam-hampyeong","함평군",""],["jeonnam-yeonggwang","영광군",""],
+  ["jeonnam-jangseong","장성군",""],["jeonnam-wando","완도군",""],["jeonnam-jindo","진도군",""],["jeonnam-sinan","신안군",""],
+];
+
+// 경북 (23) — GenRank: pohang, gumi
+const GYEONGBUK_SI = [
+  ["pohang","포항시",""],["gumi","구미시",""],
+  ["gyeongbuk-gyeongju","경주시","역사도시"],["gyeongbuk-gimcheon","김천시",""],["gyeongbuk-andong","안동시","도청"],
+  ["gyeongbuk-yeongju","영주시",""],["gyeongbuk-yeongcheon","영천시",""],["gyeongbuk-sangju","상주시",""],
+  ["gyeongbuk-mungyeong","문경시",""],["gyeongbuk-gyeongsan","경산시",""],["gyeongbuk-uiseong","의성군",""],
+  ["gyeongbuk-cheongsong","청송군",""],["gyeongbuk-yeongyang","영양군",""],["gyeongbuk-yeongdeok","영덕군",""],
+  ["gyeongbuk-cheongdo","청도군",""],["gyeongbuk-goryeong","고령군",""],["gyeongbuk-seongju","성주군",""],
+  ["gyeongbuk-chilgok","칠곡군",""],["gyeongbuk-yecheon","예천군",""],["gyeongbuk-bonghwa","봉화군",""],
+  ["gyeongbuk-uljin","울진군",""],["gyeongbuk-ulleung","울릉군",""],["gyeongbuk-gunwi","군위군",""],
+];
+
+// 경남 (18) — GenRank: changwon, gimhae, yangsan, jinju
+const GYEONGNAM_SI = [
+  ["changwon","창원시","도청"],["jinju","진주시",""],["gimhae","김해시",""],["yangsan","양산시",""],
+  ["gyeongnam-tongyeong","통영시",""],["gyeongnam-sacheon","사천시",""],["gyeongnam-miryang","밀양시",""],
+  ["gyeongnam-geoje","거제시",""],["gyeongnam-uiryeong","의령군",""],["gyeongnam-haman","함안군",""],
+  ["gyeongnam-changnyeong","창녕군",""],["gyeongnam-goseong","고성군",""],["gyeongnam-namhae","남해군",""],
+  ["gyeongnam-hadong","하동군",""],["gyeongnam-sancheong","산청군",""],["gyeongnam-hamyang","함양군",""],
+  ["gyeongnam-geochang","거창군",""],["gyeongnam-hapcheon","합천군",""],
+];
+
 const CITY_META = [
-  { key: "seoul",   name: "서울",   emoji: "🏙", flag: "SEOUL",    match: s => s.startsWith("seoul-") || s === "seoul" },
-  { key: "busan",   name: "부산",   emoji: "🌊", flag: "BUSAN",    match: s => s === "busan" || s.startsWith("busan-") },
-  { key: "incheon", name: "인천",   emoji: "🌉", flag: "INCHEON",  match: s => s === "incheon" || s.startsWith("incheon-") },
-  { key: "daegu",   name: "대구",   emoji: "🏯", flag: "DAEGU",    match: s => s === "daegu" || s.startsWith("daegu-") },
-  { key: "gwangju", name: "광주",   emoji: "🌳", flag: "GWANGJU",  match: s => s === "gwangju" || s.startsWith("gwangju-") },
-  { key: "daejeon", name: "대전",   emoji: "🏛", flag: "DAEJEON",  match: s => s === "daejeon" || s.startsWith("daejeon-") },
-  { key: "ulsan",   name: "울산",   emoji: "⛰",  flag: "ULSAN",    match: s => s === "ulsan" || s.startsWith("ulsan-") },
-  { key: "sejong",  name: "세종",   emoji: "🏢", flag: "SEJONG",   match: s => s === "sejong" },
-  { key: "jeju",    name: "제주",   emoji: "🍊", flag: "JEJU",     match: s => s === "jeju" || s.startsWith("jeju-") },
-  { key: "gg",      name: "경기",   emoji: "🏘", flag: "GYEONGGI", match: s => s.startsWith("gg-") || s === "gg-all" },
-  { key: "gangwon", name: "강원",   emoji: "🏔", flag: "GANGWON",  match: s => ["chuncheon","gangneung","wonju"].includes(s) },
-  { key: "chungcheong", name: "충청", emoji: "🌾", flag: "CHUNGCHEONG", match: s => ["cheongju","asan","cheonan"].includes(s) },
-  { key: "jeonla",  name: "전라",   emoji: "🌻", flag: "JEONLA",   match: s => ["jeonju","iksan","mokpo","suncheon","yeosu"].includes(s) },
-  { key: "gyeongsang", name: "경상", emoji: "🏞", flag: "GYEONGSANG", match: s => ["pohang","gumi","changwon","gimhae","yangsan","jinju"].includes(s) },
+  { key: "seoul",   name: "서울",   emoji: "🏙", flag: "SEOUL",    fixed: SEOUL_GU,
+    match: s => s.startsWith("seoul-") || s === "seoul" },
+  { key: "busan",   name: "부산",   emoji: "🌊", flag: "BUSAN",    fixed: BUSAN_GU,
+    match: s => s === "busan" || s.startsWith("busan-") },
+  { key: "incheon", name: "인천",   emoji: "🌉", flag: "INCHEON",  fixed: INCHEON_GU_DEDUP,
+    match: s => s === "incheon" || s.startsWith("incheon-") },
+  { key: "daegu",   name: "대구",   emoji: "🏯", flag: "DAEGU",    fixed: DAEGU_GU,
+    match: s => s === "daegu" || s.startsWith("daegu-") },
+  { key: "gwangju", name: "광주",   emoji: "🌳", flag: "GWANGJU",  fixed: GWANGJU_GU_DEDUP,
+    match: s => s === "gwangju" || s.startsWith("gwangju-") },
+  { key: "daejeon", name: "대전",   emoji: "🏛", flag: "DAEJEON",  fixed: DAEJEON_GU_DEDUP,
+    match: s => s === "daejeon" || s.startsWith("daejeon-") },
+  { key: "ulsan",   name: "울산",   emoji: "⛰",  flag: "ULSAN",    fixed: ULSAN_GU,
+    match: s => s === "ulsan" || s.startsWith("ulsan-") },
+  { key: "sejong",  name: "세종",   emoji: "🏢", flag: "SEJONG",   fixed: [["sejong","세종시",""]],
+    match: s => s === "sejong" },
+  { key: "jeju",    name: "제주",   emoji: "🍊", flag: "JEJU",     fixed: JEJU_GU,
+    match: s => s === "jeju" || s.startsWith("jeju-") },
+  { key: "gg",      name: "경기",   emoji: "🏘", flag: "GYEONGGI", fixed: GG_SI,
+    match: s => s.startsWith("gg-") || s === "gg-all" },
+  { key: "gangwon",   name: "강원", emoji: "🏔", flag: "GANGWON",  fixed: GANGWON_SI,
+    match: s => GANGWON_SI.some(x => x[0] === s) },
+  { key: "chungbuk",  name: "충북", emoji: "🌾", flag: "CHUNGBUK", fixed: CHUNGBUK_SI,
+    match: s => CHUNGBUK_SI.some(x => x[0] === s) },
+  { key: "chungnam",  name: "충남", emoji: "🌾", flag: "CHUNGNAM", fixed: CHUNGNAM_SI,
+    match: s => CHUNGNAM_SI.some(x => x[0] === s) },
+  { key: "jeonbuk",   name: "전북", emoji: "🌻", flag: "JEONBUK",  fixed: JEONBUK_SI,
+    match: s => JEONBUK_SI.some(x => x[0] === s) },
+  { key: "jeonnam",   name: "전남", emoji: "🌻", flag: "JEONNAM",  fixed: JEONNAM_SI,
+    match: s => JEONNAM_SI.some(x => x[0] === s) },
+  { key: "gyeongbuk", name: "경북", emoji: "🏞", flag: "GYEONGBUK", fixed: GYEONGBUK_SI,
+    match: s => GYEONGBUK_SI.some(x => x[0] === s) },
+  { key: "gyeongnam", name: "경남", emoji: "🏞", flag: "GYEONGNAM", fixed: GYEONGNAM_SI,
+    match: s => GYEONGNAM_SI.some(x => x[0] === s) },
 ];
 // slug 를 시도 key 로 매핑
 function cityKeyOfSlug(slug) {
@@ -1099,18 +1274,24 @@ let currentCity = null;  // 선택된 시·도 key
 function renderCityBar() {
   const bar = document.getElementById("city-bar");
   bar.innerHTML = "";
-  // 데이터에 존재하는 시도만 표시, 각 시도별 지역 수
+  // 실제 데이터 있는 시도별 지역 수
   const cities = new Map();
   for (const r of regionsIndex.regions) {
     const ck = cityKeyOfSlug(r.slug);
     cities.set(ck, (cities.get(ck) || 0) + 1);
   }
+  // CITY_META 는 17개 시도 전부 표시 — fixed 있으면 전체 개수, 없으면 실제 데이터 개수
   for (const meta of CITY_META) {
-    if (!cities.has(meta.key)) continue;
-    const cnt = cities.get(meta.key);
+    const dataCount = cities.get(meta.key) || 0;
+    const totalCount = meta.fixed ? meta.fixed.length : dataCount;
+    if (totalCount === 0) continue;  // 완전히 빈 시도는 skip
     const el = document.createElement("button");
     el.className = "city-pill" + (currentCity === meta.key ? " active" : "");
-    el.innerHTML = `${meta.emoji} ${meta.name} <span class="count">${cnt}</span>`;
+    // 배지: 데이터 있는 수 / 전체
+    const badge = meta.fixed && dataCount < totalCount
+      ? `<span class="count">${dataCount}/${totalCount}</span>`
+      : `<span class="count">${totalCount}</span>`;
+    el.innerHTML = `${meta.emoji} ${meta.name} ${badge}`;
     el.onclick = () => {
       currentCity = meta.key;
       document.querySelectorAll(".city-pill").forEach(c => c.classList.remove("active"));
@@ -1119,10 +1300,10 @@ function renderCityBar() {
     };
     bar.appendChild(el);
   }
-  // 기본: 첫 시도 선택
+  // 기본: 서울 선택 (있으면)
   if (!currentCity && bar.children.length) {
-    currentCity = bar.children[0].querySelector(".count") ? CITY_META.find(c => cities.has(c.key))?.key : null;
-    if (!currentCity) currentCity = [...cities.keys()][0];
+    const seoulMeta = CITY_META.find(c => c.key === "seoul");
+    currentCity = seoulMeta && (cities.has("seoul") || seoulMeta.fixed) ? "seoul" : CITY_META.find(c => cities.has(c.key) || c.fixed)?.key;
     bar.children[0].classList.add("active");
   }
 }
@@ -1137,31 +1318,75 @@ function isSidoSlug(slug) {
 function renderRegionGrid() {
   const grid = document.getElementById("region-grid");
   grid.innerHTML = "";
-  let filtered = regionsIndex.regions.filter(r => cityKeyOfSlug(r.slug) === currentCity);
-  // sido 레벨을 맨 앞으로 + '전체' 로 라벨
-  filtered = filtered.sort((a, b) => {
-    const as = isSidoSlug(a.slug) ? 0 : 1;
-    const bs = isSidoSlug(b.slug) ? 0 : 1;
-    if (as !== bs) return as - bs;
-    return (a.name_ko || "").localeCompare(b.name_ko || "");
-  });
-  // 현재 선택 지역이 이 시도에 없으면 첫 지역으로 리셋
-  if (!currentRegion || cityKeyOfSlug(currentRegion.slug) !== currentCity) {
-    currentRegion = filtered[0] || null;
+  const cityMeta = CITY_META.find(c => c.key === currentCity);
+  if (!cityMeta) return;
+
+  // 실제 데이터 있는 지역 slug → entry 맵
+  const dataMap = new Map();
+  for (const r of regionsIndex.regions) {
+    if (cityKeyOfSlug(r.slug) === currentCity) dataMap.set(r.slug, r);
   }
-  for (const r of filtered) {
+
+  // 표시 리스트 구성:
+  //  fixed 리스트 있으면 그 기준으로 (데이터 없는 건 disabled)
+  //  없으면 실제 데이터 기반 (강원·충청·전라·경상)
+  let displayList;
+  if (cityMeta.fixed) {
+    // fixed 리스트 + 데이터 있는 -all 가상 엔트리 추가
+    const extras = [...dataMap.values()].filter(r => r.slug.endsWith("-all"));
+    displayList = extras.map(r => ({ slug: r.slug, name: "전체", hint: cityMeta.name + " 광역", dataEntry: r }))
+      .concat(cityMeta.fixed.map(([slug, name, hint]) => ({ slug, name, hint, dataEntry: dataMap.get(slug) })));
+  } else {
+    // sido 레벨 우선 + 나머지 알파벳
+    const arr = [...dataMap.values()].sort((a, b) => {
+      const as = isSidoSlug(a.slug) ? 0 : 1;
+      const bs = isSidoSlug(b.slug) ? 0 : 1;
+      if (as !== bs) return as - bs;
+      return (a.name_ko || "").localeCompare(b.name_ko || "");
+    });
+    displayList = arr.map(r => ({
+      slug: r.slug,
+      name: isSidoSlug(r.slug) ? "전체" : guCountyName(r),
+      hint: isSidoSlug(r.slug) ? `${cityOfSlug(r.slug).name} 광역` : prettyRegionHint(r.slug),
+      dataEntry: r,
+    }));
+  }
+
+  // 현재 선택 지역이 이 시도에 없으면 첫 enabled 지역으로 리셋
+  if (!currentRegion || cityKeyOfSlug(currentRegion.slug) !== currentCity) {
+    const firstEnabled = displayList.find(d => d.dataEntry);
+    currentRegion = firstEnabled?.dataEntry || null;
+  }
+
+  for (const d of displayList) {
+    const entry = d.dataEntry;
+    const enabled = !!entry;
+    const isSido = d.slug.endsWith("-all") || isSidoSlug(d.slug);
     const el = document.createElement("button");
-    const isSido = isSidoSlug(r.slug);
-    el.className = "region-chip" + (currentRegion?.slug === r.slug ? " active" : "") + (isSido ? " sido" : "");
-    const label = isSido ? "전체" : guCountyName(r);
-    const hint = isSido ? `${cityOfSlug(r.slug).name} 광역` : prettyRegionHint(r.slug);
-    el.innerHTML = `${label}<span class="meta">${hint}</span>`;
-    el.onclick = () => {
-      currentRegion = r;
-      document.querySelectorAll(".region-chip").forEach(c => c.classList.remove("active"));
-      el.classList.add("active");
-      updateRegionSummary();
-    };
+    el.className = "region-chip"
+      + (enabled && currentRegion?.slug === d.slug ? " active" : "")
+      + (isSido ? " sido" : "")
+      + (!enabled ? " disabled" : "");
+
+    // 배지: AI ✓ 또는 🏅 ✓ 표시
+    const hasAI = enabled;  // 리포트가 있으면 AI 데이터 있음
+    const hasHygiene = !!entry?.search_file;  // 위생등급 검색 파일 존재
+    const badgeHTML = enabled
+      ? `<span class="chip-badges">${hasAI ? '<span class="cb">🤖</span>' : ''}${hasHygiene ? '<span class="cb">🏅</span>' : ''}</span>`
+      : `<span class="chip-badges"><span class="cb off">준비 중</span></span>`;
+
+    el.innerHTML = `${d.name}<span class="meta">${d.hint || ""}</span>${badgeHTML}`;
+    if (enabled) {
+      el.onclick = () => {
+        currentRegion = entry;
+        document.querySelectorAll(".region-chip").forEach(c => c.classList.remove("active"));
+        el.classList.add("active");
+        updateRegionSummary();
+      };
+    } else {
+      el.disabled = true;
+      el.title = "이 지역은 아직 데이터 준비 중이에요";
+    }
     grid.appendChild(el);
   }
   updateRegionSummary();
