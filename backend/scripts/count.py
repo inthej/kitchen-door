@@ -362,6 +362,156 @@ def fetch_mfds(date: str, label: str, addr_filter: str) -> dict:
     return {"I2630": i2630, "C004": c004}
 
 
+# ---------- 파트 C: 행정안전부 LOCALDATA (일반음식점 영업상태) ----------
+# data.go.kr > 식품_일반음식점 조회서비스 (매일 갱신, 2일 전 기준)
+# https://www.data.go.kr/data/15154916/openapi.do
+
+LOCALDATA_URL = "https://apis.data.go.kr/1741000/general_restaurants_v2/info_v2"
+LOCALDATA_MAX_PER_PAGE = 100  # 문서 기준 최대
+LOCALDATA_DAILY_LIMIT = 3000   # 일일 트래픽 한도
+
+# GenRank region slug → LOCALDATA 개방자치단체코드(OPN_ATMY_GRP_CD)
+# 2027-01-01 탐색 결과 (코드는 LOCALDATA 자체 체계)
+LOCALDATA_REGION_CODES: dict[str, int] = {
+    "seoul-gangnam": 3220000,      # 강남구
+    "seoul-mapo": 3130000,         # 마포구
+    "seoul-songpa": 3230000,       # 송파구
+    "seoul-gangdong": 3240000,     # 강동구
+    "seoul-seocho": None,          # 미탐색
+    "seoul-jongno": None,
+    "seoul-jung": None,
+    "seoul-yongsan": None,
+    "incheon-songdo": 3520000,     # 연수구 (송도 포함)
+    "incheon-bupyeong": 3540000,   # 부평구
+    "incheon-namdong": 3530000,    # 남동구
+    "incheon-gyeyang": 3550000,    # 계양구
+    "busan-seomyeon": 3290000,     # 부산진구 (서면 포함)
+    "busan-haeundae": 3330000,     # 해운대구
+    "busan-jung": 3250000,         # 부산 중구
+    # incheon sido-level 은 시군구로 쪼개야 함
+}
+
+
+def _localdata_get(client: httpx.Client, decoded_key: str, params: dict, retries: int = 3) -> dict | None:
+    """LOCALDATA 한 번 호출. 타임아웃 재시도. 실패 시 None."""
+    p = {"serviceKey": decoded_key, "returnType": "json", **params}
+    for attempt in range(retries):
+        try:
+            r = client.get(LOCALDATA_URL, params=p, timeout=30.0)
+            if r.status_code == 200:
+                return r.json().get("response", {}).get("body", {})
+            return None
+        except (httpx.ReadTimeout, httpx.ConnectTimeout, httpx.RemoteProtocolError):
+            time.sleep(1 + attempt)
+    return None
+
+
+def localdata_lookup_by_name(
+    client: httpx.Client, name: str, region_code: int, decoded_key: str
+) -> list[dict]:
+    """이름 LIKE + 자치단체코드 조합으로 매칭 식당 검색. 보통 0~3건."""
+    params = {
+        "pageNo": "1",
+        "numOfRows": "10",
+        "cond[OPN_ATMY_GRP_CD::EQ]": str(region_code),
+        "cond[BPLC_NM::LIKE]": name,
+    }
+    body = _localdata_get(client, decoded_key, params)
+    if not body:
+        return []
+    return body.get("items", {}).get("item") or []
+
+
+def fetch_localdata(date: str, label: str, region_slugs: tuple[str, ...]) -> list[dict]:
+    """전지역 다운 대신 AI 추천된 식당 이름만 개별 검색 (LIKE).
+    200곳 × 1초 = ~3분. 전지역 다운(2시간+) 포기.
+    """
+    import urllib.parse
+
+    raw = os.environ.get("DATA_GO_KR_API_KEY")
+    if not raw:
+        sys.exit(".env 에 DATA_GO_KR_API_KEY 가 없음")
+    decoded = urllib.parse.unquote(raw)
+
+    # 1) 저장된 GenRank 결과에서 AI 추천 식당 이름 + 지역 뽑기
+    gr_path = DATA / f"genrank_{label}_{date}.json"
+    if not gr_path.exists():
+        sys.exit(
+            f"{gr_path} 없음. 먼저 'genrank' 스텝을 돌리거나 label/date 를 맞추세요."
+        )
+    genrank = json.loads(gr_path.read_text(encoding="utf-8"))
+
+    # region_slug → 자치단체코드 매핑 확인
+    missing_codes = [s for s in region_slugs if not LOCALDATA_REGION_CODES.get(s)]
+    if missing_codes:
+        print(f"[LOCALDATA] 자치단체코드 없는 지역 건너뜀: {missing_codes}")
+
+    # 지역별 AI 식당 리스트 (중복 제거)
+    region_to_names: dict[str, set[str]] = {}
+    for region_slug in region_slugs:
+        if not LOCALDATA_REGION_CODES.get(region_slug):
+            continue
+        names: set[str] = set()
+        rdata = genrank.get("results", {}).get(region_slug, {})
+        for result in rdata.get("results", []):
+            for resp in result.get("responses", []):
+                for ent in resp.get("entities", []) or []:
+                    nm = (ent.get("name") or "").strip()
+                    if nm:
+                        names.add(nm)
+        region_to_names[region_slug] = names
+        print(f"[LOCALDATA] {region_slug}: AI 식당 {len(names)}개 조회 예정")
+
+    total_lookups = sum(len(s) for s in region_to_names.values())
+    print(f"[LOCALDATA] 총 {total_lookups} 회 호출 예정 (일일 한도 {LOCALDATA_DAILY_LIMIT})")
+    if total_lookups > LOCALDATA_DAILY_LIMIT:
+        sys.exit("일일 한도 초과 예상 — 지역 수를 줄이세요.")
+
+    # ThreadPoolExecutor 로 병렬 호출 (10 concurrent)
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+
+    jobs = []
+    for region_slug, names in region_to_names.items():
+        code = LOCALDATA_REGION_CODES[region_slug]
+        for name in sorted(names):
+            jobs.append((region_slug, code, name))
+
+    all_rows: list[dict] = []
+    call_count = 0
+    t0 = time.time()
+    with httpx.Client() as client:
+        def worker(job):
+            region_slug, code, name = job
+            hits = localdata_lookup_by_name(client, name, code, decoded)
+            for h in hits:
+                h["_ai_name"] = name
+                h["_region_slug"] = region_slug
+            return hits
+
+        with ThreadPoolExecutor(max_workers=10) as pool:
+            futures = [pool.submit(worker, j) for j in jobs]
+            for i, fut in enumerate(as_completed(futures), 1):
+                try:
+                    hits = fut.result()
+                    all_rows.extend(hits)
+                except Exception as e:
+                    print(f"  worker 오류: {e}")
+                call_count += 1
+                if i % 30 == 0 or i == len(futures):
+                    elapsed = time.time() - t0
+                    print(
+                        f"  진행 {i}/{len(futures)}  매칭 누적 {len(all_rows)}  "
+                        f"({elapsed:.0f}s, 평균 {elapsed/i:.2f}s/호출)"
+                    )
+
+    path = DATA / f"localdata_{label}_{date}.json"
+    path.write_text(json.dumps(all_rows, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(
+        f"\n저장: {path}  (총 {len(all_rows)}건 매칭, API 호출 {call_count}, 소요 {time.time()-t0:.0f}s)"
+    )
+    return all_rows
+
+
 # ---------- 매칭 + 요약 ----------
 
 _NORMALIZE_RE = re.compile(r"[\s\(\)\[\]（）【】·_\-]+")
@@ -435,6 +585,9 @@ def match_and_summarize(date: str, label: str, region_slugs: tuple[str, ...]) ->
     genrank = json.loads((DATA / f"genrank_{label}_{date}.json").read_text(encoding="utf-8"))
     i2630 = json.loads((DATA / f"mfds_i2630_{label}_{date}.json").read_text(encoding="utf-8"))
     c004 = json.loads((DATA / f"mfds_c004_{label}_{date}.json").read_text(encoding="utf-8"))
+    # LOCALDATA 는 있을 수도 없을 수도. 있으면 영업상태/폐업 체크에 쓴다.
+    localdata_path = DATA / f"localdata_{label}_{date}.json"
+    localdata = json.loads(localdata_path.read_text(encoding="utf-8")) if localdata_path.exists() else []
 
     def index_mfds(rows: list[dict], name_field: str) -> dict[str, list[dict]]:
         idx: dict[str, list[dict]] = {}
@@ -451,6 +604,10 @@ def match_and_summarize(date: str, label: str, region_slugs: tuple[str, ...]) ->
     c004_idx = index_mfds(c004, c004_name_field)
     i2630_names = list(i2630_idx.keys())
     c004_names = list(c004_idx.keys())
+
+    # LOCALDATA 색인 (업소명 BPLC_NM)
+    ld_idx = index_mfds(localdata, "BPLC_NM")
+    ld_names = list(ld_idx.keys())
 
     out_path = DATA / f"matches_{label}_{date}.csv"
     import csv
@@ -472,17 +629,20 @@ def match_and_summarize(date: str, label: str, region_slugs: tuple[str, ...]) ->
             "지역", "AI 식당명", "AI slug", "GenRank 링크",
             "처분_업소명", "처분_주소", "처분_유형", "처분_확정일", "처분_기관", "처분_공개기한", "처분_유사도",
             "등급_업소명", "등급_주소", "등급_등급", "등급_지정기간", "등급_상태", "등급_유사도",
+            "LD_업소명", "LD_주소", "LD_영업상태", "LD_폐업일", "LD_업종", "LD_유사도",
             "확인(사람)",  # 비워둠. 사람이 "O/X/애매" 적어 결정.
         ])
         for ai in ai_restaurants:
             norm = normalize_name(ai["name"] or "")
             s_hit = best(norm, i2630_names)
             g_hit = best(norm, c004_names)
+            l_hit = best(norm, ld_names)
             # CLAUDE.md: 이름+주소 둘 다 맞아야. 애매하면 비워둔다.
             # 1차: 이름 유사도 ≥85 를 "후보"로, 그 이하는 빈칸.
             s_row = i2630_idx[s_hit[0]][0] if s_hit and s_hit[1] >= 85 else {}
             g_row = c004_idx[g_hit[0]][0] if g_hit and g_hit[1] >= 85 else {}
-            if s_row or g_row:
+            l_row = ld_idx[l_hit[0]][0] if l_hit and l_hit[1] >= 85 else {}
+            if s_row or g_row or l_row:
                 matched_total += 1
             genrank_link = (
                 f"https://www.genrank.com/places-dining/{ai['entity_slug']}"
@@ -499,6 +659,12 @@ def match_and_summarize(date: str, label: str, region_slugs: tuple[str, ...]) ->
                 f"{g_row.get('ASGN_FROM','')}~{g_row.get('ASGN_TO','')}" if g_row else "",
                 g_row.get("CLSBIZ_DVS_CD_NM", ""),
                 g_hit[1] if g_hit else "",
+                l_row.get("BPLC_NM", ""),
+                l_row.get("ROAD_NM_ADDR", "") or l_row.get("LOTNO_ADDR", ""),
+                l_row.get("SALS_STTS_NM", ""),
+                l_row.get("CLSBIZ_YMD", ""),
+                l_row.get("BZSTAT_SE_NM", ""),
+                l_hit[1] if l_hit else "",
                 "",
             ])
 
@@ -512,6 +678,11 @@ def match_and_summarize(date: str, label: str, region_slugs: tuple[str, ...]) ->
             for slug in region_slugs
         },
         "matches_name_fuzzy_>=85": matched_total,
+        "sources_count": {
+            "mfds_i2630 (처분)": len(i2630),
+            "mfds_c004 (위생등급)": len(c004),
+            "localdata (일반음식점 영업상태)": len(localdata),
+        },
         "hygiene_mentions_per_region": hygiene,
         "matches_csv": str(out_path),
         "다음_단계": (
@@ -536,7 +707,7 @@ def main() -> None:
         "step",
         nargs="?",
         default="all",
-        choices=["all", "genrank", "mfds", "match"],
+        choices=["all", "genrank", "mfds", "localdata", "match"],
     )
     parser.add_argument("--date", default=today_kst(), help="YYYY-MM-DD (기본: 오늘 KST)")
     parser.add_argument(
@@ -562,6 +733,8 @@ def main() -> None:
         fetch_genrank(args.date, args.label, region_slugs)
     if args.step in ("all", "mfds"):
         fetch_mfds(args.date, args.label, args.mfds_filter)
+    if args.step in ("all", "localdata"):
+        fetch_localdata(args.date, args.label, region_slugs)
     if args.step in ("all", "match"):
         match_and_summarize(args.date, args.label, region_slugs)
 
