@@ -472,6 +472,14 @@
   }
   @keyframes spin { to { transform: rotate(360deg); } }
 
+  /* 탭 데이터 소스 설명 */
+  .data-note {
+    margin: -6px 4px 12px; padding: 9px 12px;
+    background: var(--bg-soft); border-radius: 10px;
+    font-size: 12px; color: var(--ink-soft);
+    font-weight: 500; line-height: 1.5;
+  }
+
   /* 검색·필터 */
   #list-filters input[type="search"] {
     font-family: inherit; font-size: 14px;
@@ -815,7 +823,10 @@
 
     <div class="section-title">
       <h2 id="list-title">강남 맛집</h2>
-      <span class="sub" id="list-sub">GenRank 측정 결과</span>
+      <span class="sub" id="list-sub">GenRank 측정</span>
+    </div>
+    <div class="data-note">
+      🤖 여러 AI 모델(ChatGPT·Claude·Gemini 등)이 이 지역에 대해 답한 식당들. 공공데이터로 X-레이.
     </div>
 
     <div class="stats-strip" id="stats-strip"></div>
@@ -847,7 +858,10 @@
 
     <div class="section-title">
       <h2 id="search-title">강남구 위생등급 식당</h2>
-      <span class="sub">식약처 검증</span>
+      <span class="sub">식약처 C004</span>
+    </div>
+    <div class="data-note">
+      🏅 식약처가 위생등급(매우우수/우수/좋음)을 준 식당들. AI 추천 여부와 별개.
     </div>
 
     <div class="stats-strip" id="search-stats"></div>
@@ -1021,7 +1035,7 @@ const CITY_META = [
   { key: "ulsan",   name: "울산",   emoji: "⛰",  flag: "ULSAN",    match: s => s === "ulsan" || s.startsWith("ulsan-") },
   { key: "sejong",  name: "세종",   emoji: "🏢", flag: "SEJONG",   match: s => s === "sejong" },
   { key: "jeju",    name: "제주",   emoji: "🍊", flag: "JEJU",     match: s => s === "jeju" || s.startsWith("jeju-") },
-  { key: "gg",      name: "경기",   emoji: "🏘", flag: "GYEONGGI", match: s => s.startsWith("gg-") },
+  { key: "gg",      name: "경기",   emoji: "🏘", flag: "GYEONGGI", match: s => s.startsWith("gg-") || s === "gg-all" },
   { key: "gangwon", name: "강원",   emoji: "🏔", flag: "GANGWON",  match: s => ["chuncheon","gangneung","wonju"].includes(s) },
   { key: "chungcheong", name: "충청", emoji: "🌾", flag: "CHUNGCHEONG", match: s => ["cheongju","asan","cheonan"].includes(s) },
   { key: "jeonla",  name: "전라",   emoji: "🌻", flag: "JEONLA",   match: s => ["jeonju","iksan","mokpo","suncheon","yeosu"].includes(s) },
@@ -1081,9 +1095,11 @@ function renderCityBar() {
   }
 }
 
-// sido-level slug 인지 (하이픈 없는 단일 광역시 slug)
+// sido-level slug 인지 (하이픈 없는 단일 광역시 slug + 가상 "-all" 합산)
 function isSidoSlug(slug) {
-  return ["busan","daegu","incheon","gwangju","daejeon","ulsan","sejong","jeju"].includes(slug);
+  if (["busan","daegu","incheon","gwangju","daejeon","ulsan","sejong","jeju"].includes(slug)) return true;
+  if (slug.endsWith("-all")) return true;  // seoul-all, gg-all
+  return false;
 }
 
 function renderRegionGrid() {
@@ -1228,6 +1244,19 @@ async function goSearch() {
   if (!currentRegion) { alert("지역을 고르세요"); return; }
   currentTab = "search";
   show("view-search");
+  // 가상 '전체' (seoul-all, gg-all) 는 개별 시군구 데이터 합친 것이라 동네 검색 미지원 — 안내
+  if (currentRegion.virtual_sido || !currentRegion.search_file) {
+    document.getElementById("search-title").textContent =
+      `${regionFullName(currentRegion)} · 동네 검색`;
+    document.getElementById("search-stats").innerHTML = "";
+    document.getElementById("search-body").innerHTML =
+      `<div class="load-box">
+        '전체' 보기는 AI 추천 통합만 지원합니다.<br/>
+        동네 식당 검색을 쓰려면 위 그리드에서 <b>특정 시군구</b> (강남·마포·수원 등)를 골라주세요.<br/><br/>
+        <button class="btn" onclick="switchTab('list')">🤖 AI 추천으로 보기</button>
+      </div>`;
+    return;
+  }
   document.getElementById("search-title").textContent =
     `${regionFullName(currentRegion)} · 위생등급 식당`;
   document.getElementById("search-stats").innerHTML = "";
@@ -1235,7 +1264,7 @@ async function goSearch() {
     `<div class="load-box"><span class="spinner"></span>${regionFullName(currentRegion)} 식당 인덱스 받는 중…</div>`;
 
   try {
-    const url = `./data/${currentRegion.search_file || ('search_' + currentRegion.slug + '.json')}`;
+    const url = `./data/${currentRegion.search_file}`;
     window._currentSearch = await fetchJSON(url);
     if (!window._currentSearch?.restaurants?.length) {
       document.getElementById("search-body").innerHTML =
@@ -1276,8 +1305,8 @@ function renderSearch() {
       <div class="num">${s.count}</div><div class="lbl">위생등급 식당</div>
       <div class="chk">✓</div>
     </button>
-    <button class="stat verified${aiA}" onclick="setSearchFilter('ai')" title="AI 도 추천한 곳만">
-      <div class="num">${aiCrossN}</div><div class="lbl">🤖 AI 도 추천</div>
+    <button class="stat verified${aiA}" onclick="setSearchFilter('ai')" title="위생등급 식당 중 AI 도 추천한 곳만 보기">
+      <div class="num">${aiCrossN}</div><div class="lbl">🤖 위생등급 × AI</div>
       <div class="chk">✓</div>
     </button>
     <button class="stat ghost${sanA}" onclick="setSearchFilter('sanction')" title="처분 받은 곳만">
