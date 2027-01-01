@@ -1776,7 +1776,6 @@ function renderList() {
     ul = body.querySelector("#rest-list");
   }
   if (!ul) { body.innerHTML = '<div class="rest-list" id="rest-list"></div>'; ul = body.querySelector("#rest-list"); startIdx = 0; }
-  const ul = body.querySelector("#rest-list");
   // append 모드: startIdx 부터만 추가; 전체 모드: 전부 새로
   const toRender = appendMode ? shown.slice(startIdx) : shown;
   toRender.forEach((rest, i) => {
