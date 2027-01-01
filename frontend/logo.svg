@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" aria-label="주방문 로고">
+  <defs>
+    <linearGradient id="doorG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E85A4F"/>
+      <stop offset="100%" stop-color="#C94436"/>
+    </linearGradient>
+    <linearGradient id="beamG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFDE7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFE29A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 배경 라운드 스퀘어 (앱 아이콘 호환) -->
+  <rect width="64" height="64" rx="14" fill="#1A1816"/>
+
+  <!-- 문 실루엣 (살짝 열린 상태) -->
+  <g transform="translate(14, 10)">
+    <!-- 문틀 음영 -->
+    <rect x="3" y="3" width="30" height="48" rx="15" fill="#3A342E"/>
+    <!-- 문 본체 -->
+    <path d="M 0 2 Q 0 0 2 0 L 30 0 Q 32 0 32 2 L 32 46 Q 32 48 30 48 L 2 48 Q 0 48 0 46 Z"
+          fill="url(#doorG)"/>
+    <!-- 문 열림 각도 (우측 사선) -->
+    <path d="M 26 4 Q 30 26 26 46" stroke="rgba(255,255,255,0.18)" stroke-width="1.5" fill="none"/>
+    <!-- 손잡이 -->
+    <circle cx="26" cy="26" r="2.2" fill="#FFD166"/>
+  </g>
+
+  <!-- X-레이 빛 (문틈에서 새어나오는) -->
+  <g transform="translate(44, 20)">
+    <path d="M 0 2 L 14 0 L 14 24 L 0 22 Z" fill="url(#beamG)" opacity="0.85"/>
+    <!-- 반짝임 -->
+    <circle cx="6" cy="12" r="1.2" fill="#FFF" opacity="0.9"/>
+    <circle cx="10" cy="6" r="0.8" fill="#FFF" opacity="0.7"/>
+    <circle cx="9" cy="18" r="0.9" fill="#FFF" opacity="0.8"/>
+  </g>
+</svg>
