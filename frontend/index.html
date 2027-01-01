@@ -997,7 +997,7 @@
           <div class="headline" id="share-head"></div>
           <div class="meta-row" id="share-meta"></div>
           <div class="foot">
-            <span id="share-foot-left">jubangmoon.app</span>
+            <span id="share-foot-left">kitchen-door.vercel.app</span>
             <span id="share-badge">🟢</span>
           </div>
         </div>
@@ -2048,7 +2048,7 @@ function renderReport(r) {
   const updatedAt = currentReport?.updated_at || "";
   const dateStr = updatedAt ? updatedAt.slice(0, 10) : "";
   document.getElementById("share-foot-left").textContent =
-    dateStr ? `jubangmoon.app · ${dateStr} 기준` : "jubangmoon.app";
+    dateStr ? `kitchen-door.vercel.app · ${dateStr} 기준` : "kitchen-door.vercel.app";
 
   document.getElementById("share-badge").textContent =
     r.sections.status?.status === "bad" ? "💀" :
