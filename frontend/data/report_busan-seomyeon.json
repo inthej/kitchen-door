@@ -1,13 +1,13 @@
 {
   "region_slug": "busan-seomyeon",
   "region_name_ko": "부산진구",
-  "updated_at": "2027-01-01T10:45:54+09:00",
-  "label": "wider",
+  "updated_at": "2027-01-01T11:37:12+09:00",
+  "label": "live",
   "count": 185,
   "source_counts": {
-    "mfds_i2630": 641,
-    "mfds_c004": 12652,
-    "localdata": 455
+    "mfds_i2630": 703,
+    "mfds_c004": 15577,
+    "localdata": 567
   },
   "restaurants": [
     {
@@ -2080,7 +2080,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 1.0,
-      "score": 85,
+      "score": 100,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -2092,8 +2092,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -2556,8 +2556,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 85,
-      "grade": "GREEN",
+      "score": 55,
+      "grade": "ORANGE",
       "sections": {
         "ai": {
           "status": "info",
@@ -2578,11 +2578,9 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "ok",
-          "detail": "영업/정상",
-          "source": "행안부 LOCALDATA",
-          "address": "부산광역시 부산진구 동천로 121, 1층 (부전동)",
-          "business_type": "한식"
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
         }
       }
     },
@@ -2742,8 +2740,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 70,
-      "grade": "YELLOW",
+      "score": 100,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -2764,9 +2762,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "인천광역시 연수구 해돋이로 114, 서운프라자 1층 일부(106일부)호 (송도동)",
+          "business_type": "한식"
         }
       }
     },
@@ -2778,8 +2778,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 2.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 70,
+      "grade": "YELLOW",
       "sections": {
         "ai": {
           "status": "info",
@@ -2790,8 +2790,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -3526,8 +3526,8 @@
       ],
       "ai_count": 1,
       "mean_rank": 3.0,
-      "score": 55,
-      "grade": "ORANGE",
+      "score": 85,
+      "grade": "GREEN",
       "sections": {
         "ai": {
           "status": "info",
@@ -3548,9 +3548,11 @@
           "source": "식약처 I2630"
         },
         "status": {
-          "status": "unknown",
-          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
-          "source": "행안부 LOCALDATA"
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "인천광역시 연수구 해돋이로 114, 서운프라자 1층 일부(106일부)호 (송도동)",
+          "business_type": "한식"
         }
       }
     },
@@ -5228,7 +5230,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 6.0,
-      "score": 60,
+      "score": 75,
       "grade": "YELLOW",
       "sections": {
         "ai": {
@@ -5240,8 +5242,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -5606,7 +5608,7 @@
       ],
       "ai_count": 1,
       "mean_rank": 7.0,
-      "score": 85,
+      "score": 100,
       "grade": "GREEN",
       "sections": {
         "ai": {
@@ -5618,8 +5620,8 @@
           "question_count": 1
         },
         "hygiene": {
-          "status": "unknown",
-          "detail": "위생등급 미지정",
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
           "source": "식약처 C004"
         },
         "sanction": {
@@ -6592,7 +6594,7 @@
         },
         "sanction": {
           "status": "bad",
-          "detail": "영업소폐쇄 (20251010)",
+          "detail": "영업소폐쇄 (20260922)",
           "source": "식약처 I2630"
         },
         "status": {
