@@ -1084,9 +1084,10 @@
       </div>
     </div>
 
-    <div class="cta-row">
-      <button class="btn" onclick="goBack()">← 다른 식당 보기</button>
-      <button class="btn accent" onclick="saveShareCard()" id="share-btn">📤 저장·공유</button>
+    <div class="cta-row" style="grid-template-columns: 1fr 1fr 1fr;">
+      <button class="btn" onclick="goBack()">← 목록으로</button>
+      <button class="btn" onclick="shareReportLink()" id="share-link-btn">🔗 링크 복사</button>
+      <button class="btn accent" onclick="saveShareCard()" id="share-btn">📤 카드 저장</button>
     </div>
 
     <div class="footer-note">
@@ -1159,6 +1160,10 @@ async function boot() {
     renderCityBar();
     renderRegionGrid();
     renderStatBanner();
+    // 초기 해시 있으면 해당 지역·식당으로 딥링크 진입
+    if (location.hash && location.hash !== "#/" && location.hash !== "#") {
+      routeFromHash();
+    }
     const d = new Date(regionsIndex.updated_at || "");
     if (!isNaN(d)) {
       document.getElementById("regions-sub").textContent =
@@ -1568,7 +1573,60 @@ function show(id) {
   document.getElementById(id).classList.remove("hide");
   window.scrollTo({ top: 0, behavior: "instant" });
 }
-function goHome() { show("view-home"); }
+function goHome() { show("view-home"); setHash("/"); }
+
+// ========== 해시 라우팅 ==========
+// 규칙:
+//   #/                          홈
+//   #/r/{region_slug}           그 지역 AI 추천 맛집 목록
+//   #/r/{region_slug}/search    그 지역 위생등급 식당 목록
+//   #/r/{region_slug}/s/{name}  특정 식당 리포트
+let _suppressHashSync = false;  // routeFromHash 실행 중엔 setHash 무시 (루프 방지)
+function setHash(path) {
+  if (_suppressHashSync) return;
+  const cur = location.hash.replace(/^#/, "");
+  if (cur === path) return;
+  history.replaceState(null, "", "#" + path);
+}
+function buildRestHash(regionSlug, restName) {
+  return `/r/${encodeURIComponent(regionSlug)}/s/${encodeURIComponent(restName)}`;
+}
+function parseHash() {
+  const raw = location.hash.replace(/^#/, "").replace(/^\/?/, "/");
+  if (raw === "/" || raw === "") return { view: "home" };
+  const m = raw.match(/^\/r\/([^/]+)(?:\/(search|s\/(.+)))?$/);
+  if (!m) return { view: "home" };
+  const region = decodeURIComponent(m[1]);
+  if (m[2] === "search") return { view: "search", region };
+  if (m[3]) return { view: "rest", region, rest: decodeURIComponent(m[3]) };
+  return { view: "list", region };
+}
+async function routeFromHash() {
+  const route = parseHash();
+  _suppressHashSync = true;
+  try {
+    if (route.view === "home") {
+      show("view-home");
+      return;
+    }
+    const entry = regionsIndex?.regions?.find(x => x.slug === route.region);
+    if (!entry) { show("view-home"); return; }
+    currentRegion = entry;
+    currentCity = cityKeyOfSlug(entry.slug);
+    if (route.view === "search") {
+      await goSearch();
+    } else if (route.view === "rest") {
+      await goList();
+      const rest = currentReport?.restaurants?.find(x => (x.name || "") === route.rest);
+      if (rest) openReport(rest, false);  // 딥링크 진입 시 노크 skip
+    } else {
+      await goList();
+    }
+  } finally {
+    _suppressHashSync = false;
+  }
+}
+window.addEventListener("hashchange", () => routeFromHash());
 
 let currentTab = "list";
 function switchTab(tab) {
@@ -1586,6 +1644,7 @@ async function goList() {
   if (!currentRegion) { alert("지역을 고르세요"); return; }
   currentTab = "list";
   show("view-list");
+  setHash(`/r/${encodeURIComponent(currentRegion.slug)}`);
   document.getElementById("list-title").textContent =
     `${regionFullName(currentRegion)} · AI 추천 맛집`;
   document.getElementById("stats-strip").innerHTML = "";
@@ -1648,6 +1707,7 @@ async function goSearch() {
   if (!currentRegion) { alert("지역을 고르세요"); return; }
   currentTab = "search";
   show("view-search");
+  setHash(`/r/${encodeURIComponent(currentRegion.slug)}/search`);
   // 가상 '전체' (seoul-all, gg-all) 는 개별 시군구 데이터 합친 것이라 위생등급 검색 미지원 — 안내
   if (currentRegion.virtual_sido || !currentRegion.search_file) {
     document.getElementById("search-title").textContent =
@@ -2017,7 +2077,14 @@ function shortModel(m) {
 // withAnim=false 면 이전/다음 네비 시 빠른 전환
 function openReport(rest, withAnim = true) {
   currentRest = rest;
-  const renderFn = () => { renderReport(rest); show("view-report"); updateReportNav(); };
+  const renderFn = () => {
+    renderReport(rest);
+    show("view-report");
+    updateReportNav();
+    if (currentRegion?.slug && rest?.name) {
+      setHash(buildRestHash(currentRegion.slug, rest.name));
+    }
+  };
   if (!withAnim) { renderFn(); return; }
 
   const anim = document.getElementById("door-animate");
@@ -2217,6 +2284,31 @@ function renderReport(r) {
   } else {
     glink.removeAttribute("href");
     glink.style.display = "none";
+  }
+}
+
+// ============ 리포트 URL 공유 (복사 또는 Web Share) ============
+async function shareReportLink() {
+  if (!currentRest || !currentRegion) return;
+  const url = `${location.origin}${location.pathname}#${buildRestHash(currentRegion.slug, currentRest.name)}`;
+  const text = `${currentRest.name} · 주방문 X-레이 리포트`;
+  const btn = document.getElementById("share-link-btn");
+  const oldText = btn?.textContent;
+  try {
+    if (navigator.share) {
+      await navigator.share({ title: text, text, url });
+      if (btn) btn.textContent = "✅ 공유됨";
+    } else if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(url);
+      if (btn) btn.textContent = "✅ 링크 복사됨";
+    } else {
+      // fallback: prompt 로 노출
+      prompt("아래 링크를 복사하세요", url);
+      return;
+    }
+    setTimeout(() => { if (btn && oldText) btn.textContent = oldText; }, 1800);
+  } catch (e) {
+    if (e?.name !== "AbortError") alert("공유 실패: " + (e?.message || e));
   }
 }
 
