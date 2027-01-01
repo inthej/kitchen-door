@@ -1,0 +1,6842 @@
+{
+  "region_slug": "ulsan",
+  "region_name_ko": "울산광역시",
+  "updated_at": "2027-01-01T13:37:17+09:00",
+  "label": "live",
+  "count": 187,
+  "source_counts": {
+    "mfds_i2630": 2433,
+    "mfds_c004": 47658,
+    "localdata": 340
+  },
+  "restaurants": [
+    {
+      "name": "함양집",
+      "slug": "함양집-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 5,
+      "mean_rank": 1.8,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 5번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "언양기와집불고기",
+      "slug": "언양기와집불고기-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 1.75,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하동식당 (동구 일산동)",
+      "slug": "하동식당-동구-일산동-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 2.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "헤이다이닝",
+      "slug": "헤이다이닝-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 3.25,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 4번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시카이키",
+      "slug": "스시카이키-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 5.75,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "손가",
+      "slug": "손가-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 3,
+      "mean_rank": 1.67,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "시바스시",
+      "slug": "시바스시-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "마왕다이닝",
+      "slug": "마왕다이닝-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 3,
+      "mean_rank": 3.33,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "덕클",
+      "slug": "덕클-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 4.33,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "나사리식당",
+      "slug": "나사리식당-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 5.33,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "자카란다",
+      "slug": "자카란다-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "복산돈까스",
+      "slug": "복산돈까스-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 3,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "옵주방 울산삼산점",
+      "slug": "옵주방-울산삼산점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "도동산방",
+      "slug": "도동산방-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "라피콜라 이탈리아",
+      "slug": "라피콜라-이탈리아-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "히히헤호",
+      "slug": "히히헤호-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "경복궁",
+      "slug": "경복궁-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "구첩식당 울산삼산본점",
+      "slug": "구첩식당-울산삼산본점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "서생이화",
+      "slug": "서생이화-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "천손짜장",
+      "slug": "천손짜장-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "938 동구점",
+      "slug": "938-동구점-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "덕수파스타 울산삼산",
+      "slug": "덕수파스타-울산삼산-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20260801)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "사나래 울산본점",
+      "slug": "사나래-울산본점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "울산솥집",
+      "slug": "울산솥집-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "게스트로",
+      "slug": "게스트로-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "아키라",
+      "slug": "아키라-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "아웃백스테이크하우스 울산삼산점",
+      "slug": "아웃백스테이크하우스-울산삼산점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "서양식당",
+      "slug": "서양식당-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오스레시피",
+      "slug": "오스레시피-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "리아노",
+      "slug": "리아노-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "비단미미",
+      "slug": "비단미미-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 2,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "기린식당",
+      "slug": "기린식당-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 6.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20260106)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "일식당 해",
+      "slug": "일식당-해-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "예나르",
+      "slug": "예나르-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 6.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "디비디비딥",
+      "slug": "디비디비딥-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "봄경",
+      "slug": "봄경-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 7.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "짬뽕정 달동본점",
+      "slug": "짬뽕정-달동본점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 7.5,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251223)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "율리정",
+      "slug": "율리정-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "신생원",
+      "slug": "신생원-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "샨시",
+      "slug": "샨시-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "화공 (삼산점)",
+      "slug": "화공-삼산점-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "라이짜",
+      "slug": "라이짜-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "다이닝펍 비그레이",
+      "slug": "다이닝펍-비그레이-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "센시(SENSI)",
+      "slug": "센시-sensi-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시코우",
+      "slug": "스시코우-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시센동",
+      "slug": "스시센동-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "시로마츠",
+      "slug": "시로마츠-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "돋질로",
+      "slug": "돋질로-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "언양진미불고기",
+      "slug": "언양진미불고기-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260515)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "영안반점",
+      "slug": "영안반점-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "중식당 정원장",
+      "slug": "중식당-정원장-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "삼성관",
+      "slug": "삼성관-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "핏어팻",
+      "slug": "핏어팻-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "삼산가든",
+      "slug": "삼산가든-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "헤이다이닝 울산삼산점",
+      "slug": "헤이다이닝-울산삼산점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "삿뽀로 울산점",
+      "slug": "삿뽀로-울산점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시대옥",
+      "slug": "스시대옥-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "울산은하수",
+      "slug": "울산은하수-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "벅수골",
+      "slug": "벅수골-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "맨날국수 태화강직영점",
+      "slug": "맨날국수-태화강직영점-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "두투미 본점",
+      "slug": "두투미-본점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "원도심1번가",
+      "slug": "원도심1번가-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "차일품한정식",
+      "slug": "차일품한정식-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "보석돌",
+      "slug": "보석돌-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "미도가 울산삼산점",
+      "slug": "미도가-울산삼산점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "라오",
+      "slug": "라오-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20260507)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "구룡중화요리",
+      "slug": "구룡중화요리-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "중화용호 울산삼산본점",
+      "slug": "중화용호-울산삼산본점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "중화용호",
+      "slug": "중화용호-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "사이먼스테이크 롯데백화점 울산점",
+      "slug": "사이먼스테이크-롯데백화점-울산점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "사이먼스테이크",
+      "slug": "사이먼스테이크-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "센시",
+      "slug": "센시-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "수컷웅 울산삼산점",
+      "slug": "수컷웅-울산삼산점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "브런치클럽",
+      "slug": "브런치클럽-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "표식",
+      "slug": "표식-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "달동카츠",
+      "slug": "달동카츠-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251223)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "나고야 일식",
+      "slug": "나고야-일식-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "순례국밥",
+      "slug": "순례국밥-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "고래고기원조할매집",
+      "slug": "고래고기원조할매집-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "애슐리퀸즈 뉴코아 울산점",
+      "slug": "애슐리퀸즈-뉴코아-울산점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "산생",
+      "slug": "산생-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250425)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "곤지곤지",
+      "slug": "곤지곤지-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "엄마의 정원",
+      "slug": "엄마의-정원-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "신얼큰이짬뽕 (본점, 북구)",
+      "slug": "신얼큰이짬뽕-본점-북구-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "원가계 울산점",
+      "slug": "원가계-울산점-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "상해루",
+      "slug": "상해루-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "셔셔 울산삼산본점",
+      "slug": "셔셔-울산삼산본점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "원가계",
+      "slug": "원가계-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "서가앤쿡 울산무거점",
+      "slug": "서가앤쿡-울산무거점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "구세리1937",
+      "slug": "구세리1937-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "덕수 파스타",
+      "slug": "덕수-파스타-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20260801)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시미즈기와 울산우정혁신도시점",
+      "slug": "스시미즈기와-울산우정혁신도시점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "어진화사",
+      "slug": "어진화사-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오이시라멘 삼산본점",
+      "slug": "오이시라멘-삼산본점-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "거부돌곱창",
+      "slug": "거부돌곱창-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251010)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "산전식당",
+      "slug": "산전식당-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "꼬갑상회",
+      "slug": "꼬갑상회-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260609)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "교동면옥 울산삼산점",
+      "slug": "교동면옥-울산삼산점-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "산에는 꽃이 피네",
+      "slug": "산에는-꽃이-피네-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "청사포",
+      "slug": "청사포-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260714)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오대근짬뽕 진장점",
+      "slug": "오대근짬뽕-진장점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "홍리면관",
+      "slug": "홍리면관-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "금천면관",
+      "slug": "금천면관-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250109)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "복만루",
+      "slug": "복만루-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "라자냐5F",
+      "slug": "라자냐5f-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "마마꾸",
+      "slug": "마마꾸-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "갓포이찌",
+      "slug": "갓포이찌-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오사카멘치",
+      "slug": "오사카멘치-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "규화일식",
+      "slug": "규화일식-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "만담",
+      "slug": "만담-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "윤슬다이닝",
+      "slug": "윤슬다이닝-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "상무초밥",
+      "slug": "상무초밥-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "원조집",
+      "slug": "원조집-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "미진돌곱창",
+      "slug": "미진돌곱창-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "착한물고기 태화점",
+      "slug": "착한물고기-태화점-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "사시스세소",
+      "slug": "사시스세소-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "와비사비 울산 삼산점",
+      "slug": "와비사비-울산-삼산점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이정표추어탕",
+      "slug": "이정표추어탕-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "다솥맛집 현대백화점울산점",
+      "slug": "다솥맛집-현대백화점울산점-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "담다도가",
+      "slug": "담다도가-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "호재래",
+      "slug": "호재래-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "중화객잔",
+      "slug": "중화객잔-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "부갑일방",
+      "slug": "부갑일방-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "연경반점 공업탑",
+      "slug": "연경반점-공업탑-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "라라코스트 울산옥동점",
+      "slug": "라라코스트-울산옥동점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20260508)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "Lieto fine (리에또피네)",
+      "slug": "lieto-fine-리에또피네-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "마이페이보릿파스타",
+      "slug": "마이페이보릿파스타-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 40,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20260801)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "키츠키",
+      "slug": "키츠키-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "양산도 울산남구점",
+      "slug": "양산도-울산남구점-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "야타이오지상",
+      "slug": "야타이오지상-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시덴고쿠",
+      "slug": "스시덴고쿠-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "삼호돌곱창",
+      "slug": "삼호돌곱창-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "태화강 국가정원",
+      "slug": "태화강-국가정원-ulsan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "샤브야키 울산중구점",
+      "slug": "샤브야키-울산중구점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "삼호정",
+      "slug": "삼호정-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "만상식당",
+      "slug": "만상식당-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "삼산할매네 반길촌 달동본점",
+      "slug": "삼산할매네-반길촌-달동본점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251223)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "할범탕수육",
+      "slug": "할범탕수육-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "왕재문 본점",
+      "slug": "왕재문-본점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "더블핸스테이크 (울산대왕암공원점)",
+      "slug": "더블핸스테이크-울산대왕암공원점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "938언양점",
+      "slug": "938언양점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "가마메시야 송빈",
+      "slug": "가마메시야-송빈-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "요미치",
+      "slug": "요미치-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "보교",
+      "slug": "보교-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "구첩식당",
+      "slug": "구첩식당-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "숯불 닭갈비 삼산점",
+      "slug": "숯불-닭갈비-삼산점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "본향산야초",
+      "slug": "본향산야초-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "또바기쌈밥",
+      "slug": "또바기쌈밥-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "만당",
+      "slug": "만당-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "만정 울산달동 본점",
+      "slug": "만정-울산달동-본점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251223)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "파스타바 뚜이오 Pasta bar Tuio",
+      "slug": "파스타바-뚜이오-pasta-bar-tuio-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "셀렉코르크",
+      "slug": "셀렉코르크-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "시바스시 울산본점",
+      "slug": "시바스시-울산본점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "떡바우횟집",
+      "slug": "떡바우횟집-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "옥스스모크앤그릴",
+      "slug": "옥스스모크앤그릴-ulsan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "살아있네 삼산점",
+      "slug": "살아있네-삼산점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "거북이동네 삼산점",
+      "slug": "거북이동네-삼산점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "쭈불당 울산시청점",
+      "slug": "쭈불당-울산시청점-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동해반점",
+      "slug": "동해반점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "천궁",
+      "slug": "천궁-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20250814)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "삼동소바 울산남구점",
+      "slug": "삼동소바-울산남구점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "일식 와사비",
+      "slug": "일식-와사비-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "소담초밥 울산서부본점",
+      "slug": "소담초밥-울산서부본점-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "수협구내식당",
+      "slug": "수협구내식당-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "울산돼지국밥",
+      "slug": "울산돼지국밥-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "옥바우집",
+      "slug": "옥바우집-ulsan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "옵주방",
+      "slug": "옵주방-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "윤우나기",
+      "slug": "윤우나기-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "굴촌 풍경채",
+      "slug": "굴촌-풍경채-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260115)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오보드나타",
+      "slug": "오보드나타-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "소문난집",
+      "slug": "소문난집-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "노아레스토랑",
+      "slug": "노아레스토랑-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260319)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "소월",
+      "slug": "소월-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "조은사랑방",
+      "slug": "조은사랑방-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260731)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "아니마 울산점",
+      "slug": "아니마-울산점-ulsan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "만조칼국수",
+      "slug": "만조칼국수-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "디오미오",
+      "slug": "디오미오-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "장터활어회수산",
+      "slug": "장터활어회수산-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260609)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진미식당",
+      "slug": "진미식당-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 13.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20261217)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2025-11-04",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "연어낭자 육전도령",
+      "slug": "연어낭자-육전도령-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 13.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "본가게장",
+      "slug": "본가게장-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 14.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "금강수림",
+      "slug": "금강수림-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 15.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250109)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "콜프로스터스 본점",
+      "slug": "콜프로스터스-본점-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 15.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "정지간 한식뷔페",
+      "slug": "정지간-한식뷔페-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 16.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "그린마운트",
+      "slug": "그린마운트-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 16.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "김가네식당",
+      "slug": "김가네식당-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 17.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "카페 수피아",
+      "slug": "카페-수피아-ulsan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 18.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    }
+  ]
+}

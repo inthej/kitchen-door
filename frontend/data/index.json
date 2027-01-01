@@ -1,78 +1,12 @@
 {
-  "updated_at": "2027-01-01T13:12:05+09:00",
+  "updated_at": "2027-01-01T13:37:17+09:00",
   "totals": {
-    "regions": 15,
-    "ai_restaurants": 1955,
-    "ghost_restaurants": 41,
-    "verified_hygiene": 525
+    "regions": 75,
+    "ai_restaurants": 9442,
+    "ghost_restaurants": 80,
+    "verified_hygiene": 3377
   },
   "regions": [
-    {
-      "slug": "seoul-gangnam",
-      "name_ko": "강남구",
-      "report_file": "report_seoul-gangnam.json",
-      "search_file": "search_seoul-gangnam.json",
-      "stats": {
-        "total": 212,
-        "ghost": 16,
-        "verified": 50
-      }
-    },
-    {
-      "slug": "seoul-mapo",
-      "name_ko": "마포구",
-      "report_file": "report_seoul-mapo.json",
-      "search_file": "search_seoul-mapo.json",
-      "stats": {
-        "total": 70,
-        "ghost": 6,
-        "verified": 12
-      }
-    },
-    {
-      "slug": "seoul-songpa",
-      "name_ko": "송파구",
-      "report_file": "report_seoul-songpa.json",
-      "search_file": "search_seoul-songpa.json",
-      "stats": {
-        "total": 72,
-        "ghost": 5,
-        "verified": 26
-      }
-    },
-    {
-      "slug": "seoul-gangdong",
-      "name_ko": "강동구",
-      "report_file": "report_seoul-gangdong.json",
-      "search_file": "search_seoul-gangdong.json",
-      "stats": {
-        "total": 58,
-        "ghost": 0,
-        "verified": 11
-      }
-    },
-    {
-      "slug": "seoul-yongsan",
-      "name_ko": "용산구",
-      "report_file": "report_seoul-yongsan.json",
-      "search_file": "search_seoul-yongsan.json",
-      "stats": {
-        "total": 198,
-        "ghost": 4,
-        "verified": 50
-      }
-    },
-    {
-      "slug": "seoul-seocho",
-      "name_ko": "서초구",
-      "report_file": "report_seoul-seocho.json",
-      "search_file": "search_seoul-seocho.json",
-      "stats": {
-        "total": 50,
-        "ghost": 0,
-        "verified": 9
-      }
-    },
     {
       "slug": "seoul-jongno",
       "name_ko": "종로구",
@@ -81,7 +15,7 @@
       "stats": {
         "total": 185,
         "ghost": 4,
-        "verified": 43
+        "verified": 59
       }
     },
     {
@@ -92,18 +26,18 @@
       "stats": {
         "total": 162,
         "ghost": 1,
-        "verified": 29
+        "verified": 52
       }
     },
     {
-      "slug": "seoul-yeongdeungpo",
-      "name_ko": "영등포구",
-      "report_file": "report_seoul-yeongdeungpo.json",
-      "search_file": "search_seoul-yeongdeungpo.json",
+      "slug": "seoul-yongsan",
+      "name_ko": "용산구",
+      "report_file": "report_seoul-yongsan.json",
+      "search_file": "search_seoul-yongsan.json",
       "stats": {
-        "total": 96,
-        "ghost": 1,
-        "verified": 28
+        "total": 198,
+        "ghost": 4,
+        "verified": 79
       }
     },
     {
@@ -114,18 +48,249 @@
       "stats": {
         "total": 175,
         "ghost": 1,
+        "verified": 55
+      }
+    },
+    {
+      "slug": "seoul-gwangjin",
+      "name_ko": "광진구",
+      "report_file": "report_seoul-gwangjin.json",
+      "search_file": "search_seoul-gwangjin.json",
+      "stats": {
+        "total": 168,
+        "ghost": 0,
+        "verified": 63
+      }
+    },
+    {
+      "slug": "seoul-dongdaemun",
+      "name_ko": "동대문구",
+      "report_file": "report_seoul-dongdaemun.json",
+      "search_file": "search_seoul-dongdaemun.json",
+      "stats": {
+        "total": 43,
+        "ghost": 1,
+        "verified": 23
+      }
+    },
+    {
+      "slug": "seoul-jungnang",
+      "name_ko": "중랑구",
+      "report_file": "report_seoul-jungnang.json",
+      "search_file": "search_seoul-jungnang.json",
+      "stats": {
+        "total": 39,
+        "ghost": 0,
+        "verified": 8
+      }
+    },
+    {
+      "slug": "seoul-seongbuk",
+      "name_ko": "성북구",
+      "report_file": "report_seoul-seongbuk.json",
+      "search_file": "search_seoul-seongbuk.json",
+      "stats": {
+        "total": 44,
+        "ghost": 0,
+        "verified": 11
+      }
+    },
+    {
+      "slug": "seoul-gangbuk",
+      "name_ko": "강북구",
+      "report_file": "report_seoul-gangbuk.json",
+      "search_file": "search_seoul-gangbuk.json",
+      "stats": {
+        "total": 55,
+        "ghost": 0,
+        "verified": 14
+      }
+    },
+    {
+      "slug": "seoul-dobong",
+      "name_ko": "도봉구",
+      "report_file": "report_seoul-dobong.json",
+      "search_file": "search_seoul-dobong.json",
+      "stats": {
+        "total": 45,
+        "ghost": 0,
+        "verified": 13
+      }
+    },
+    {
+      "slug": "seoul-nowon",
+      "name_ko": "노원구",
+      "report_file": "report_seoul-nowon.json",
+      "search_file": "search_seoul-nowon.json",
+      "stats": {
+        "total": 67,
+        "ghost": 0,
+        "verified": 30
+      }
+    },
+    {
+      "slug": "seoul-eunpyeong",
+      "name_ko": "은평구",
+      "report_file": "report_seoul-eunpyeong.json",
+      "search_file": "search_seoul-eunpyeong.json",
+      "stats": {
+        "total": 45,
+        "ghost": 0,
+        "verified": 15
+      }
+    },
+    {
+      "slug": "seoul-seodaemun",
+      "name_ko": "서대문구",
+      "report_file": "report_seoul-seodaemun.json",
+      "search_file": "search_seoul-seodaemun.json",
+      "stats": {
+        "total": 77,
+        "ghost": 3,
+        "verified": 20
+      }
+    },
+    {
+      "slug": "seoul-mapo",
+      "name_ko": "마포구",
+      "report_file": "report_seoul-mapo.json",
+      "search_file": "search_seoul-mapo.json",
+      "stats": {
+        "total": 70,
+        "ghost": 6,
+        "verified": 20
+      }
+    },
+    {
+      "slug": "seoul-yangcheon",
+      "name_ko": "양천구",
+      "report_file": "report_seoul-yangcheon.json",
+      "search_file": "search_seoul-yangcheon.json",
+      "stats": {
+        "total": 50,
+        "ghost": 1,
+        "verified": 21
+      }
+    },
+    {
+      "slug": "seoul-gangseo",
+      "name_ko": "강서구",
+      "report_file": "report_seoul-gangseo.json",
+      "search_file": "search_seoul-gangseo.json",
+      "stats": {
+        "total": 36,
+        "ghost": 0,
+        "verified": 9
+      }
+    },
+    {
+      "slug": "seoul-guro",
+      "name_ko": "구로구",
+      "report_file": "report_seoul-guro.json",
+      "search_file": "search_seoul-guro.json",
+      "stats": {
+        "total": 47,
+        "ghost": 0,
+        "verified": 22
+      }
+    },
+    {
+      "slug": "seoul-geumcheon",
+      "name_ko": "금천구",
+      "report_file": "report_seoul-geumcheon.json",
+      "search_file": "search_seoul-geumcheon.json",
+      "stats": {
+        "total": 38,
+        "ghost": 0,
+        "verified": 16
+      }
+    },
+    {
+      "slug": "seoul-yeongdeungpo",
+      "name_ko": "영등포구",
+      "report_file": "report_seoul-yeongdeungpo.json",
+      "search_file": "search_seoul-yeongdeungpo.json",
+      "stats": {
+        "total": 96,
+        "ghost": 1,
+        "verified": 44
+      }
+    },
+    {
+      "slug": "seoul-dongjak",
+      "name_ko": "동작구",
+      "report_file": "report_seoul-dongjak.json",
+      "search_file": "search_seoul-dongjak.json",
+      "stats": {
+        "total": 104,
+        "ghost": 2,
         "verified": 35
       }
     },
     {
-      "slug": "busan-seomyeon",
-      "name_ko": "부산진구",
-      "report_file": "report_busan-seomyeon.json",
-      "search_file": "search_busan-seomyeon.json",
+      "slug": "seoul-gwanak",
+      "name_ko": "관악구",
+      "report_file": "report_seoul-gwanak.json",
+      "search_file": "search_seoul-gwanak.json",
       "stats": {
-        "total": 185,
+        "total": 40,
+        "ghost": 0,
+        "verified": 8
+      }
+    },
+    {
+      "slug": "seoul-seocho",
+      "name_ko": "서초구",
+      "report_file": "report_seoul-seocho.json",
+      "search_file": "search_seoul-seocho.json",
+      "stats": {
+        "total": 50,
+        "ghost": 0,
+        "verified": 12
+      }
+    },
+    {
+      "slug": "seoul-gangnam",
+      "name_ko": "강남구",
+      "report_file": "report_seoul-gangnam.json",
+      "search_file": "search_seoul-gangnam.json",
+      "stats": {
+        "total": 212,
+        "ghost": 16,
+        "verified": 67
+      }
+    },
+    {
+      "slug": "seoul-songpa",
+      "name_ko": "송파구",
+      "report_file": "report_seoul-songpa.json",
+      "search_file": "search_seoul-songpa.json",
+      "stats": {
+        "total": 72,
+        "ghost": 5,
+        "verified": 37
+      }
+    },
+    {
+      "slug": "seoul-gangdong",
+      "name_ko": "강동구",
+      "report_file": "report_seoul-gangdong.json",
+      "search_file": "search_seoul-gangdong.json",
+      "stats": {
+        "total": 58,
+        "ghost": 0,
+        "verified": 20
+      }
+    },
+    {
+      "slug": "busan",
+      "name_ko": "부산광역시",
+      "report_file": "report_busan.json",
+      "search_file": "search_busan.json",
+      "stats": {
+        "total": 219,
         "ghost": 1,
-        "verified": 43
+        "verified": 71
       }
     },
     {
@@ -136,29 +301,29 @@
       "stats": {
         "total": 144,
         "ghost": 0,
-        "verified": 57
+        "verified": 73
       }
     },
     {
-      "slug": "incheon-songdo",
-      "name_ko": "연수구",
-      "report_file": "report_incheon-songdo.json",
-      "search_file": "search_incheon-songdo.json",
+      "slug": "busan-seomyeon",
+      "name_ko": "부산진구",
+      "report_file": "report_busan-seomyeon.json",
+      "search_file": "search_busan-seomyeon.json",
       "stats": {
-        "total": 148,
-        "ghost": 0,
-        "verified": 77
+        "total": 185,
+        "ghost": 1,
+        "verified": 67
       }
     },
     {
-      "slug": "incheon-bupyeong",
-      "name_ko": "부평구",
-      "report_file": "report_incheon-bupyeong.json",
-      "search_file": "search_incheon-bupyeong.json",
+      "slug": "daegu",
+      "name_ko": "대구광역시",
+      "report_file": "report_daegu.json",
+      "search_file": "search_daegu.json",
       "stats": {
-        "total": 121,
-        "ghost": 0,
-        "verified": 38
+        "total": 233,
+        "ghost": 1,
+        "verified": 84
       }
     },
     {
@@ -169,8 +334,527 @@
       "stats": {
         "total": 79,
         "ghost": 2,
+        "verified": 26
+      }
+    },
+    {
+      "slug": "incheon",
+      "name_ko": "인천광역시",
+      "report_file": "report_incheon.json",
+      "search_file": "search_incheon.json",
+      "stats": {
+        "total": 204,
+        "ghost": 0,
+        "verified": 91
+      }
+    },
+    {
+      "slug": "incheon-bupyeong",
+      "name_ko": "부평구",
+      "report_file": "report_incheon-bupyeong.json",
+      "search_file": "search_incheon-bupyeong.json",
+      "stats": {
+        "total": 121,
+        "ghost": 0,
+        "verified": 49
+      }
+    },
+    {
+      "slug": "incheon-songdo",
+      "name_ko": "연수구",
+      "report_file": "report_incheon-songdo.json",
+      "search_file": "search_incheon-songdo.json",
+      "stats": {
+        "total": 148,
+        "ghost": 0,
+        "verified": 89
+      }
+    },
+    {
+      "slug": "gwangju",
+      "name_ko": "광주광역시",
+      "report_file": "report_gwangju.json",
+      "search_file": "search_gwangju.json",
+      "stats": {
+        "total": 186,
+        "ghost": 2,
+        "verified": 67
+      }
+    },
+    {
+      "slug": "gwangju-sangmu",
+      "name_ko": "서구",
+      "report_file": "report_gwangju-sangmu.json",
+      "search_file": "search_gwangju-sangmu.json",
+      "stats": {
+        "total": 87,
+        "ghost": 0,
+        "verified": 39
+      }
+    },
+    {
+      "slug": "daejeon",
+      "name_ko": "대전광역시",
+      "report_file": "report_daejeon.json",
+      "search_file": "search_daejeon.json",
+      "stats": {
+        "total": 229,
+        "ghost": 0,
+        "verified": 71
+      }
+    },
+    {
+      "slug": "daejeon-dunsan",
+      "name_ko": "서구",
+      "report_file": "report_daejeon-dunsan.json",
+      "search_file": "search_daejeon-dunsan.json",
+      "stats": {
+        "total": 45,
+        "ghost": 0,
         "verified": 17
       }
+    },
+    {
+      "slug": "ulsan",
+      "name_ko": "울산광역시",
+      "report_file": "report_ulsan.json",
+      "search_file": "search_ulsan.json",
+      "stats": {
+        "total": 187,
+        "ghost": 1,
+        "verified": 63
+      }
+    },
+    {
+      "slug": "sejong",
+      "name_ko": "세종특별자치시",
+      "report_file": "report_sejong.json",
+      "search_file": "search_sejong.json",
+      "stats": {
+        "total": 159,
+        "ghost": 1,
+        "verified": 50
+      }
+    },
+    {
+      "slug": "jeju",
+      "name_ko": "제주특별자치도",
+      "report_file": "report_jeju.json",
+      "search_file": "search_jeju.json",
+      "stats": {
+        "total": 209,
+        "ghost": 0,
+        "verified": 53
+      }
+    },
+    {
+      "slug": "gg-suwon",
+      "name_ko": "수원시",
+      "report_file": "report_gg-suwon.json",
+      "search_file": "search_gg-suwon.json",
+      "stats": {
+        "total": 177,
+        "ghost": 0,
+        "verified": 84
+      }
+    },
+    {
+      "slug": "gg-bundang",
+      "name_ko": "성남시 분당구",
+      "report_file": "report_gg-bundang.json",
+      "search_file": "search_gg-bundang.json",
+      "stats": {
+        "total": 175,
+        "ghost": 0,
+        "verified": 71
+      }
+    },
+    {
+      "slug": "gg-uijeongbu",
+      "name_ko": "의정부시",
+      "report_file": "report_gg-uijeongbu.json",
+      "search_file": "search_gg-uijeongbu.json",
+      "stats": {
+        "total": 139,
+        "ghost": 0,
+        "verified": 56
+      }
+    },
+    {
+      "slug": "gg-anyang",
+      "name_ko": "안양시 동안구",
+      "report_file": "report_gg-anyang.json",
+      "search_file": "search_gg-anyang.json",
+      "stats": {
+        "total": 53,
+        "ghost": 0,
+        "verified": 18
+      }
+    },
+    {
+      "slug": "gg-bucheon",
+      "name_ko": "부천시",
+      "report_file": "report_gg-bucheon.json",
+      "search_file": "search_gg-bucheon.json",
+      "stats": {
+        "total": 184,
+        "ghost": 0,
+        "verified": 57
+      }
+    },
+    {
+      "slug": "gg-gwangmyeong",
+      "name_ko": "광명시",
+      "report_file": "report_gg-gwangmyeong.json",
+      "search_file": "search_gg-gwangmyeong.json",
+      "stats": {
+        "total": 69,
+        "ghost": 0,
+        "verified": 24
+      }
+    },
+    {
+      "slug": "gg-pyeongtaek",
+      "name_ko": "평택시",
+      "report_file": "report_gg-pyeongtaek.json",
+      "search_file": "search_gg-pyeongtaek.json",
+      "stats": {
+        "total": 173,
+        "ghost": 1,
+        "verified": 50
+      }
+    },
+    {
+      "slug": "gg-ansan",
+      "name_ko": "안산시",
+      "report_file": "report_gg-ansan.json",
+      "search_file": "search_gg-ansan.json",
+      "stats": {
+        "total": 152,
+        "ghost": 1,
+        "verified": 57
+      }
+    },
+    {
+      "slug": "gg-ilsan",
+      "name_ko": "고양시",
+      "report_file": "report_gg-ilsan.json",
+      "search_file": "search_gg-ilsan.json",
+      "stats": {
+        "total": 155,
+        "ghost": 1,
+        "verified": 53
+      }
+    },
+    {
+      "slug": "gg-guri",
+      "name_ko": "구리시",
+      "report_file": "report_gg-guri.json",
+      "search_file": "search_gg-guri.json",
+      "stats": {
+        "total": 61,
+        "ghost": 1,
+        "verified": 18
+      }
+    },
+    {
+      "slug": "gg-namyangju",
+      "name_ko": "남양주시",
+      "report_file": "report_gg-namyangju.json",
+      "search_file": "search_gg-namyangju.json",
+      "stats": {
+        "total": 74,
+        "ghost": 0,
+        "verified": 27
+      }
+    },
+    {
+      "slug": "gg-siheung",
+      "name_ko": "시흥시",
+      "report_file": "report_gg-siheung.json",
+      "search_file": "search_gg-siheung.json",
+      "stats": {
+        "total": 72,
+        "ghost": 0,
+        "verified": 26
+      }
+    },
+    {
+      "slug": "gg-gunpo",
+      "name_ko": "군포시",
+      "report_file": "report_gg-gunpo.json",
+      "search_file": "search_gg-gunpo.json",
+      "stats": {
+        "total": 44,
+        "ghost": 0,
+        "verified": 13
+      }
+    },
+    {
+      "slug": "gg-hanam",
+      "name_ko": "하남시",
+      "report_file": "report_gg-hanam.json",
+      "search_file": "search_gg-hanam.json",
+      "stats": {
+        "total": 73,
+        "ghost": 0,
+        "verified": 35
+      }
+    },
+    {
+      "slug": "gg-yongin",
+      "name_ko": "용인시",
+      "report_file": "report_gg-yongin.json",
+      "search_file": "search_gg-yongin.json",
+      "stats": {
+        "total": 126,
+        "ghost": 0,
+        "verified": 43
+      }
+    },
+    {
+      "slug": "gg-paju",
+      "name_ko": "파주시",
+      "report_file": "report_gg-paju.json",
+      "search_file": "search_gg-paju.json",
+      "stats": {
+        "total": 138,
+        "ghost": 1,
+        "verified": 40
+      }
+    },
+    {
+      "slug": "gg-gimpo",
+      "name_ko": "김포시",
+      "report_file": "report_gg-gimpo.json",
+      "search_file": "search_gg-gimpo.json",
+      "stats": {
+        "total": 131,
+        "ghost": 1,
+        "verified": 52
+      }
+    },
+    {
+      "slug": "gg-dongtan",
+      "name_ko": "화성시",
+      "report_file": "report_gg-dongtan.json",
+      "search_file": "search_gg-dongtan.json",
+      "stats": {
+        "total": 175,
+        "ghost": 3,
+        "verified": 82
+      }
+    },
+    {
+      "slug": "asan",
+      "name_ko": "아산시",
+      "report_file": "report_asan.json",
+      "search_file": "search_asan.json",
+      "stats": {
+        "total": 107,
+        "ghost": 1,
+        "verified": 38
+      }
+    },
+    {
+      "slug": "cheonan",
+      "name_ko": "천안시",
+      "report_file": "report_cheonan.json",
+      "search_file": "search_cheonan.json",
+      "stats": {
+        "total": 198,
+        "ghost": 1,
+        "verified": 65
+      }
+    },
+    {
+      "slug": "cheongju",
+      "name_ko": "청주시",
+      "report_file": "report_cheongju.json",
+      "search_file": "search_cheongju.json",
+      "stats": {
+        "total": 186,
+        "ghost": 0,
+        "verified": 83
+      }
+    },
+    {
+      "slug": "chuncheon",
+      "name_ko": "춘천시",
+      "report_file": "report_chuncheon.json",
+      "search_file": "search_chuncheon.json",
+      "stats": {
+        "total": 166,
+        "ghost": 2,
+        "verified": 62
+      }
+    },
+    {
+      "slug": "gangneung",
+      "name_ko": "강릉시",
+      "report_file": "report_gangneung.json",
+      "search_file": "search_gangneung.json",
+      "stats": {
+        "total": 166,
+        "ghost": 2,
+        "verified": 53
+      }
+    },
+    {
+      "slug": "wonju",
+      "name_ko": "원주시",
+      "report_file": "report_wonju.json",
+      "search_file": "search_wonju.json",
+      "stats": {
+        "total": 171,
+        "ghost": 0,
+        "verified": 65
+      }
+    },
+    {
+      "slug": "pohang",
+      "name_ko": "포항시",
+      "report_file": "report_pohang.json",
+      "search_file": "search_pohang.json",
+      "stats": {
+        "total": 153,
+        "ghost": 1,
+        "verified": 41
+      }
+    },
+    {
+      "slug": "gumi",
+      "name_ko": "구미시",
+      "report_file": "report_gumi.json",
+      "search_file": "search_gumi.json",
+      "stats": {
+        "total": 161,
+        "ghost": 0,
+        "verified": 52
+      }
+    },
+    {
+      "slug": "changwon",
+      "name_ko": "창원시",
+      "report_file": "report_changwon.json",
+      "search_file": "search_changwon.json",
+      "stats": {
+        "total": 193,
+        "ghost": 1,
+        "verified": 56
+      }
+    },
+    {
+      "slug": "gimhae",
+      "name_ko": "김해시",
+      "report_file": "report_gimhae.json",
+      "search_file": "search_gimhae.json",
+      "stats": {
+        "total": 171,
+        "ghost": 1,
+        "verified": 55
+      }
+    },
+    {
+      "slug": "yangsan",
+      "name_ko": "양산시",
+      "report_file": "report_yangsan.json",
+      "search_file": "search_yangsan.json",
+      "stats": {
+        "total": 142,
+        "ghost": 2,
+        "verified": 55
+      }
+    },
+    {
+      "slug": "jinju",
+      "name_ko": "진주시",
+      "report_file": "report_jinju.json",
+      "search_file": "search_jinju.json",
+      "stats": {
+        "total": 155,
+        "ghost": 0,
+        "verified": 54
+      }
+    },
+    {
+      "slug": "mokpo",
+      "name_ko": "목포시",
+      "report_file": "report_mokpo.json",
+      "search_file": "search_mokpo.json",
+      "stats": {
+        "total": 106,
+        "ghost": 0,
+        "verified": 42
+      }
+    },
+    {
+      "slug": "suncheon",
+      "name_ko": "순천시",
+      "report_file": "report_suncheon.json",
+      "search_file": "search_suncheon.json",
+      "stats": {
+        "total": 143,
+        "ghost": 1,
+        "verified": 42
+      }
+    },
+    {
+      "slug": "yeosu",
+      "name_ko": "여수시",
+      "report_file": "report_yeosu.json",
+      "search_file": "search_yeosu.json",
+      "stats": {
+        "total": 166,
+        "ghost": 0,
+        "verified": 52
+      }
+    },
+    {
+      "slug": "jeonju",
+      "name_ko": "전주시",
+      "report_file": "report_jeonju.json",
+      "search_file": "search_jeonju.json",
+      "stats": {
+        "total": 155,
+        "ghost": 2,
+        "verified": 54
+      }
+    },
+    {
+      "slug": "iksan",
+      "name_ko": "익산시",
+      "report_file": "report_iksan.json",
+      "search_file": "search_iksan.json",
+      "stats": {
+        "total": 121,
+        "ghost": 3,
+        "verified": 39
+      }
+    },
+    {
+      "slug": "seoul-all",
+      "name_ko": "서울 전체",
+      "report_file": "report_seoul-all.json",
+      "search_file": null,
+      "stats": {
+        "total": 2122,
+        "ghost": 33,
+        "verified": 733
+      },
+      "virtual_sido": true
+    },
+    {
+      "slug": "gg-all",
+      "name_ko": "경기 전체",
+      "report_file": "report_gg-all.json",
+      "search_file": null,
+      "stats": {
+        "total": 2146,
+        "ghost": 5,
+        "verified": 788
+      },
+      "virtual_sido": true
     }
   ]
 }

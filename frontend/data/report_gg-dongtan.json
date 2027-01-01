@@ -1,0 +1,6432 @@
+{
+  "region_slug": "gg-dongtan",
+  "region_name_ko": "화성시",
+  "updated_at": "2027-01-01T13:37:17+09:00",
+  "label": "live",
+  "count": 175,
+  "source_counts": {
+    "mfds_i2630": 2433,
+    "mfds_c004": 47658,
+    "localdata": 340
+  },
+  "restaurants": [
+    {
+      "name": "상해루",
+      "slug": "상해루-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 5,
+      "mean_rank": 1.8,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 5번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "쇼쿠지 (동탄호수공원점)",
+      "slug": "쇼쿠지-동탄호수공원점-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 5,
+      "mean_rank": 3.6,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 5번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "솔솥 (동탄호수공원점)",
+      "slug": "솔솥-동탄호수공원점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "코리안손짜장",
+      "slug": "코리안손짜장-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 4.25,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시코호시 동탄",
+      "slug": "스시코호시-동탄-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 4,
+      "mean_rank": 4.25,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "후라토식당 동탄레이크꼬모점",
+      "slug": "후라토식당-동탄레이크꼬모점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 4,
+      "mean_rank": 6.75,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "연담채",
+      "slug": "연담채-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 2.67,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "고우시",
+      "slug": "고우시-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 3.33,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "디라이프스타일키친 롯데백화점 동탄점",
+      "slug": "디라이프스타일키친-롯데백화점-동탄점-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 3,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20260801)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "기세 동탄",
+      "slug": "기세-동탄-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 3,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "창심관 동탄점",
+      "slug": "창심관-동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 8.67,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "포레스트",
+      "slug": "포레스트-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 1.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250617)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "미스터스시조",
+      "slug": "미스터스시조-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 1.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "미도인 동탄레이크꼬모점",
+      "slug": "미도인-동탄레이크꼬모점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "남도연프리미엄",
+      "slug": "남도연프리미엄-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "풀리한정식 (동탄)",
+      "slug": "풀리한정식-동탄-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동탄곤드레",
+      "slug": "동탄곤드레-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "정희 동탄목동점",
+      "slug": "정희-동탄목동점-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "도화",
+      "slug": "도화-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2019-03-04",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 마포구 새창로4길 4 (도화동, 1층)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "탐드",
+      "slug": "탐드-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "호시절 보리밥",
+      "slug": "호시절-보리밥-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "산뜨락한정식 동탄점",
+      "slug": "산뜨락한정식-동탄점-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "피제리아다문",
+      "slug": "피제리아다문-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "행복한반점",
+      "slug": "행복한반점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "포크너",
+      "slug": "포크너-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "라본테이블",
+      "slug": "라본테이블-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시아이",
+      "slug": "스시아이-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "라오충칭훠궈",
+      "slug": "라오충칭훠궈-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "곧",
+      "slug": "곧-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "곧 동탄 본점",
+      "slug": "곧-동탄-본점-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "춘식칼국수 동탄본점",
+      "slug": "춘식칼국수-동탄본점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "일본식당 아유미",
+      "slug": "일본식당-아유미-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.5,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250115)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "마초스테이크 동탄점",
+      "slug": "마초스테이크-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "자연그리고어반 (동탄 직영점)",
+      "slug": "자연그리고어반-동탄-직영점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 2,
+      "mean_rank": 6.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "칠구반점",
+      "slug": "칠구반점-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동신참치",
+      "slug": "동신참치-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 6.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "유복해물칼국수 동탄직영점",
+      "slug": "유복해물칼국수-동탄직영점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스케줄 동탄 (롯데백화점 동탄점)",
+      "slug": "스케줄-동탄-롯데백화점-동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 7.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "키와마루아지",
+      "slug": "키와마루아지-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 8.5,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "짬뽕지존 동탄점",
+      "slug": "짬뽕지존-동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 9.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "까치식당 동탄점",
+      "slug": "까치식당-동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 10.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250205)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "샤브20 동탄2신도시점",
+      "slug": "샤브20-동탄2신도시점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 12.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "코지하우스",
+      "slug": "코지하우스-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 2,
+      "mean_rank": 14.5,
+      "score": 75,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260729)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 강남구 강남대로94길 10, 지상2층 (역삼동)",
+          "business_type": "기타"
+        }
+      }
+    },
+    {
+      "name": "더 몰트 하우스 동탄2신도시점",
+      "slug": "더-몰트-하우스-동탄2신도시점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "정담국밥 본점",
+      "slug": "정담국밥-본점-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "텍사스랜치 동탄호수공원 본점",
+      "slug": "텍사스랜치-동탄호수공원-본점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20260112)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "참솥 동탄레이크꼬모점",
+      "slug": "참솥-동탄레이크꼬모점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "몽연",
+      "slug": "몽연-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "불티나 꼬막짬뽕 동탄남광장점",
+      "slug": "불티나-꼬막짬뽕-동탄남광장점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "세야스시",
+      "slug": "세야스시-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오마카세 오사이초밥 동탄점",
+      "slug": "오마카세-오사이초밥-동탄점-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "아웃백스테이크하우스 동탄점",
+      "slug": "아웃백스테이크하우스-동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "리틀노작 (동탄본점)",
+      "slug": "리틀노작-동탄본점-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오지 OGGI",
+      "slug": "오지-oggi-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "도화브",
+      "slug": "도화브-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "리옹 2호점",
+      "slug": "리옹-2호점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "까몬 동탄호수공원점",
+      "slug": "까몬-동탄호수공원점-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "남도한정식 수향",
+      "slug": "남도한정식-수향-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "명장",
+      "slug": "명장-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20270101)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "래래향",
+      "slug": "래래향-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "바오젠",
+      "slug": "바오젠-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 40,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20261221)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시남",
+      "slug": "스시남-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "백승엽스시",
+      "slug": "백승엽스시-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "온센 동탄점",
+      "slug": "온센-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "사토규카츠 스타필드마켓 동탄점",
+      "slug": "사토규카츠-스타필드마켓-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 40,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20260801)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "브릭노작",
+      "slug": "브릭노작-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "노체",
+      "slug": "노체-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "테판갑 철판구이",
+      "slug": "테판갑-철판구이-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "훈송갈비 동탄점",
+      "slug": "훈송갈비-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "조선평양냉면",
+      "slug": "조선평양냉면-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "차이나팬더 24시",
+      "slug": "차이나팬더-24시-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "라이라이",
+      "slug": "라이라이-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "송탄영빈루 동탄점",
+      "slug": "송탄영빈루-동탄점-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시이세이 롯데백화점점",
+      "slug": "스시이세이-롯데백화점점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이나카야 동탄호수점",
+      "slug": "이나카야-동탄호수점-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "고우시 동탄점",
+      "slug": "고우시-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "음머그릴",
+      "slug": "음머그릴-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "버드나무크래프트",
+      "slug": "버드나무크래프트-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "쉐진 Chez Jin",
+      "slug": "쉐진-chez-jin-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "메인트레이",
+      "slug": "메인트레이-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "디라이프스타일키친",
+      "slug": "디라이프스타일키친-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20260801)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하한정 동탄호수공원점",
+      "slug": "하한정-동탄호수공원점-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "조각달과자점",
+      "slug": "조각달과자점-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "달구운바람",
+      "slug": "달구운바람-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "북창동순두부",
+      "slug": "북창동순두부-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이대장 (동탄)",
+      "slug": "이대장-동탄-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "백옥 동탄점",
+      "slug": "백옥-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "봄설 (본점)",
+      "slug": "봄설-본점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "참솥 동탄호수공원점",
+      "slug": "참솥-동탄호수공원점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "시쌘짜이도삭면",
+      "slug": "시쌘짜이도삭면-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "장강손짬뽕",
+      "slug": "장강손짬뽕-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 40,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20270101)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "카츠료칸",
+      "slug": "카츠료칸-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "엔 (EN)",
+      "slug": "엔-en-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 75,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261125)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 강남구 도산대로 205, 선샤인호텔 지상1층 (신사동)",
+          "business_type": "경양식"
+        }
+      }
+    },
+    {
+      "name": "리옹",
+      "slug": "리옹-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오이탈리안",
+      "slug": "오이탈리안-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "등촌샤브칼국수 그랑파사쥬점",
+      "slug": "등촌샤브칼국수-그랑파사쥬점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "창심관 (센트럴파크점)",
+      "slug": "창심관-센트럴파크점-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "포레스트 (호수공원점)",
+      "slug": "포레스트-호수공원점-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250617)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동백연화 동탄점",
+      "slug": "동백연화-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "짚불태백",
+      "slug": "짚불태백-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "경원궁",
+      "slug": "경원궁-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "수향",
+      "slug": "수향-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동탄 갈치밥상",
+      "slug": "동탄-갈치밥상-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "장강",
+      "slug": "장강-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20270101)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "용용선생 동탄역점",
+      "slug": "용용선생-동탄역점-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "뽕사부 동탄",
+      "slug": "뽕사부-동탄-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "돌짬뽕",
+      "slug": "돌짬뽕-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "와케기",
+      "slug": "와케기-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시율하수",
+      "slug": "스시율하수-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "갓포핫슨",
+      "slug": "갓포핫슨-gg-dongtan",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "노조미",
+      "slug": "노조미-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "료혼",
+      "slug": "료혼-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260706)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "라본테이블 동탄호수점",
+      "slug": "라본테이블-동탄호수점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "루다식탁",
+      "slug": "루다식탁-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "핏제리아오 동탄점",
+      "slug": "핏제리아오-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하얀풍차 제과점",
+      "slug": "하얀풍차-제과점-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이서방왕족발보쌈 동탄점",
+      "slug": "이서방왕족발보쌈-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "후라토식당",
+      "slug": "후라토식당-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 100,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 송파구 잠실로 209, KT송파타워 지하1층 B105호 (신천동)",
+          "business_type": "일식"
+        }
+      }
+    },
+    {
+      "name": "본우리반상 동탄한림대성심병원점",
+      "slug": "본우리반상-동탄한림대성심병원점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20250528)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오쌈각",
+      "slug": "오쌈각-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "남파고택 롯데백화점 동탄점",
+      "slug": "남파고택-롯데백화점-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "불티나꼬막짬뽕",
+      "slug": "불티나꼬막짬뽕-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251110)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "용용선생 동탄북광장점",
+      "slug": "용용선생-동탄북광장점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "갓포송정",
+      "slug": "갓포송정-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시선",
+      "slug": "스시선-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 100,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 강남구 도산대로45길 6, 호림아트센터 2빌딩 지하1층 3호 (신사동)",
+          "business_type": "일식"
+        }
+      }
+    },
+    {
+      "name": "구멘 산척점",
+      "slug": "구멘-산척점-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "농가의하루 동탄 본점",
+      "slug": "농가의하루-동탄-본점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이우철한방누룽지삼계탕 동탄오산직영점",
+      "slug": "이우철한방누룽지삼계탕-동탄오산직영점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "블루샹하이 동탄점",
+      "slug": "블루샹하이-동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "블랙앤레드 영천직영점",
+      "slug": "블랙앤레드-영천직영점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250401)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하코스시 동탄점",
+      "slug": "하코스시-동탄점-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "상상카츠 동탄본점",
+      "slug": "상상카츠-동탄본점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시토로 동탄본점",
+      "slug": "스시토로-동탄본점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "미태리 동탄산척점",
+      "slug": "미태리-동탄산척점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "더힐 동탄",
+      "slug": "더힐-동탄-gg-dongtan",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "서가앤쿡",
+      "slug": "서가앤쿡-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261105)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "담가화로구이 동탄센트럴파크점",
+      "slug": "담가화로구이-동탄센트럴파크점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "우정가",
+      "slug": "우정가-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "샤브올데이 동탄신도시점",
+      "slug": "샤브올데이-동탄신도시점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "최미삼순대국 (능동점 등)",
+      "slug": "최미삼순대국-능동점-등-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "아소정 (롯데백화점 동탄점 내)",
+      "slug": "아소정-롯데백화점-동탄점-내-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "일일향 (롯데백화점 동탄점)",
+      "slug": "일일향-롯데백화점-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2026-10-05",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 강남구 봉은사로 616, 삼성1동 주민센터 (삼성동)",
+          "business_type": "기타"
+        }
+      }
+    },
+    {
+      "name": "이랏샤이 동탄점",
+      "slug": "이랏샤이-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오이탈리안 동탄점",
+      "slug": "오이탈리안-동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하버브릿지",
+      "slug": "하버브릿지-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "부자곱",
+      "slug": "부자곱-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "두리맛감자탕",
+      "slug": "두리맛감자탕-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "우린탕 동탄skv1점",
+      "slug": "우린탕-동탄skv1점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "보배반점 동탄 센트럴파크 쪽 지점",
+      "slug": "보배반점-동탄-센트럴파크-쪽-지점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "호우섬 롯데백화점 동탄점",
+      "slug": "호우섬-롯데백화점-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이나카야",
+      "slug": "이나카야-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "농가의하루",
+      "slug": "농가의하루-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "우마주 동탄호수공원점",
+      "slug": "우마주-동탄호수공원점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "야키토리잔잔",
+      "slug": "야키토리잔잔-gg-dongtan",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "고메스퀘어 동탄직영점",
+      "slug": "고메스퀘어-동탄직영점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "우기주담",
+      "slug": "우기주담-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "한와담소반 롯데백화점 동탄점",
+      "slug": "한와담소반-롯데백화점-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "판도",
+      "slug": "판도-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "TSG통삼국 동탄점",
+      "slug": "tsg통삼국-동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동호리",
+      "slug": "동호리-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "해옥담 롯데백화점 동탄점",
+      "slug": "해옥담-롯데백화점-동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "공원블루스",
+      "slug": "공원블루스-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "참다운정육식당 오산세교점",
+      "slug": "참다운정육식당-오산세교점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "레이지크해비탯 동탄점",
+      "slug": "레이지크해비탯-동탄점-gg-dongtan",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "한와담 롯데백화점 동탄점",
+      "slug": "한와담-롯데백화점-동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "필동함박 IN 동탄호수공원점",
+      "slug": "필동함박-in-동탄호수공원점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "대궐숯불장어촌",
+      "slug": "대궐숯불장어촌-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 13.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "돈까스브로스 동탄호수점",
+      "slug": "돈까스브로스-동탄호수점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 13.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "송도갈비 동탄점",
+      "slug": "송도갈비-동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 14.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "아브(Ab)",
+      "slug": "아브-ab-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 14.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "카페드단아한",
+      "slug": "카페드단아한-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 15.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진미식당",
+      "slug": "진미식당-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 17.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20261217)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2025-11-04",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "한석봉 족발서당 동탄북광장점",
+      "slug": "한석봉-족발서당-동탄북광장점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 19.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "아소정",
+      "slug": "아소정-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 20.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "덴키카츠 롯데동탄점",
+      "slug": "덴키카츠-롯데동탄점-gg-dongtan",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 21.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    }
+  ]
+}

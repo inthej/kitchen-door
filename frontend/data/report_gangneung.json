@@ -1,0 +1,6118 @@
+{
+  "region_slug": "gangneung",
+  "region_name_ko": "강릉시",
+  "updated_at": "2027-01-01T13:37:17+09:00",
+  "label": "live",
+  "count": 166,
+  "source_counts": {
+    "mfds_i2630": 2433,
+    "mfds_c004": 47658,
+    "localdata": 340
+  },
+  "restaurants": [
+    {
+      "name": "엄지네포장마차 (본점)",
+      "slug": "엄지네포장마차-본점-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 6,
+      "mean_rank": 4.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "6개 AI 모델 · 6번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동화가든 본점",
+      "slug": "동화가든-본점-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 5,
+      "mean_rank": 2.8,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 5번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261125)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "미트컬쳐",
+      "slug": "미트컬쳐-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 5,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "5개 AI 모델 · 5번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "후토",
+      "slug": "후토-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 3.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "벌집",
+      "slug": "벌집-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 4번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "솔담한정식",
+      "slug": "솔담한정식-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 5.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동화가든",
+      "slug": "동화가든-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 1.33,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261125)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "아스따",
+      "slug": "아스따-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 3,
+      "mean_rank": 1.33,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "초당비스트로",
+      "slug": "초당비스트로-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동녘댁",
+      "slug": "동녘댁-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 3,
+      "mean_rank": 2.33,
+      "score": 85,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 강남구 도산대로11길 32, 한교빌딩 지상1층 (신사동)",
+          "business_type": "일식"
+        }
+      }
+    },
+    {
+      "name": "감자바우 장칼국수",
+      "slug": "감자바우-장칼국수-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 3,
+      "mean_rank": 3.67,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉 하루키친",
+      "slug": "강릉-하루키친-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 3,
+      "mean_rank": 3.67,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "사임당부엌",
+      "slug": "사임당부엌-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 5.67,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 3번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "최일순짬뽕순두부",
+      "slug": "최일순짬뽕순두부-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "원성식당",
+      "slug": "원성식당-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "교동반점",
+      "slug": "교동반점-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 2,
+      "mean_rank": 1.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "초당할머니순두부",
+      "slug": "초당할머니순두부-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "9남매두부집",
+      "slug": "9남매두부집-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "차현희순두부청국장",
+      "slug": "차현희순두부청국장-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "썸머키친",
+      "slug": "썸머키친-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "루이식당",
+      "slug": "루이식당-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.5,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "메시56",
+      "slug": "메시56-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시카이토",
+      "slug": "스시카이토-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "경포동해횟집",
+      "slug": "경포동해횟집-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "나나",
+      "slug": "나나-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.5,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250627)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "고려반점",
+      "slug": "고려반점-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "쯩라이",
+      "slug": "쯩라이-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉현대장칼국수",
+      "slug": "강릉현대장칼국수-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스미야키센",
+      "slug": "스미야키센-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "김우정초당짬뽕순두부",
+      "slug": "김우정초당짬뽕순두부-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "해루참치",
+      "slug": "해루참치-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.5,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "멘야죽헌",
+      "slug": "멘야죽헌-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉짬뽕1번지",
+      "slug": "강릉짬뽕1번지-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "정은숙초당순두부",
+      "slug": "정은숙초당순두부-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "샌마르",
+      "slug": "샌마르-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "교동당",
+      "slug": "교동당-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "기와옥초당순두부 강릉본점",
+      "slug": "기와옥초당순두부-강릉본점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "107짬뽕",
+      "slug": "107짬뽕-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "독도네꼬막",
+      "slug": "독도네꼬막-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 7.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251110)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "룽성 강릉짬뽕 교동점",
+      "slug": "룽성-강릉짬뽕-교동점-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "나상명강릉초당순두부",
+      "slug": "나상명강릉초당순두부-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 7.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "버거바",
+      "slug": "버거바-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 7.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동부감자옹심이",
+      "slug": "동부감자옹심이-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 2,
+      "mean_rank": 10.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "형제칼국수",
+      "slug": "형제칼국수-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 2,
+      "mean_rank": 10.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "벌집국수",
+      "slug": "벌집국수-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 2,
+      "mean_rank": 11.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "배니닭강정",
+      "slug": "배니닭강정-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 2,
+      "mean_rank": 11.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "순두부젤라또",
+      "slug": "순두부젤라또-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 11.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "초당장칼국수 강릉초당본점",
+      "slug": "초당장칼국수-강릉초당본점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "감자적본부",
+      "slug": "감자적본부-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하서주미역",
+      "slug": "하서주미역-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "너울주막",
+      "slug": "너울주막-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251110)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시코우",
+      "slug": "스시코우-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "다다",
+      "slug": "다다-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20250221)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "룽성",
+      "slug": "룽성-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "청이",
+      "slug": "청이-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250311)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "도향",
+      "slug": "도향-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "경포대송포횟집",
+      "slug": "경포대송포횟집-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "소나무집초당순두부",
+      "slug": "소나무집초당순두부-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250529)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "서당골 산채",
+      "slug": "서당골-산채-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "썬한식 정동진 본점",
+      "slug": "썬한식-정동진-본점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "아날로그 소사이어티",
+      "slug": "아날로그-소사이어티-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이츠모라멘",
+      "slug": "이츠모라멘-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "메시지56",
+      "slug": "메시지56-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시심",
+      "slug": "스시심-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "홍가홍",
+      "slug": "홍가홍-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하월당",
+      "slug": "하월당-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하오샹 중식뷔페",
+      "slug": "하오샹-중식뷔페-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉꼬막집 독도네본점",
+      "slug": "강릉꼬막집-독도네본점-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251110)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "차현희순두부본가",
+      "slug": "차현희순두부본가-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "청기와한정식",
+      "slug": "청기와한정식-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉불고기 초당점",
+      "slug": "강릉불고기-초당점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "브로콜리모던키친",
+      "slug": "브로콜리모던키친-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "블루키친레스토랑",
+      "slug": "블루키친레스토랑-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260121)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "신짬",
+      "slug": "신짬-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261001)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "원조강릉교동반점 본점",
+      "slug": "원조강릉교동반점-본점-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "몽림",
+      "slug": "몽림-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20250605)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이만구 교동짬뽕 본점",
+      "slug": "이만구-교동짬뽕-본점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "고선생 생선구이 강릉본점",
+      "slug": "고선생-생선구이-강릉본점-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉현대장칼국수 본점",
+      "slug": "강릉현대장칼국수-본점-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "나온",
+      "slug": "나온-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "큰기와집",
+      "slug": "큰기와집-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "토담쌈밥",
+      "slug": "토담쌈밥-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "리틀다이너",
+      "slug": "리틀다이너-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "루웰 스테이크하우스",
+      "slug": "루웰-스테이크하우스-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "두에시스",
+      "slug": "두에시스-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "그린볼",
+      "slug": "그린볼-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "테이블101",
+      "slug": "테이블101-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "코코나무",
+      "slug": "코코나무-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "목화반점",
+      "slug": "목화반점-gangneung",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "차이나무",
+      "slug": "차이나무-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "초당훈이순두부짬뽕",
+      "slug": "초당훈이순두부짬뽕-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "해성횟집",
+      "slug": "해성횟집-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오죽헌소갈비찜",
+      "slug": "오죽헌소갈비찜-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "감자적본부 강릉본점",
+      "slug": "감자적본부-강릉본점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "늘푸른쌈집",
+      "slug": "늘푸른쌈집-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "피앤비코",
+      "slug": "피앤비코-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주양식당",
+      "slug": "진주양식당-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "건도리횟집&이자카야",
+      "slug": "건도리횟집-이자카야-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "마카",
+      "slug": "마카-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250624)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시요이",
+      "slug": "스시요이-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시 츠키요와 신라모노그램 강릉",
+      "slug": "스시-츠키요와-신라모노그램-강릉-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "짬뽕1번지",
+      "slug": "짬뽕1번지-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉반점",
+      "slug": "강릉반점-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "행복반점",
+      "slug": "행복반점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉짬뽕순두부 동화가든",
+      "slug": "강릉짬뽕순두부-동화가든-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261125)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이모네생선찜",
+      "slug": "이모네생선찜-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "해미가",
+      "slug": "해미가-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉전복영양솥밥",
+      "slug": "강릉전복영양솥밥-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "온정당",
+      "slug": "온정당-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "행벅수제버거",
+      "slug": "행벅수제버거-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "경포대횟집 만야수산",
+      "slug": "경포대횟집-만야수산-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "케모노",
+      "slug": "케모노-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "파도이자카야 강릉본점",
+      "slug": "파도이자카야-강릉본점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20260112)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "궁짬뽕전골",
+      "slug": "궁짬뽕전골-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉궁짬뽕",
+      "slug": "강릉궁짬뽕-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "불개미식당",
+      "slug": "불개미식당-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "유성상회 강릉중앙시장 본점",
+      "slug": "유성상회-강릉중앙시장-본점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "품바감자탕국밥 본점",
+      "slug": "품바감자탕국밥-본점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "연곡꾹저구탕",
+      "slug": "연곡꾹저구탕-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "포남사골옹심이",
+      "slug": "포남사골옹심이-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "정화식당",
+      "slug": "정화식당-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2025-05-16",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 강남구 강남대로114길 18, 지상1층 102호 (논현동)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "강보리밥",
+      "slug": "강보리밥-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "피셔맨웍스",
+      "slug": "피셔맨웍스-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "언더더씨",
+      "slug": "언더더씨-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "해송횟집",
+      "slug": "해송횟집-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "사라",
+      "slug": "사라-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261106)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉어가",
+      "slug": "강릉어가-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이자카야 히코",
+      "slug": "이자카야-히코-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "중화짬뽕빵",
+      "slug": "중화짬뽕빵-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "고성생선찜",
+      "slug": "고성생선찜-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "육영탕수육 강릉점",
+      "slug": "육영탕수육-강릉점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "황정숙막국수",
+      "slug": "황정숙막국수-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251110)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "병산감자옹심이",
+      "slug": "병산감자옹심이-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오복다이닝",
+      "slug": "오복다이닝-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "톰스비스트로 강릉점",
+      "slug": "톰스비스트로-강릉점-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "OODD",
+      "slug": "oodd-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "갓포 츠키요와",
+      "slug": "갓포-츠키요와-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "유메모리 테짱",
+      "slug": "유메모리-테짱-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "사계절탕수육",
+      "slug": "사계절탕수육-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "성남시내 닭강정",
+      "slug": "성남시내-닭강정-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "민속옹심이막국수",
+      "slug": "민속옹심이막국수-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251110)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "회산막국수",
+      "slug": "회산막국수-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260609)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "송정용짬뽕",
+      "slug": "송정용짬뽕-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "가람집옹심이",
+      "slug": "가람집옹심이-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "테라로사 커피공장",
+      "slug": "테라로사-커피공장-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "고씨네동해막국수&순두부 강릉본점",
+      "slug": "고씨네동해막국수-순두부-강릉본점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오무라안 강릉점",
+      "slug": "오무라안-강릉점-gangneung",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이자카야토라 강릉교동점",
+      "slug": "이자카야토라-강릉교동점-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "안목반점",
+      "slug": "안목반점-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉홍짬뽕",
+      "slug": "강릉홍짬뽕-gangneung",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "테이블링",
+      "slug": "테이블링-gangneung",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "주문진신짬뽕",
+      "slug": "주문진신짬뽕-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261001)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "남경막국수",
+      "slug": "남경막국수-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 13.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251110)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "다해마을",
+      "slug": "다해마을-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 13.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "mymy(마이마이)",
+      "slug": "mymy-마이마이-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 14.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "강릉풍년갈비",
+      "slug": "강릉풍년갈비-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 14.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진미식당",
+      "slug": "진미식당-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 15.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20261217)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "bad",
+          "detail": "폐업 · 폐업일 2025-11-04",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 마포구 홍익로3길 15 (서교동)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "월화김치말이삼겹살",
+      "slug": "월화김치말이삼겹살-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 16.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "필경재",
+      "slug": "필경재-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 16.0,
+      "score": 85,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 강남구 광평로 205 (수서동)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "삼초전",
+      "slug": "삼초전-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 17.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "산마을",
+      "slug": "산마을-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 17.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "시만차",
+      "slug": "시만차-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 18.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "시만향",
+      "slug": "시만향-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 19.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "순두부젤라또 2호점",
+      "slug": "순두부젤라또-2호점-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 20.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "원조초당순두부",
+      "slug": "원조초당순두부-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 21.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "원인숙고성생선찜",
+      "slug": "원인숙고성생선찜-gangneung",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 22.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    }
+  ]
+}

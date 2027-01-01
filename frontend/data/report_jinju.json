@@ -1,0 +1,5722 @@
+{
+  "region_slug": "jinju",
+  "region_name_ko": "진주시",
+  "updated_at": "2027-01-01T13:37:17+09:00",
+  "label": "live",
+  "count": 155,
+  "source_counts": {
+    "mfds_i2630": 2433,
+    "mfds_c004": 47658,
+    "localdata": 340
+  },
+  "restaurants": [
+    {
+      "name": "천황식당",
+      "slug": "천황식당-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna",
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 7,
+      "mean_rank": 1.86,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 7번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna",
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "양식당 오브",
+      "slug": "양식당-오브-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 7,
+      "mean_rank": 2.71,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "6개 AI 모델 · 7번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "료시",
+      "slug": "료시-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 5,
+      "mean_rank": 3.4,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "5개 AI 모델 · 5번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "제일식당",
+      "slug": "제일식당-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 5,
+      "mean_rank": 4.2,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 5번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260210)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "고구려",
+      "slug": "고구려-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 4,
+      "mean_rank": 3.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20260623)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하연옥",
+      "slug": "하연옥-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 3.25,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "플레이트앤쉐어",
+      "slug": "플레이트앤쉐어-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 3.75,
+      "score": 40,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 4번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20261123)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "연해주",
+      "slug": "연해주-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 4,
+      "mean_rank": 3.75,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "포에틱시너리",
+      "slug": "포에틱시너리-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 4,
+      "mean_rank": 4.25,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "살롱 드 인사",
+      "slug": "살롱-드-인사-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 4,
+      "mean_rank": 4.75,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "4개 AI 모델 · 4번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "산청각",
+      "slug": "산청각-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 2.33,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "시오일식",
+      "slug": "시오일식-jinju",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 2.33,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "황포냉면",
+      "slug": "황포냉면-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 3,
+      "mean_rank": 3.33,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 3번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "송화한정식",
+      "slug": "송화한정식-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 3.33,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동경일식",
+      "slug": "동경일식-jinju",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 3.67,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "3개 AI 모델 · 3번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "처프트",
+      "slug": "처프트-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 3번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "천수식당",
+      "slug": "천수식당-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "토리동",
+      "slug": "토리동-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 6.33,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 3번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "산청흑돼지",
+      "slug": "산청흑돼지-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 3,
+      "mean_rank": 7.33,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 3번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "북경장",
+      "slug": "북경장-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하연옥 본점",
+      "slug": "하연옥-본점-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "금채",
+      "slug": "금채-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 2,
+      "mean_rank": 2.5,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250109)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "궁일식&참치",
+      "slug": "궁일식-참치-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "고메",
+      "slug": "고메-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.0,
+      "score": 100,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 강남구 테헤란로1길 26, 지상2층 (역삼동)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "이차이",
+      "slug": "이차이-jinju",
+      "ai_models": [
+        "openai/gpt-6-luna",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 3.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "openai/gpt-6-luna",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "펄디스트릭 진주하대동본점",
+      "slug": "펄디스트릭-진주하대동본점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "송기원 진주냉면",
+      "slug": "송기원-진주냉면-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "북경장 진주점",
+      "slug": "북경장-진주점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "락영루",
+      "slug": "락영루-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "이가용짬뽕",
+      "slug": "이가용짬뽕-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-mode",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주냉면 산홍",
+      "slug": "진주냉면-산홍-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "두레숯불갈비 진주본점",
+      "slug": "두레숯불갈비-진주본점-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 4.5,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "코지하우스 서진주직영점",
+      "slug": "코지하우스-서진주직영점-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite",
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite",
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260729)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "송기원진주냉면 본점",
+      "slug": "송기원진주냉면-본점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "어담 일식",
+      "slug": "어담-일식-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 2,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주헛제사밥",
+      "slug": "진주헛제사밥-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 2,
+      "mean_rank": 6.5,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "충빈",
+      "slug": "충빈-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 2,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "설야 진주전통비빔밥",
+      "slug": "설야-진주전통비빔밥-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 2,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "수복빵집",
+      "slug": "수복빵집-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5",
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 2,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "2개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5",
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주은성게장",
+      "slug": "진주은성게장-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 2,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시하루",
+      "slug": "스시하루-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 2,
+      "mean_rank": 11.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 2번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 2
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "펄디스트릭",
+      "slug": "펄디스트릭-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "도비치아 진주혁신도시점",
+      "slug": "도비치아-진주혁신도시점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "솥미온",
+      "slug": "솥미온-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시노이에",
+      "slug": "스시노이에-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "상하이객잔",
+      "slug": "상하이객잔-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "성진관",
+      "slug": "성진관-jinju",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "경대반점 진주경상대본점",
+      "slug": "경대반점-진주경상대본점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 1.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "비스트로092",
+      "slug": "비스트로092-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "도비치아",
+      "slug": "도비치아-jinju",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하주옥",
+      "slug": "하주옥-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오동나무집",
+      "slug": "오동나무집-jinju",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주하녹집 (혁신도시 본점)",
+      "slug": "진주하녹집-혁신도시-본점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "옛날보리밥",
+      "slug": "옛날보리밥-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250730)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "톤톤",
+      "slug": "톤톤-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "7080손짜장짬뽕",
+      "slug": "7080손짜장짬뽕-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "충무관",
+      "slug": "충무관-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오도반점",
+      "slug": "오도반점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "푸푸",
+      "slug": "푸푸-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 2.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "루치아",
+      "slug": "루치아-jinju",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "양식대장",
+      "slug": "양식대장-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "송기원",
+      "slug": "송기원-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "더하우스갑을",
+      "slug": "더하우스갑을-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주성 소문",
+      "slug": "진주성-소문-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "미소부엌 진주하대본점",
+      "slug": "미소부엌-진주하대본점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "정촌짬뽕",
+      "slug": "정촌짬뽕-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "황제관",
+      "slug": "황제관-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 3.0,
+      "score": 40,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20261116)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "데져트뷰",
+      "slug": "데져트뷰-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "뽁식당 (진주점)",
+      "slug": "뽁식당-진주점-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "마론테라스",
+      "slug": "마론테라스-jinju",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "노드",
+      "slug": "노드-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주냉면산홍 (본점)",
+      "slug": "진주냉면산홍-본점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "덕수파스타 진주혁신",
+      "slug": "덕수파스타-진주혁신-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20260801)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "박가시락국밥",
+      "slug": "박가시락국밥-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "소나무집",
+      "slug": "소나무집-jinju",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250529)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "한정식아리랑",
+      "slug": "한정식아리랑-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260121)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시아루",
+      "slug": "스시아루-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "쿄우라멘",
+      "slug": "쿄우라멘-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주초밥",
+      "slug": "진주초밥-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "화영루",
+      "slug": "화영루-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "루미",
+      "slug": "루미-jinju",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260508)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "한주반점",
+      "slug": "한주반점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 4.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "멘탈 비히클",
+      "slug": "멘탈-비히클-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "남매식당",
+      "slug": "남매식당-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "단초식당",
+      "slug": "단초식당-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "노소",
+      "slug": "노소-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20251121)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "대봉담",
+      "slug": "대봉담-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주물회",
+      "slug": "진주물회-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260609)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "춘남식당",
+      "slug": "춘남식당-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "한솔보리밥 왕소금구이 전문점",
+      "slug": "한솔보리밥-왕소금구이-전문점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "스시쿄우다이",
+      "slug": "스시쿄우다이-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "쿄오모덮밥",
+      "slug": "쿄오모덮밥-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "청년반점",
+      "slug": "청년반점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "미향루",
+      "slug": "미향루-jinju",
+      "ai_models": [
+        "openai/gpt-6-luna"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "openai/gpt-6-luna"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "대룡중식당",
+      "slug": "대룡중식당-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오복당 진주평거점",
+      "slug": "오복당-진주평거점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 5.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "더써클 다이닝앤바",
+      "slug": "더써클-다이닝앤바-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "대성가든",
+      "slug": "대성가든-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "우리동네 한식대장",
+      "slug": "우리동네-한식대장-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20250528)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "타카이 혁신점",
+      "slug": "타카이-혁신점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주사누끼",
+      "slug": "진주사누끼-jinju",
+      "ai_models": [
+        "serpapi/google-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/google-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "타카이 진주혁신도시점",
+      "slug": "타카이-진주혁신도시점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "유우키 진주혁신도시점",
+      "slug": "유우키-진주혁신도시점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "만홍반점 경남진주혁신도시점",
+      "slug": "만홍반점-경남진주혁신도시점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "사해방",
+      "slug": "사해방-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 6.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "리프",
+      "slug": "리프-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 75,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260129)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 강남구 테헤란로87길 58, 컨벤션별관 지하2층 2A05호 (삼성동)",
+          "business_type": "외국음식전문점(인도,태국등)"
+        }
+      }
+    },
+    {
+      "name": "단초 진주점",
+      "slug": "단초-진주점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "경호강어탕",
+      "slug": "경호강어탕-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "땡초김밥 본점",
+      "slug": "땡초김밥-본점-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주고향밥상",
+      "slug": "진주고향밥상-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "동경마루",
+      "slug": "동경마루-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "샤오바오 진주혁신도시점",
+      "slug": "샤오바오-진주혁신도시점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 7.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "오름 진주칠암본점",
+      "slug": "오름-진주칠암본점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "부뇰 평거점",
+      "slug": "부뇰-평거점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "유정장어",
+      "slug": "유정장어-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진주오리샤브 호박오리 평거점",
+      "slug": "진주오리샤브-호박오리-평거점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "어석정 진주초전본점",
+      "slug": "어석정-진주초전본점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "연림관",
+      "slug": "연림관-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261002)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "촉석회관",
+      "slug": "촉석회관-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260609)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "소평",
+      "slug": "소평-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 8.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "코지하우스 진주경상대점",
+      "slug": "코지하우스-진주경상대점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260729)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "비스트로한정 진주점",
+      "slug": "비스트로한정-진주점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "안의갈비탕",
+      "slug": "안의갈비탕-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "안의갈비찜",
+      "slug": "안의갈비찜-jinju",
+      "ai_models": [
+        "google/gemini-3.5-flash-lite"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "google/gemini-3.5-flash-lite"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "청춘밥상",
+      "slug": "청춘밥상-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20260305)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "샤브20 진주점",
+      "slug": "샤브20-진주점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "우미초밥",
+      "slug": "우미초밥-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "비금",
+      "slug": "비금-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250109)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "야래향 초전점",
+      "slug": "야래향-초전점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 9.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "매료식당",
+      "slug": "매료식당-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "실버스푼",
+      "slug": "실버스푼-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "중앙국수",
+      "slug": "중앙국수-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "향원한우옥수숯불갈비",
+      "slug": "향원한우옥수숯불갈비-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250627)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "히요리당",
+      "slug": "히요리당-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "루",
+      "slug": "루-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 75,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250711)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 강남구 도산대로 211 (신사동)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "고구려 칠암본점",
+      "slug": "고구려-칠암본점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-mode"
+      ],
+      "ai_count": 1,
+      "mean_rank": 10.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-mode"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20260623)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "프레드피자 서진주점",
+      "slug": "프레드피자-서진주점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "아오라",
+      "slug": "아오라-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "엉뚱한 수제돈까스",
+      "slug": "엉뚱한-수제돈까스-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "대구짬뽕",
+      "slug": "대구짬뽕-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 11.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "무진장",
+      "slug": "무진장-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "신비꼬마김밥",
+      "slug": "신비꼬마김밥-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "한마음정육식당 진주혁신도시점",
+      "slug": "한마음정육식당-진주혁신도시점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 85,
+      "grade": "GREEN",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "ok",
+          "detail": "영업/정상",
+          "source": "행안부 LOCALDATA",
+          "address": "서울특별시 마포구 백범로31길 7, 근린생활시설(획지1)동 1층 112호 (공덕동, 공덕SK리더스뷰)",
+          "business_type": "한식"
+        }
+      }
+    },
+    {
+      "name": "메이지",
+      "slug": "메이지-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "촌놈의짬뽕 본점",
+      "slug": "촌놈의짬뽕-본점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 12.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "까사데아미고 경상국립대점",
+      "slug": "까사데아미고-경상국립대점-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 13.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "홈리스타코",
+      "slug": "홈리스타코-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 13.0,
+      "score": 40,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "warn",
+          "detail": "영업정지 (20260801)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "7곡제면소",
+      "slug": "7곡제면소-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 13.0,
+      "score": 70,
+      "grade": "YELLOW",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (정상)",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "김씨네라멘트럭",
+      "slug": "김씨네라멘트럭-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 13.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20250611)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "우리동네작은이태리",
+      "slug": "우리동네작은이태리-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 14.0,
+      "score": 30,
+      "grade": "RED",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업허가·등록취소 (20250528)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "민속33갈비",
+      "slug": "민속33갈비-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 14.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하루",
+      "slug": "하루-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 14.0,
+      "score": 45,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "ok_low",
+          "detail": "위생등급 '적합' (폐업(자진))",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "bad",
+          "detail": "영업소폐쇄 (20261204)",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "브라운하우스",
+      "slug": "브라운하우스-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 15.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "진양호짬뽕 본점",
+      "slug": "진양호짬뽕-본점-jinju",
+      "ai_models": [
+        "serpapi/naver-ai-overview"
+      ],
+      "ai_count": 1,
+      "mean_rank": 15.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "serpapi/naver-ai-overview"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    },
+    {
+      "name": "하동보리밥",
+      "slug": "하동보리밥-jinju",
+      "ai_models": [
+        "anthropic/claude-haiku-5.5"
+      ],
+      "ai_count": 1,
+      "mean_rank": 15.0,
+      "score": 55,
+      "grade": "ORANGE",
+      "sections": {
+        "ai": {
+          "status": "info",
+          "detail": "1개 AI 모델 · 1번 언급",
+          "models": [
+            "anthropic/claude-haiku-5.5"
+          ],
+          "question_count": 1
+        },
+        "hygiene": {
+          "status": "unknown",
+          "detail": "위생등급 미지정",
+          "source": "식약처 C004"
+        },
+        "sanction": {
+          "status": "ok",
+          "detail": "공개 중인 처분 기록 없음",
+          "source": "식약처 I2630"
+        },
+        "status": {
+          "status": "unknown",
+          "detail": "LOCALDATA 매칭 실패 (인허가 정보 확인 불가)",
+          "source": "행안부 LOCALDATA"
+        }
+      }
+    }
+  ]
+}

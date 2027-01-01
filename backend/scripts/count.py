@@ -1095,7 +1095,90 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
         grand_verified += v
         per_region_stats[slug] = {"total": len(rs), "ghost": g, "verified": v}
 
+    # 서울·경기 같이 sido-level 측정 없는 광역은 시군구 리포트 합쳐 가상 '전체' 만듦
+    virtual_sido_groups = {
+        "seoul-all": {
+            "name_ko": "서울 전체",
+            "match": lambda s: s.startswith("seoul-") and s != "seoul-all",
+        },
+        "gg-all": {
+            "name_ko": "경기 전체",
+            "match": lambda s: s.startswith("gg-") and s != "gg-all",
+        },
+    }
+    virtual_slugs = []
+    for vslug, meta in virtual_sido_groups.items():
+        child_slugs = [s for s in region_slugs if meta["match"](s)]
+        if not child_slugs:
+            continue
+        # 중복 제거 (이름 기준) + ai_count 합산
+        merged: dict[str, dict] = {}
+        for cs in child_slugs:
+            cp = FRONTEND_DATA / f"report_{cs}.json"
+            if not cp.exists():
+                continue
+            cr = json.loads(cp.read_text(encoding="utf-8"))
+            for x in cr.get("restaurants", []):
+                key = (x.get("name") or "").strip()
+                if not key:
+                    continue
+                if key in merged:
+                    # 여러 구에서 언급된 체인 — ai_count 합산
+                    merged[key]["ai_count"] = merged[key].get("ai_count", 0) + x.get("ai_count", 0)
+                    merged[key]["ai_models"] = sorted(set(merged[key].get("ai_models", [])) | set(x.get("ai_models", [])))
+                else:
+                    merged[key] = dict(x)
+        all_list = list(merged.values())
+        all_list.sort(key=lambda r: (-(r.get("ai_count") or 0), r.get("mean_rank") or 999))
+        vg = sum(1 for x in all_list if x.get("sections", {}).get("status", {}).get("status") == "bad")
+        vv = sum(1 for x in all_list if (x.get("sections", {}).get("hygiene", {}).get("status", "") or "").startswith("ok"))
+        vout = {
+            "region_slug": vslug,
+            "region_name_ko": meta["name_ko"],
+            "updated_at": now_iso,
+            "label": label,
+            "count": len(all_list),
+            "source_counts": {
+                "mfds_i2630": len(i2630),
+                "mfds_c004": len(c004),
+                "localdata": len(localdata),
+            },
+            "restaurants": all_list,
+            "virtual_sido": True,
+            "child_regions": child_slugs,
+        }
+        (FRONTEND_DATA / f"report_{vslug}.json").write_text(
+            json.dumps(vout, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        per_region_stats[vslug] = {"total": len(all_list), "ghost": vg, "verified": vv}
+        virtual_slugs.append((vslug, meta["name_ko"]))
+        print(f"  [가상] {vslug} ({meta['name_ko']}): {len(all_list)}곳 합산 | 유령 {vg} | 위생등급 {vv}")
+
+    # 원래 region_slugs 앞에 virtual_slugs 를 해당 시도 그룹 앞에 삽입 — 프론트가 alphabet 정렬 하니 그냥 concat
+    region_slugs_for_index = tuple(list(region_slugs) + [s for s, _ in virtual_slugs])
+
     # 전체 인덱스 (프론트 '지역 선택' 화면용)
+    region_entries = [
+        {
+            "slug": slug,
+            "name_ko": genrank["regions"].get(slug, {}).get("name_ko", slug),
+            "report_file": f"report_{slug}.json",
+            "search_file": f"search_{slug}.json",
+            "stats": per_region_stats.get(slug, {}),
+        }
+        for slug in region_slugs
+    ]
+    # 가상 sido (seoul-all, gg-all) 추가 — 검색 인덱스는 없음
+    for vslug, vname in virtual_slugs:
+        region_entries.append({
+            "slug": vslug,
+            "name_ko": vname,
+            "report_file": f"report_{vslug}.json",
+            "search_file": None,
+            "stats": per_region_stats.get(vslug, {}),
+            "virtual_sido": True,
+        })
+
     index_out = {
         "updated_at": now_iso,
         "totals": {
@@ -1104,16 +1187,7 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
             "ghost_restaurants": grand_ghost,
             "verified_hygiene": grand_verified,
         },
-        "regions": [
-            {
-                "slug": slug,
-                "name_ko": genrank["regions"].get(slug, {}).get("name_ko", slug),
-                "report_file": f"report_{slug}.json",
-                "search_file": f"search_{slug}.json",
-                "stats": per_region_stats.get(slug, {}),
-            }
-            for slug in region_slugs
-        ],
+        "regions": region_entries,
     }
     (FRONTEND_DATA / "index.json").write_text(
         json.dumps(index_out, ensure_ascii=False, indent=2), encoding="utf-8"

@@ -818,7 +818,7 @@
 
     <div class="tabs" role="tablist">
       <button class="tab active" onclick="switchTab('list')" role="tab">🤖 AI 추천 검색 <span class="tab-badge" id="tab-ai-badge">0</span></button>
-      <button class="tab" onclick="switchTab('search')" role="tab">🔎 동네 검색 <span class="tab-badge" id="tab-search-badge">0</span></button>
+      <button class="tab" onclick="switchTab('search')" role="tab">🔎 동네 식당 검색 <span class="tab-badge" id="tab-search-badge">0</span></button>
     </div>
 
     <div class="section-title">
@@ -853,7 +853,7 @@
 
     <div class="tabs" role="tablist">
       <button class="tab" onclick="switchTab('list')" role="tab">🤖 AI 추천 검색 <span class="tab-badge" id="tab-ai-badge2">0</span></button>
-      <button class="tab active" onclick="switchTab('search')" role="tab">🔎 동네 검색 <span class="tab-badge" id="tab-search-badge2">0</span></button>
+      <button class="tab active" onclick="switchTab('search')" role="tab">🔎 동네 식당 검색 <span class="tab-badge" id="tab-search-badge2">0</span></button>
     </div>
 
     <div class="section-title">
@@ -884,7 +884,7 @@
 
   <!-- ========== 리포트 ========== -->
   <section id="view-report" class="view hide">
-    <div class="back-row"><button class="ghost" onclick="goList()">← 리스트로</button></div>
+    <div class="back-row"><button class="ghost" onclick="goBack()">← 뒤로</button></div>
 
     <div class="rpt-top">
       <div class="rest-name" id="rpt-name"></div>
@@ -923,7 +923,7 @@
     </div>
 
     <div class="cta-row">
-      <button class="btn" onclick="goList()">🔁 리스트로</button>
+      <button class="btn" onclick="goBack()">← 리스트로 돌아가기</button>
       <button class="btn accent" onclick="saveShareCard()" id="share-btn">📤 저장·공유</button>
     </div>
 
@@ -1192,6 +1192,11 @@ function switchTab(tab) {
   if (tab === "search") goSearch();
   else goList();
 }
+// 리포트에서 '뒤로' — 원래 있던 탭으로 복귀 (AI/동네 검색 중 마지막 본 쪽)
+function goBack() {
+  if (currentTab === "search") goSearch();
+  else goList();
+}
 
 async function goList() {
   if (!currentRegion) { alert("지역을 고르세요"); return; }
@@ -1305,8 +1310,8 @@ function renderSearch() {
       <div class="num">${s.count}</div><div class="lbl">위생등급 식당</div>
       <div class="chk">✓</div>
     </button>
-    <button class="stat verified${aiA}" onclick="setSearchFilter('ai')" title="위생등급 식당 중 AI 도 추천한 곳만 보기">
-      <div class="num">${aiCrossN}</div><div class="lbl">🤖 위생등급 × AI</div>
+    <button class="stat verified${aiA}" onclick="setSearchFilter('ai')" title="위생등급 받았고 AI 도 추천한 곳만 보기">
+      <div class="num">${aiCrossN}</div><div class="lbl">⭐ AI 도 추천</div>
       <div class="chk">✓</div>
     </button>
     <button class="stat ghost${sanA}" onclick="setSearchFilter('sanction')" title="처분 받은 곳만">
