@@ -1935,7 +1935,11 @@ function renderReport(r) {
       </div>
       <div class="detail">${buildSectionDetail(key, sec, r)}</div>
     `;
-    el.onclick = () => el.classList.toggle("expanded");
+    el.onclick = (event) => {
+      // 내부 링크·버튼 클릭 시 토글 방지 (링크 정상 동작)
+      if (event.target.closest("a, button")) return;
+      el.classList.toggle("expanded");
+    };
     box.appendChild(el);
   }
 
