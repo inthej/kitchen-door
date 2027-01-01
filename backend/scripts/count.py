@@ -593,7 +593,10 @@ def fetch_localdata(date: str, label: str, region_slugs: tuple[str, ...]) -> lis
     total_lookups = sum(len(s) for s in region_to_names.values())
     print(f"[LOCALDATA] 총 {total_lookups} 회 호출 예정 (일일 한도 {LOCALDATA_DAILY_LIMIT})")
     if total_lookups > LOCALDATA_DAILY_LIMIT:
-        sys.exit("일일 한도 초과 예상 — 지역 수를 줄이세요.")
+        print(
+            f"[LOCALDATA] ⚠️  한도 초과 예상 — 오늘 한도만큼만 수집하고 중단 "
+            f"(나머지는 내일 KST 자정 리셋 후 재실행). 매칭 안 된 지역은 LOCALDATA 없이 리포트 생성됨."
+        )
 
     # ThreadPoolExecutor 로 병렬 호출 (10 concurrent)
     from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -604,7 +607,36 @@ def fetch_localdata(date: str, label: str, region_slugs: tuple[str, ...]) -> lis
         for name in sorted(names):
             jobs.append((region_slug, code, name))
 
+    # 한도 초과 예상 시 오늘 쿼터 내에서만 처리. jobs 자르기.
+    # 단, 기존 localdata 파일이 있으면 그 파일의 식당들은 skip (이미 수집됨)
+    already_seen = set()
+    old_ld_path = DATA / f"localdata_{label}_{date}.json"
+    if old_ld_path.exists():
+        try:
+            old_ld = json.loads(old_ld_path.read_text(encoding="utf-8"))
+            for row in old_ld:
+                ai_nm = row.get("_ai_name")
+                rg = row.get("_region_slug")
+                if ai_nm and rg:
+                    already_seen.add((rg, ai_nm))
+            print(f"[LOCALDATA] 기존 파일에 {len(already_seen)} 항목 수집됨 — 재조회 skip")
+        except Exception:
+            pass
+
+    jobs = [j for j in jobs if (j[0], j[2]) not in already_seen]
+    if len(jobs) > LOCALDATA_DAILY_LIMIT:
+        # 오늘 쿼터만큼만
+        jobs = jobs[:LOCALDATA_DAILY_LIMIT]
+        print(f"[LOCALDATA] 실제 호출 {len(jobs)} 회 (한도 내 컷)")
+
     all_rows: list[dict] = []
+    # 기존 파일 내용도 합쳐서 보존
+    if old_ld_path.exists():
+        try:
+            all_rows = json.loads(old_ld_path.read_text(encoding="utf-8"))
+        except Exception:
+            all_rows = []
+
     call_count = 0
     t0 = time.time()
     with httpx.Client() as client:

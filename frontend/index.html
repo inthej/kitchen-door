@@ -311,6 +311,15 @@
     width: 6px; height: 6px; border-radius: 50%; background: var(--bad);
     box-shadow: 0 0 0 2px var(--card);
   }
+  /* sido-level "전체" 칩 */
+  .region-chip.sido {
+    background: var(--ink); color: #fff; border-color: var(--ink);
+  }
+  .region-chip.sido .meta { color: rgba(255,255,255,0.7); }
+  .region-chip.sido.active {
+    background: var(--accent); color: #fff; border-color: var(--accent);
+  }
+  .region-chip.sido.active .meta { color: rgba(255,255,255,0.85); }
 
   .region-summary {
     margin-top: 14px; padding: 12px 14px;
@@ -1072,18 +1081,33 @@ function renderCityBar() {
   }
 }
 
+// sido-level slug 인지 (하이픈 없는 단일 광역시 slug)
+function isSidoSlug(slug) {
+  return ["busan","daegu","incheon","gwangju","daejeon","ulsan","sejong","jeju"].includes(slug);
+}
+
 function renderRegionGrid() {
   const grid = document.getElementById("region-grid");
   grid.innerHTML = "";
-  const filtered = regionsIndex.regions.filter(r => cityKeyOfSlug(r.slug) === currentCity);
+  let filtered = regionsIndex.regions.filter(r => cityKeyOfSlug(r.slug) === currentCity);
+  // sido 레벨을 맨 앞으로 + '전체' 로 라벨
+  filtered = filtered.sort((a, b) => {
+    const as = isSidoSlug(a.slug) ? 0 : 1;
+    const bs = isSidoSlug(b.slug) ? 0 : 1;
+    if (as !== bs) return as - bs;
+    return (a.name_ko || "").localeCompare(b.name_ko || "");
+  });
   // 현재 선택 지역이 이 시도에 없으면 첫 지역으로 리셋
   if (!currentRegion || cityKeyOfSlug(currentRegion.slug) !== currentCity) {
     currentRegion = filtered[0] || null;
   }
   for (const r of filtered) {
     const el = document.createElement("button");
-    el.className = "region-chip" + (currentRegion?.slug === r.slug ? " active" : "");
-    el.innerHTML = `${guCountyName(r)}<span class="meta">${prettyRegionHint(r.slug)}</span>`;
+    const isSido = isSidoSlug(r.slug);
+    el.className = "region-chip" + (currentRegion?.slug === r.slug ? " active" : "") + (isSido ? " sido" : "");
+    const label = isSido ? "전체" : guCountyName(r);
+    const hint = isSido ? `${cityOfSlug(r.slug).name} 광역` : prettyRegionHint(r.slug);
+    el.innerHTML = `${label}<span class="meta">${hint}</span>`;
     el.onclick = () => {
       currentRegion = r;
       document.querySelectorAll(".region-chip").forEach(c => c.classList.remove("active"));
