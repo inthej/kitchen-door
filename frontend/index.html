@@ -530,7 +530,64 @@
     100% { transform: perspective(600px) rotateY(-110deg); }
   }
 
+  /* 페이지 전환 · 리스트 stagger */
+  .view {
+    animation: viewIn 0.32s cubic-bezier(.4,0,.2,1);
+  }
+  @keyframes viewIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+  .rest {
+    animation: restIn 0.36s cubic-bezier(.4,0,.2,1) backwards;
+  }
+  .rest:nth-child(1) { animation-delay: 20ms; }
+  .rest:nth-child(2) { animation-delay: 60ms; }
+  .rest:nth-child(3) { animation-delay: 100ms; }
+  .rest:nth-child(4) { animation-delay: 140ms; }
+  .rest:nth-child(5) { animation-delay: 180ms; }
+  .rest:nth-child(6) { animation-delay: 220ms; }
+  .rest:nth-child(7) { animation-delay: 260ms; }
+  .rest:nth-child(8) { animation-delay: 300ms; }
+  .rest:nth-child(n+9) { animation-delay: 340ms; }
+  @keyframes restIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+  .sec {
+    animation: secIn 0.35s cubic-bezier(.4,0,.2,1) backwards;
+  }
+  .sec:nth-child(1) { animation-delay: 100ms; }
+  .sec:nth-child(2) { animation-delay: 180ms; }
+  .sec:nth-child(3) { animation-delay: 260ms; }
+  .sec:nth-child(4) { animation-delay: 340ms; }
+  @keyframes secIn {
+    from { opacity: 0; transform: translateX(-8px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  /* 유령 식당 경고 펄스 */
+  .rest.is-bad .no::after {
+    content: ""; position: absolute; inset: -3px;
+    border: 2px solid var(--bad); border-radius: 14px;
+    animation: ghostPulse 2s ease-in-out infinite;
+    pointer-events: none;
+  }
+  .rest.is-bad .no { position: relative; }
+  @keyframes ghostPulse {
+    0%, 100% { opacity: 0; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.06); }
+  }
+
   .hide { display: none !important; }
+
+  /* 저모션 환경 배려 */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
 </style>
 </head>
 <body>
@@ -907,14 +964,16 @@ function renderReport(r) {
   const addr = r.sections.status?.address || "";
   document.getElementById("rpt-addr").textContent = addr;
 
-  // 점수 링
+  // 점수 링 (카운트업 애니메이션)
   const ring = document.getElementById("score-ring");
   ring.innerHTML = buildScoreSvg(r.score) + `
     <div class="label">
-      <div class="num">${r.score}</div>
+      <div class="num">0</div>
       <div class="max">/ 100 점</div>
       <div class="grade" style="background:${gradeBg(r.grade)};color:${gradeColor(r.grade)};">${gradeLabel(r.grade)}</div>
     </div>`;
+  // DOM 반영 후 애니메이션 시작
+  setTimeout(() => animateScore(r.score), 80);
 
   // AI 요약
   document.getElementById("ai-summary").innerHTML =
@@ -1034,14 +1093,59 @@ async function saveShareCard() {
 }
 
 function buildScoreSvg(score) {
-  const R = 62, C = 2 * Math.PI * R, len = (score / 100) * C;
-  const color = score >= 85 ? "var(--good)" : score >= 60 ? "#F59E0B" : "var(--bad)";
-  return `<svg width="140" height="140" viewBox="0 0 140 140">
-    <circle cx="70" cy="70" r="${R}" fill="none" stroke="var(--line)" stroke-width="10"/>
-    <circle cx="70" cy="70" r="${R}" fill="none" stroke="${color}" stroke-width="10"
+  const R = 64, C = 2 * Math.PI * R, len = (score / 100) * C;
+  const id = `g${Math.random().toString(36).slice(2, 7)}`;
+  const gradStops = score >= 85
+    ? [["#34D399", "#16A34A"]]
+    : score >= 60
+    ? [["#FBBF24", "#D97706"]]
+    : [["#F87171", "#DC2626"]];
+  return `<svg width="150" height="150" viewBox="0 0 150 150" style="transform:rotate(-90deg);">
+    <defs>
+      <linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="${gradStops[0][0]}"/>
+        <stop offset="100%" stop-color="${gradStops[0][1]}"/>
+      </linearGradient>
+      <filter id="${id}f" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur stdDeviation="2"/>
+      </filter>
+    </defs>
+    <!-- 배경 원 -->
+    <circle cx="75" cy="75" r="${R}" fill="none" stroke="var(--line)" stroke-width="10"/>
+    <!-- 블러 그림자 (색상 잔광) -->
+    <circle cx="75" cy="75" r="${R}" fill="none" stroke="url(#${id})" stroke-width="12"
             stroke-dasharray="${len} ${C}" stroke-linecap="round"
-            transform="rotate(-90 70 70)"/>
+            filter="url(#${id}f)" opacity="0.5" class="score-glow"/>
+    <!-- 본 진행률 링 -->
+    <circle cx="75" cy="75" r="${R}" fill="none" stroke="url(#${id})" stroke-width="10"
+            stroke-dasharray="0 ${C}" stroke-linecap="round" class="score-arc"
+            style="transition: stroke-dasharray 1.2s cubic-bezier(.4,0,.2,1);"/>
   </svg>`;
+}
+
+// 점수 카운트업 애니메이션
+function animateScore(target) {
+  const el = document.querySelector("#score-ring .num");
+  const arc = document.querySelector(".score-arc");
+  const glow = document.querySelector(".score-glow");
+  if (!el) return;
+  const R = 64, C = 2 * Math.PI * R;
+  const final = (target / 100) * C;
+  // Arc 채우기
+  requestAnimationFrame(() => {
+    if (arc) arc.setAttribute("stroke-dasharray", `${final} ${C}`);
+  });
+  // 숫자 카운트업
+  const start = performance.now();
+  const duration = 1100;
+  function step(now) {
+    const t = Math.min(1, (now - start) / duration);
+    const eased = 1 - Math.pow(1 - t, 3);
+    el.textContent = Math.round(target * eased);
+    if (t < 1) requestAnimationFrame(step);
+    else el.textContent = target;
+  }
+  requestAnimationFrame(step);
 }
 function gradeLabel(g) { return { GREEN:"안심·GREEN", YELLOW:"주의·YELLOW", ORANGE:"경계·ORANGE", RED:"위험·RED" }[g] || g; }
 function gradeBg(g) { return { GREEN:"#DCFCE7", YELLOW:"#FEF3C7", ORANGE:"#FED7AA", RED:"#FEE2E2" }[g] || "#F3F4F6"; }
