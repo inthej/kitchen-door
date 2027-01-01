@@ -676,9 +676,19 @@
     opacity: 0.9; font-size: 13px; margin-top: 6px; font-weight: 600;
   }
   .share-card .headline {
-    font-size: 24px; font-weight: 800; letter-spacing: -0.03em;
-    line-height: 1.22; margin-top: 18px;
+    font-size: 22px; font-weight: 800; letter-spacing: -0.03em;
+    line-height: 1.22; margin-top: 14px;
   }
+  .share-card .meta-row {
+    margin-top: 10px; display: flex; flex-direction: column; gap: 4px;
+    font-size: 12px; opacity: 0.95; font-weight: 600;
+  }
+  .share-card .meta-row .line {
+    display: flex; align-items: flex-start; gap: 5px;
+    letter-spacing: -0.01em;
+  }
+  .share-card .meta-row .ico { flex: 0 0 auto; }
+  .share-card .meta-row .txt { word-break: keep-all; line-height: 1.35; }
   .share-card .foot {
     font-size: 11px; opacity: 0.9;
     display: flex; justify-content: space-between; align-items: flex-end;
@@ -985,8 +995,9 @@
         </div>
         <div>
           <div class="headline" id="share-head"></div>
+          <div class="meta-row" id="share-meta"></div>
           <div class="foot">
-            <span>jubangmoon.app</span>
+            <span id="share-foot-left">jubangmoon.app</span>
             <span id="share-badge">🟢</span>
           </div>
         </div>
@@ -2014,6 +2025,31 @@ function renderReport(r) {
   else if (r.score >= 60) headline = "일단 알고 가세요";
   else headline = "⚠️ 확인하고 가세요";
   document.getElementById("share-head").innerHTML = `${r.name}<br/>${headline}`;
+
+  // 공유 카드 meta — 주소·AI 통계
+  const shareAddr = r.addr
+    || r.sections?.status?.address
+    || r.sections?.hygiene?.address
+    || r.sections?.sanction?.address
+    || "";
+  const modelsN = r.ai_models?.length || 0;
+  const mentionsN = r.ai_count || 0;
+  const metaLines = [];
+  if (shareAddr) metaLines.push(`<div class="line"><span class="ico">📍</span><span class="txt">${shareAddr}</span></div>`);
+  if (mentionsN > 0) {
+    const aiStat = modelsN > 0
+      ? `${modelsN}개 AI · ${mentionsN}번 언급`
+      : `AI ${mentionsN}번 언급`;
+    metaLines.push(`<div class="line"><span class="ico">🤖</span><span class="txt">${aiStat}</span></div>`);
+  }
+  document.getElementById("share-meta").innerHTML = metaLines.join("");
+
+  // footer 에 측정 날짜 표시 (보유 시)
+  const updatedAt = currentReport?.updated_at || "";
+  const dateStr = updatedAt ? updatedAt.slice(0, 10) : "";
+  document.getElementById("share-foot-left").textContent =
+    dateStr ? `jubangmoon.app · ${dateStr} 기준` : "jubangmoon.app";
+
   document.getElementById("share-badge").textContent =
     r.sections.status?.status === "bad" ? "💀" :
     r.score >= 85 ? "🟢" : r.score >= 60 ? "🟡" : r.score >= 40 ? "🟠" : "🔴";
