@@ -1573,7 +1573,15 @@ function show(id) {
   document.getElementById(id).classList.remove("hide");
   window.scrollTo({ top: 0, behavior: "instant" });
 }
-function goHome() { show("view-home"); setHash("/"); }
+function goHome() {
+  show("view-home");
+  setHash("/");
+  setMeta({
+    title: null,
+    description: "ChatGPT·Claude·Gemini가 추천한 맛집이 진짜인지 공공데이터(위생등급·처분·영업상태)로 X-레이. 이미 폐업한 유령 식당도 탐지.",
+    path: "/",
+  });
+}
 
 // ========== 해시 라우팅 ==========
 // 규칙:
@@ -1628,6 +1636,24 @@ async function routeFromHash() {
 }
 window.addEventListener("hashchange", () => routeFromHash());
 
+// 뷰 전환 시 title / description / canonical 동적 업데이트 (SEO)
+function setMeta({ title, description, path }) {
+  const fullTitle = title ? `${title} | 주방문` : "주방문 — AI 추천 식당 X-레이 리포트";
+  document.title = fullTitle;
+  const canonical = `https://kitchen-door.vercel.app/${path ? "#" + path : ""}`;
+  const set = (sel, attr, val) => {
+    const el = document.querySelector(sel);
+    if (el && val != null) el.setAttribute(attr, val);
+  };
+  set('meta[name="description"]', "content", description);
+  set('link[rel="canonical"]', "href", canonical);
+  set('meta[property="og:title"]', "content", fullTitle);
+  set('meta[property="og:description"]', "content", description);
+  set('meta[property="og:url"]', "content", canonical);
+  set('meta[name="twitter:title"]', "content", fullTitle);
+  set('meta[name="twitter:description"]', "content", description);
+}
+
 let currentTab = "list";
 function switchTab(tab) {
   currentTab = tab;
@@ -1645,6 +1671,12 @@ async function goList() {
   currentTab = "list";
   show("view-list");
   setHash(`/r/${encodeURIComponent(currentRegion.slug)}`);
+  const rn = currentRegion.name_ko || currentRegion.slug;
+  setMeta({
+    title: `${rn} AI 추천 맛집`,
+    description: `${rn}에서 ChatGPT·Claude·Gemini가 추천한 맛집들을 공공데이터(위생등급·행정처분·영업상태)로 검증한 리포트.`,
+    path: `/r/${currentRegion.slug}`,
+  });
   document.getElementById("list-title").textContent =
     `${regionFullName(currentRegion)} · AI 추천 맛집`;
   document.getElementById("stats-strip").innerHTML = "";
@@ -1708,6 +1740,12 @@ async function goSearch() {
   currentTab = "search";
   show("view-search");
   setHash(`/r/${encodeURIComponent(currentRegion.slug)}/search`);
+  const rn = currentRegion.name_ko || currentRegion.slug;
+  setMeta({
+    title: `${rn} 위생등급 식당`,
+    description: `${rn}에서 식약처 위생등급(매우우수·우수·좋음)을 받은 식당 목록. AI 추천 여부·행정처분 정보 포함.`,
+    path: `/r/${currentRegion.slug}/search`,
+  });
   // 가상 '전체' (seoul-all, gg-all) 는 개별 시군구 데이터 합친 것이라 위생등급 검색 미지원 — 안내
   if (currentRegion.virtual_sido || !currentRegion.search_file) {
     document.getElementById("search-title").textContent =
@@ -2083,6 +2121,17 @@ function openReport(rest, withAnim = true) {
     updateReportNav();
     if (currentRegion?.slug && rest?.name) {
       setHash(buildRestHash(currentRegion.slug, rest.name));
+      const rn = currentRegion.name_ko || currentRegion.slug;
+      const aiN = rest.ai_count || 0;
+      const modelsN = (rest.ai_models || []).length;
+      const desc = modelsN > 0
+        ? `${rest.name} (${rn}) — AI ${modelsN}개 모델이 ${aiN}번 추천. 위생등급·행정처분·영업상태 공공기록 확인.`
+        : `${rest.name} (${rn}) — 공공기록(위생등급·행정처분·영업상태) 확인 리포트.`;
+      setMeta({
+        title: `${rest.name} · ${rn}`,
+        description: desc,
+        path: buildRestHash(currentRegion.slug, rest.name),
+      });
     }
   };
   if (!withAnim) { renderFn(); return; }
