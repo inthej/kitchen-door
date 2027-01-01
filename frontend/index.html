@@ -176,6 +176,34 @@
     font-weight: 500;
   }
 
+  /* 히어로 상단 통계 배너 */
+  .stat-banner {
+    display: flex; align-items: center; justify-content: center;
+    gap: 8px; margin-bottom: 16px;
+    padding: 9px 14px; border-radius: 999px;
+    background: var(--ink); color: #fff;
+    font-size: 12px; font-weight: 700; letter-spacing: -0.01em;
+    box-shadow: 0 4px 14px -6px rgba(26,23,20,0.4);
+    animation: bannerIn 0.6s cubic-bezier(.34,1.56,.64,1) both;
+  }
+  .stat-banner .dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: #FF6B6B;
+    animation: bannerDot 1.4s ease-in-out infinite;
+  }
+  .stat-banner .hl {
+    color: #FFD166; font-weight: 800; font-variant-numeric: tabular-nums;
+    font-size: 13px;
+  }
+  @keyframes bannerDot {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.85); }
+  }
+  @keyframes bannerIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: none; }
+  }
+
   /* 큰 3D 문 일러스트 (홈 히어로) */
   .door-scene {
     width: 160px; height: 200px; margin: 0 auto 4px;
@@ -683,6 +711,10 @@
   <!-- ========== 홈 ========== -->
   <section id="view-home" class="view">
     <div class="hero">
+      <div class="stat-banner" id="stat-banner">
+        <span class="dot"></span>
+        <span>전국 AI 추천 <span class="hl" id="banner-total">—</span>곳 중 <span class="hl" id="banner-ghost">—</span>곳 유령 탐지</span>
+      </div>
       <div class="door-scene">
         <div class="door-illu"></div>
         <div class="beam"></div>
@@ -908,6 +940,7 @@ async function boot() {
     }
     renderCityBar();
     renderRegionGrid();
+    renderStatBanner();
     const d = new Date(regionsIndex.updated_at || "");
     if (!isNaN(d)) {
       document.getElementById("regions-sub").textContent =
@@ -935,19 +968,30 @@ window.addEventListener("online", () => {
 });
 
 // ============ 시·도 → 시군구 2단계 선택 ============
+// GenRank slug 규칙:
+//  - 광역시 sido-level: "busan", "incheon", "daegu" 등
+//  - 광역시 산하 구/군: "seoul-gangnam", "busan-haeundae" 등
+//  - 경기: "gg-suwon", "gg-bundang" 등
+//  - 지방 단일 시: "asan", "pohang", "changwon" 등
 const CITY_META = [
-  { key: "seoul",   name: "서울",   emoji: "🏙", flag: "SEOUL" },
-  { key: "busan",   name: "부산",   emoji: "🌊", flag: "BUSAN" },
-  { key: "incheon", name: "인천",   emoji: "🌉", flag: "INCHEON" },
-  { key: "daegu",   name: "대구",   emoji: "🏯", flag: "DAEGU" },
-  { key: "daejeon", name: "대전",   emoji: "🏛", flag: "DAEJEON" },
-  { key: "ulsan",   name: "울산",   emoji: "⛰",  flag: "ULSAN" },
-  { key: "gwangju", name: "광주",   emoji: "🌳", flag: "GWANGJU" },
-  { key: "jeju",    name: "제주",   emoji: "🍊", flag: "JEJU" },
+  { key: "seoul",   name: "서울",   emoji: "🏙", flag: "SEOUL",    match: s => s.startsWith("seoul-") || s === "seoul" },
+  { key: "busan",   name: "부산",   emoji: "🌊", flag: "BUSAN",    match: s => s === "busan" || s.startsWith("busan-") },
+  { key: "incheon", name: "인천",   emoji: "🌉", flag: "INCHEON",  match: s => s === "incheon" || s.startsWith("incheon-") },
+  { key: "daegu",   name: "대구",   emoji: "🏯", flag: "DAEGU",    match: s => s === "daegu" || s.startsWith("daegu-") },
+  { key: "gwangju", name: "광주",   emoji: "🌳", flag: "GWANGJU",  match: s => s === "gwangju" || s.startsWith("gwangju-") },
+  { key: "daejeon", name: "대전",   emoji: "🏛", flag: "DAEJEON",  match: s => s === "daejeon" || s.startsWith("daejeon-") },
+  { key: "ulsan",   name: "울산",   emoji: "⛰",  flag: "ULSAN",    match: s => s === "ulsan" || s.startsWith("ulsan-") },
+  { key: "sejong",  name: "세종",   emoji: "🏢", flag: "SEJONG",   match: s => s === "sejong" },
+  { key: "jeju",    name: "제주",   emoji: "🍊", flag: "JEJU",     match: s => s === "jeju" || s.startsWith("jeju-") },
+  { key: "gg",      name: "경기",   emoji: "🏘", flag: "GYEONGGI", match: s => s.startsWith("gg-") },
+  { key: "gangwon", name: "강원",   emoji: "🏔", flag: "GANGWON",  match: s => ["chuncheon","gangneung","wonju"].includes(s) },
+  { key: "chungcheong", name: "충청", emoji: "🌾", flag: "CHUNGCHEONG", match: s => ["cheongju","asan","cheonan"].includes(s) },
+  { key: "jeonla",  name: "전라",   emoji: "🌻", flag: "JEONLA",   match: s => ["jeonju","iksan","mokpo","suncheon","yeosu"].includes(s) },
+  { key: "gyeongsang", name: "경상", emoji: "🏞", flag: "GYEONGSANG", match: s => ["pohang","gumi","changwon","gimhae","yangsan","jinju"].includes(s) },
 ];
 // slug 를 시도 key 로 매핑
 function cityKeyOfSlug(slug) {
-  const m = CITY_META.find(c => slug.startsWith(c.key + "-"));
+  const m = CITY_META.find(c => c.match(slug));
   return m ? m.key : "etc";
 }
 function cityOfSlug(slug) {
@@ -1050,7 +1094,20 @@ function updateRegionSummary() {
   const city = cityOfSlug(currentRegion.slug);
   document.getElementById("summary-flag").textContent = city.flag;
   document.getElementById("summary-name").textContent = regionFullName(currentRegion);
-  document.getElementById("summary-stats").textContent = prettyRegionHint(currentRegion.slug) || "";
+  const stats = currentRegion.stats;
+  if (stats && stats.total != null) {
+    const ghostTxt = stats.ghost > 0 ? ` · 💀 유령 ${stats.ghost}` : "";
+    document.getElementById("summary-stats").textContent = `AI 추천 ${stats.total}곳${ghostTxt}`;
+  } else {
+    document.getElementById("summary-stats").textContent = prettyRegionHint(currentRegion.slug) || "";
+  }
+}
+
+function renderStatBanner() {
+  const t = regionsIndex?.totals;
+  if (!t) return;
+  document.getElementById("banner-total").textContent = t.ai_restaurants?.toLocaleString() || "—";
+  document.getElementById("banner-ghost").textContent = t.ghost_restaurants?.toLocaleString() || "—";
 }
 
 function show(id) {

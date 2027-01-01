@@ -462,6 +462,42 @@ LOCALDATA_REGION_CODES: dict[str, int] = {
     "ulsan-dong":           3710000,
     "ulsan-buk":            3720000,
     "ulsan-ulju":           3730000,
+
+    # 경기 (GenRank gg-* 기반, 2027-01-01 탐색)
+    "gg-suwon":             3740000,  # 수원시
+    "gg-bundang":           3780000,  # 성남시 분당구 (성남 전체 코드)
+    "gg-uijeongbu":         3820000,  # 의정부시
+    "gg-anyang":            3830000,  # 안양시
+    "gg-bucheon":           3860000,  # 부천시
+    "gg-gwangmyeong":       3900000,  # 광명시
+    "gg-pyeongtaek":        3910000,  # 평택시
+    "gg-ansan":             3930000,  # 안산시
+    "gg-ilsan":             3940000,  # 고양시
+    "gg-guri":              3980000,  # 구리시
+    "gg-namyangju":         3990000,  # 남양주시
+    "gg-siheung":           4010000,  # 시흥시
+    "gg-gunpo":             4020000,  # 군포시
+    "gg-hanam":             4040000,  # 하남시
+    "gg-yongin":            4050000,  # 용인시
+    "gg-paju":              4060000,  # 파주시
+    "gg-gimpo":             4090000,  # 김포시
+    "gg-dongtan":           5530000,  # 화성시 (동탄 포함)
+
+    # 광역시 sido-level 은 시군구별 코드 합집합이라 단일 매핑 없음 — LOCALDATA 없이 리포트
+    # (아래 시들은 LOCALDATA 단일 코드)
+    "sejong":               5690000,  # 세종특별자치시
+    "jeju":                 6510000,  # 제주시 (서귀포 6520000 은 별도)
+
+    # 지방 단일 시 (GenRank 리스트 기반)
+    "asan":                 4520000,  # 아산시 (충남)
+    "cheonan":              4490000,  # 천안시 (충남)
+    "cheongju":             5710000,  # 청주시 (충북)
+    "pohang":               5020000,  # 포항시 (경북)
+    "changwon":             5670000,  # 창원시 (경남, 진해 위주)
+    "gimhae":               5350000,  # 김해시 (경남)
+    "yangsan":              5380000,  # 양산시 (경남)
+    "mokpo":                5780000,  # 목포시 (전남)
+    "suncheon":             5790000,  # 순천시 (전남)
 }
 
 
@@ -990,15 +1026,40 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
             f"| 유령 {ghost} | 위생등급 {verified}  →  {out_path.name}"
         )
 
+    # 전체 합산 통계 (히어로 배너용)
+    grand_total = 0
+    grand_ghost = 0
+    grand_verified = 0
+    per_region_stats = {}
+    for slug in region_slugs:
+        p = FRONTEND_DATA / f"report_{slug}.json"
+        if not p.exists():
+            continue
+        r = json.loads(p.read_text(encoding="utf-8"))
+        rs = r.get("restaurants", [])
+        g = sum(1 for x in rs if x.get("sections", {}).get("status", {}).get("status") == "bad")
+        v = sum(1 for x in rs if (x.get("sections", {}).get("hygiene", {}).get("status", "") or "").startswith("ok"))
+        grand_total += len(rs)
+        grand_ghost += g
+        grand_verified += v
+        per_region_stats[slug] = {"total": len(rs), "ghost": g, "verified": v}
+
     # 전체 인덱스 (프론트 '지역 선택' 화면용)
     index_out = {
         "updated_at": now_iso,
+        "totals": {
+            "regions": len(region_slugs),
+            "ai_restaurants": grand_total,
+            "ghost_restaurants": grand_ghost,
+            "verified_hygiene": grand_verified,
+        },
         "regions": [
             {
                 "slug": slug,
                 "name_ko": genrank["regions"].get(slug, {}).get("name_ko", slug),
                 "report_file": f"report_{slug}.json",
                 "search_file": f"search_{slug}.json",
+                "stats": per_region_stats.get(slug, {}),
             }
             for slug in region_slugs
         ],
@@ -1042,6 +1103,57 @@ REGION_ADDR_KEYWORDS: dict[str, list[str]] = {
     "incheon-songdo":      ["인천광역시 연수구"],
     "incheon-bupyeong":    ["인천광역시 부평구"],
     "daegu-suseong":       ["대구광역시 수성구"],
+
+    # 경기
+    "gg-suwon":            ["경기도 수원시"],
+    "gg-bundang":          ["경기도 성남시"],
+    "gg-uijeongbu":        ["경기도 의정부시"],
+    "gg-anyang":           ["경기도 안양시"],
+    "gg-bucheon":          ["경기도 부천시"],
+    "gg-gwangmyeong":      ["경기도 광명시"],
+    "gg-pyeongtaek":       ["경기도 평택시"],
+    "gg-ansan":            ["경기도 안산시"],
+    "gg-ilsan":            ["경기도 고양시"],
+    "gg-guri":             ["경기도 구리시"],
+    "gg-namyangju":        ["경기도 남양주시"],
+    "gg-siheung":          ["경기도 시흥시"],
+    "gg-gunpo":            ["경기도 군포시"],
+    "gg-hanam":            ["경기도 하남시"],
+    "gg-yongin":           ["경기도 용인시"],
+    "gg-paju":             ["경기도 파주시"],
+    "gg-gimpo":            ["경기도 김포시"],
+    "gg-dongtan":          ["경기도 화성시"],
+
+    # 광역시 sido-level
+    "busan":               ["부산광역시"],
+    "daegu":               ["대구광역시"],
+    "incheon":             ["인천광역시"],
+    "gwangju":             ["광주광역시", "전남광주통합특별시"],
+    "gwangju-sangmu":      ["광주광역시 서구", "전남광주통합특별시 서구"],
+    "daejeon":             ["대전광역시"],
+    "daejeon-dunsan":      ["대전광역시 서구"],
+    "ulsan":               ["울산광역시"],
+    "sejong":              ["세종특별자치시"],
+    "jeju":                ["제주특별자치도"],
+
+    # 지방 단일 시
+    "asan":                ["충청남도 아산시"],
+    "cheonan":             ["충청남도 천안시"],
+    "cheongju":            ["충청북도 청주시"],
+    "chuncheon":           ["강원특별자치도 춘천시", "강원도 춘천시"],
+    "gangneung":           ["강원특별자치도 강릉시", "강원도 강릉시"],
+    "wonju":               ["강원특별자치도 원주시", "강원도 원주시"],
+    "pohang":              ["경상북도 포항시"],
+    "gumi":                ["경상북도 구미시"],
+    "changwon":            ["경상남도 창원시"],
+    "gimhae":              ["경상남도 김해시"],
+    "yangsan":             ["경상남도 양산시"],
+    "jinju":               ["경상남도 진주시"],
+    "mokpo":               ["전남광주통합특별시 목포시", "전라남도 목포시"],
+    "suncheon":            ["전남광주통합특별시 순천시", "전라남도 순천시"],
+    "yeosu":               ["전남광주통합특별시 여수시", "전라남도 여수시"],
+    "jeonju":              ["전북특별자치도 전주시", "전라북도 전주시"],
+    "iksan":               ["전북특별자치도 익산시", "전라북도 익산시"],
 }
 
 
