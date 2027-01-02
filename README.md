@@ -8,7 +8,7 @@ ChatGPT·Claude·Gemini 가 추천한 식당이 진짜 믿을만한지 —
 식약처 위생등급, 행정처분, 영업 신고 공공기록을 한 화면에 대조해 보여주는 웹앱.
 
 [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-kitchen--door.vercel.app-E85A4F?style=for-the-badge)](https://kitchen-door.vercel.app)
-[![Video](https://img.shields.io/badge/📹_시연_영상-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/zv6sww5eLRU)
+[![Video](https://img.shields.io/badge/📹_시연_영상-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/oDnwfs5zfIw)
 [![GenRank Contest](https://img.shields.io/badge/GenRank_2027-개발_트랙_출품작-FFC266?style=for-the-badge)](https://www.genrank.com)
 
 ![홈 화면](docs/images/home.png)
@@ -264,7 +264,7 @@ AI 서비스들은 자신 있게 말하지만 공공데이터는 정직해야 �
 
 ## 📹 영상·블로그
 
-- **시연 영상**: https://youtu.be/zv6sww5eLRU
+- **시연 영상**: https://youtu.be/oDnwfs5zfIw
 - **소개 블로그**: (준비 중)
 
 ---
