@@ -115,6 +115,24 @@ backend/scripts/count.py report    # frontend/data/report_*.json 생성
 backend/scripts/count.py search    # 위생등급 식당 검색 인덱스 생성
 ```
 
+### 호출한 GenRank.com API 경로 (인증 헤더: `Authorization: Bearer $GENRANK_API_KEY`)
+
+| Endpoint | 어디에 쓰나 | 호출 시점 |
+|---|---|---|
+| `GET /api/v2/regions?language=ko` | 지역 메타데이터 (name_ko, flag) | `genrank` 스텝 초기 |
+| `GET /api/v2/categories/places-dining/questions?language=ko&region_id={id}` | 지역별 "맛집" 질문 목록 (slug, text) | `genrank` 스텝, 지역마다 1회 |
+| `GET /api/v2/questions/results?slugs={q1,q2,...}&region_id={id}` | 질문별 AI 답·언급 엔티티·측정일 | `genrank` 스텝, 질문 묶음마다 1회 |
+
+**응답을 어디서 어떻게 쓰나:**
+- `responses[].measured_at` → 식당별 `measured_week` (YYYY-MM-DD) 로 저장, 리스트·리포트에 "측정 주" 태그로 노출
+- `responses[].entities[]` → 엔티티 단위로 집계. 식당 이름·slug·모델별 언급 횟수·평균 순위를 `report_*.json` 에 저장
+- `responses[].response_text` → 위생·처분 키워드 포함 여부 검사해 `ai_answers_mentioning_hygiene` 수치 산출
+- 엔티티 `slug` → `https://www.genrank.com/ko-kr/e/{slug}` 링크로 모든 식당 카드·리포트 AI 섹션에 노출
+
+**한도 관리:**
+- 공모전 개발 트랙 키: 분당 30, 하루 1,000, 월 10,000회 (일요일엔 일반 키 수준으로 자동 감쇠 — `_gen_limits()` 로 요일 확인 후 대기)
+- `questions/results` 는 반환된 질문 수만큼 크레딧 차감 — 호출 전에 `len(slugs)` 로 남은 쿼터 검증
+
 ### 🧪 시연 영상 자동화 파이프라인 (추가 크레딧)
 
 수동 촬영 없이 **코드로 시연 영상 생성** — `demo/` 폴더:

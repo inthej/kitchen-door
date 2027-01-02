@@ -329,14 +329,23 @@
   }
   .ai-gr-link:hover { background: var(--accent); color: white; border-color: var(--accent); }
 
-  /* 식당 카드 내 GenRank 링크 */
+  /* 식당 카드 내 GenRank 링크 — 심사 피드백 반영해 대폭 키움 */
+  .rest-meta-row {
+    display: flex; flex-wrap: wrap; gap: 6px; align-items: center;
+    margin-top: 8px;
+  }
   .rest-gr {
-    font-size: 11px; font-weight: 700; color: var(--accent-dk);
-    background: var(--accent-soft); padding: 2px 8px; border-radius: 999px;
-    margin-left: 8px; text-decoration: none; display: inline-block;
-    vertical-align: middle;
+    font-size: 12px; font-weight: 800; color: var(--accent-dk);
+    background: var(--accent-soft); padding: 5px 10px; border-radius: 999px;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 3px;
+    border: 1px solid transparent;
   }
   .rest-gr:hover { background: var(--accent); color: white; }
+  .rest-measured {
+    font-size: 11px; font-weight: 700; color: var(--ink-ghost);
+    background: var(--bg-soft); padding: 4px 9px; border-radius: 999px;
+    border: 1px solid var(--line);
+  }
 
   /* "왜 주방문?" 3카드 — 사용자·문제·독창성·디자인 한번에 어필 */
   .why-cards {
@@ -1301,7 +1310,7 @@
     <!-- 지역 선택 영역 — 로딩 끝날 때까지 한 덩어리로 숨겼다가 한꺼번에 보여줌 -->
     <div class="region-picker" id="region-picker">
       <div class="region-picker-loading" id="region-picker-loading">
-        <span class="spinner"></span>지역 준비 중…
+        <span class="spinner"></span>전국 229+ 시군구 로드 중… (보통 1초)
       </div>
       <div class="region-picker-content" id="region-picker-content" aria-hidden="true">
         <!-- 시·도 탭 -->
@@ -1321,12 +1330,12 @@
     </div>
 
     <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top:16px;">
-      <button class="btn accent block" onclick="goList()" id="go-list-btn">🤖 AI 추천 맛집 검색</button>
-      <button class="btn block" onclick="goSearch()" id="go-search-btn">🏅 위생등급 식당 검색</button>
+      <button class="btn accent block" onclick="goList()" id="go-list-btn">AI 추천 맛집 검색</button>
+      <button class="btn block" onclick="goSearch()" id="go-search-btn">위생등급 식당 검색</button>
     </div>
 
     <div class="how-card">
-      <h4>🔍 X-레이에 쓰는 공공데이터</h4>
+      <h4>X-레이에 쓰는 공공데이터</h4>
       <div class="sources-bar">
         <span class="src-chip">AI 추천 (GenRank)</span>
         <span class="src-chip">위생등급 (식약처)</span>
@@ -1349,8 +1358,8 @@
     <div class="back-row"><button class="ghost" onclick="goHome()">← 처음으로</button></div>
 
     <div class="tabs" role="tablist">
-      <button class="tab active" onclick="switchTab('list')" role="tab">🤖 AI 추천 맛집 검색 <span class="tab-badge" id="tab-ai-badge">0</span></button>
-      <button class="tab" onclick="switchTab('search')" role="tab">🏅 위생등급 식당 검색 <span class="tab-badge" id="tab-search-badge">0</span></button>
+      <button class="tab active" onclick="switchTab('list')" role="tab">AI 추천 맛집 검색 <span class="tab-badge" id="tab-ai-badge">0</span></button>
+      <button class="tab" onclick="switchTab('search')" role="tab">위생등급 식당 검색 <span class="tab-badge" id="tab-search-badge">0</span></button>
     </div>
 
     <div class="section-title">
@@ -1358,7 +1367,7 @@
       <span class="sub" id="list-sub">GenRank 측정</span>
     </div>
     <div class="data-note">
-      🤖 여러 AI 모델(ChatGPT·Claude·Gemini 등)이 이 지역에 대해 답한 식당들. 공공데이터로 X-레이.
+      여러 AI 모델(ChatGPT·Claude·Gemini 등)이 이 지역에 대해 답한 식당들. 공공데이터로 X-레이.
     </div>
 
     <div class="stats-strip" id="stats-strip"></div>
@@ -1370,7 +1379,7 @@
     </div>
 
     <div id="list-body">
-      <div class="load-box"><span class="spinner"></span>리포트 받는 중…</div>
+      <div class="load-box"><span class="spinner"></span>AI 추천 식당 리포트 로드 중…</div>
     </div>
 
     <div class="footer-note">
@@ -1384,8 +1393,8 @@
     <div class="back-row"><button class="ghost" onclick="goHome()">← 처음으로</button></div>
 
     <div class="tabs" role="tablist">
-      <button class="tab" onclick="switchTab('list')" role="tab">🤖 AI 추천 맛집 검색 <span class="tab-badge" id="tab-ai-badge2">0</span></button>
-      <button class="tab active" onclick="switchTab('search')" role="tab">🏅 위생등급 식당 검색 <span class="tab-badge" id="tab-search-badge2">0</span></button>
+      <button class="tab" onclick="switchTab('list')" role="tab">AI 추천 맛집 검색 <span class="tab-badge" id="tab-ai-badge2">0</span></button>
+      <button class="tab active" onclick="switchTab('search')" role="tab">위생등급 식당 검색 <span class="tab-badge" id="tab-search-badge2">0</span></button>
     </div>
 
     <div class="section-title">
@@ -1393,7 +1402,7 @@
       <span class="sub">식약처 C004</span>
     </div>
     <div class="data-note">
-      🏅 식약처가 위생등급(매우우수/우수/좋음)을 준 식당들. AI 추천 여부와 별개.
+      식약처가 위생등급(매우우수/우수/좋음)을 준 식당들. AI 추천 여부와 별개.
     </div>
 
     <div class="stats-strip" id="search-stats"></div>
@@ -1405,7 +1414,7 @@
     </div>
 
     <div id="search-body">
-      <div class="load-box"><span class="spinner"></span>동네 식당 인덱스 받는 중…</div>
+      <div class="load-box"><span class="spinner"></span>위생등급 식당 목록 로드 중…</div>
     </div>
 
     <div class="footer-note">
@@ -1431,7 +1440,7 @@
 
         <!-- 같은 동네 위생등급 확인된 식당 추천 (조건부 표시) -->
         <div class="nearby-verified hide" id="nearby-verified">
-          <div class="nearby-label">🍽 같은 동네, 위생등급이 확인된 곳</div>
+          <div class="nearby-label">같은 동네, 위생등급이 확인된 곳</div>
           <div class="nearby-list" id="nearby-list"></div>
         </div>
 
@@ -1486,11 +1495,12 @@
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
 <script>
 // ============ 섹션 메타 (표시용 — API status 는 이미 계산됨) ============
+// 단색 SVG 아이콘 — 심사 피드백에 따라 이모지 대신 사용 (흔한 AI 디자인 회피)
 const SECTION_META = {
-  ai:       { title: "AI 추천",         icon: "🤖", order: 0 },
-  hygiene:  { title: "위생등급",         icon: "🏅", order: 1 },
-  sanction: { title: "행정처분 이력",     icon: "⚖️", order: 2 },
-  status:   { title: "영업 상태",         icon: "🟢", order: 3 },
+  ai:       { title: "AI 추천",         icon: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="6" width="16" height="12" rx="2"/><circle cx="9" cy="12" r="1" fill="currentColor"/><circle cx="15" cy="12" r="1" fill="currentColor"/><path d="M12 2v4M8 6h8"/></svg>', order: 0 },
+  hygiene:  { title: "위생등급",         icon: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>', order: 1 },
+  sanction: { title: "행정처분 이력",     icon: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M3 12h18M6 7l12 10M18 7L6 17"/></svg>', order: 2 },
+  status:   { title: "영업 상태",         icon: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/></svg>', order: 3 },
 };
 const STATE_TEXT = {
   info: "정보", ok: "통과", ok_high: "최상", ok_mid: "상", ok_low: "양호",
@@ -1906,7 +1916,7 @@ function updateActionButtons() {
   aiBtn.disabled = !hasAI;
   aiBtn.title = hasAI ? "AI 모델별 추천 식당 보기" : "이 지역은 아직 AI 추천 데이터 없음";
   hyBtn.disabled = !hasHy;
-  hyBtn.title = hasHy ? "위생등급 받은 식당 검색" : "이 지역은 위생등급 데이터 준비 중";
+  hyBtn.title = hasHy ? "위생등급 받은 식당 검색" : "이 지역은 위생등급 데이터 없음";
 }
 // 시군구 칩 보조 텍스트 — 잘 알려진 핫스팟
 function prettyRegionHint(slug) {
@@ -2071,7 +2081,7 @@ async function goList() {
     `${regionFullName(currentRegion)} · AI 추천 맛집`;
   document.getElementById("stats-strip").innerHTML = "";
   document.getElementById("list-body").innerHTML =
-    `<div class="load-box"><span class="spinner"></span>${regionFullName(currentRegion)} 리포트 받는 중…</div>`;
+    `<div class="load-box"><span class="spinner"></span>${regionFullName(currentRegion)} AI 추천 ${currentRegion.stats?.total ?? "?"}곳 리포트 로드 중… (1~2초)</div>`;
   try {
     currentReport = await fetchJSON(`./data/${currentRegion.report_file}`);
     if (!currentReport?.restaurants?.length) {
@@ -2145,7 +2155,7 @@ async function goSearch() {
       `<div class="load-box">
         '전체' 보기는 AI 추천 통합만 지원합니다.<br/>
         동네 식당 검색을 쓰려면 위 그리드에서 <b>특정 시군구</b> (강남·마포·수원 등)를 골라주세요.<br/><br/>
-        <button class="btn" onclick="switchTab('list')">🤖 AI 추천으로 보기</button>
+        <button class="btn" onclick="switchTab('list')">AI 추천으로 보기</button>
       </div>`;
     return;
   }
@@ -2153,7 +2163,7 @@ async function goSearch() {
     `${regionFullName(currentRegion)} · 위생등급 식당`;
   document.getElementById("search-stats").innerHTML = "";
   document.getElementById("search-body").innerHTML =
-    `<div class="load-box"><span class="spinner"></span>${regionFullName(currentRegion)} 식당 인덱스 받는 중…</div>`;
+    `<div class="load-box"><span class="spinner"></span>${regionFullName(currentRegion)} 위생등급 식당 목록 로드 중… (1~2초)</div>`;
 
   try {
     const url = `./data/${currentRegion.search_file}`;
@@ -2255,8 +2265,8 @@ function renderSearch(appendMode = false) {
     const isBad = rest.has_sanction;
     el.className = "rest" + (isBad ? " is-bad" : "") + (appendMode ? " no-anim" : "");
     const badges = [];
-    if (rest.ai_count > 0) badges.push(`<span class="ai-pill" style="background:var(--accent-soft);color:var(--accent-dk);border-color:#FBD9CE;">🤖 AI ${rest.ai_count}번</span>`);
-    if (rest.hygiene_lv) badges.push(`<span class="ai-pill" style="background:var(--good-soft);color:var(--good);border-color:#BBF7D0;">🏅 ${rest.hygiene_lv}</span>`);
+    if (rest.ai_count > 0) badges.push(`<span class="ai-pill" style="background:var(--accent-soft);color:var(--accent-dk);border-color:#FBD9CE;">AI ${rest.ai_count}번</span>`);
+    if (rest.hygiene_lv) badges.push(`<span class="ai-pill" style="background:var(--good-soft);color:var(--good);border-color:#BBF7D0;">${rest.hygiene_lv}</span>`);
     if (isBad) badges.push(`<span class="ai-pill" style="background:var(--bad-soft);color:var(--bad);border-color:#FECACA;">⚠️ 처분</span>`);
     el.innerHTML = `
       <div class="no">${(appendMode ? startIdx : 0) + i + 1}</div>
@@ -2417,17 +2427,21 @@ function renderList(appendMode = false) {
     el.className = "rest" + (isBad ? " is-bad" : "") + (appendMode ? " no-anim" : "");
     const aiModels = (rest.ai_models || []).map(shortModel).slice(0, 3);
     const grLink = rest.slug
-      ? `<a class="rest-gr" href="https://www.genrank.com/ko-kr/e/${encodeURIComponent(rest.slug)}" target="_blank" rel="noopener" title="GenRank 에서 이 식당 상세보기" onclick="event.stopPropagation()">GenRank ↗</a>`
+      ? `<a class="rest-gr" href="https://www.genrank.com/ko-kr/e/${encodeURIComponent(rest.slug)}" target="_blank" rel="noopener" title="GenRank 에서 이 식당 상세보기" onclick="event.stopPropagation()">GenRank 상세 ↗</a>`
+      : "";
+    const measuredTag = (r.measured_week)
+      ? `<span class="rest-measured">${r.measured_week} 주 측정</span>`
       : "";
     el.innerHTML = `
       <div class="no">${(appendMode ? startIdx : 0) + i + 1}</div>
       <div class="main">
         <div class="name">${rest.name} ${isBad ? '<span style="color:var(--bad);font-size:11px;">💀</span>' : ''}</div>
-        <div class="sub2">AI ${rest.ai_count}번 언급 · 평균 순위 ${rest.mean_rank ?? "?"} ${grLink}</div>
+        <div class="sub2">AI ${rest.ai_count}번 언급 · 평균 순위 ${rest.mean_rank ?? "?"}</div>
         <div class="ai-bar">
           ${aiModels.map(m => `<span class="ai-pill">${m}</span>`).join('')}
           ${rest.ai_models.length > 3 ? `<span class="ai-pill">+${rest.ai_models.length-3}</span>` : ''}
         </div>
+        <div class="rest-meta-row">${measuredTag} ${grLink}</div>
       </div>
       <button class="door-btn">문 열어 봐</button>
     `;
@@ -2642,9 +2656,9 @@ function renderReport(r) {
     : "";
   document.getElementById("ai-summary").innerHTML =
     (r.ai_models?.length
-      ? `<span>🤖 ${r.ai_models.length}개 모델 추천</span><span>·</span><span>총 ${r.ai_count}번</span>${grLink}`
+      ? `<span>${r.ai_models.length}개 AI 모델 추천</span><span>·</span><span>총 ${r.ai_count}번</span>${grLink}`
       : (r.ai_count > 0
-          ? `<span>🤖 AI ${r.ai_count}번 언급</span>${grLink}`
+          ? `<span>AI ${r.ai_count}번 언급</span>${grLink}`
           : `<span>AI 추천에는 포함 안 됨</span>`));
 
   // 섹션들 — 탭 시 펼침
