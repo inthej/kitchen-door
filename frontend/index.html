@@ -2170,8 +2170,16 @@ function setHash(path) {
   if (cur === target) return;
   history.replaceState(null, "", target);
 }
+// 식당 이름을 URL-safe 슬러그로 변환 (공백→하이픈, 특수문자 제거)
+function nameToUrlSlug(name) {
+  if (!name) return "";
+  return String(name)
+    .trim()
+    .replace(/\s+/g, "-")
+    .replace(/[\/\\?#&=%+:;'"`]/g, "");
+}
 function buildRestHash(regionSlug, restName) {
-  return `/r/${encodeURIComponent(regionSlug)}/s/${encodeURIComponent(restName)}`;
+  return `/r/${encodeURIComponent(regionSlug)}/s/${encodeURIComponent(nameToUrlSlug(restName))}`;
 }
 function parseHash() {
   // 우선 pathname 확인, 기존 해시 URL 호환 위해 hash 도 fallback
@@ -2204,7 +2212,11 @@ async function routeFromHash() {
       await goSearch();
     } else if (route.view === "rest") {
       await goList();
-      const rest = currentReport?.restaurants?.find(x => (x.name || "") === route.rest);
+      // 이름 또는 URL 슬러그로 찾기 (URL 공유 호환)
+      const rest = currentReport?.restaurants?.find(x => {
+        const nm = x.name || "";
+        return nm === route.rest || nameToUrlSlug(nm) === route.rest;
+      });
       if (rest) openReport(rest, false);
     } else {
       await goList();
