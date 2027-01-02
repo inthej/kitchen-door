@@ -8,7 +8,7 @@ ChatGPT·Claude·Gemini 가 추천한 식당이 진짜 믿을만한지 —
 식약처 위생등급, 행정처분, 영업 신고 공공기록을 한 화면에 대조해 보여주는 웹앱.
 
 [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-kitchen--door.vercel.app-E85A4F?style=for-the-badge)](https://kitchen-door.vercel.app)
-[![Video](https://img.shields.io/badge/📹_시연_영상-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/53HR9DkihGc)
+[![Video](https://img.shields.io/badge/📹_시연_영상-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/zv6sww5eLRU)
 [![GenRank Contest](https://img.shields.io/badge/GenRank_2027-개발_트랙_출품작-FFC266?style=for-the-badge)](https://www.genrank.com)
 
 ![홈 화면](docs/images/home.png)
@@ -234,7 +234,7 @@ AI 서비스들은 자신 있게 말하지만 공공데이터는 정직해야 �
 | 항목 | 주방문이 어떻게 |
 |---|---|
 | **독창성** | 앱 이름 → 노크 인터랙션 서사. AI 추천 × 공공기록 교차 검증 컨셉 독자 · 유령 식당 탐지 |
-| **데이터의 새 쓰임** | AI 언급 데이터 × 4종 공공 DB 매칭. AI 별 언급 비교 바 차트로 시각화 |
+| **데이터의 새 쓰임** | GenRank AI 언급 데이터 × 공공데이터 3종(식약처 2종 + 행안부) 매칭. AI 별 언급 비교 바 차트로 시각화 |
 | **사용자와 문제** | 홈 히어로 아래 '왜 주방문?' 3카드로 문제·솔루션·신뢰 한번에. 실측 수치 노출 |
 | **핵심 기능** | 홈에 '3단계 작동 원리' 카드. 양방향(AI→공공, 공공→AI) 탐색. 딥링크·공유 카드 |
 | **디자인과 만듦새** | 반응형 · 노크 애니메이션 · sticky 공유 카드 · 식당별 고유 그라데이션 팔레트 |
@@ -246,7 +246,7 @@ AI 서비스들은 자신 있게 말하지만 공공데이터는 정직해야 �
 
 ## 📹 영상·블로그
 
-- **시연 영상**: https://youtu.be/53HR9DkihGc
+- **시연 영상**: https://youtu.be/zv6sww5eLRU
 - **소개 블로그**: (준비 중)
 
 ---
