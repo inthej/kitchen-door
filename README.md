@@ -46,6 +46,14 @@ AI 는 "추천"은 해도 **"검증"은 하지 않습니다**. 주방문은 그 
 
 리포트의 AI 섹션을 펼치면 **각 AI (Claude·GPT·Gemini·네이버·Google·Perplexity) 가 이 식당을 몇 번 추천했는지** 수평 바 차트로 한눈에 비교. GenRank 측정 결과를 그대로 그래프화.
 
+### 💬 AI 답 원문 스니펫
+
+차트 바로 아래 **ChatGPT·Claude·Gemini 가 이 식당을 실제로 어떻게 말했는지** 200자 인용문 최대 3개. "AI 는 이렇게 칭찬했는데 공공기록은?" 맥락을 유저가 직접 대조 가능.
+
+### 📌 최근 본 식당
+
+리포트 열면 **로컬 브라우저에 자동 저장** (최대 5곳). 홈 상단에 카드 형태로 노출돼 재방문 시 바로 접근. 서버 없이 `localStorage` 만 사용.
+
 ### 🔄 반대 방향도 돼요
 
 AI 는 모르지만 위생등급은 인증받은 식당부터 시작할 수도 있어요.  
@@ -64,7 +72,8 @@ AI 는 모르지만 위생등급은 인증받은 식당부터 시작할 수도 �
 
 ### 🔗 딥링크 공유
 
-`#/r/seoul-gangnam/s/해목 논현점` 같은 해시 라우팅 — 특정 식당 리포트 바로 공유 가능.  
+`/r/seoul-gangnam/s/해목-논현점` 같은 **실제 경로 URL** — 식당마다 따로 열리는 주소.  
+Vercel rewrites + history API 로 진짜 URL, 딥링크 공유 자연스러움.  
 모바일 Web Share API · 클립보드 · prompt 3단 fallback.
 
 ---
@@ -152,8 +161,9 @@ demo/capture_screenshots.py  # 블로그·README 용 스크린샷 자동 캡쳐
 ## 🛠 기술 스택
 
 - **Frontend**: Vanilla HTML/CSS/JS (Pretendard web font, html2canvas)
-  - 해시 라우팅 · 동적 og 메타 · JSON-LD 구조화 데이터
+  - Path 기반 라우팅 · 동적 og 메타 · JSON-LD 구조화 데이터
   - 반응형 (모바일·PC) · 토스트 알림 · 노크 애니메이션
+  - `localStorage` 최근 본 식당 · `requestIdleCallback` 인기 지역 prefetch
 - **Backend (수집)**: Python 3.12, uv, httpx, rapidfuzz (fuzzy 매칭), Pillow
 - **Demo 파이프라인**: Playwright, edge-tts, imageio-ffmpeg, mutagen
 - **Deploy**: Vercel (정적 호스팅, 무료 플랜)
