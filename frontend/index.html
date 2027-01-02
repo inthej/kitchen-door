@@ -936,9 +936,17 @@
     position: relative; overflow: hidden;
   }
   .share-card::before {
-    /* 노이즈/그레인 질감 */
+    /* 부드러운 하이라이트 + 미묘한 패턴 */
     content: ""; position: absolute; inset: 0;
-    background-image: radial-gradient(circle at 80% 20%, rgba(255,255,255,0.12), transparent 50%);
+    background-image:
+      radial-gradient(circle at 80% 20%, rgba(255,255,255,0.15), transparent 55%),
+      radial-gradient(circle at 20% 90%, rgba(255,255,255,0.06), transparent 50%);
+    pointer-events: none;
+  }
+  .share-card::after {
+    /* 미니 로고 워터마크 */
+    content: "🚪"; position: absolute; bottom: 18px; right: 22px;
+    font-size: 26px; opacity: 0.18;
     pointer-events: none;
   }
   .share-card .logo {
@@ -2674,19 +2682,29 @@ function renderReport(r) {
   // 같은 동네 위생등급 확인된 식당 추천 (2-3)
   renderNearbyVerified(r);
 
-  // 공유 카드
-  const total = order.filter(k => r.sections[k] && k !== "ai").length;
-  const passCount = order.filter(k => {
-    const s = r.sections[k]?.status;
-    return s === "ok" || (s || "").startsWith("ok_");
+  // ========== 공유 카드 — 식당별 고유 그라데이션 + 공공기록 확인 건수 ==========
+  const pubKeys = ["hygiene", "sanction", "status"];
+  const confirmedNShare = pubKeys.filter(k => {
+    const s = r.sections?.[k]?.status;
+    return s && s !== "unknown";
   }).length;
-  document.getElementById("share-score").textContent = r.score;
-  document.getElementById("share-sub").textContent = `${total}개 항목 중 ${passCount}개 통과`;
-  let headline;
-  if (r.sections.status?.status === "bad") headline = "💀 유령 식당!";
-  else if (r.score >= 85) headline = "공공데이터는 OK";
-  else if (r.score >= 60) headline = "일단 알고 가세요";
-  else headline = "⚠️ 확인하고 가세요";
+  const unknownNShare = pubKeys.length - confirmedNShare;
+  const isGhost = r.sections?.status?.status === "bad";
+
+  // 숫자 자리: confirmed/total
+  document.getElementById("share-score").textContent = `${confirmedNShare} / ${pubKeys.length}`;
+  document.getElementById("share-sub").textContent =
+    isGhost ? "폐업 기록 확인됨"
+    : confirmedNShare === pubKeys.length ? "공공기록 모두 확인"
+    : confirmedNShare > 0 ? `공공기록 ${confirmedNShare}건 확인 · ${unknownNShare}건 대조 전`
+    : "공공기록 대조 전";
+
+  // 헤드라인
+  const headline =
+    isGhost ? "⚠ 폐업 기록 확인"
+    : confirmedNShare >= 2 ? "공공기록 여러 건 확인"
+    : confirmedNShare === 1 ? "공공기록 일부 확인"
+    : "공공기록 대조 전";
   document.getElementById("share-head").innerHTML = `${r.name}<br/>${headline}`;
 
   // 공유 카드 meta — 주소·AI 통계
@@ -2713,15 +2731,13 @@ function renderReport(r) {
   document.getElementById("share-foot-left").textContent =
     dateStr ? `kitchen-door.vercel.app · ${dateStr} 기준` : "kitchen-door.vercel.app";
 
+  // 배지
   document.getElementById("share-badge").textContent =
-    r.sections.status?.status === "bad" ? "💀" :
-    r.score >= 85 ? "🟢" : r.score >= 60 ? "🟡" : r.score >= 40 ? "🟠" : "🔴";
+    isGhost ? "⚠" : confirmedNShare === pubKeys.length ? "✓" : confirmedNShare > 0 ? "·" : "?";
+
+  // 식당 이름 기반 해시로 고유 그라데이션 (8개 팔레트 × 회전 각도 3가지)
   document.getElementById("share-card").style.background =
-    r.sections.status?.status === "bad"
-      ? 'linear-gradient(140deg, #4B5563, #1F2937)'
-      : r.score >= 85 ? 'linear-gradient(140deg, #166534, #16A34A 60%, #86EFAC)'
-      : r.score >= 60 ? 'linear-gradient(140deg, #B45309, #EAB308 60%, #FDE68A)'
-      : 'linear-gradient(140deg, #991B1B, #DC2626 60%, #FCA5A5)';
+    buildShareCardBg(r.name, confirmedNShare, pubKeys.length, isGhost);
 
   // GenRank 엔티티 페이지 링크 (/ko-kr/e/{slug})
   const glink = document.getElementById("genrank-link");
@@ -2816,6 +2832,50 @@ async function saveShareCard() {
     showToast(`공유 카드 만들기 실패: ${e?.message || e}. 잠시 후 다시 시도해주세요.`, "error");
     setTimeout(() => { btn.textContent = oldText; btn.disabled = false; }, 2000);
   }
+}
+
+// ========== 공유 카드 — 식당별 고유 그라데이션 ==========
+// 팔레트: 확인 상태 × 색상 버킷 (식당 이름 해시로 선택)
+const SHARE_PALETTE = {
+  confirmed: [  // 확인 2+ 건 — 초록·청록·블루 계열
+    ["#065F46", "#10B981", "#A7F3D0"],
+    ["#134E4A", "#14B8A6", "#99F6E4"],
+    ["#1E3A8A", "#3B82F6", "#BFDBFE"],
+    ["#1E40AF", "#6366F1", "#C7D2FE"],
+  ],
+  partial: [  // 확인 1건 — 앰버·주황 계열
+    ["#92400E", "#F59E0B", "#FDE68A"],
+    ["#9A3412", "#F97316", "#FED7AA"],
+    ["#B45309", "#FBBF24", "#FEF3C7"],
+  ],
+  none: [  // 대조 전 — 회색·차분한 톤
+    ["#334155", "#64748B", "#CBD5E1"],
+    ["#374151", "#6B7280", "#D1D5DB"],
+  ],
+  ghost: [  // 폐업 — 붉은/진한 어두움
+    ["#7F1D1D", "#991B1B", "#FCA5A5"],
+  ],
+};
+
+function hashCode(s) {
+  let h = 0;
+  for (let i = 0; i < s.length; i++) {
+    h = ((h << 5) - h) + s.charCodeAt(i);
+    h |= 0;
+  }
+  return Math.abs(h);
+}
+
+function buildShareCardBg(restName, confirmed, total, isGhost) {
+  const bucket = isGhost ? "ghost"
+    : confirmed === 0 ? "none"
+    : confirmed >= 2 ? "confirmed"
+    : "partial";
+  const palette = SHARE_PALETTE[bucket];
+  const h = hashCode(restName || "x");
+  const [c1, c2, c3] = palette[h % palette.length];
+  const angle = 130 + (h % 30);  // 130°~159° 미세 회전
+  return `linear-gradient(${angle}deg, ${c1} 0%, ${c2} 58%, ${c3} 100%)`;
 }
 
 // ========== 토스트 알림 ==========
