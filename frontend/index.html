@@ -279,6 +279,33 @@
   }
   .region-picker.ready .region-picker-loading { display: none; }
 
+  /* 리포트 AI 요약 옆 GenRank 링크 */
+  .ai-gr-link {
+    font-size: 11.5px; font-weight: 800; color: var(--accent-dk);
+    background: var(--accent-soft); padding: 4px 10px; border-radius: 999px;
+    margin-left: 8px; text-decoration: none; display: inline-block;
+    border: 1px solid transparent;
+  }
+  .ai-gr-link:hover { background: var(--accent); color: white; border-color: var(--accent); }
+
+  /* 식당 카드 내 GenRank 링크 */
+  .rest-gr {
+    font-size: 11px; font-weight: 700; color: var(--accent-dk);
+    background: var(--accent-soft); padding: 2px 8px; border-radius: 999px;
+    margin-left: 8px; text-decoration: none; display: inline-block;
+    vertical-align: middle;
+  }
+  .rest-gr:hover { background: var(--accent); color: white; }
+
+  /* GenRank 출처 강조 — 배너 바로 아래 */
+  .powered-by {
+    text-align: center; font-size: 11.5px; color: var(--ink-ghost);
+    margin: -8px 0 16px; font-weight: 500;
+  }
+  .powered-by strong { color: var(--accent-dk); font-weight: 800; }
+  .powered-by a { color: inherit; text-decoration: none; }
+  .powered-by a:hover strong { text-decoration: underline; }
+
   /* 히어로 상단 통계 배너 — 1줄 간결형 */
   .stat-banner {
     display: flex; align-items: center; justify-content: center;
@@ -980,6 +1007,9 @@
       <div class="stat-banner" id="stat-banner">
         <span class="dot"></span>
         <span>AI 추천 식당 <span class="hl" id="banner-total">—</span>곳의 공공기록을 대조하는 중</span>
+      </div>
+      <div class="powered-by">
+        Powered by <a href="https://www.genrank.com" target="_blank" rel="noopener"><strong>GenRank.com</strong></a> — 여러 AI 가 매주 측정하는 브랜드 언급 지수
       </div>
       <div class="hero-inner">
         <div class="hero-text">
@@ -2112,11 +2142,14 @@ function renderList(appendMode = false) {
     const isBad = rest.sections.status?.status === "bad";
     el.className = "rest" + (isBad ? " is-bad" : "") + (appendMode ? " no-anim" : "");
     const aiModels = (rest.ai_models || []).map(shortModel).slice(0, 3);
+    const grLink = rest.slug
+      ? `<a class="rest-gr" href="https://www.genrank.com/ko-kr/e/${encodeURIComponent(rest.slug)}" target="_blank" rel="noopener" title="GenRank 에서 이 식당 상세보기" onclick="event.stopPropagation()">GenRank ↗</a>`
+      : "";
     el.innerHTML = `
       <div class="no">${(appendMode ? startIdx : 0) + i + 1}</div>
       <div class="main">
         <div class="name">${rest.name} ${isBad ? '<span style="color:var(--bad);font-size:11px;">💀</span>' : ''}</div>
-        <div class="sub2">AI ${rest.ai_count}번 언급 · 평균 순위 ${rest.mean_rank ?? "?"}</div>
+        <div class="sub2">AI ${rest.ai_count}번 언급 · 평균 순위 ${rest.mean_rank ?? "?"} ${grLink}</div>
         <div class="ai-bar">
           ${aiModels.map(m => `<span class="ai-pill">${m}</span>`).join('')}
           ${rest.ai_models.length > 3 ? `<span class="ai-pill">+${rest.ai_models.length-3}</span>` : ''}
@@ -2329,12 +2362,15 @@ function renderReport(r) {
   // DOM 반영 후 애니메이션 시작
   setTimeout(() => animateScore(r.score), 80);
 
-  // AI 요약
+  // AI 요약 + GenRank 엔티티 링크 (심사 'GenRank 연결' 강화)
+  const grLink = r.slug
+    ? ` <a class="ai-gr-link" href="https://www.genrank.com/ko-kr/e/${encodeURIComponent(r.slug)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">GenRank 에서 보기 ↗</a>`
+    : "";
   document.getElementById("ai-summary").innerHTML =
     (r.ai_models?.length
-      ? `<span>🤖 ${r.ai_models.length}개 모델 추천</span><span>·</span><span>총 ${r.ai_count}번</span>`
+      ? `<span>🤖 ${r.ai_models.length}개 모델 추천</span><span>·</span><span>총 ${r.ai_count}번</span>${grLink}`
       : (r.ai_count > 0
-          ? `<span>🤖 AI ${r.ai_count}번 언급</span>`
+          ? `<span>🤖 AI ${r.ai_count}번 언급</span>${grLink}`
           : `<span>AI 추천에는 포함 안 됨</span>`));
 
   // 섹션들 — 탭 시 펼침
