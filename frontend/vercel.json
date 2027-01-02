@@ -1,11 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "trailingSlash": false,
   "rewrites": [
-    { "source": "/r/:region", "destination": "/index.html" },
-    { "source": "/r/:region/search", "destination": "/index.html" },
-    { "source": "/r/:region/s/:rest", "destination": "/index.html" },
-    { "source": "/r/:region/s/:rest/:extra", "destination": "/index.html" }
+    { "source": "/r/(.*)", "destination": "/index.html" }
   ],
   "headers": [
     {
