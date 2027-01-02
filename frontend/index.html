@@ -297,6 +297,43 @@
   }
   .rest-gr:hover { background: var(--accent); color: white; }
 
+  /* 3단계 작동 원리 — 홈에 '이 앱이 뭐하는지' 3초 안에 전달 */
+  .how-steps {
+    margin: 22px 0 6px;
+    display: flex; align-items: stretch; gap: 8px;
+    padding: 14px 12px; border-radius: var(--radius-lg);
+    background: var(--card); border: 1.5px solid var(--line);
+    box-shadow: 0 4px 16px -8px rgba(26,23,20,0.12);
+  }
+  .how-steps .step {
+    flex: 1; display: flex; align-items: center; gap: 10px;
+    padding: 4px 6px;
+  }
+  .how-steps .step-num {
+    width: 32px; height: 32px; border-radius: 50%;
+    background: var(--accent); color: white;
+    font-weight: 900; font-size: 15px;
+    display: flex; align-items: center; justify-content: center;
+    flex: 0 0 auto;
+  }
+  .how-steps .step-title {
+    font-size: 13px; font-weight: 800; letter-spacing: -0.015em; color: var(--ink);
+    line-height: 1.2;
+  }
+  .how-steps .step-desc {
+    font-size: 11px; color: var(--ink-ghost); margin-top: 3px; font-weight: 500;
+    line-height: 1.3;
+  }
+  .how-steps .step-arrow {
+    color: var(--accent); font-size: 18px; font-weight: 700;
+    display: flex; align-items: center;
+  }
+  @media (max-width: 640px) {
+    .how-steps { flex-direction: column; align-items: stretch; gap: 10px; }
+    .how-steps .step-arrow { display: none; }
+    .how-steps .step-desc { font-size: 12px; }
+  }
+
   /* GenRank 출처 강조 — 배너 바로 아래 */
   .powered-by {
     text-align: center; font-size: 11.5px; color: var(--ink-ghost);
