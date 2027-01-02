@@ -1,7 +1,7 @@
 {
   "region_slug": "gg-gunpo",
   "region_name_ko": "군포시",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 44,
@@ -38,7 +38,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "산본 맛집 추천해 줘",
+              "text": "://www.diningcode.com/profile.php?rid=HeG7dUJaufZQ&utm_source=openai)) - **한식 — 남도연**: 꼬막정식·꼬막비빔밥 쪽으로, 부모님과 함께 식사하기 무난한 선택이에요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=1JhTvBXmekZw&utm_source=openai)) -"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "산본역과 중심상가 주변에서는 남도연(한식·꼬막정식), 기울어진뚝배기 산본점(국밥), 거북이동네 군포산본점(샤브샤브·고기), 여향(중식) 처럼 메뉴 성격이 뚜렷한 곳들이 만족도가 높습니다.  ## 한식·국밥·솥밥  - 남도연: 산본로323번길 4-17 2층에 자리한 남도음식 전문점으로,"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "산본 맛집 추천해 줘",
+              "text": "산본에서는 파스타와 피자를 즐길 수 있는 **오퍼스**, 꼬막정식을 내는 **남도연**, 브런치와 파스타를 파는 **브런치빈 산본점**을 추천해요. [1, 2, 3]  ### 오퍼스 - [오퍼스](https://map.naver.com/p/entry/place/1274221553?entry=pai&placePath=%2Fhome%3"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -81,7 +98,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "산본 맛집 추천해 줘",
+              "text": "/www.diningcode.com/profile.php?rid=fhFwrFIsv9U9&utm_source=openai)) - **이탈리안 — 오퍼스**: 파스타·라자냐·스테이크가 있어 데이트나 약속 장소로 추천해요. 점심 코스도 소개돼 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=HeG7dUJaufZQ&utm_source="
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "산본 맛집 추천해 줘",
+              "text": "산본에서는 파스타와 피자를 즐길 수 있는 **오퍼스**, 꼬막정식을 내는 **남도연**, 브런치와 파스타를 파는 **브런치빈 산본점**을 추천해요. [1, 2, 3]  ### 오퍼스 - [오퍼스](https://map.naver.com/p/entry/place/1274221553?entry=pai&p"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -124,7 +153,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "분 리뷰 모음 글이고 일부는 1년 가까이 지난 정보라, 방문 전에 영업시간과 메뉴를 확인하시는 게 좋겠습니다.  **회식·단체 모임** - **고향옥 얼큰순대국 산본점**: 넓은 홀과 늦은 영업이 강점이라 단체 모임에 유리하다고 소개됩니다. - **광명대창집 산본점**: 직원이 고기를 구워주는 곱창집으로 회식에 어울립니다.  - **마장동김씨 산본점**: 직원이 구워주는 서비스가 있어 회식·기념일에 편합니다. -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -167,7 +203,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "동반이라면 셀프바와 마시멜로우 같은 후식도 있어 편합니다. - **쓰리고갈비살**: 소갈비살 중심의 깔끔한 한 끼로 알려져 있습니다. - **뭉텅 산본점**: 숙성 주먹고기와 청국장이 추천 메뉴로 소개되며, 운영시간은 평일 오후 2시부터 11시 30분까지입니다.  **초밥·일식** - **스시이안앤 산본역점**: 접시당 균일가 회전초밥으로 메뉴가 다양합니다. - **상무초밥 산본점**: 초밥을 가성비"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "산본 맛집 추천해 줘",
+              "text": "*   * **특징:** 진하고 얼큰한 국물로 든든하게 해장하거나 한 끼 식사를 하기 좋은 국밥집입니다.  ### 3. 고기 및 구이류 * **뭉텅 산본점**   * **특징:** 육즙이 가득한 두툼한 주먹고기(삼겹살 등) 구이로 유명한 고기 맛집입니다. 고기 질이 좋고 곁들여 먹는 사이드 메뉴와의 조합이 좋습니다. * **북해도목장 군포산본점**   * **특징:** 잡내가 적고 부드러운 양갈비와 양"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -210,7 +258,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "점**: 접시당 균일가 회전초밥으로 메뉴가 다양합니다. - **상무초밥 산본점**: 초밥을 가성비 좋게 즐길 수 있는 곳으로 꼽힙니다. - **백소정 산본점**: 바삭한 돈카츠와 냉소바로 알려져 있고, 점심 한 끼로 좋습니다. - **카츠왕 산본역점**: 돈까스와 마제소바, 자루소바 등 다양한 카츠 메뉴를 판매합니다.  **데이트·분위기** - **서가앤쿡 군포산본점**: 양식 분위기가 있어 데이트에 어"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "산본 맛집 추천해 줘",
+              "text": "가 많은 라멘 명소 중 하나입니다. 진하고 깔끔한 육수의 쇼유라멘, 시오라멘 등이 대표 메뉴이며, 웨이팅이 있을 정도로 평이 좋습니다. * **백소정 산본점**   * **특징:** 깔끔하고 바삭한 돈카츠와 시원한 냉소바, 마제소바 등을 즐길 수 있는 곳입니다. 실패 없는 무난하고 정갈한 한 끼를 원할 때 좋습니다.  ### 2. 한식 및 든든한 밥집 * **남도연 쌈밥정찬**   * **특징:** 매콤"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -255,7 +315,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "식 분위기가 있어 데이트에 어울린다고 소개됩니다. - **담솥 산본점**: 조용히 솥밥을 즐기기 좋은 곳으로 소개됩니다.  **기타** - **남플라**: 쌀국수와 팟타이를 한 곳에서 먹을 수 있습니다. - **경성양꼬치 산본점**: 양꼬치 전문점으로 산본 맛집 리스트에 함께 올라 있습니다. - **동양솥밥 산본점**: 정갈한 한 끼를 원하거나 어르신과 함께 갈 때 적합합니다.  목적(회식, 데이"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "산본 맛집 추천해 줘",
+              "text": "산본역 중심상가 기준으로 메뉴별로 골라봤어요.  - **태국 음식 — 남플라**: 똠양쌀국수나 태국식 볶음밥처럼 향신료 있는 음식 당길 때 좋아요. 산본역에서 가까운 편이에요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=fhFwrFIsv9U9&utm_sourc"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -298,7 +370,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "한 끼로 좋습니다. - **카츠왕 산본역점**: 돈까스와 마제소바, 자루소바 등 다양한 카츠 메뉴를 판매합니다.  **데이트·분위기** - **서가앤쿡 군포산본점**: 양식 분위기가 있어 데이트에 어울린다고 소개됩니다. - **담솥 산본점**: 조용히 솥밥을 즐기기 좋은 곳으로 소개됩니다.  **기타** - **남플라**: 쌀국수와 팟타이를 한 곳에서 먹을 수 있습니다. - **경성양꼬치 산본점**: 양꼬치"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "산본 맛집 추천해 줘",
+              "text": "다키**, **연어뱃살**, **전복게우**가 각각 2,190원입니다. 초밥을 여러 종류로 나눠 먹고 싶을 때 고르기 좋아요. [5]  ### 서가앤쿡 군포산본점 - [서가앤쿡 군포산본점](https://map.naver.com/p/entry/place/1160054096?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **1kg 스테이크 한상**은 64,900원이고, 절반 크기"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -341,7 +425,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "국수와 팟타이를 한 곳에서 먹을 수 있습니다. - **경성양꼬치 산본점**: 양꼬치 전문점으로 산본 맛집 리스트에 함께 올라 있습니다. - **동양솥밥 산본점**: 정갈한 한 끼를 원하거나 어르신과 함께 갈 때 적합합니다.  목적(회식, 데이트, 가성비 고기 등)을 알려주시면 그에 맞춰 더 좁혀 드릴 수 있습니다."
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "길 20-21에 있으며, 깔끔한 국밥 한상과 공기밥 리필 구성으로 혼밥이나 든든한 한 끼에 적합합니다. 매일 10:00~22:00 운영.  - 동양솥밥 산본점: 백운빌딩 2층에 위치하고 규동 솥밥(8,900원), 묵은지 삼겹살 솥밥(11,900원) 등 솥밥 메뉴 폭이 넓습니다. 매일 11:00~22:00 운영.  - 담소소사골순대 산본점: 사골 베이스 순대국과 육개장을 내며, 아침·늦은 식사 시간대에도 접"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -384,7 +480,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "**: 조용히 솥밥을 즐기기 좋은 곳으로 소개됩니다.  **기타** - **남플라**: 쌀국수와 팟타이를 한 곳에서 먹을 수 있습니다. - **경성양꼬치 산본점**: 양꼬치 전문점으로 산본 맛집 리스트에 함께 올라 있습니다. - **동양솥밥 산본점**: 정갈한 한 끼를 원하거나 어르신과 함께 갈 때 적합합니다.  목적(회식, 데이트, 가성비 고기 등)을 알려주시면 그에 맞춰 더 좁혀 드릴 수 있습니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -424,7 +527,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -464,7 +568,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "천되고 있습니다.  ### 산본 지역 추천 맛집 종류 및 특징 | 구분 | 추천 메뉴 | 주요 특징 | |---|---|---| | 고깃집 | 이학갈비 | 숯불 양념갈비와 함흥냉면이 있으며, 가족 모임에 적합합니다. | | 고깃집 | 투덜이네막창 | 양념막창과 알배추 조합이 좋으며, 주먹밥을 불판에 볶아 먹는 것이 별미입니다. | | 닭갈비 | 춘천마을 닭갈비 | 뼈 없는 닭다리살을 사용하며, 맵기"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -505,7 +616,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "다.  **회식·단체 모임** - **고향옥 얼큰순대국 산본점**: 넓은 홀과 늦은 영업이 강점이라 단체 모임에 유리하다고 소개됩니다. - **광명대창집 산본점**: 직원이 고기를 구워주는 곱창집으로 회식에 어울립니다.  - **마장동김씨 산본점**: 직원이 구워주는 서비스가 있어 회식·기념일에 편합니다. - **백운축산 금정역점**: 역세권에서 가성비 좋은 소고기 세트를 먹을 수 있습니다.  **고기 (가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -545,7 +663,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "산본역과 중심상가 주변에서는 남도연(한식·꼬막정식), 기울어진뚝배기 산본점(국밥), 거북이동네 군포산본점(샤브샤브·고기), 여향(중식) 처럼 메뉴 성격이 뚜렷한 곳들이 만족도가 높습니다.  ## 한식·국밥·솥밥  - 남도연: 산본로323번길 4-17 2층에 자리한 남도음식 전문점으로, 벌교돌솥꼬막정식(16,000원) 등 반"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -585,7 +710,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "요 특징 | |---|---|---| | 고깃집 | 이학갈비 | 숯불 양념갈비와 함흥냉면이 있으며, 가족 모임에 적합합니다. | | 고깃집 | 투덜이네막창 | 양념막창과 알배추 조합이 좋으며, 주먹밥을 불판에 볶아 먹는 것이 별미입니다. | | 닭갈비 | 춘천마을 닭갈비 | 뼈 없는 닭다리살을 사용하며, 맵기 선택이 가능하고 소파형 좌석이 있습니다. | | 쌀국수 | 미분당 산본점 | 조용한 분위기에서"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -625,7 +757,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "업이 강점이라 단체 모임에 유리하다고 소개됩니다. - **광명대창집 산본점**: 직원이 고기를 구워주는 곱창집으로 회식에 어울립니다.  - **마장동김씨 산본점**: 직원이 구워주는 서비스가 있어 회식·기념일에 편합니다. - **백운축산 금정역점**: 역세권에서 가성비 좋은 소고기 세트를 먹을 수 있습니다.  **고기 (가성비·무한리필)** - **갈비도둑 산본점**: 돼지갈비, 삼겹살 등 다양한 고기와 즉"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -665,7 +804,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "산본 맛집 추천해 줘",
+              "text": "바, 마제소바 등을 즐길 수 있는 곳입니다. 실패 없는 무난하고 정갈한 한 끼를 원할 때 좋습니다.  ### 2. 한식 및 든든한 밥집 * **남도연 쌈밥정찬**   * **특징:** 매콤하고 불향이 가득한 쭈꾸미 정식과 신선한 쌈 채소를 즐길 수 있는 한식당입니다. 정갈한 반찬 구성과 매생이전 등이 나와 남녀노소 만족도가 높고 모임 장소로도 좋습니다. * **고향옥얼큰순대국 산본점**   * **특징:*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -707,7 +853,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "산본역과 중심상가 주변에서는 남도연(한식·꼬막정식), 기울어진뚝배기 산본점(국밥), 거북이동네 군포산본점(샤브샤브·고기), 여향(중식) 처럼 메뉴 성격이 뚜렷한 곳들이 만족도가 높습니다.  ## 한식·국밥·솥밥  - 남도연: 산본로323번길 4-17 2층에 자리한 남도음식 전문점으로, 벌교돌솥꼬막정식(16,000원) 등 반찬 구성이 푸짐해 점심·모임 모"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -747,7 +900,8 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -787,7 +941,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "적합합니다. | | 고깃집 | 투덜이네막창 | 양념막창과 알배추 조합이 좋으며, 주먹밥을 불판에 볶아 먹는 것이 별미입니다. | | 닭갈비 | 춘천마을 닭갈비 | 뼈 없는 닭다리살을 사용하며, 맵기 선택이 가능하고 소파형 좌석이 있습니다. | | 쌀국수 | 미분당 산본점 | 조용한 분위기에서 혼밥하기 좋으며, 진한 육수의 쌀국수와 가리비짜조가 있습니다. | | 라멘 | 후타가와 라멘 | 자가제면으로 만든"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -827,7 +988,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "고기를 구워주는 곱창집으로 회식에 어울립니다.  - **마장동김씨 산본점**: 직원이 구워주는 서비스가 있어 회식·기념일에 편합니다. - **백운축산 금정역점**: 역세권에서 가성비 좋은 소고기 세트를 먹을 수 있습니다.  **고기 (가성비·무한리필)** - **갈비도둑 산본점**: 돼지갈비, 삼겹살 등 다양한 고기와 즉석요리 코너를 갖춘 무한리필집입니다. 아이 동반이라면 셀프바와 마시멜로우 같은 후식도"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -869,7 +1037,8 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -909,7 +1078,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "산본역과 중심상가 주변에서는 남도연(한식·꼬막정식), 기울어진뚝배기 산본점(국밥), 거북이동네 군포산본점(샤브샤브·고기), 여향(중식) 처럼 메뉴 성격이 뚜렷한 곳들이 만족도가 높습니다.  ## 한식·국밥·솥밥  - 남도연: 산본로323번길 4-17 2층에 자리한 남도음식 전문점으로, 벌교돌솥꼬막정식(16,000원) 등 반찬 구성이 푸짐해 점심·모임 모두 무난합니다. 평일 1"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -949,7 +1125,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "산본 맛집 추천해 줘",
+              "text": "치 토스트**는 9,900원, **수제 리코타 샐러드**는 10,900원입니다. 가볍게 브런치를 먹고 싶을 때 고르기 좋아요. [3]  ### 금덩이집 - [금덩이집](https://map.naver.com/p/entry/place/1204959706?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **돼지생갈비**는 200g에 18,000원이고, **수제양념갈비**는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -989,7 +1172,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "미입니다. | | 닭갈비 | 춘천마을 닭갈비 | 뼈 없는 닭다리살을 사용하며, 맵기 선택이 가능하고 소파형 좌석이 있습니다. | | 쌀국수 | 미분당 산본점 | 조용한 분위기에서 혼밥하기 좋으며, 진한 육수의 쌀국수와 가리비짜조가 있습니다. | | 라멘 | 후타가와 라멘 | 자가제면으로 만든 진한 국물의 라멘을 맛볼 수 있으며, 혼밥하기 좋은 분위기입니다. | | 기타 | 꼬렌 산본점 | 베트남 스타일의"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1031,7 +1221,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "에 편합니다. - **백운축산 금정역점**: 역세권에서 가성비 좋은 소고기 세트를 먹을 수 있습니다.  **고기 (가성비·무한리필)** - **갈비도둑 산본점**: 돼지갈비, 삼겹살 등 다양한 고기와 즉석요리 코너를 갖춘 무한리필집입니다. 아이 동반이라면 셀프바와 마시멜로우 같은 후식도 있어 편합니다. - **쓰리고갈비살**: 소갈비살 중심의 깔끔한 한 끼로 알려져 있습니다. - **뭉텅 산본점**: 숙성"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1071,7 +1268,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "산본 맛집 추천해 줘",
+              "text": "diningcode.com/profile.php?rid=flfWqNxDuqK5&utm_source=openai)) - **혼밥·가벼운 식사 — 얼룩말식당**: 스키야키, 덮밥, 소바 등 메뉴가 다양해 혼자나 둘이 편하게 먹기 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=8eMlP8QNKLsi&utm_source=openai))"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1111,7 +1315,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "산본 맛집 추천해 줘",
+              "text": "는 200g에 18,000원이고, **수제양념갈비**는 250g에 17,000원입니다. 고기 메뉴 외에 차돌된장술밥도 있어요. [4]  ### 스시노유키 - [스시노유키](https://map.naver.com/p/entry/place/1428601567?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **참치타다키**, **연어뱃살**, **전복게우**가 각각 2,19"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1151,7 +1362,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1191,7 +1403,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "갈비, 삼겹살 등 다양한 고기와 즉석요리 코너를 갖춘 무한리필집입니다. 아이 동반이라면 셀프바와 마시멜로우 같은 후식도 있어 편합니다. - **쓰리고갈비살**: 소갈비살 중심의 깔끔한 한 끼로 알려져 있습니다. - **뭉텅 산본점**: 숙성 주먹고기와 청국장이 추천 메뉴로 소개되며, 운영시간은 평일 오후 2시부터 11시 30분까지입니다.  **초밥·일식** - **스시이안앤 산본역점**: 접시당 균일가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1231,7 +1450,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "산본 맛집 추천해 줘",
+              "text": "즙이 가득한 두툼한 주먹고기(삼겹살 등) 구이로 유명한 고기 맛집입니다. 고기 질이 좋고 곁들여 먹는 사이드 메뉴와의 조합이 좋습니다. * **북해도목장 군포산본점**   * **특징:** 잡내가 적고 부드러운 양갈비와 양고기를 즐길 수 있는 곳입니다. 분위기가 깔끔해 데이트나 모임용으로 추천합니다.  ---  원하시는 **특정 음식 종류(예: 양식, 술집, 매운 것, 가성비 등)**나 방문 목적(데이트, 회식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1271,7 +1497,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "산본 맛집 추천해 줘",
+              "text": "w.diningcode.com/profile.php?rid=8eMlP8QNKLsi&utm_source=openai)) - **뜨끈한 한 끼 — 국밥장인**: 미나리곰탕 같은 맑은 국물 메뉴가 소개돼 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=AKE1XSUPQAWL&utm_source=openai))  **딱 하나만 고르면:*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1311,7 +1544,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "위치하고 규동 솥밥(8,900원), 묵은지 삼겹살 솥밥(11,900원) 등 솥밥 메뉴 폭이 넓습니다. 매일 11:00~22:00 운영.  - 담소소사골순대 산본점: 사골 베이스 순대국과 육개장을 내며, 아침·늦은 식사 시간대에도 접근성이 좋습니다.  ## 중식·양꼬치  - 여향: 산본동 207-29에 있는 동네 단골형 중식당으로 짜장·볶음밥·요리류 밸런스가 무난합니다. 매일 11:00~23:00 운영.  -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1351,7 +1591,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "습니다. | | 라멘 | 후타가와 라멘 | 자가제면으로 만든 진한 국물의 라멘을 맛볼 수 있으며, 혼밥하기 좋은 분위기입니다. | | 기타 | 꼬렌 산본점 | 베트남 스타일의 쌀국수와 윙봉을 즐길 수 있는 곳입니다. |  ### 기타 식당 정보 *   등촌샤브칼국수 산본점은 추운 날 얼큰한 버섯매운탕칼국수와 볶음밥을 즐기기 좋은 곳입니다.[10] *   산본시장 내에서는 고기백화점이나 산본축산 등 정육"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1391,7 +1638,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "산본 맛집 추천해 줘",
+              "text": "**1kg 스테이크 한상**은 64,900원이고, 절반 크기는 48,900원입니다. 스테이크 외에 파스타와 리조또도 있어요. [6]  ### 삼관왕갈비 - [삼관왕갈비](https://map.naver.com/p/entry/place/1253156695?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **숯불돼지양념구이 정식**은 점심특선으로 15,900원입니다. 점심"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1431,7 +1685,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "은 분위기입니다. | | 기타 | 꼬렌 산본점 | 베트남 스타일의 쌀국수와 윙봉을 즐길 수 있는 곳입니다. |  ### 기타 식당 정보 *   등촌샤브칼국수 산본점은 추운 날 얼큰한 버섯매운탕칼국수와 볶음밥을 즐기기 좋은 곳입니다.[10] *   산본시장 내에서는 고기백화점이나 산본축산 등 정육점 이용이 가능하며, 시장 방문 시 둘러보는 것을 추천합니다.[1] *   별하호떡은 달콤한 꿀호떡을 판매하며, 겉은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1473,7 +1734,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "산본점**: 숙성 주먹고기와 청국장이 추천 메뉴로 소개되며, 운영시간은 평일 오후 2시부터 11시 30분까지입니다.  **초밥·일식** - **스시이안앤 산본역점**: 접시당 균일가 회전초밥으로 메뉴가 다양합니다. - **상무초밥 산본점**: 초밥을 가성비 좋게 즐길 수 있는 곳으로 꼽힙니다. - **백소정 산본점**: 바삭한 돈카츠와 냉소바로 알려져 있고, 점심 한 끼로 좋습니다. - **카츠왕 산본역점**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1513,7 +1781,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "꼬치: 산본동 1130-2번지 일대에서 양꼬치·양갈비와 지삼선(17,000원) 등을 곁들이기 좋습니다. 매일 12:00~23:00 운영.  - 중화요리 미향: 산본시장 인근(산본천로 191 2층)에서 비교적 부담 적은 가격대로 식사하기 좋습니다. 매일 10:00~22:00 운영.  ## 고기·모임·일식  - 거북이동네 군포산본점: 산본동 1140-2 2층에 있으며 좌석이 넓고 샤브샤브·고기 세트가 있어"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1553,7 +1828,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "타 식당 정보 *   등촌샤브칼국수 산본점은 추운 날 얼큰한 버섯매운탕칼국수와 볶음밥을 즐기기 좋은 곳입니다.[10] *   산본시장 내에서는 고기백화점이나 산본축산 등 정육점 이용이 가능하며, 시장 방문 시 둘러보는 것을 추천합니다.[1] *   별하호떡은 달콤한 꿀호떡을 판매하며, 겉은 바삭하고 속은 쫀득한 것이 특징입니다.[3]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1593,7 +1875,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1633,7 +1916,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "40-2 2층에 있으며 좌석이 넓고 샤브샤브·고기 세트가 있어 가족 외식이나 단체 모임에 잘 맞습니다. 매일 11:30~23:00 운영.  - 라멘키분: 산본로323번길 21에 자리한 라멘집으로 매장이 아담한 편이니 피크타임을 피하면 편합니다. 매일 11:00~21:00 운영.  구분 | 상호 | 대표 메뉴·가격대 | 특징  한식 | 남도연 | 벌교돌솥꼬막정식 16,000원 | 찬 구성 푸짐, 모임"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1673,7 +1963,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "*   등촌샤브칼국수 산본점은 추운 날 얼큰한 버섯매운탕칼국수와 볶음밥을 즐기기 좋은 곳입니다.[10] *   산본시장 내에서는 고기백화점이나 산본축산 등 정육점 이용이 가능하며, 시장 방문 시 둘러보는 것을 추천합니다.[1] *   별하호떡은 달콤한 꿀호떡을 판매하며, 겉은 바삭하고 속은 쫀득한 것이 특징입니다.[3]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1713,7 +2010,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "산본 맛집 추천해 줘",
+              "text": "다.[10] *   산본시장 내에서는 고기백화점이나 산본축산 등 정육점 이용이 가능하며, 시장 방문 시 둘러보는 것을 추천합니다.[1] *   별하호떡은 달콤한 꿀호떡을 판매하며, 겉은 바삭하고 속은 쫀득한 것이 특징입니다.[3]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1753,7 +2057,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "가성비 좋게 즐길 수 있는 곳으로 꼽힙니다. - **백소정 산본점**: 바삭한 돈카츠와 냉소바로 알려져 있고, 점심 한 끼로 좋습니다. - **카츠왕 산본역점**: 돈까스와 마제소바, 자루소바 등 다양한 카츠 메뉴를 판매합니다.  **데이트·분위기** - **서가앤쿡 군포산본점**: 양식 분위기가 있어 데이트에 어울린다고 소개됩니다. - **담솥 산본점**: 조용히 솥밥을 즐기기 좋은 곳으로 소개됩니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1793,7 +2104,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "산본 맛집 추천해 줘",
+              "text": "한 카츠 메뉴를 판매합니다.  **데이트·분위기** - **서가앤쿡 군포산본점**: 양식 분위기가 있어 데이트에 어울린다고 소개됩니다. - **담솥 산본점**: 조용히 솥밥을 즐기기 좋은 곳으로 소개됩니다.  **기타** - **남플라**: 쌀국수와 팟타이를 한 곳에서 먹을 수 있습니다. - **경성양꼬치 산본점**: 양꼬치 전문점으로 산본 맛집 리스트에 함께 올라 있습니다. - **동양솥밥 산본점**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",

@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-mapo",
   "region_name_ko": "마포구",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 70,
@@ -41,7 +41,14 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "|---|---| | 조선초가한끼 마포점 | 전통 한식, 초가집 분위기, 제육볶음, 모둠전 | 가족 외식, 민속촌 같은 분위기 선호 시 | | 역전회관 마포본점 | 미쉐린 빕 구르망, 4대째 전통, 바싹불고기 | 단체 회식, 전통적인 맛을 선호하는 분 | | 마포나루 아크로점 | 백년가게, 낙지비빔밥, 닭찜, 보쌈 | 든든한 점심 식사, 다양한 한식 메뉴를 즐기고 싶을 때 | | 찌개의정석 마포성산동점 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -87,7 +94,24 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 맛집 추천해 줘",
+              "text": "탕 전문점입니다. 진하고 묵직한 국물의 설렁탕과 양지탕이 대표 메뉴이며, 함께 나오는 맛깔난 김치(특히 파김치)와의 조합이 훌륭합니다. * **굴다리식당**   * **특징:** 30년 넘게 사랑받아 온 김치찌개와 제육볶음 명가입니다. 푹 끓여내어 깊은 맛을 내는 김치찌개와 두툼하고 부드러운 제육볶음으로 백반 한 끼 든든하게 먹기 좋습니다.  ### 2. 고기 및 구이류 (회식·모임 추천) * **조"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "마포 맛집 추천해 줘",
+              "text": "/seoul-capital-area/kr-seoul/restaurant/yukjeon-hoekwan?utm_source=openai)) - **굴다리식당 — 김치찌개·제육볶음**     공덕역 근처에서 푸짐한 한식을 먹고 싶을 때. 서울 공식 관광정보에서 김치찌개 노포로 소개합니다. ([korean.visitseoul.net](https://korean.visitseoul.net/attractions"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "합니다.   * **추천 이유:** 깔끔하고 정갈한 한식 상차림으로 부모님을 모시고 가거나 모임, 회식 장소로 두루 사랑받는 곳입니다. * **굴다리식당**   * **특징:** 30년 넘게 자리를 지켜온 김치찌개와 제육볶음 전문 노포입니다.   * **추천 이유:** 진하고 깊은 국물의 김치찌개와 푹 익은 제육볶음으로 든든한 백반 한 끼를 즐기고 싶을 때 제격입니다.  ### 2. 정갈한 한정식 &"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -135,7 +159,24 @@
             "serpapi/naver-ai-overview": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 맛집 추천해 줘",
+              "text": "따라 선택하실 수 있도록 대표적인 마포 맛집들을 몇 가지 카테고리로 정리해 드릴게요.  ---  ### 1. 든든한 국밥 & 한식 노포 * **마포옥**   * **특징:** 7호실 전통을 자랑하는 미쉐린 가이드 단골 설렁탕 전문점입니다. 진하고 묵직한 국물의 설렁탕과 양지탕이 대표 메뉴이며, 함께 나오는 맛깔난 김치(특히 파김치)와의 조합이 훌륭합니다. * **굴다리식당**   * **특징:**"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "마포 맛집 추천해 줘",
+              "text": "식 장소로 적합 | | 삼겹살/고기 | 상수김치삼겹살 | 김치삼겹살과 냉삼을 함께 즐길 수 있으며, 고기 굽는 서비스 제공 | | 한식/탕 | 마포옥 | 8년 연속 미쉐린 가이드 등재, 차돌탕, 양지탕 등 설렁탕 전문점 | | 규카츠/일식 | 프리미엄 규카츠 규도 마포공덕 본점 | 화로에 직접 구워 먹는 재미가 있으며, 규카츠 세트 메뉴가 있음 |  ### 기타 추천 맛집 정보 *   마포구에는"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "s://korean.visitseoul.net/restaurants/yukjeon/KOPz0vpvy?utm_source=openai)) - **마포옥 — 마포역 / 설렁탕**     맑고 진한 소고기 국물의 설렁탕을 맛보고 싶을 때 추천해요. 혼밥이나 든든한 아침 식사로도 잘 어울립니다. ([korean.visitseoul.net](https://korean.visitseoul.net/restau"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -180,7 +221,24 @@
             "openai/gpt-6-luna": 2,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "마포 맛집 추천해 줘",
+              "text": "s/%EC%A1%B1%EB%B0%9C%EA%B3%A8%EB%AA%A9_/28336?curPage=1&utm_source=openai)) - **진미식당 — 간장게장**     제대로 된 간장게장 한 끼를 원한다면 후보로 추천해요. 미쉐린 가이드도 재료와 당일 준비량을 강조하며, 예약을 권합니다. ([guide.michelin.com](https://guide.michelin.com/kr/ko/seo"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "**꽃게장·해산물** - **서산꽃게**: 꽃게와 게장이 주 메뉴이고, 예약해서 정식 한 상으로 식사하기 좋은 곳으로 소개됐습니다. - **진미식당**: 꽃게장으로 유명하며, 식신 평점은 4.2입니다(출처: 식신 검색 결과). 이 식당은 K-푸드 메뉴의 간판으로 소개된 적도 있는 꽃게장 전문점입니다. - **목포식당**: 망원 영진종합시장 안에 있고, 제철 해산물과 한식 안주를 여러 가지로 맛볼"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "ps://korean.visitseoul.net/restaurants/MapoOk/KOPl6vvmp?utm_source=openai)) - **진미식당 — 애오개역 / 간장게장**     간장게장 한 상을 제대로 먹고 싶은 날에 좋아요. 예약 후 방문을 추천하는 곳입니다. ([korean.visitseoul.net](https://korean.visitseoul.net/etc-area/2024-ji"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -228,7 +286,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "물의 김치찌개와 푹 익은 제육볶음으로 든든한 백반 한 끼를 즐기고 싶을 때 제격입니다.  ### 2. 정갈한 한정식 & 모임·회식 장소 * **색동저고리 (마포점)**   * **특징:** 돌솥밥과 다양한 제철 나물, 찌개, 한식 요리를 코스 또는 한상 정식으로 즐길 수 있는 한정식 전문점입니다.   * **추천 이유:** 룸 공간이 잘 마련되어 있어 상견례, 가족 모임, 중요한 비즈니스 미팅 등 실패 없는 한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -271,7 +336,24 @@
             "anthropic/claude-haiku-5.5": 2,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "이 인기 있는 곳입니다. - **미미램양꼬치**: 연남동 양꼬치 무한리필과 알찬 구성이 특징입니다.  **접대·회식·프라이빗한 자리** - **모연 마포본점**: 전 좌석 룸에서 즐기는 한우와 솥밥·평냉 구성이라 조용한 모임에 맞습니다. - **규도 공덕본점**: 1인도 부담 없는 정식 구성과 주차 지원이 장점입니다.  **설렁탕·국밥** - **마포양지설렁탕**: 아침 일찍 문을 여는 공덕 설렁탕집입니"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "마포 맛집 추천해 줘",
+              "text": "2:30~익일 01:00 운영하며 삼겹살·특목살 17,000원대입니다. 늦은 시간까지 영업해 저녁 이후 방문하기 좋고 주차는 유료입니다.  - 모연 마포본점: 화·금 11:30~15:00·17:00~21:50, 토 11:30~15:00·17:00~21:30(2027-01-01 휴무)이며 룸 중심의 한우 다이닝입니다. 접대·기념일에 적합하고 발렛파킹(3,000원)이 안내됩니다.  ## 국밥·면·한식 밥집"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "포식당**: 망원 영진종합시장 안에 있고, 제철 해산물과 한식 안주를 여러 가지로 맛볼 수 있는 술자리 식당입니다.  **고기·구이** - **모연 마포본점**: 마포를 대표하는 한우 다이닝으로 소개되며, 프라이빗 룸과 그릴링 서비스가 특징입니다. - **두껍삼 마포직영점**: 공덕역 근처에 있고 240시간 숙성한 고기로 유명한 한식집입니다. - **성산왕갈비**: 생갈비를 직화로 구운 풍미가 장점입니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -316,7 +398,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "s://korean.visitseoul.net/etc-area/2024-jinmi/KOP9uq5ep?utm_source=openai)) - **진청유점 — 연남동 / 들기름 막국수·계절 비빔밥**     전통 한식보다는 조금 가볍고 현대적인 한식 메뉴를 찾을 때 괜찮아요. 연남동 산책과 함께 들르기 좋아요. ([korean.visitseoul.net](https://korean.visitseoul."
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "마포 한식 맛집으로는 연남동의 **진청유점**, 합정동의 **더기와 합정점**, **이태원사랑채 합정점**을 추천해요. 진청유점은 제철 비빔밥과 쌈밥을, 더기와는 굴솥밥과 칼국수를, 이태원사랑채는 전과 전골을 즐길 수 있습니다. [1, 2, 3]  ### 진청유점 - [진청유점](https:"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -362,7 +456,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "**추천 이유:** 룸 공간이 잘 마련되어 있어 상견례, 가족 모임, 중요한 비즈니스 미팅 등 실패 없는 한식당을 찾을 때 추천합니다. * **서리원**   * **특징:** 공덕역 부근에서 정갈한 코스 요리와 룸 시설을 갖춘 한정식·고기 구이 전문점입니다.  ### 3. 편안한 백반, 찌개 및 일상 맛집 * **남미식당**   * **특징:** 공덕역 인근 골목에 위치한 손맛 좋은 작은 한식당입"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "마포구에는 색동저고리 마포점, 서리원, 굴다리식당 마포본점 처럼 목적에 따라 고르기 좋은 한식 맛집들이 모여 있어요.  ## 한정식·모임  - 도화동·마포역 3번 출구 인근의 돌솥밥 한정식집으로, 간장게장·생선구이·솥밥 등 가족 모임이나 상견례용 상차림을 갖추고 있어요. 매일 11:00"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -404,7 +510,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 맛집 추천해 줘",
+              "text": "매운물갈비는 **2인분 32,900원**이고, 들깨물갈비는 33,900원입니다. 매운맛이 부담스럽다면 간장물갈비도 있어요. [4]  ### 이태원사랑채 합정점 - [이태원사랑채 합정점](https://map.naver.com/p/entry/place/2053575342?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **해물 통쪽파전은 27,000원**, 누룽지 오징어순대전은"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "마포 한식 맛집으로는 연남동의 **진청유점**, 합정동의 **더기와 합정점**, **이태원사랑채 합정점**을 추천해요. 진청유점은 제철 비빔밥과 쌈밥을, 더기와는 굴솥밥과 칼국수를, 이태원사랑채는 전과 전골을 즐길 수 있습니다. [1, 2, 3]  ### 진청유점 - [진청유점](https://map.naver.com/p/entry/place/1532"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -444,7 +562,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "*제주은희네해장국**: 마포역 1번 출구에서 4분 거리에 있고, 연중무휴라 새벽에도 방문할 수 있습니다.  **가성비 한식 (점심)** - **명태공 성산본점**: 마구조합 근처 마포구청역 부근에서 매콤한 명태조림과 보쌈으로 유명합니다. 매장 전용 주차장은 없습니다. - **당가원**: 짜장 6,500원, 차돌짬뽕 10,000원으로 양이 넉넉한 동네 중식집입니다.  **고기 맛집** - **두껍삼 마포직영"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "집입니다. - **성산왕갈비**: 생갈비를 직화로 구운 풍미가 장점입니다(출처: 식신 마포 맛집 TOP 4).  **매운 요리·기타** - **명태공 성산본점**: 마포구청역 근처에서 매콤한 명태조림과 보쌈으로 알려져 있습니다. - **마포나루**: 대림아크로타워 지하 1층에 있고, 파전이 평가가 좋습니다(다이닝코드 기준 4.2).  **한정식을 찾으신다면** - **색동저고리 마포역**, **락희옥**,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -484,7 +614,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "차장은 없습니다. - **당가원**: 짜장 6,500원, 차돌짬뽕 10,000원으로 양이 넉넉한 동네 중식집입니다.  **고기 맛집** - **두껍삼 마포직영점**: 공덕역 인근에 있으며 240시간 숙성한 고기로 유명합니다. - **마포진짜원조최대포 본점**: 1956년부터 이어온 연탄불 돼지갈비 노포로 소개됩니다. - **마포갈매기 본점**: 도화동 갈매기살 골목의 대표 집으로, 돼지 갈매기살이 인기 있는"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": ".  **고기·구이** - **모연 마포본점**: 마포를 대표하는 한우 다이닝으로 소개되며, 프라이빗 룸과 그릴링 서비스가 특징입니다. - **두껍삼 마포직영점**: 공덕역 근처에 있고 240시간 숙성한 고기로 유명한 한식집입니다. - **성산왕갈비**: 생갈비를 직화로 구운 풍미가 장점입니다(출처: 식신 마포 맛집 TOP 4).  **매운 요리·기타** - **명태공 성산본점**: 마포구청역 근처에서 매콤"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -527,7 +669,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 맛집 추천해 줘",
+              "text": "리에 계란물을 부어 즉석에서 익혀 먹는 계란크러스트와 쫄깃한 갈매기살의 조화가 매력적입니다.  ### 3. 면요리 (평양냉면 & 중식) * **을밀대 (마포본점)**   * **특징:** 평양냉면 마니아들이 입 모아 극찬하는 대표 평냉 맛집입니다. 슴슴하면서도 육향 가득한 육수와 거친 식감의 메밀면, 그리고 두툼한 녹두전이 인기입니다. * **현래장**   * **특징:** 마포에서 오랜 역사와 전통을 지켜온"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -570,7 +719,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "마포 맛집 추천해 줘",
+              "text": "s://korean.visitseoul.net/attractions/Guldari/KOPvroqkg?utm_source=openai)) - **공덕 족발골목 — 족발·순댓국**     여럿이 가서 족발에 순댓국까지 곁들이기 좋아요. 공덕시장 안에 모여 있어 골목 분위기도 즐길 수 있습니다. ([korean.visitseoul.net](https://korean.visitseoul.net/attractio"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -613,7 +769,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "은 분위기 선호 시 | | 역전회관 마포본점 | 미쉐린 빕 구르망, 4대째 전통, 바싹불고기 | 단체 회식, 전통적인 맛을 선호하는 분 | | 마포나루 아크로점 | 백년가게, 낙지비빔밥, 닭찜, 보쌈 | 든든한 점심 식사, 다양한 한식 메뉴를 즐기고 싶을 때 | | 찌개의정석 마포성산동점 | 우삼겹 된장찌개, 김치찌개, 푸짐한 고기 | 찌개류 선호, 푸짐하고 얼큰한 식사를 원할 때 | | 양산박 | 콩나물국"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -656,7 +819,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "**접대·회식·프라이빗한 자리** - **모연 마포본점**: 전 좌석 룸에서 즐기는 한우와 솥밥·평냉 구성이라 조용한 모임에 맞습니다. - **규도 공덕본점**: 1인도 부담 없는 정식 구성과 주차 지원이 장점입니다.  **설렁탕·국밥** - **마포양지설렁탕**: 아침 일찍 문을 여는 공덕 설렁탕집입니다.  **카페·데이트** - **빈브라더스 커피하우스 서울**: 한강뷰로 즐기는 커피와 디저트가 특징"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -699,7 +869,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "성이라 조용한 모임에 맞습니다. - **규도 공덕본점**: 1인도 부담 없는 정식 구성과 주차 지원이 장점입니다.  **설렁탕·국밥** - **마포양지설렁탕**: 아침 일찍 문을 여는 공덕 설렁탕집입니다.  **카페·데이트** - **빈브라더스 커피하우스 서울**: 한강뷰로 즐기는 커피와 디저트가 특징입니다. - **황금콩밭**: 두부 요리로 알려진 곳입니다.  어떤 상황(혼밥, 데이트, 회식 등)이나"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "마포 맛집 추천해 줘",
+              "text": "07:00~17:00 운영하며 양지탕 19,000원대입니다. 이른 아침 식사나 해장에 좋고 주차 공간이 협소하거나 유료일 수 있습니다.  - 마포양지설렁탕: 매일 07:00~20:50 영업하며 (특)설렁탕 18,000원, 도가니탕 25,000원대입니다. 김치·깍두기 조합이 좋고 무료 주차가 가능합니다.  - 을밀대 본점: 매일 11:00~22:00 운영하며 평양냉면 15,000원대입니다. 현장 대기 위"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -741,7 +923,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "로 정리했습니다. 대부분 블로그·음식 매거진 추천이라 가격과 영업 정보는 방문 전에 확인하시는 게 좋습니다.  **해장이 필요할 때** - **일등식당**: 8천원 우거지 뼈해장국으로 아침부터 든든하게 먹을 수 있는 곳이고, 위치는 망원동입니다. - **제주은희네해장국**: 마포역 1번 출구에서 4분 거리에 있고, 연중무휴라 새벽에도 방문할 수 있습니다.  **가성비 한식 (점심)** - **명태공"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -783,7 +972,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "마포 맛집 추천해 줘",
+              "text": "마포·공덕·도화동 일대에서는 숙성 고기와 국밥·해장 메뉴를 함께 다루는 월화식당 이 가장 무난한 대표 선택지입니다.  ## 고기·구이 맛집  - 월화식당: 마포역·공덕역 사이 골목에 있는 솥뚜껑 구이집으로, 월·금 16:00~23:00, 토·일 11:30~22:00 운영합니다. 삼겹살 19,000원대부터 시작하며 직원 그릴링과"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -825,7 +1021,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 맛집 추천해 줘",
+              "text": "마포에서는 **도깨비집 홍대**에서 치즈쌈 고추장삼겹살이나 닭갈비를, **만로 홍대점**에서 장어구이나 장어전골을 즐겨보세요. **리파인 망원**은 육회와 해물탕 등 다양한 안주를 내는 요리주점입니다. [1, 2, 3]  ### 도깨비집 홍대 - [도깨비집 홍대](https:/"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -867,7 +1070,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "마포 맛집 추천해 줘",
+              "text": "### 마포 지역 추천 맛집 유형별 정보 | 맛집 유형 | 추천 식당 | 주요 메뉴 및 특징 | |---|---|---| | 삼겹살/고기 | 월화식당 마포본점 | 저온 압착 참기름, 특허받은 저온 숙성법, 서울 3대 고기집 중 하나 | | 삼겹살/고기 | 진대감 마포점 | 한우 차돌삼합, 그릴링 서비스 제공, 연말 회식 장소로 적합 | | 삼겹살/고기 | 상수김치삼겹살 | 김치삼겹살과 냉삼을 함께 즐길 수"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -909,7 +1119,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "평가가 좋은 한식집을 종류별로 정리했습니다. 영업시간과 예약 여부는 방문 전에 한 번 더 확인하시는 게 좋아요.  **국물·설렁탕** - **한양설농탕**: 마포역 3번 출구 방향에서 가깝고, 1977년에 개업해 2대째 옛맛을 이어 온 곳입니다. 설렁탕, 설농탕, 우족탕이 대표 메뉴이고 최근 인기가 올라 줄을 서는 집이 되었으니 예약 후 방문을 권장합니다. - **원조신촌설렁탕**: 식신 평점 4."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -951,7 +1168,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "습니다.  ### 마포 지역 한식 맛집 추천[1] [2]  | 식당 이름 | 주요 메뉴 및 특징 | 추천 대상 | |---|---|---| | 조선초가한끼 마포점 | 전통 한식, 초가집 분위기, 제육볶음, 모둠전 | 가족 외식, 민속촌 같은 분위기 선호 시 | | 역전회관 마포본점 | 미쉐린 빕 구르망, 4대째 전통, 바싹불고기 | 단체 회식, 전통적인 맛을 선호하는 분 | | 마포나루 아크로점 | 백년가게,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -991,7 +1215,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "**해장이 필요할 때** - **일등식당**: 8천원 우거지 뼈해장국으로 아침부터 든든하게 먹을 수 있는 곳이고, 위치는 망원동입니다. - **제주은희네해장국**: 마포역 1번 출구에서 4분 거리에 있고, 연중무휴라 새벽에도 방문할 수 있습니다.  **가성비 한식 (점심)** - **명태공 성산본점**: 마구조합 근처 마포구청역 부근에서 매콤한 명태조림과 보쌈으로 유명합니다. 매장 전용 주차장은 없습니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1033,7 +1264,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "마포 맛집 추천해 줘",
+              "text": "30~22:00 운영합니다. 삼겹살 19,000원대부터 시작하며 직원 그릴링과 미나리 곁들임이 강점이고, 피크 타임엔 웨이팅이 잦습니다.  - 고기꾼김춘배 공덕직영점: 매일 11:30~23:00 영업하며 특목살 17,000원, 가브리살 22,000원 수준입니다. 경의선숲길 인근이라 모임·가족 외식 모두 편하고 무료 주차가 지원됩니다.  - 김숙성 마포역점: 월·금 13:30~익일 01:00, 토·일 12:30~익"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1075,7 +1313,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 맛집 추천해 줘",
+              "text": "마포에서는 **도깨비집 홍대**에서 치즈쌈 고추장삼겹살이나 닭갈비를, **만로 홍대점**에서 장어구이나 장어전골을 즐겨보세요. **리파인 망원**은 육회와 해물탕 등 다양한 안주를 내는 요리주점입니다. [1, 2, 3]  ### 도깨비집 홍대 - [도깨비집 홍대](https://map.naver.com/p/entry/place/206"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1117,7 +1362,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "마포 맛집 추천해 줘",
+              "text": "---| | 삼겹살/고기 | 월화식당 마포본점 | 저온 압착 참기름, 특허받은 저온 숙성법, 서울 3대 고기집 중 하나 | | 삼겹살/고기 | 진대감 마포점 | 한우 차돌삼합, 그릴링 서비스 제공, 연말 회식 장소로 적합 | | 삼겹살/고기 | 상수김치삼겹살 | 김치삼겹살과 냉삼을 함께 즐길 수 있으며, 고기 굽는 서비스 제공 | | 한식/탕 | 마포옥 | 8년 연속 미쉐린 가이드 등재, 차돌탕, 양지탕"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1157,7 +1409,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "을 이어 온 곳입니다. 설렁탕, 설농탕, 우족탕이 대표 메뉴이고 최근 인기가 올라 줄을 서는 집이 되었으니 예약 후 방문을 권장합니다. - **원조신촌설렁탕**: 식신 평점 4.5로 설렁탕과 곰탕 중심의 식당입니다(출처: 식신 마포역 인기검색 순위).  **꽃게장·해산물** - **서산꽃게**: 꽃게와 게장이 주 메뉴이고, 예약해서 정식 한 상으로 식사하기 좋은 곳으로 소개됐습니다. - **진미식당**:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1197,7 +1456,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "마포 한식 맛집으로는 연남동의 **진청유점**, 합정동의 **더기와 합정점**, **이태원사랑채 합정점**을 추천해요. 진청유점은 제철 비빔밥과 쌈밥을, 더기와는 굴솥밥과 칼국수를, 이태원사랑채는 전과 전골을 즐길 수 있습니다. [1, 2, 3]  ### 진청유점 - [진청유점](https://map.naver.com/p/"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1239,7 +1505,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1279,7 +1546,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "마포 맛집 추천해 줘",
+              "text": "하며 특목살 17,000원, 가브리살 22,000원 수준입니다. 경의선숲길 인근이라 모임·가족 외식 모두 편하고 무료 주차가 지원됩니다.  - 김숙성 마포역점: 월·금 13:30~익일 01:00, 토·일 12:30~익일 01:00 운영하며 삼겹살·특목살 17,000원대입니다. 늦은 시간까지 영업해 저녁 이후 방문하기 좋고 주차는 유료입니다.  - 모연 마포본점: 화·금 11:30~15:00·17:00~21"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1321,7 +1595,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 맛집 추천해 줘",
+              "text": "마포에서는 **도깨비집 홍대**에서 치즈쌈 고추장삼겹살이나 닭갈비를, **만로 홍대점**에서 장어구이나 장어전골을 즐겨보세요. **리파인 망원**은 육회와 해물탕 등 다양한 안주를 내는 요리주점입니다. [1, 2, 3]  ### 도깨비집 홍대 - [도깨비집 홍대](https://map.naver.com/p/entry/place/2069910314?entry=pai&placePath=%2Fh"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1363,7 +1644,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "마포 맛집 추천해 줘",
+              "text": "고기집 중 하나 | | 삼겹살/고기 | 진대감 마포점 | 한우 차돌삼합, 그릴링 서비스 제공, 연말 회식 장소로 적합 | | 삼겹살/고기 | 상수김치삼겹살 | 김치삼겹살과 냉삼을 함께 즐길 수 있으며, 고기 굽는 서비스 제공 | | 한식/탕 | 마포옥 | 8년 연속 미쉐린 가이드 등재, 차돌탕, 양지탕 등 설렁탕 전문점 | | 규카츠/일식 | 프리미엄 규카츠 규도 마포공덕 본점 | 화로에 직접 구워 먹"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1405,7 +1693,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "**원조신촌설렁탕**: 식신 평점 4.5로 설렁탕과 곰탕 중심의 식당입니다(출처: 식신 마포역 인기검색 순위).  **꽃게장·해산물** - **서산꽃게**: 꽃게와 게장이 주 메뉴이고, 예약해서 정식 한 상으로 식사하기 좋은 곳으로 소개됐습니다. - **진미식당**: 꽃게장으로 유명하며, 식신 평점은 4.2입니다(출처: 식신 검색 결과). 이 식당은 K-푸드 메뉴의 간판으로 소개된 적도 있는 꽃게장"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1447,7 +1742,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "* - **명태공 성산본점**: 마구조합 근처 마포구청역 부근에서 매콤한 명태조림과 보쌈으로 유명합니다. 매장 전용 주차장은 없습니다. - **당가원**: 짜장 6,500원, 차돌짬뽕 10,000원으로 양이 넉넉한 동네 중식집입니다.  **고기 맛집** - **두껍삼 마포직영점**: 공덕역 인근에 있으며 240시간 숙성한 고기로 유명합니다. - **마포진짜원조최대포 본점**: 1956년부터 이어온"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1489,7 +1791,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 맛집 추천해 줘",
+              "text": "은 곳입니다. 과하게 달지 않고 부드러운 양념의 돼지갈비가 일품이며, 식사 후 나오는 알타리김치국수와 된장찌개(시래기국)도 별미입니다. * **고도식 마포점**   * **특징:** 숙성 돼지고기 구이 전문점으로 웨이팅이 끊이지 않는 곳입니다. 직원분들이 그릴링을 완벽하게 해주며, 특수부위인 뼈등로스나 삼겹살을 감칠맛 나게 즐길 수 있습니다. * **장수갈매기**   * **특징:** 공덕역 경의선숲길"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1529,7 +1838,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 맛집 추천해 줘",
+              "text": "y%3Dpai)  **한우 육회와 육사시미는 사전 예약 메뉴**로, 가격은 38,900원입니다. 해물탕은 29,900원이에요. [3]  ### 산장물갈비 - [산장물갈비](https://map.naver.com/p/entry/place/2041086085?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  매운물갈비는 **2인분 32,900원**이고, 들깨물갈비는 33,90"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1571,7 +1887,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "해물 통쪽파전**은 27,000원, **소곱창전골**은 30,000원입니다. 반려동물 동반이 가능하고, 포장도 할 수 있어요. [3]  ### 수수연남 - [수수연남](https://map.naver.com/p/entry/place/2055043057?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **오색 한우육회비빔밥**은 17,000원, **우삼겹 들깨크림감자수제"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1613,7 +1936,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1653,7 +1977,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 맛집 추천해 줘",
+              "text": "로 웨이팅이 끊이지 않는 곳입니다. 직원분들이 그릴링을 완벽하게 해주며, 특수부위인 뼈등로스나 삼겹살을 감칠맛 나게 즐길 수 있습니다. * **장수갈매기**   * **특징:** 공덕역 경의선숲길 근처의 갈매기살 골목을 대표하는 노포입니다. 불판 테두리에 계란물을 부어 즉석에서 익혀 먹는 계란크러스트와 쫄깃한 갈매기살의 조화가 매력적입니다.  ### 3. 면요리 (평양냉면 & 중식) * **을밀대 ("
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1695,7 +2026,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "마포 맛집 추천해 줘",
+              "text": "1-01 휴무)이며 룸 중심의 한우 다이닝입니다. 접대·기념일에 적합하고 발렛파킹(3,000원)이 안내됩니다.  ## 국밥·면·한식 밥집  - 마포옥 한우양지설렁탕: 월·금 07:00~21:00, 토·일 07:00~17:00 운영하며 양지탕 19,000원대입니다. 이른 아침 식사나 해장에 좋고 주차 공간이 협소하거나 유료일 수 있습니다.  - 마포양지설렁탕: 매일 07:00~20:50 영업하며 (특)설렁탕 18"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1737,7 +2075,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "명하며, 식신 평점은 4.2입니다(출처: 식신 검색 결과). 이 식당은 K-푸드 메뉴의 간판으로 소개된 적도 있는 꽃게장 전문점입니다. - **목포식당**: 망원 영진종합시장 안에 있고, 제철 해산물과 한식 안주를 여러 가지로 맛볼 수 있는 술자리 식당입니다.  **고기·구이** - **모연 마포본점**: 마포를 대표하는 한우 다이닝으로 소개되며, 프라이빗 룸과 그릴링 서비스가 특징입니다. - **"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1779,7 +2124,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "* 공덕역 부근에서 정갈한 코스 요리와 룸 시설을 갖춘 한정식·고기 구이 전문점입니다.  ### 3. 편안한 백반, 찌개 및 일상 맛집 * **남미식당**   * **특징:** 공덕역 인근 골목에 위치한 손맛 좋은 작은 한식당입니다.   * **추천 이유:** 생닭볶음탕, 제육볶음, 갈치조림, 참치찌개 등 매일 먹어도 질리지 않는 밥도둑 메뉴들이 가득해 직장인 점심이나 소박한 저녁 술자리에 좋습니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1821,7 +2173,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "깨크림감자수제비**는 17,000원입니다. 해산물을 좋아한다면 제철 모둠 해산물장이 있지만, 하루 판매 수량이 정해져 있어요. [4]  ### 남도가는길 김형순 - [남도가는길 김형순](https://map.naver.com/p/entry/place/2020635339?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **남도정식**은 18,000원이고, **영광 보리굴비 정식*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1863,7 +2222,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "싶을 때 | | 찌개의정석 마포성산동점 | 우삼겹 된장찌개, 김치찌개, 푸짐한 고기 | 찌개류 선호, 푸짐하고 얼큰한 식사를 원할 때 | | 양산박 | 콩나물국밥, 콩나물돌솥비빔밥, 깔끔한 식사 | 가볍고 든든한 한 끼, 국밥이나 비빔밥을 선호할 때 |  ### 특별한 분위기 및 코스 요리[3] [5]  *   기념일이나 특별한 모임에는 코스 요리를 제공하는 곳을 고려해 볼 수 있습니다.[3]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1905,7 +2271,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "넉넉한 동네 중식집입니다.  **고기 맛집** - **두껍삼 마포직영점**: 공덕역 인근에 있으며 240시간 숙성한 고기로 유명합니다. - **마포진짜원조최대포 본점**: 1956년부터 이어온 연탄불 돼지갈비 노포로 소개됩니다. - **마포갈매기 본점**: 도화동 갈매기살 골목의 대표 집으로, 돼지 갈매기살이 인기 있는 곳입니다. - **미미램양꼬치**: 연남동 양꼬치 무한리필과 알찬 구성이 특징입니다.  **접"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1945,7 +2318,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 맛집 추천해 줘",
+              "text": "통쪽파전은 27,000원**, 누룽지 오징어순대전은 33,000원입니다. 전과 함께 먹을 국물 요리로는 소곱창전골이 있어요. [5]  ### 대패상회 - [대패상회](https://map.naver.com/p/entry/place/1705969669?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **대패삼겹살은 1인분 4,500원**입니다. 우삼겹살은 6,000원,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1987,7 +2367,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "탕, 제육볶음, 갈치조림, 참치찌개 등 매일 먹어도 질리지 않는 밥도둑 메뉴들이 가득해 직장인 점심이나 소박한 저녁 술자리에 좋습니다. * **천지식당**   * **특징:** 마포역 인근에서 알찬 반찬과 따뜻한 국을 곁들여 백반을 즐길 수 있는 곳입니다.  ---  방문하시려는 목적(가벼운 백반/점심, 중요한 모임/회식 등)에 맞춰 선택해 보세요!"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2029,7 +2416,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "광 보리굴비 정식**은 27,000원입니다. 두 명이 함께 간다면 완도정식은 27,000원, 완도특정식은 35,000원이에요. [5]  ### 오우 연남점 - [오우 연남점](https://map.naver.com/p/entry/place/35831307?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **완도 전복솥밥**은 25,000원이고, **국내산 순살 찜닭**이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2069,7 +2463,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "특별한 분위기 및 코스 요리[3] [5]  *   기념일이나 특별한 모임에는 코스 요리를 제공하는 곳을 고려해 볼 수 있습니다.[3] *   채담화는 지리산 산나물비빔밥을 중심으로 정갈하고 건강한 한식을 제공하며, 외국인 손님 접대에도 적합합니다.[5] *   마음은 공덕에서 분위기 좋은 한식 다이닝을 경험할 수 있으며, 문어, 전복, 가리비에 잣소스를 곁들인 요리가 특징입니다.[7] *   가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2111,7 +2512,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "으며 240시간 숙성한 고기로 유명합니다. - **마포진짜원조최대포 본점**: 1956년부터 이어온 연탄불 돼지갈비 노포로 소개됩니다. - **마포갈매기 본점**: 도화동 갈매기살 골목의 대표 집으로, 돼지 갈매기살이 인기 있는 곳입니다. - **미미램양꼬치**: 연남동 양꼬치 무한리필과 알찬 구성이 특징입니다.  **접대·회식·프라이빗한 자리** - **모연 마포본점**: 전 좌석 룸에서 즐기는 한우와"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2151,7 +2559,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 맛집 추천해 줘",
+              "text": "들이 입 모아 극찬하는 대표 평냉 맛집입니다. 슴슴하면서도 육향 가득한 육수와 거친 식감의 메밀면, 그리고 두툼한 녹두전이 인기입니다. * **현래장**   * **특징:** 마포에서 오랜 역사와 전통을 지켜온 수타 짜장면 전문 중식당입니다. 주문 즉시 쳐내는 쫄깃한 수타 면발과 옛날 스타일의 진한 짜장소스, 짬뽕 국물이 추억을 자극합니다.  ### 4. 시장 먹거리 & 분식 * **공덕시장 족발"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2193,7 +2608,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "마포 맛집 추천해 줘",
+              "text": "ko/seoul-capital-area/kr-seoul/restaurant/jinmi-sikdang?utm_source=openai)) - **망원시장 — 시장 먹거리 투어**     닭강정·고로케·분식 등을 조금씩 맛보고 싶을 때 좋아요. 시장에서 포장해 한강공원 쪽으로 가는 코스도 괜찮습니다. ([korean.visitseoul.net](https://korean.visitseoul.net/sh"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2236,7 +2658,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 맛집 추천해 줘",
+              "text": "entry%3Dpai)  **대패삼겹살은 1인분 4,500원**입니다. 우삼겹살은 6,000원, 통삼겹살은 8,000원이에요. [6]  ### 호계 합정본점 - [호계 합정본점](https://map.naver.com/p/entry/place/1461685837?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **오리지널 전기구이 치킨은 19,900원**입니다. 모닝글로리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2278,7 +2707,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "국내산 순살 찜닭**이 나오는 오우 반상은 20,000원입니다. 두 명이 간다면 LA갈비구이 2인 세트는 70,000원이에요. [6]  ### 송경솥밥 연남점 - [송경솥밥 연남점](https://map.naver.com/p/entry/place/2053916309?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **트러플 차돌버섯 솥밥**은 15,000원, **백명란 계란스"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2318,7 +2754,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "있습니다.[3] *   채담화는 지리산 산나물비빔밥을 중심으로 정갈하고 건강한 한식을 제공하며, 외국인 손님 접대에도 적합합니다.[5] *   마음은 공덕에서 분위기 좋은 한식 다이닝을 경험할 수 있으며, 문어, 전복, 가리비에 잣소스를 곁들인 요리가 특징입니다.[7] *   가족 외식이나 모임 시에는 개별 룸이 마련된 한정식집을 선택하는 것이 편리할 수 있습니다.[10]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2360,7 +2803,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "불 돼지갈비 노포로 소개됩니다. - **마포갈매기 본점**: 도화동 갈매기살 골목의 대표 집으로, 돼지 갈매기살이 인기 있는 곳입니다. - **미미램양꼬치**: 연남동 양꼬치 무한리필과 알찬 구성이 특징입니다.  **접대·회식·프라이빗한 자리** - **모연 마포본점**: 전 좌석 룸에서 즐기는 한우와 솥밥·평냉 구성이라 조용한 모임에 맞습니다. - **규도 공덕본점**: 1인도 부담 없는 정식 구성과"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2402,7 +2852,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "마포 맛집 추천해 줘",
+              "text": "et/shopping/%EB%A7%9D%EC%9B%90%EC%8B%9C%EC%9E%A5_/37950?utm_source=openai)) - **우이락 망원본점 — 고추튀김·막걸리**     망원시장 구경 후 술 한잔 곁들이기 좋은 한식 주점이에요. 고추튀김과 크림막걸리가 대표 조합으로 소개돼 있습니다. ([korean.visitseoul.net](https://korean.visitseoul.net/res"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2444,7 +2901,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "마포 맛집 추천해 줘",
+              "text": "을밀대 본점: 매일 11:00~22:00 운영하며 평양냉면 15,000원대입니다. 현장 대기 위주라 피크 시간대 회전 확인이 필요합니다.  - 옥동식 서교점: 평일 11:00~15:00·17:00~22:00, 주말 11:00~20:30 영업하며 돼지곰탕 위주의 단출한 메뉴입니다. 예약 없이 대기하는 경우가 많고 주차는 불편한 편입니다.  ## 한눈에 비교  매장명 | 구역 | 대표 가격대 | 영업시간(요"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2484,7 +2948,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 맛집 추천해 줘",
+              "text": "entry%3Dpai)  **오리지널 전기구이 치킨은 19,900원**입니다. 모닝글로리 전기구이 치킨은 26,500원이에요. [7]  ### 오쭈꾸미 홍대본점 - [오쭈꾸미 홍대본점](https://map.naver.com/p/entry/place/2069011005?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **쭈꾸미 정식은 12,000원**, 쭈삼 정식은 13,000"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2526,7 +2997,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "이빗 룸과 그릴링 서비스가 특징입니다. - **두껍삼 마포직영점**: 공덕역 근처에 있고 240시간 숙성한 고기로 유명한 한식집입니다. - **성산왕갈비**: 생갈비를 직화로 구운 풍미가 장점입니다(출처: 식신 마포 맛집 TOP 4).  **매운 요리·기타** - **명태공 성산본점**: 마포구청역 근처에서 매콤한 명태조림과 보쌈으로 알려져 있습니다. - **마포나루**: 대림아크로타워 지하 1층에"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2568,7 +3046,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "**백명란 계란스크램블 솥밥**도 15,000원입니다. 솥밥을 고를 때 버섯 향을 원하면 트러플 차돌버섯 솥밥이 잘 맞아요. [7]  ### 안옥 - [안옥](https://map.naver.com/p/entry/place/2042239467?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **맑은 돼지국밥**은 13,000원, **평양냉면**은 물 14,000원"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2610,7 +3095,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 맛집 추천해 줘",
+              "text": "깃한 수타 면발과 옛날 스타일의 진한 짜장소스, 짬뽕 국물이 추억을 자극합니다.  ### 4. 시장 먹거리 & 분식 * **공덕시장 족발골목 (마포유가궁중족발 등)**   * **특징:** 공덕역 인근 시장 내에 위치한 족발 골목입니다. 족발을 주문하면 순대와 순댓국이 서비스(무한 리필 혹은 푸짐한 구성)로 제공되어 가성비와 맛을 모두 잡았습니다. * **마포원조떡볶이**   * **특징:** 백종원의 3"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2652,7 +3144,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 맛집 추천해 줘",
+              "text": "**쭈꾸미 정식은 12,000원**, 쭈삼 정식은 13,000원입니다. 삼겹살을 곁들이고 싶다면 쭈삼겹은 18,000원이에요. [8]  ### 벽돌포차 홍대점 - [벽돌포차 홍대점](https://map.naver.com/p/entry/place/1869206869?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **육회물회는 24,900원**, 통삼겹김치찜은 21,900원입"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2692,7 +3191,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "양냉면**은 물 14,000원, 비빔 15,000원입니다. 국밥과 냉면을 함께 고를 수 있어 일행과 메뉴를 나눠 먹기 좋아요. [8]  ### 옹시미 - [옹시미](https://map.naver.com/p/entry/place/1876744456?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **옹심이칼국수**는 11,000원, **메밀만두**는 10,000원입니"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2734,7 +3240,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "마포 맛집 추천해 줘",
+              "text": "치한 족발 골목입니다. 족발을 주문하면 순대와 순댓국이 서비스(무한 리필 혹은 푸짐한 구성)로 제공되어 가성비와 맛을 모두 잡았습니다. * **마포원조떡볶이**   * **특징:** 백종원의 3대 천왕 등 여러 방송에 소개된 매콤달콤한 옛날 스타일 떡볶이 집입니다. 굵은 밀떡을 가위로 잘라 먹는 재미가 있고, 김밥과 튀김을 떡볶이 국물에 찍어 먹으면 잘 어울립니다.  ---  **💡 방문 팁:**  *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2776,7 +3289,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 맛집 추천해 줘",
+              "text": "Fentry%3Dpai)  **육회물회는 24,900원**, 통삼겹김치찜은 21,900원입니다. 술안주로는 무뼈닭발도 있어요. [9]  ### 우물집 홍대점 - [우물집 홍대점](https://map.naver.com/p/entry/place/1712735640?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **우삼겹 매콤토마토전골솥밥은 29,500원**입니다. 솥밥 대신"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2816,7 +3336,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "수**는 11,000원, **메밀만두**는 10,000원입니다. 칼국수만 먹기보다 메밀만두를 곁들이고 싶을 때 고르기 좋아요. [9]  ### 오다리집&대장금 - [오다리집&대장금](https://map.naver.com/p/entry/place/2075313783?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **연평도산 간장게장 정식**은 인원수에 따라 가격이 달라져요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2858,7 +3385,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "차 지원이 장점입니다.  **설렁탕·국밥** - **마포양지설렁탕**: 아침 일찍 문을 여는 공덕 설렁탕집입니다.  **카페·데이트** - **빈브라더스 커피하우스 서울**: 한강뷰로 즐기는 커피와 디저트가 특징입니다. - **황금콩밭**: 두부 요리로 알려진 곳입니다.  어떤 상황(혼밥, 데이트, 회식 등)이나 음식 종류를 알려주시면 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2900,7 +3434,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 한식 맛집 추천해 줘",
+              "text": "아크로타워 지하 1층에 있고, 파전이 평가가 좋습니다(다이닝코드 기준 4.2).  **한정식을 찾으신다면** - **색동저고리 마포역**, **락희옥**, **마포나루** 등이 한정식 평점 상위권에 있습니다(출처: 식신·다이닝코드 목록).  **상황별 추천** - 평일 점심에 따뜻한 국물이 생각나면: 한양설농탕 - 가족이나 회식으로 고기를 드시려면: 모연, 두껍삼 - 여럿이 술자리 안주를 나눠 드"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2942,7 +3483,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "마포 맛집 추천해 줘",
+              "text": "을 여는 공덕 설렁탕집입니다.  **카페·데이트** - **빈브라더스 커피하우스 서울**: 한강뷰로 즐기는 커피와 디저트가 특징입니다. - **황금콩밭**: 두부 요리로 알려진 곳입니다.  어떤 상황(혼밥, 데이트, 회식 등)이나 음식 종류를 알려주시면 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",

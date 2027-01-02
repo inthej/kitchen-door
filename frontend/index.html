@@ -1186,6 +1186,32 @@
 
   .hide { display: none !important; }
 
+  /* AI 답 원문 스니펫 — "놀라운 사실" 강화 */
+  .quote-list {
+    display: flex; flex-direction: column; gap: 8px; width: 100%;
+  }
+  .quote-item {
+    padding: 10px 12px; border-radius: 10px;
+    background: var(--bg-soft); border-left: 3px solid var(--accent);
+  }
+  .quote-meta {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    font-size: 11px; margin-bottom: 6px;
+  }
+  .quote-model {
+    font-weight: 800; color: var(--accent-dk);
+    background: white; padding: 2px 8px; border-radius: 999px;
+    border: 1px solid var(--line);
+  }
+  .quote-q {
+    color: var(--ink-ghost); font-weight: 600;
+  }
+  .quote-text {
+    font-size: 12.5px; color: var(--ink-soft); line-height: 1.55;
+    font-style: italic;
+    word-break: keep-all;
+  }
+
   /* AI 별 언급 횟수 바 차트 */
   .ai-bar-chart {
     display: flex; flex-direction: column; gap: 6px; width: 100%;
@@ -3127,6 +3153,23 @@ function buildSectionDetail(key, sec, rest) {
     } else {
       const models = (sec.models || []).map(m => `<span class="m">${shortModel(m)}</span>`).join("");
       if (models) rows.push(`<div class="detail-row"><span class="k">참여 AI</span><div class="detail-models">${models}</div></div>`);
+    }
+    // AI 답 원문 스니펫 — 심사 '놀라운 사실' 항목 강화 (실제 AI 가 뭐라 했는지 보여줌)
+    const quotes = sec.quotes || [];
+    if (quotes.length) {
+      const quotesHTML = quotes.map(q => {
+        const modelLabel = shortModel(q.model);
+        const qText = (q.question || "").trim();
+        const qLabel = qText ? `<span class="quote-q">${qText}</span>` : "";
+        return `<div class="quote-item">
+                  <div class="quote-meta"><span class="quote-model">${modelLabel}</span>${qLabel}</div>
+                  <div class="quote-text">&ldquo;${q.text}&rdquo;</div>
+                </div>`;
+      }).join("");
+      rows.push(`<div class="detail-row" style="flex-direction:column; gap:8px; align-items:stretch;">
+                   <span class="k" style="margin-bottom:4px;">AI 가 실제로 이렇게 말했어요</span>
+                   <div class="quote-list">${quotesHTML}</div>
+                 </div>`);
     }
     // GenRank 엔티티 링크 (심사 'GenRank 연결' 강화)
     if (rest.slug) {

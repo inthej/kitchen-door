@@ -1,7 +1,7 @@
 {
   "region_slug": "gwangju-sangmu",
   "region_name_ko": "서구",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 87,
@@ -41,7 +41,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "장이 있고, 만차일 때는 제2주차장도 이용할 수 있습니다. - 주방이 오픈형이라 음식 만드는 모습을 볼 수 있다는 점도 특징입니다.  **2. 덕수파스타 광주상무점** - 위치는 상무누리로 18 1층입니다. 파스타, 피자, 스테이크를 비교적 합리적인 가격에 먹을 수 있다고 소개되어 있습니다. - 브레이크타임 없이 운영된다는 점이 장점으로 꼽힙니다. 영업시간은 매일 11시부터 21시까지(라스트오더 20시 30분"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "광주 상무지구에서 분위기·메뉴·접근성 기준으로 골라볼 만한 양식 맛집은 카멜오르조, 부엌간 상무점, 어니스트식스티 상무점, 덕수파스타 광주상무 입니다.  ## 분위기 & 데이트·모임 중심  - 카멜오르조    - 특징: 따뜻한 조명과 이국적인 인테리어가 돋보이는 이탈리아 레스토랑으로, 연말·기념일 데이트나 모임에 자주 꼽힙니다. 화덕피자·파스타·리조또 라인업이 강점입니다.    - 위치/운"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "상무지구에서는 **카멜오르조**, **루나디 테라스 상무본점**, **덕수파스타 광주상무**를 추천해요. 카멜오르조는 버섯 리소토와 파스타를, 루나디 테라스는 화덕피자와 파스타 세트를, 덕수파스타는 불고기 치즈 파스타와 함박눈정식을 즐길 수 있습니다. [1, 2, 3]  ### 추천 양식 맛집  #### 카멜오르조 - [카멜오르조](ht"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -90,7 +107,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "광주 상무지구에서 분위기·메뉴·접근성 기준으로 골라볼 만한 양식 맛집은 카멜오르조, 부엌간 상무점, 어니스트식스티 상무점, 덕수파스타 광주상무 입니다.  ## 분위기 & 데이트·모임 중심  - 카멜오르조    - 특징: 따뜻한 조명과 이국적인 인테리어가 돋보이는 이탈리아 레스토랑으로, 연말·기념일 데이트나 모임에 자주 꼽힙니다. 화덕피자·파스타·"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "기 치즈 파스타**는 파스타와 밥 메뉴를 함께 고를 수 있는 곳에서 먹기 좋아요. 밥 메뉴로는 대패 김치 필라프도 있습니다. [3]  #### 부엌간 상무점 - [부엌간 상무점](https://map.naver.com/p/entry/place/1253237951?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **바질 페스토 크림파스타**와 **쉬림프 엔초비 오일파스타**가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -136,7 +165,24 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "무쇠솥 김치찌개, 파지 꽁치찌개 등 맛깔스러운 한식 메뉴를 선보입니다. 정갈한 밑반찬과 솥밥이 제공되어 든든한 한 끼를 먹기 좋습니다. * **해남집**   * **특징:** 깔끔한 집밥 스타일의 반찬과 한상을 즐길 수 있는 곳으로, 편안하게 백반 한 그릇 하기에 좋습니다.  ### 3. 가성비 좋은 한식 뷔페 * **365별당**   * **특징:** 점심 시간에 직장인들에게 인기가 많은 깔끔한"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "상무지구에서 한식 찾으시면 취향별로 이렇게 추천해요.  - **편하게 집밥 한 끼 — 해남집**: 제육볶음·김치찌개 같은 익숙한 메뉴에 반찬 곁들여 든든하게 먹기 좋아요. 상무연하로 62에 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=GQuxFaNX5owC&utm_so"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "단체 룸을 갖추고 있습니다. 후기 편차가 있는 편이라 모임 성격과 예산에 맞춰 비교해 보세요.  - 식사·해장·가성비 (백반·찌개)    - 해남집: 서구 상무연하로(CGV 건너편) 쪽에서 뚝배기 제육·찌개류 중심으로 든든하게 먹기 좋은 곳입니다. 2인 세트(30,000원 선) 구성이 언급되며, 점심 피크에는 대기 가능성이 있습니다.    - 마중물추어탕 본점: 쌍촌·상무 생활권에서 따뜻한 추어"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -182,7 +228,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "diningcode.com/profile.php?rid=zUYhgjRPnDkI&utm_source=openai))  - **여럿이 푸짐하게 — 서가앤쿡 상무점**     스테이크, 파스타, 필라프를 같이 시켜 나눠 먹기 좋아서 가족 외식이나 친구 모임에 무난해요. 상무역 근처에 있고 무료 주차 안내도 있습니다. ([diningcode.com](https://www.diningcode.com/profile."
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "Fhome%3Fentry%3Dpai)  **피자와 파스타를 함께** 먹고 싶을 때 고르기 좋아요. 포장과 배달도 지원합니다. [6]  #### 서가앤쿡 상무점 - [서가앤쿡 상무점](https://map.naver.com/p/entry/place/32316842?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **목살 스테이크 샐러드**와 **고르곤졸라 피자**를 함께 고를"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -228,7 +286,8 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -274,7 +333,8 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -317,7 +377,24 @@
             "anthropic/claude-haiku-5.5": 2,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "이 있어 단체 예약에 유리합니다. - **가화원**: 한우 전문점으로, 전용 주차장이 넓어 차를 가져가기 편합니다.  **한식·해장** - **송경솥밥 상무점**: 차분한 분위기에서 솥밥 한상을 먹을 수 있어 조용한 점심에 맞습니다. - **두거리우신탕 광주상무점**, **이바돔감자탕 상무점**: 얼큰한 국물이 필요할 때 찾는 곳으로 소개됩니다.  **해산물·술자리** - **상무어시장**: 매일 17:0"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "광주 상무지구에서는 광주상무지구 맛집 Top100 기준으로 영미오리탕 광주상무점, 상무초밥 상무점, 나나방콕 상무지구, 송경솥밥 상무점 등이 대표적으로 꼽힙니다.  ## 한식 · 보양식  - 영미오리탕 광주상무점: 광주 대표 메뉴인 오리탕을 맛볼 수 있는 곳으로, 가족 외식이나 지역 주민 방문이 많은 편입니다.  - 송경솥밥 상무점: 솥밥과 찌개류를 깔끔하게 즐기기 좋으며 식사 모임"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "모카세 상무본점 — 코스형 한식과 별관 단체룸. 위치는 상무평화로 114입니다 광주 서구 상무평화로 114 1층.  **조용한 점심** - **송경솥밥 상무점**: 차분한 분위기에서 솥밥 한상을 즐길 수 있다고 소개됩니다 송경솥밥 상무점(차분한 분위기·솥밥 한상).  **구이·고기** - **뭉클돈 광주상무점**: 뼈갈비와 삼겹살을 냉면과 함께 먹는 조합으로 알려져 있습니다 뭉클돈 광주상무점(뼈갈비·삼겹과"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -357,7 +434,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "상무지구에서는 **득량집 상무점**에서 보쌈이나 홍어삼합을, **목구멍 광주상무점**에서 삼겹살이나 특목살을 즐겨보세요. 양식이 당긴다면 파스타와 스테이크를 선보이는 **오블로**도 추천해요. [1, 2, 3]  ### 루나디 테라스 상무본점 - [루나디 테라스 상무본점](http"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "상무지구에서는 **득량집 상무점**에서 보쌈과 홍어삼합을, **정주막 상무점**에서 수육과 닭볶음탕을 즐길 수 있어요. **어매이진 상무**는 보쌈과 육회·낙지탕탕이를 선보이며, 네이버 예약을 지원합니다. [1, 2, 3]  ### 추천 한식 맛집  #### 득량집 상무점 - [득"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -400,7 +489,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "광주 상무지구에서 분위기·메뉴·접근성 기준으로 골라볼 만한 양식 맛집은 카멜오르조, 부엌간 상무점, 어니스트식스티 상무점, 덕수파스타 광주상무 입니다.  ## 분위기 & 데이트·모임 중심  - 카멜오르조    - 특징: 따뜻한 조명과 이국적인 인테리어가 돋보이는 이탈리아 레스토랑으로, 연말·기념일 데이트나 모임에 자주 꼽힙니다."
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "상무지구에서는 **카멜오르조**, **루나디 테라스 상무본점**, **덕수파스타 광주상무**를 추천해요. 카멜오르조는 버섯 리소토와 파스타를, 루나디 테라스는 화덕피자와 파스타 세트를, 덕수파스타는 불고기 치즈 파스타와 함박눈정식을 즐길 수 있습니다. [1, 2, 3]  ###"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -443,7 +544,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "대통령 및 여러 유명 인사들도 다녀간 곳으로 유명합니다.   * **대표 메뉴:** 꽃게장 정식, 보리굴비 정식, 한방 제육볶음 정식 * **명가원**   * **특징:** 상견례, 회갑, 가족 모임 등으로 자주 찾는 고급 전통 한정식 전문점입니다. 깔끔한 룸 형식으로 되어 있어 대접하기 좋은 장소를 찾을 때 적합합니다.  ### 2. 든든하고 깔끔한 한상차림 / 백반 * **상무밥집**   *"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "있는 한정식부터 든든한 백반·찌개, 계절 한상차림까지 목적에 따라 고르기 좋습니다. 가장 대표적으로 꼽히는 곳은 개별 룸과 코스 구성이 탄탄한 명가원 한정식 안내 입니다.  ## 목적별 추천 한식당  - 상견례·접대·가족 모임 (한정식)    - 명가원: 코스·정식부터 점심 단품까지 폭이 넓고, 평일 보리굴비 정식(점심 25,000원 / 저녁 35,000원)이나 갈치조림·구이(25,000원) 같은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -486,7 +599,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "상무지구에서는 **득량집 상무점**에서 보쌈과 홍어삼합을, **정주막 상무점**에서 수육과 닭볶음탕을 즐길 수 있어요. **어매이진 상무**는 보쌈과 육회·낙지탕탕이를 선보이며, 네이버 예약을 지원합니다. [1, 2, 3]  ### 추천 한식 맛집  #### 득량집 상무점 - [득량집 상무점](https://map.naver"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "다.  ### 상무지구 한식 맛집 추천 목록[1] [2]  | 식당 이름 | 주요 메뉴 및 특징 | 추천 대상 | |---|---|---| | 정주막 상무점 | 수육묵은지, 다양한 한식 메뉴, 룸 완비 | 모임, 회식, 식사와 술자리 동시 해결 | | 행복식당 | 제육볶음, 김치찌개 등 집밥 스타일 백반 | 든든한 한 끼 식사, 백반 선호 | | 어매이진 | 소꼬리스지전골, 진국돌보쌈, 프라이빗 룸 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -531,7 +656,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "있습니다. - **덕수파스타 상무**: 브레이크타임 없이 이용할 수 있어 브레이크타임 없이 쉬운 방문에 적합합니다.  **고기·회식** - **몽환**: 우대갈비를 직원이 직접 구워주는 집입니다. - **1965원조제일돌곱창 상무점**: 한우 곱창·대창·막창·특양·염통 400g 모듬구이를 40,000원에 냅니다. - **돈명당 광주상무본점**: 참숯 훈연 숙성 로스카츠가 대표 메뉴이며, 혼밥하기"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "따라 선택하실 수 있도록 카테고리별로 대표 맛집을 추천해 드립니다.  ---  ### 1. 고기 및 구이류 (회식·모임·저녁 추천) *   **몽환**     *   **특징:** 볏짚 훈연 향을 입힌 고급스러운 **우대갈비** 전문점입니다. 직원이 직접 고기를 구워주어 편하게 즐길 수 있으며, 분위기가 좋아 데이트나 모임 장소로 인기가 많습니다. *   **뭉텅 상무점**     *   **특"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -574,7 +711,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "광주 상무지구에서는 광주상무지구 맛집 Top100 기준으로 영미오리탕 광주상무점, 상무초밥 상무점, 나나방콕 상무지구, 송경솥밥 상무점 등이 대표적으로 꼽힙니다.  ## 한식 · 보양식  - 영미오리탕 광주상무점: 광주 대표 메뉴인 오리탕을 맛볼 수 있는 곳으로, 가족 외식이나 지역 주민 방문이 많은 편입니다.  - 송경솥밥 상무점: 솥밥과 찌개"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -614,7 +758,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "무점**에서 삼겹살이나 특목살을 즐겨보세요. 양식이 당긴다면 파스타와 스테이크를 선보이는 **오블로**도 추천해요. [1, 2, 3]  ### 루나디 테라스 상무본점 - [루나디 테라스 상무본점](https://map.naver.com/p/entry/place/2093772551?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  화덕피자와 파스타를 함께 즐길 수 있는 **2인 세트**"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "상무지구에서는 **카멜오르조**, **루나디 테라스 상무본점**, **덕수파스타 광주상무**를 추천해요. 카멜오르조는 버섯 리소토와 파스타를, 루나디 테라스는 화덕피자와 파스타 세트를, 덕수파스타는 불고기 치즈 파스타와 함박눈정식을 즐길 수 있습니다. [1, 2, 3]  ### 추천 양식 맛집  #### 카멜"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -658,7 +814,14 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "상무지구에서는 **득량집 상무점**에서 보쌈과 홍어삼합을, **정주막 상무점**에서 수육과 닭볶음탕을 즐길 수 있어요. **어매이진 상무**는 보쌈과 육회·낙지탕탕이를 선보이며, 네이버 예약을 지원합니다. [1, 2, 3]  ### 추천 한식 맛집  #### 득량집 상무점 - [득량집 상무점](https://map.naver.com/p/entry/place/3120468331?entr"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -701,7 +864,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "소개 사이트들의 2026년 11월 전후 자료를 바탕으로 한 것이라, 방문 전에 영업시간과 가격을 확인하시는 게 좋습니다.  **점심** - **칸세이스시 상무본점**: 메가박스 본관 1층에서 초밥과 캐주얼 초밥 오마카세를 내는 초밥집입니다. 빠르게 세트로 먹기 좋다는 평이 많습니다(빠르게 세트로 해결할 때 추천). - **상무초밥**: 빠른 회전으로 초밥 점심을 해결하기 좋은 곳으로 소개됩니다. - **뎁꾸아"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -741,7 +911,19 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "두툼한 고기 육즙을 느낄 수 있는 삼겹살·목살 구이 맛집입니다. 고기와 함께 진한 국물의 청국장을 곁들여 먹는 조합이 유명합니다. *   **돈명당**     *   **특징:** 참숯 훈연과 누룩 숙성 기법을 사용하는 프리미엄 돈카츠·규카츠 전문점입니다. 히레카츠, 로스카츠뿐만 아니라 한정 판매하는 특상 로스카츠, 화로구이 등을 깔끔하고 고급스러운 분위기에서 즐길 수 있습니다.  ### 2."
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "**추천 메뉴:** 블랙 부채살 스테이크, 갈비살 스테이크, 규카츠 정식  ### 4. 추가로 고려해 볼 만한 곳 (일식·양식 결합) * **돈명당:** 정통 양식은 아니지만, 96시간 누룩 숙성 돈카츠와 화로에 직접 구워 먹는 살치살 화로구이 등을 선보이는 모던한 공간입니다. 깔끔한 분위기에서 고기 중심의 양식·일식 스타일을 즐기고 싶을 때 추천합니다.  ---  💡 **방문 팁:** 주말이나"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -782,7 +964,19 @@
           "models_count": {
             "serpapi/naver-ai-overview": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "제 파스타, 분위기 좋음 | | 양식/레스토랑 | 부엌간 | 유럽풍 인테리어, 해산물 토마토 파스타, 쿵파오 치킨 필라프 | | 양식/피자 | 찹찹클럽 | 모듬버섯 리소토, 마르게리따 피자, 애견 동반 가능 |  ### 식당별 주요 특징 요약  *   깐깐한족발 상무점은 겨울 시즌에만 맛볼 수 있는 통영굴보쌈을 판매하며, 네이버 영수증 리뷰 작성 시 서비스 메뉴를 받을 수 있습니다.[1] *   어"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "적합 | 갈비스테이크 랍스터 플래터 | | 부엌간 | 유럽풍 엔틱 인테리어, 조용하고 여유로움 | 트러플 버섯크림 뇨끼, 안심 스테이크 | | 찹찹클럽 | 감각적인 분위기, 애견 동반 가능 | 모듬버섯 리소토, 봉골레 파스타 | | 바리에 상무점 | 수요미식회 시그니처 메뉴 보유, 쾌적함 | 베이컨시금치피자, 애호박크림파스타 | | 르시엘블루 | 따뜻하고 아늑한 분위기, 데이트 장소로 적합 | 봉골"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -822,7 +1016,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "무점**에서 보쌈이나 홍어삼합을, **목구멍 광주상무점**에서 삼겹살이나 특목살을 즐겨보세요. 양식이 당긴다면 파스타와 스테이크를 선보이는 **오블로**도 추천해요. [1, 2, 3]  ### 루나디 테라스 상무본점 - [루나디 테라스 상무본점](https://map.naver.com/p/entry/place/2093772551?entry=pai&placePath=%2Fhome%3Fentry%3D"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "살 스테이크 샐러드**와 **고르곤졸라 피자**를 함께 고를 수 있어요. 스테이크와 피자를 나눠 먹고 싶을 때 잘 맞습니다. [7]  #### 오블로 - [오블로](https://map.naver.com/p/entry/place/1646450513?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **한우 채끝 스테이크**와 **트러플 양송이 크림 뇨끼**가 있어요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -862,7 +1068,19 @@
           "models_count": {
             "serpapi/naver-ai-overview": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "신선한 광어, 우동 제공 | | 한우/고기 | 한우일번지X규이치 | 1++ 등급 한우 취급, 합리적인 가격, 숯불구이 | | 양식/파스타 | 오로라 양식 상무점 | 경양식 돈까스, 쉬림프 로제 파스타, 분위기 좋음 | | 양식/레스토랑 | 부엌간 | 유럽풍 인테리어, 해산물 토마토 파스타, 쿵파오 치킨 필라프 | | 양식/피자 | 찹찹클럽 | 모듬버섯 리소토, 마르게리따 피자, 애견 동반 가능 |  ###"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "올데이다이어리 | | 바리에(BARIE) | 피자, 파스타, 샐러드 등 다양한 이탈리안 요리 | 콰트로치즈 피자, 토마토 라구 파스타 | | 오로라 양식 상무점 | 아늑하고 감성적인 분위기, 데이트/모임에 좋음 | 쉬림프 로제 파스타, 경양식 돈까스 |  ### 각 식당별 주요 정보 요약  *   오스테리아 타닥은 화덕 피자와 도우 맛이 좋으며, 스테이크와 봉골레 파스타를 추천합니다.[1] *   부엌간은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -905,7 +1123,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "*와 **르시엘 파스타**가 있어요. 가볍게 먹고 싶다면 샌드위치를, 파스타를 먹고 싶다면 르시엘 파스타를 고르기 좋습니다. [9]  #### 오스테리아 타닥 - [오스테리아 타닥](https://map.naver.com/p/entry/place/2095578776?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **화덕에 구운 도우와 카프레제**는 점심 한정 메뉴예요. 피자"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "릅니다.  ### 상무지구 양식 맛집 추천 비교[1] [2]  | 식당 이름 | 주요 특징 | 추천 메뉴 예시 | |---|---|---| | 오스테리아 타닥 | 정통 이탈리아 스타일, 도우 맛이 좋음 | 스테이크, 봉골레 파스타 | | 블루리본 | 분위기 좋음, 기념일 식사 적합 | 갈비스테이크 랍스터 플래터 | | 부엌간 | 유럽풍 엔틱 인테리어, 조용하고 여유로움 | 트러플 버섯크림 뇨끼, 안심 스테"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -949,7 +1179,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "이를 40,000원에 냅니다. - **돈명당 광주상무본점**: 참숯 훈연 숙성 로스카츠가 대표 메뉴이며, 혼밥하기에도 좋다는 평입니다. - **올히 상무점**: 숯불 오리고기를 하는 곳으로, 내부 룸이 있어 단체 예약에 유리합니다. - **가화원**: 한우 전문점으로, 전용 주차장이 넓어 차를 가져가기 편합니다.  **한식·해장** - **송경솥밥 상무점**: 차분한 분위기에서 솥밥 한상을 먹을 수 있"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "gcode.com/profile.php?rid=6a4ez2srISSf&utm_source=openai)) - **오리고기·고기 회식** — **올히 상무점**: 오리고기와 돼지고기를 함께 즐길 수 있고, 룸도 있다고 안내돼 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=dY98UzLYVLu3&utm_source=openai)) -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -989,7 +1231,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "져가기 편합니다.  **한식·해장** - **송경솥밥 상무점**: 차분한 분위기에서 솥밥 한상을 먹을 수 있어 조용한 점심에 맞습니다. - **두거리우신탕 광주상무점**, **이바돔감자탕 상무점**: 얼큰한 국물이 필요할 때 찾는 곳으로 소개됩니다.  **해산물·술자리** - **상무어시장**: 매일 17:00부터 다음 날 05:00까지 여는 해산물 주점으로, 늦은 술자리에 맞습니다.  **상황별 추천** - 데"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "감칠맛 나는 진한 국물이 특징이라고 합니다 순두부찌개 판매량 1위로, 깔끔하고 감칠맛도는 진한국물이 특징.  **얼큰한 국물·해장** - **두거리우신탕 광주상무점**: 우신탕, 전골, 갈비탕 등을 판매합니다 우신전골, 우신탕, 특전골, 우신찜, 갈비탕. - **이바돔감자탕 상무점**: 얼큰한 국물을 찾을 때 함께 거론되는 곳입니다 해장용 얼큰한 국물 → 두거리우신탕 광주상무점, 이바돔감자탕 상무점. - **팔"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1034,7 +1288,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "저녁 6,000원**으로, 여러 메뉴를 골라 먹고 싶을 때 부담이 적어요. 오후 3시부터 4시 30분까지는 쉬는 시간입니다. [7]  #### 송학한정식 - [송학한정식](https://map.naver.com/p/entry/place/12041609?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **굴비정식**은 평일 점심 25,000원, 저녁 35,000원입니다."
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "한 한 끼 식사, 가족 외식 | | 옥된장 광주상무점 | 모둠 수육전골, 육수 무한리필, 전골류 | 회식 장소, 뜨끈한 국물 요리 선호 | | 송학한정식 | 정갈한 한정식 코스, 개인 룸 완비 | 격식 있는 모임, 부모님 식사 | | 시어링동명 | 고추장육회, 들기름 메밀 갓국수, 퓨전 한식 | 색다른 퓨전 음식, 모임 장소 | | 송경솥밥 | 돌돔관자 솥밥, 차슈 솥밥, 누룽지 | 든든한 한 끼 식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1076,7 +1342,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "** - **송경솥밥 상무점**: 차분한 분위기에서 솥밥 한상을 먹을 수 있어 조용한 점심에 맞습니다. - **두거리우신탕 광주상무점**, **이바돔감자탕 상무점**: 얼큰한 국물이 필요할 때 찾는 곳으로 소개됩니다.  **해산물·술자리** - **상무어시장**: 매일 17:00부터 다음 날 05:00까지 여는 해산물 주점으로, 늦은 술자리에 맞습니다.  **상황별 추천** - 데이트나 가족 모임: 칸세이스시"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "국물·해장** - **두거리우신탕 광주상무점**: 우신탕, 전골, 갈비탕 등을 판매합니다 우신전골, 우신탕, 특전골, 우신찜, 갈비탕. - **이바돔감자탕 상무점**: 얼큰한 국물을 찾을 때 함께 거론되는 곳입니다 해장용 얼큰한 국물 → 두거리우신탕 광주상무점, 이바돔감자탕 상무점. - **팔도미역 상무본점**: 미역국 전문점으로 소개되며, 점심 때 줄이 길게 서는 곳으로 알려져 있습니다 미역국전문 상무지구밥"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1119,7 +1397,14 @@
             "openai/gpt-6-luna": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "편의).  **단체·회식** - **왕산식당 상무점**: 좌석이 넓어 대형 모임에 적합하다고 소개됩니다 왕산식당 상무점(대형 좌석). - **현완단겸 뷔페 포브 상무점**: 한식 뷔페로, 식사 모임과 무료 주차가 특징입니다 현완단겸 뷔페 포브 상무점 4.7(9명).  목적을 알려주시면 점심, 저녁, 회식, 혼밥 중 더 맞는 곳으로 좁혀 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1159,7 +1444,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "상무지구에서 **뭘 먹을지에 따라** 이렇게 골라보세요.  - **집밥 같은 한식** — **해남소망식당 상무점**: 뚝배기 제육볶음·김치찌개에 밑반찬 곁들여 든든하게 먹기 좋아요. 점심 한 끼로 무난한 선택입니다. ([diningcode.com](https://www.diningcode.com/profile.php?rid=GQuxFaNX5owC&utm_sou"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1199,7 +1491,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1239,7 +1532,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "### 상무지구 맛집 종류별 추천[1] [2]  | 구분 | 추천 식당 | 주요 메뉴 및 특징 | |---|---|---| | 족발/보쌈 | 깐깐한족발 상무점 | 통영굴보쌈(겨울 한정), 참숯구이보쌈, 서비스 제공 | | 초밥 | 어부의초밥 광주상무점 | 모둠초밥, 신선한 광어, 우동 제공 | | 한우/고기 | 한우일번지X규이치 | 1++ 등급 한우 취급, 합리적인 가격, 숯불구이 | | 양식/파스타 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1280,7 +1580,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "플랫폼 목록과 블로그형 정리글을 바탕으로 한 것이라, 방문 전에 영업시간과 메뉴를 확인하시는 게 좋습니다.  **든든한 집밥 스타일** - **해남집 상무지구**: 다이닝코드 평점 4.6으로 돼지주물럭 등 한식 메뉴가 올라 있고, 주차와 배달도 가능한 곳으로 소개되어 있습니다 한식돼지주물럭 저녁식사가족외식무료주차배달. 셀프바에서 반찬을 직접 담아 먹는 집반찬 한상 구성도 특징입니다 해남집 — 셀프바로 채우"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1320,7 +1627,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "상무지구에서 방문하기 좋은 대표적인 한식 맛집들을 목적별로 정리해 드립니다.   ---  ### 1. 정갈한 남도 한정식 & 백년가게 * **민들레**   * **특징:** 1958년부터 3대를 이어온 전통 있는 노포(백년가게)로, 정갈한 남도 한식을 맛볼 수 있는 곳입니다. 대통령 및 여러 유명 인사들도 다녀간 곳으로 유명합니다.   * **대표 메뉴:** 꽃게장 정식, 보리굴비 정식, 한방"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1360,7 +1674,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1400,7 +1715,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "상무지구에서 양식 먹을 거면 취향 따라 여기 추천해요 🍝  - **파스타·데이트 분위기 — 라루미에르**     매콤가리비오일파스타나 리조또가 당길 때 좋아요. 치평동 천변좌하로 쪽이고, 느티나무 공영주차장 1시간 무료라고 안내돼 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=4"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1440,7 +1762,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "1층에서 초밥과 캐주얼 초밥 오마카세를 내는 초밥집입니다. 빠르게 세트로 먹기 좋다는 평이 많습니다(빠르게 세트로 해결할 때 추천). - **상무초밥**: 빠른 회전으로 초밥 점심을 해결하기 좋은 곳으로 소개됩니다. - **뎁꾸아 상무운천점**: 사태와 사골로 끓인 육수의 소고기 쌀국수가 대표 메뉴이고, 운천역 근처에 있습니다. - **덕수파스타 상무**: 브레이크타임 없이 이용할 수 있어 브레이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1480,7 +1809,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "대갈비** 전문점입니다. 직원이 직접 고기를 구워주어 편하게 즐길 수 있으며, 분위기가 좋아 데이트나 모임 장소로 인기가 많습니다. *   **뭉텅 상무점**     *   **특징:** 두툼한 고기 육즙을 느낄 수 있는 삼겹살·목살 구이 맛집입니다. 고기와 함께 진한 국물의 청국장을 곁들여 먹는 조합이 유명합니다. *   **돈명당**     *   **특징:** 참숯 훈연과 누룩 숙성 기법을 사용하"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1520,7 +1856,8 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1560,7 +1897,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "상무지구에서는 **득량집 상무점**에서 보쌈이나 홍어삼합을, **목구멍 광주상무점**에서 삼겹살이나 특목살을 즐겨보세요. 양식이 당긴다면 파스타와 스테이크를 선보이는 **오블로**도 추천해요. [1, 2, 3]  ### 루나디 테라스 상무본점 - [루나디 테라스 상무본점](https://map.naver.com/p/entry/pl"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1602,7 +1946,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "특징 | |---|---|---| | 족발/보쌈 | 깐깐한족발 상무점 | 통영굴보쌈(겨울 한정), 참숯구이보쌈, 서비스 제공 | | 초밥 | 어부의초밥 광주상무점 | 모둠초밥, 신선한 광어, 우동 제공 | | 한우/고기 | 한우일번지X규이치 | 1++ 등급 한우 취급, 합리적인 가격, 숯불구이 | | 양식/파스타 | 오로라 양식 상무점 | 경양식 돈까스, 쉬림프 로제 파스타, 분위기 좋음 | | 양"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1642,7 +1993,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "저녁식사가족외식무료주차배달. 셀프바에서 반찬을 직접 담아 먹는 집반찬 한상 구성도 특징입니다 해남집 — 셀프바로 채우는 집반찬 한상. - **초동순두부 상무직영점**: 광주·전남 순두부찌개 판매량 1위로 소개되며, 깔끔하면서도 감칠맛 나는 진한 국물이 특징이라고 합니다 순두부찌개 판매량 1위로, 깔끔하고 감칠맛도는 진한국물이 특징.  **얼큰한 국물·해장** - **두거리우신탕 광주상무점**: 우신탕, 전골,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1682,7 +2040,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": ".diningcode.com/profile.php?rid=GQuxFaNX5owC&utm_source=openai)) - **보리굴비·한정식 — 진도예가**: 보리굴비 정식과 룸 좌석이 있어 부모님 모시거나 가족 모임할 때 잘 어울려요. 마륵복개로 53, 주차 가능하고 주말엔 예약을 권해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid="
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1722,7 +2087,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "/ 저녁 35,000원)이나 갈치조림·구이(25,000원) 같은 식사 메뉴도 운영합니다. 룸 위주 모임에 적합하며 예약이 편합니다.    - 금다연한정식: 서구 상무연하로 일대에 자리한 한옥풍 한정식집으로, 코스 및 점심 특선(솥밥·탕류 등)과 단체 룸을 갖추고 있습니다. 후기 편차가 있는 편이라 모임 성격과 예산에 맞춰 비교해 보세요.  - 식사·해장·가성비 (백반·찌개)    - 해남집: 서구 상"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1764,7 +2136,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "| |---|---|---| | 정주막 상무점 | 수육묵은지, 다양한 한식 메뉴, 룸 완비 | 모임, 회식, 식사와 술자리 동시 해결 | | 행복식당 | 제육볶음, 김치찌개 등 집밥 스타일 백반 | 든든한 한 끼 식사, 백반 선호 | | 어매이진 | 소꼬리스지전골, 진국돌보쌈, 프라이빗 룸 | 조용하고 프라이빗한 술자리, 한식 안주 | | 미식가 이모카세 상무본점 | 이모카세 코스 (보쌈, 육회"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1806,7 +2185,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "diningcode.com/profile.php?rid=47Cj5Jf3UhgT&utm_source=openai))  - **스테이크·규카츠 — 온더블랙 상무점**     뜨거운 돌판에 직접 구워 먹는 스타일이라 고기 좋아하면 추천! 파스타·리조또도 있고, 치평동 공영주차장 이용 시 주차 지원 정보가 있어요. ([diningcode.com](https://www.diningcode.com/profile.ph"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1846,7 +2232,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "추천 메뉴 예시 | |---|---|---| | 오스테리아 타닥 | 정통 이탈리아 스타일, 도우 맛이 좋음 | 스테이크, 봉골레 파스타 | | 블루리본 | 분위기 좋음, 기념일 식사 적합 | 갈비스테이크 랍스터 플래터 | | 부엌간 | 유럽풍 엔틱 인테리어, 조용하고 여유로움 | 트러플 버섯크림 뇨끼, 안심 스테이크 | | 찹찹클럽 | 감각적인 분위기, 애견 동반 가능 | 모듬버섯 리소토, 봉골레"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1886,7 +2279,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "다는 평이 많습니다(빠르게 세트로 해결할 때 추천). - **상무초밥**: 빠른 회전으로 초밥 점심을 해결하기 좋은 곳으로 소개됩니다. - **뎁꾸아 상무운천점**: 사태와 사골로 끓인 육수의 소고기 쌀국수가 대표 메뉴이고, 운천역 근처에 있습니다. - **덕수파스타 상무**: 브레이크타임 없이 이용할 수 있어 브레이크타임 없이 쉬운 방문에 적합합니다.  **고기·회식** - **몽환**: 우대갈비를 직원이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1926,7 +2326,8 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1966,7 +2367,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2008,7 +2410,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "쌈(겨울 한정), 참숯구이보쌈, 서비스 제공 | | 초밥 | 어부의초밥 광주상무점 | 모둠초밥, 신선한 광어, 우동 제공 | | 한우/고기 | 한우일번지X규이치 | 1++ 등급 한우 취급, 합리적인 가격, 숯불구이 | | 양식/파스타 | 오로라 양식 상무점 | 경양식 돈까스, 쉬림프 로제 파스타, 분위기 좋음 | | 양식/레스토랑 | 부엌간 | 유럽풍 인테리어, 해산물 토마토 파스타, 쿵파오 치킨 필라프 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2048,7 +2457,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "전문점입니다. 깔끔한 룸 형식으로 되어 있어 대접하기 좋은 장소를 찾을 때 적합합니다.  ### 2. 든든하고 깔끔한 한상차림 / 백반 * **상무밥집**   * **특징:** 현지인들이 즐겨 찾는 든든한 밥집으로, 오삼불고기, 무쇠솥 김치찌개, 파지 꽁치찌개 등 맛깔스러운 한식 메뉴를 선보입니다. 정갈한 밑반찬과 솥밥이 제공되어 든든한 한 끼를 먹기 좋습니다. * **해남집**   * **특징:*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2088,7 +2504,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "diningcode.com/profile.php?rid=VmwiwQku0ejM&utm_source=openai)) - **격식 있는 한정식 — 금다연**: 개별룸이 있고 평일 점심 특선도 운영해 상견례나 조용한 모임에 좋아요. 상무연하로 72 골든유토피아 202호예요. ([xn--jj0b55g7ru.kr](https://www.xn--jj0b55g7ru.kr/?utm_source=openai))"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2128,7 +2551,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "문하기 좋으며, 가성비 좋은 메뉴 구성이 장점입니다. * **추천 메뉴:** 버터 스테이크, 각종 파스타, 페퍼로니 떠먹는 피자  ### 3. 온더블랙 * **특징:** 뜨거운 돌주물(블랙팬) 판 직접 고기를 구워 먹는 컨셉의 스테이크 및 양식 전문점입니다. 운천저수지 인근에 위치해 있어 창가석 분위기가 좋고, 취향에 맞게 스테이크 굽기를 조절해 먹는 재미가 있습니다. * **추천 메뉴:** 블랙"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2168,7 +2598,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "광주 상무지구에서 분위기·메뉴·접근성 기준으로 골라볼 만한 양식 맛집은 카멜오르조, 부엌간 상무점, 어니스트식스티 상무점, 덕수파스타 광주상무 입니다.  ## 분위기 & 데이트·모임 중심  - 카멜오르조    - 특징: 따뜻한 조명과 이국적인 인테리어가 돋보이는 이탈리아 레스토랑으로, 연말·기념일 데이트나 모임에 자주 꼽힙니다. 화덕피자·파스타·리조또 라인업이 강점입니"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2209,7 +2646,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "-jj0b55g7ru.kr](https://www.xn--jj0b55g7ru.kr/?utm_source=openai)) - **뜨끈한 국물 — 상무소머리국밥**: 소머리국밥이나 소곱창전골이 당길 때 추천해요. 운천로 253에 있고, 안내된 영업시간은 매일 오전 8시~오후 10시예요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=mTNFv3W"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2249,7 +2693,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "찌개류 중심으로 든든하게 먹기 좋은 곳입니다. 2인 세트(30,000원 선) 구성이 언급되며, 점심 피크에는 대기 가능성이 있습니다.    - 마중물추어탕 본점: 쌍촌·상무 생활권에서 따뜻한 추어탕 한 그릇이 당길 때 무난한 선택지입니다.  - 술자리·계절 안주 한상    - 다이닝코드 광주 상무지구 한정식 랭킹 기준 푸짐한 안주·모임형 한식으로는 이모카세 스타일 매장도 자주 거론됩니다. 계절 메뉴와 인원별"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2289,7 +2740,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "상무중앙로28번길 4 세진빌딩 2층입니다. - 건물 안에 있어 주차가 편하다는 평이 있고, 단체 모임이나 가족 외식에 어울립니다.  **4. 나빌드 (데이트 분위기)** - 세정아울렛 뒤편에 있으며, 식전 빵과 열무피클이 맛있다는 후기가 있습니다. - 분위기가 좋아 데이트나 친구들과의 자리에 추천하는 글이 많습니다.  **5. 부엌간 상무 직영본점** - 예약 플랫폼 목록에서 양식 추천 식당으로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2329,7 +2787,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "iningcode.com/profile.php?rid=Ie6OMD418k70&utm_source=openai))  - **와인 곁들인 저녁 — 그린와인**     어두운 분위기의 와인바 겸 양식집이라 저녁 데이트에 잘 어울려요. 파스타·피자와 와인을 같이 즐기기 좋습니다. ([diningcode.com](https://www.diningcode.com/profile.php?rid=OoK8CktXK5"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2369,7 +2834,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "브랜드의 본점입니다. 회전율이 빠르고 신선한 초밥을 맛볼 수 있으며, 가성비 좋은 **점심 특선** 메뉴가 특히 인기가 많습니다. *   **스시도감**     *   **특징:** 밥알의 공기층을 살려 부드러운 식감을 주는 '수저초밥' 스타일과 깔끔한 대기 공간으로 평이 좋은 초밥집입니다.  ### 3. 한식 및 보양·식사류 *   **석암생소금구이**     *   **특징:** 돌주물판 위에"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2409,7 +2881,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "ok_low",
@@ -2450,7 +2923,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "러플 양송이 크림 뇨끼**는 19,000원입니다. 스테이크 대신 파스타를 고른다면 쉬림프 투움바 파스타도 18,000원이에요. [3]  ### 이헌한우 다이닝 상무지구 쌍촌직영점 - [이헌한우 다이닝 상무지구 쌍촌직영점](https://map.naver.com/p/entry/place/1310105978?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **500시간 숙성한 등심**은 53,000"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2490,7 +2970,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "감자탕 상무점**: 얼큰한 국물을 찾을 때 함께 거론되는 곳입니다 해장용 얼큰한 국물 → 두거리우신탕 광주상무점, 이바돔감자탕 상무점. - **팔도미역 상무본점**: 미역국 전문점으로 소개되며, 점심 때 줄이 길게 서는 곳으로 알려져 있습니다 미역국전문 상무지구밥집.  **한정식·코스 요리** - **명가원한정식 상무지구**: 다이닝코드 평점 4.9로 상무지구 한정식 목록 1위에 올라 있습니다 명가원한정식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2530,7 +3017,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "끔한 집밥 스타일의 반찬과 한상을 즐길 수 있는 곳으로, 편안하게 백반 한 그릇 하기에 좋습니다.  ### 3. 가성비 좋은 한식 뷔페 * **365별당**   * **특징:** 점심 시간에 직장인들에게 인기가 많은 깔끔한 한식 뷔페입니다. 매일 바뀌는 다양한 메인 및 밑반찬과 함께 셀프 계란프라이, 쌈 채소 등을 합리적인 가격에 마음껏 즐길 수 있습니다.  ---  방문하시는 목적(가족 모임, 귀한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2570,7 +3064,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "*3인 이상이면 1인 30,000원**, 2인만 방문하면 1인 35,000원입니다. 단체룸이 있고 반려동물 동반도 가능해요. [4]  #### 상무지구 원두막 - [상무지구 원두막](https://map.naver.com/p/entry/place/16059961?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **바지락 연포탕**은 55,000원, **모둠전**은 34,000"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2610,7 +3111,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2652,7 +3154,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "편에 있으며, 식전 빵과 열무피클이 맛있다는 후기가 있습니다. - 분위기가 좋아 데이트나 친구들과의 자리에 추천하는 글이 많습니다.  **5. 부엌간 상무 직영본점** - 예약 플랫폼 목록에서 양식 추천 식당으로 소개되어 있습니다. 자세한 메뉴와 평가는 확인하지 못했습니다.  **참고 사항** - 검색된 글 중 일부는 1년 반 이상 지난 것이라, 메뉴나 운영 여부가 바뀌었을 수 있습니다. - 데이트라면 나빌드나"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2692,7 +3201,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "**바질 페스토 크림파스타**와 **쉬림프 엔초비 오일파스타**가 있어요. 크림과 오일 중 취향에 맞춰 고르기 좋습니다. [4]  #### 파스타칠 상무본점 - [파스타칠 상무본점](https://map.naver.com/p/entry/place/1760163018?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **돌판 문어 짬뽕 파스타**가 대표 메뉴예요. 전복 크림파스"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2732,7 +3248,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "로움 | 트러플 버섯크림 뇨끼, 안심 스테이크 | | 찹찹클럽 | 감각적인 분위기, 애견 동반 가능 | 모듬버섯 리소토, 봉골레 파스타 | | 바리에 상무점 | 수요미식회 시그니처 메뉴 보유, 쾌적함 | 베이컨시금치피자, 애호박크림파스타 | | 르시엘블루 | 따뜻하고 아늑한 분위기, 데이트 장소로 적합 | 봉골레 파스타, 올데이다이어리 | | 바리에(BARIE) | 피자, 파스타, 샐러드 등 다양한 이탈"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2772,7 +3295,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "할 수 있어 브레이크타임 없이 쉬운 방문에 적합합니다.  **고기·회식** - **몽환**: 우대갈비를 직원이 직접 구워주는 집입니다. - **1965원조제일돌곱창 상무점**: 한우 곱창·대창·막창·특양·염통 400g 모듬구이를 40,000원에 냅니다. - **돈명당 광주상무본점**: 참숯 훈연 숙성 로스카츠가 대표 메뉴이며, 혼밥하기에도 좋다는 평입니다. - **올히 상무점**: 숯불 오리고기를 하는 곳으로, 내부"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2812,7 +3342,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2854,7 +3385,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "0시간 숙성 갈비살**은 49,000원입니다. 부드러운 식감을 원한다면 새우살을, 쫄깃한 식감을 원한다면 안창살을 골라보세요. [5]  ### 오두막창 본점 - [오두막창 본점](https://map.naver.com/p/entry/place/2092940574?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **오두막창 한 판**은 2 ~ 3인용이 43,000원, 3 ~"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2894,7 +3432,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "**: 미역국 전문점으로 소개되며, 점심 때 줄이 길게 서는 곳으로 알려져 있습니다 미역국전문 상무지구밥집.  **한정식·코스 요리** - **명가원한정식 상무지구**: 다이닝코드 평점 4.9로 상무지구 한정식 목록 1위에 올라 있습니다 명가원한정식 (한정식, ★4.9). - **미식가 이모카세 상무본점**: 코스형 한식을 내는 곳이며, 별관에 단체룸이 있습니다 미식가 이모카세 상무본점 — 코스형 한식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2936,7 +3481,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "**바지락 연포탕**은 55,000원, **모둠전**은 34,000원입니다. 국물 요리와 전을 함께 놓고 나눠 먹기 좋아요. [5]  #### 더바른샤브뷔페 - [더바른샤브뷔페](https://map.naver.com/p/entry/place/36649076?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **소고기 무제한**은 평일 점심 24,900원, 평일 저녁과 휴일"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2976,7 +3528,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "| 격식 있는 모임, 다양한 메뉴 경험 | | 진초동순두부 | 순두부찌개, 돌솥밥, 푸짐한 셀프바 | 든든한 한 끼 식사, 가족 외식 | | 옥된장 광주상무점 | 모둠 수육전골, 육수 무한리필, 전골류 | 회식 장소, 뜨끈한 국물 요리 선호 | | 송학한정식 | 정갈한 한정식 코스, 개인 룸 완비 | 격식 있는 모임, 부모님 식사 | | 시어링동명 | 고추장육회, 들기름 메밀 갓국수, 퓨전 한식 | 색다른"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3018,7 +3577,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 양식 맛집 추천해 줘",
+              "text": "Fentry%3Dpai)  **돌판 문어 짬뽕 파스타**가 대표 메뉴예요. 전복 크림파스타는 단품으로도 주문할 수 있습니다. [5]  #### 캐치스피자 광주본점 - [캐치스피자 광주본점](https://map.naver.com/p/entry/place/1408303293?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **피자와 파스타를 함께** 먹고 싶을 때 고르기 좋아요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3060,7 +3626,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "워주는 집입니다. - **1965원조제일돌곱창 상무점**: 한우 곱창·대창·막창·특양·염통 400g 모듬구이를 40,000원에 냅니다. - **돈명당 광주상무본점**: 참숯 훈연 숙성 로스카츠가 대표 메뉴이며, 혼밥하기에도 좋다는 평입니다. - **올히 상무점**: 숯불 오리고기를 하는 곳으로, 내부 룸이 있어 단체 예약에 유리합니다. - **가화원**: 한우 전문점으로, 전용 주차장이 넓어 차를 가져가기 편"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3103,7 +3676,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "발효 김치를 함께 구워 먹는 노포 감성의 고기 맛집입니다. 식후에 돌판 위에서 바로 만들어주는 돌판 짜파게티와 볶음밥이 별미입니다. *   **고향보쌈칼국수 (상무본점)**     *   **특징:** 따뜻하고 진한 국물의 칼국수와 야들야들한 보쌈을 함께 즐기기 좋은 곳으로, 든든하게 한 끼를 채우기 좋습니다.  ### 4. 양식 및 캐주얼 다이닝 *   **덕수파스타**     *   **특징:** 브레이크타임 없"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3144,7 +3724,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "양식 · 술자리  - 나나방콕 상무지구: 쌀국수, 분짜, 팟타이, 파인애플 볶음밥 등 태국 음식을 이국적인 분위기에서 즐길 수 있습니다.  - 야타이 산큐 상무지구: 다양한 안주와 테라스 분위기를 찾는 술모임에 어울리는 이자카야입니다.  - 부부더상록 상무지구: 케이크·커피 위주의 디저트 코스로 식사 후 들르기 좋습니다.  구분 | 추천 매장 | 포인트  한식/보양 | 영미오리탕 광주상무점 | 오리탕, 가족 외"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3184,7 +3771,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "기 무제한**은 평일 점심 24,900원, 평일 저녁과 휴일 29,900원입니다. 평일 점심 할인은 오후 4시까지 적용돼요. [6]  #### 무진한식뷔페 - [무진한식뷔페](https://map.naver.com/p/entry/place/1272479352?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **점심 10,000원, 저녁 6,000원**으로, 여러 메뉴를 골"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3224,7 +3818,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "이국적인 분위기에서 즐길 수 있습니다.  - 야타이 산큐 상무지구: 다양한 안주와 테라스 분위기를 찾는 술모임에 어울리는 이자카야입니다.  - 부부더상록 상무지구: 케이크·커피 위주의 디저트 코스로 식사 후 들르기 좋습니다.  구분 | 추천 매장 | 포인트  한식/보양 | 영미오리탕 광주상무점 | 오리탕, 가족 외식  한식/밥집 | 송경솥밥 상무점 | 솥밥·찌개, 깔끔한 식사  일식 | 상무초밥 상무"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3265,7 +3866,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -3305,7 +3907,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "뉴이며, 혼밥하기에도 좋다는 평입니다. - **올히 상무점**: 숯불 오리고기를 하는 곳으로, 내부 룸이 있어 단체 예약에 유리합니다. - **가화원**: 한우 전문점으로, 전용 주차장이 넓어 차를 가져가기 편합니다.  **한식·해장** - **송경솥밥 상무점**: 차분한 분위기에서 솥밥 한상을 먹을 수 있어 조용한 점심에 맞습니다. - **두거리우신탕 광주상무점**, **이바돔감자탕 상무점**:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3347,7 +3956,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "상무점**: 차분한 분위기에서 솥밥 한상을 즐길 수 있다고 소개됩니다 송경솥밥 상무점(차분한 분위기·솥밥 한상).  **구이·고기** - **뭉클돈 광주상무점**: 뼈갈비와 삼겹살을 냉면과 함께 먹는 조합으로 알려져 있습니다 뭉클돈 광주상무점(뼈갈비·삼겹과 냉면 조합). 테이블이 많고 주차가 편한 편이라 단체 모임에도 무난합니다 뭉클돈(테이블 많고 주차 편의).  **단체·회식** - **왕산식당 상무점*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3389,7 +4005,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "점심 25,000원, 저녁 35,000원입니다. 여러 명이 함께 식사한다면 3 ~ 4인용 송학정식은 140,000원이에요. [8]  #### 배가네동태탕찜전문점 상무점 - [배가네동태탕찜전문점 상무점](https://map.naver.com/p/entry/place/224099973?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **동태탕**은 11,000원, **동태전골**은 중"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3429,7 +4052,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "| 격식 있는 모임, 부모님 식사 | | 시어링동명 | 고추장육회, 들기름 메밀 갓국수, 퓨전 한식 | 색다른 퓨전 음식, 모임 장소 | | 송경솥밥 | 돌돔관자 솥밥, 차슈 솥밥, 누룽지 | 든든한 한 끼 식사, 솥밥 선호 |  ### 식당별 주요 특징 요약  *   정주막 상무점은 룸 시설을 갖추고 있으며, 수육묵은지 등 다양한 한식 메뉴를 제공합니다.[1] *   행복식당은 집밥 같은 분위기"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3469,7 +4099,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "·삼겹과 냉면 조합). 테이블이 많고 주차가 편한 편이라 단체 모임에도 무난합니다 뭉클돈(테이블 많고 주차 편의).  **단체·회식** - **왕산식당 상무점**: 좌석이 넓어 대형 모임에 적합하다고 소개됩니다 왕산식당 상무점(대형 좌석). - **현완단겸 뷔페 포브 상무점**: 한식 뷔페로, 식사 모임과 무료 주차가 특징입니다 현완단겸 뷔페 포브 상무점 4.7(9명).  목적을 알려주시면 점심, 저녁,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3509,7 +4146,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": ",000원, **동태전골**은 중 38,000원, 대 46,000원입니다. 국물 요리를 포장하거나 배달로도 즐길 수 있어요. [9]  #### 월계닭갈비 상무점 - [월계닭갈비 상무점](https://map.naver.com/p/entry/place/1958368047?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **월계닭갈비**는 11,000원, **로제닭갈비**는 11,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3549,7 +4193,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "상무지구 한식 맛집 추천해 줘",
+              "text": "서 보쌈과 홍어삼합을, **정주막 상무점**에서 수육과 닭볶음탕을 즐길 수 있어요. **어매이진 상무**는 보쌈과 육회·낙지탕탕이를 선보이며, 네이버 예약을 지원합니다. [1, 2, 3]  ### 추천 한식 맛집  #### 득량집 상무점 - [득량집 상무점](https://map.naver.com/p/entry/place/3120468331?entry=pai&placePath=%2Fhome%3Fentr"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3589,7 +4240,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "상무지구 맛집 추천해 줘",
+              "text": "**두거리우신탕 광주상무점**, **이바돔감자탕 상무점**: 얼큰한 국물이 필요할 때 찾는 곳으로 소개됩니다.  **해산물·술자리** - **상무어시장**: 매일 17:00부터 다음 날 05:00까지 여는 해산물 주점으로, 늦은 술자리에 맞습니다.  **상황별 추천** - 데이트나 가족 모임: 칸세이스시 - 혼밥: 돈명당, 뎁꾸아 - 단체 회식: 1965원조제일돌곱창, 올히  특정 종류(예: 파스타"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",

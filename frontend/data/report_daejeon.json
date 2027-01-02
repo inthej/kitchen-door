@@ -1,7 +1,7 @@
 {
   "region_slug": "daejeon",
   "region_name_ko": "대전광역시",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 229,
@@ -41,7 +41,24 @@
             "serpapi/google-ai-overview": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 3
+          "question_count": 3,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "보로·튀소구마 등으로 유명한 대전 대표 베이커리예요.  - 토미야: 쫄깃한 면발의 우동으로 평가가 좋고, 현장 웨이팅이 생길 수 있어요.  - 이태리국시 대전: 한식 요소를 접목한 이탈리안 메뉴를 선보이며, 주말엔 붐비는 편이에요.  ## 고기·모임(둔산·유성권)  - 임대장 대전둔산점: 늦은 시간까지 운영하고 고기를 구워주는 스타일이라 저녁 모임용으로 무난해요.  - 백송한우 대전유성점: 예산이 넉넉할"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "대전에서 양식을 즐기려면 **이태리국시 대전**, **컴히얼 대전봉명점**, **갈마살롱**을 추천해요. 이태리국시는 불고기쌈피자와 돌솥파스타가 있고, 컴히얼은 치즈휠파스타와 스테이크를, 갈마살롱은 철판스테이크와 옥수수크림뇨끼를 선보입니다. [1, 2, 3]  ### 이태리국시 대전 - [이태"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "이고 싶다면** 미쇼쿠가 잘 맞아요. 대표 메뉴인 사시미 모리아와세는 45,000원이고, 고등어봉초밥은 29,000원입니다. [7]  #### 이태리국시 대전 - [이태리국시 대전](https://map.naver.com/p/entry/place/36680710?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **돌솥 요리를 나눠 먹고 싶다면** 이태리국시 대전이 잘 맞아요."
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -88,7 +105,24 @@
             "serpapi/naver-ai-mode": 2,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "서 분위기·메뉴 구성·접근성 기준으로 골라볼 만한 양식 맛집을 권역별로 정리 했어요.  ## 둔산·탄방·만년권 (데이트·모임·주차 편의)  - 플레이트 둔산점: 매장에서 뽑는 생면 파스타와 스테이크, 피자를 함께 즐길 수 있고 1인당 대략 1만~2만 원대 구성이 강점이에요. 매일 11:00~21:30 운영.  - THE MUA: 수제잠봉 크림파스타(15,900원), 생면 한우 라자냐(19,900원), 한우"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "미나리 된장 봉골레**는 18,000원입니다. 들기름 감태나 미나리 된장처럼 익숙한 재료를 양식에 접목한 메뉴가 눈에 띄어요. [8]  ### 플레이트 둔산점 - [플레이트 둔산점](https://map.naver.com/p/entry/place/2088744502?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **트러플 베이컨 크림 뇨끼**는 15,900원, **랍스터 파"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=1VuvlGKBUrNK&utm_source=openai)) - **플레이트 둔산점 — 둔산동**: 생면 파스타·뇨끼·스테이크를 먹을 수 있고, 메뉴 선택 폭이 넓은 편이에요. 예약과 건물 주차가 가능하다고 안내돼 있어 편의성을 챙기고 싶을 때 괜찮아요. ([superchart.com](https://superchart.com/ko"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -134,7 +168,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "어두루치기도 함께 먹기 좋다고 해요. - **목동칼국수**: 매운 두부요리와 면 조합을 찾는다면 괜찮은 선택이에요.  **국밥·해장** - **원조태평소국밥(유성구 봉명동)**: 본관은 공유 순위 1위를 차지할 만큼 지인 추천이 많은 곳이에요. 해장이나 이른 식사에 적합하다고 알려져 있어요. - **신미식당(동구 삼성동)**: 선지국밥과 손칼국수가 대표 메뉴예요. 대전시청 추천 목록(2022~2023년)"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 맛집 추천해 줘",
+              "text": ":** 얼큰하고 걸쭉한 국물에 쑥갓이 듬뿍 올라가는 대전식 얼큰이칼국수의 대표주자 중 한 곳입니다.  ### 2. 든든한 국밥 & 한식 * **원조태평소국밥 (유성구 봉명동 / 중구 태평동 등)**   * **대표 메뉴:** 소국밥, 육사시미   * **특징:** 대전 사람들에게 해장국이나 든든한 한 끼로 큰 사랑을 받는 곳입니다. 맑으면서도 깊은 국물 맛의 소국밥과 저렴하고 신선한 육사시미가 인기입니다"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "식, 둔산동 중심의 양식·고기집 까지 선택지가 넓어요. 지금 바로 참고하기 좋은 곳들을 목적별로 정리해 드릴게요.  ## 로컬·전통 한식  - 원조태평소국밥 본점: 24시간 운영하며 소국밥·내장탕과 육사시미 조합으로 손꼽히는 곳이에요.  - 오문창순대국밥: 24시간 영업하는 순대국밥집으로 첫 끼나 든든한 한 끼로 많이 찾아요.  - 천리집: 순대국 계열로 리뷰가 꾸준히 쌓인 로컬 식당이에요.  - 대선칼"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -183,7 +234,24 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "식당 (다이닝코드)** - **동은성**: 냄비짬뽕으로 평점 4.8점을 받았습니다. 동은성 (냄비짬뽕 ★4.8), 린린 (중식당 ★4.8), 희락반점 (짜장면 ★4.5) 등 682곳의 전체 순위가 집계되어 있습니다. - **린린**: 중식당으로 4.8점입니다. - **희락반점**: 짜장면으로 4.5점입니다.  **대전시청 '다시찾는 100선' (2022~2023년 시민·전문가 추천)** - **태"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "대전역 인근에서 3대째 이어온 오래된 중식당으로 멘보샤와 삼선짬뽕 등이 자주 언급돼요. 자체 주차장(24대)과 발레파킹 안내가 있어요.  - 희락반점 (중구 선화동): 백년가게로 알려진 노포로 유니짜장과 탕수육이 대표 메뉴로 꼽혀요. (참고: 일부 순위 페이지에선 영업 상태 표기가 엇갈릴 수 있어 방문 전 확인이 안전해요.)  - 홍리성 / 홍운장: 오래된 화교 중식당으로 간짜장·짬뽕·탕수육 비교"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "*은 14,000원이고, **흑식초 탕수육**은 32,000원입니다. 탕수육에 흑식초를 곁들이고 싶다면 이 조합이 잘 맞아요. [7]  ### 희락반점 - [희락반점](https://map.naver.com/p/entry/place/16048309?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **유니짜장**은 8,000원이고, **울면**도 8,000원입니다. 짜장"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -229,7 +297,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "대전에서 평가가 꾸준한 곳을 음식 종류별로 정리했어요. 영업시간과 휴무는 방문 전에 꼭 확인하세요.  **칼국수** - **오씨칼국수(동구 삼성동)**: 2026년 2월 기준 빅데이터 맛집 순위에서 3위에 올랐어요. 대전 동구 삼성동에 있는 칼국수집이고, 둘이 간다면 물총 1개와 칼국수 1개를 함께 주문하는 조합도 추천되고 있어요. - **대선칼국수**: 대기가 긴 편인 칼국수집이"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 맛집 추천해 줘",
+              "text": "매콤하고 진한 양념의 두부두루치기가 유명한 노포입니다. 남은 양념에 국수 사리를 비벼 먹거나 공기밥을 볶아 먹는 것이 필수 코스입니다. * **오씨칼국수 (동구 신안동 / 유성구 등)**   * **대표 메뉴:** 손칼국수, 동죽조개탕, 해물파전   * **특징:** 물총조개(동죽)를 산더미처럼 넣어 국물이 매우 시원하고 감칠맛이 폭발합니다. 쫄깃한 면발과 매콤한 김치의 조화가 좋습니다. * **복수"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 맛집 추천해 줘",
+              "text": "취향을 안 알려주셔서 **대전 대표 메뉴 위주로** 골라봤어요.  - **오씨칼국수(동구 삼성동)** — 동죽조개(물총) 육수가 시원한 칼국수. 물총탕이나 감자전을 곁들이기 좋아요. ([daejeontour.co.kr](https://daejeontour.co.kr/month_djt/20?page=1)) - **진로집(중구 대흥동)"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -275,7 +360,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "니다. - **희락반점**: 짜장면으로 4.5점입니다.  **대전시청 '다시찾는 100선' (2022~2023년 시민·전문가 추천)** - **태화장** (동구 정동): 유니자장과 삼선짬뽕이 대표 메뉴입니다. - **푸통푸통** (동구 용운동): 찹쌀탕수육으로 알려져 있습니다. - **설짬뽕** (서구 관저동): 직화짬뽕과 꼬막짬뽕을 냅니다. - **자유대반점** (서구 둔산동): 자장면과 팔보잡"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "타일과 지역별로 정리해 드립니다. 취향에 맞는 곳을 골라 방문해 보세요!  ---  ### 1. 오랜 전통과 역사를 자랑하는 대표 노포 * **태화장 (동구 중앙로)**   * **특징:** 대전에서 가장 유명하고 오래된 중식 노포 중 한 곳입니다. 넓은 규모와 오랜 세월의 내공이 느껴지는 곳으로 대전역 인근에 있어 접근성이 좋습니다.   * **추천 메뉴:** 유니짜장, 짬뽕뿐만 아니라 알찬 새"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "깔끔한 모던 중식당, 24시간 짬뽕집까지 선택지가 넓어요. 목적에 맞춰 골라보기 쉽게 정리해 드릴게요.  ## 1. 노포·백년가게 라인  - 태화장 (동구 정동): 대전역 인근에서 3대째 이어온 오래된 중식당으로 멘보샤와 삼선짬뽕 등이 자주 언급돼요. 자체 주차장(24대)과 발레파킹 안내가 있어요.  - 희락반점 (중구 선화동): 백년가게로 알려진 노포로 유니짜장과 탕수육이 대표 메뉴로 꼽혀요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -321,7 +423,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "대전에서 취향별로 골라보면 이 정도 추천해요.  - **홍리성 — 옛날식 짬뽕·탕수육**     중구 대흥동의 작은 노포예요. 깔끔한 국물 짬뽕과 바삭한 옛날 탕수육이 매력이고, **점심 장사만 하는 곳**이라 일찍 가는 게 좋아요. ([daejeon.go.kr](https://daejeon.go.kr/its/"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "로 유니짜장과 탕수육이 대표 메뉴로 꼽혀요. (참고: 일부 순위 페이지에선 영업 상태 표기가 엇갈릴 수 있어 방문 전 확인이 안전해요.)  - 홍리성 / 홍운장: 오래된 화교 중식당으로 간짜장·짬뽕·탕수육 비교 코스로 많이 거론돼요.  ## 2. 짬뽕·해장·가성비 라인  - 만홍반점 유성본사직영점 (유성구 문화원로): 24시간 운영이라 늦은 시간이나 해장·아침 식사 대안으로 무난하고, 불향 짬뽕밥"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "| 가성비가 좋고 셀프바 이용 가능 | 돌짜장, 탕수육, 어향가지 | | 호룡각 | 짬뽕 국물의 깊은 맛이 특징 | 짬뽕, 미니 탕수육 | | 홍리성 | 추억의 옛날 탕수육과 진한 국물 | 옛날 탕수육, 짬뽕 | | 희락반점 | 100년 전통의 노포 분위기, 담백한 맛 | 유니짜장, 볶음밥 |  ### 식당별 세부 정보  *   진웨이성 유성온천점은 돌짜장, 탕수육, 어향가지 등이 대표 메뉴이며,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -364,7 +483,24 @@
             "openai/gpt-6-luna": 2,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 맛집 추천해 줘",
+              "text": "기 좋아요. ([daejeontour.co.kr](https://daejeontour.co.kr/month_djt/20?page=1)) - **진로집(중구 대흥동)** — 대전식 **두부두루치기**를 먹고 싶다면 추천. 칼국수 사리를 양념에 비벼 먹는 조합도 있어요. ([vegemil.co.kr](https://www.vegemil.co.kr/webzine/Q4_2025/sub14.aspx)) -"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "카 오코노미야키 | | 동구/서대전역 | 두부오징어두루치기, 양념족발 | 적덕식당 | | 중구 | 꼬막구이, 칼국수, 두루치기 | 정다운포차, 진로집 |  ### 주요 맛집 정보 요약  *   뼈칼집 대전둔산점은 직화뼈구이와 함께 어묵꼬치탕, 눈꽃우유빙수 등의 서비스를 제공하며, 모임 장소로 추천됩니다.[1] *   적덕식당은 50년 전통을 자랑하며, 두부오징어두루치기와 양념족발이 인기 있는 곳입"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "대전에서 **대전다운 한식**을 먹고 싶다면 두부두루치기부터 추천해요.  - **진로집** — 중구 대흥동. 대전 향토음식인 **두부두루치기와 수육**이 대표 메뉴예요. 처음 가면 두부두루치기에 칼국수 사리를 곁들여 보세요. ([daejeontour.co.kr](https://daejeontour.co.kr/food_djt/40?pag"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -410,7 +546,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "대전에서 양식을 즐기려면 **이태리국시 대전**, **컴히얼 대전봉명점**, **갈마살롱**을 추천해요. 이태리국시는 불고기쌈피자와 돌솥파스타가 있고, 컴히얼은 치즈휠파스타와 스테이크를, 갈마살롱은 철판스테이크와 옥수수크림뇨끼를 선보입니다. [1, 2, 3]  ### 이태리국시 대전 - [이태리국시 대전](https://map.naver"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "로 많이 찾는 곳 (다이닝코드)** - **오디너리너드**: 마라전골이 대표 메뉴이고 평점은 4.9입니다. 오디너리너드 (마라전골 ★4.9), 갈마살롱 (스파게티 ★4.7), 데이지하우스 (파스타 ★4.5) 순으로 소개되어 있습니다. - **갈마살롱, 데이지하우스**: 위 목록에 함께 올라 있는 파스타·스파게티 식당입니다. - **대전역 근처**: 매쉬잇 (파스타 ★4.6), 치앙마이방콕 (태국음식"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "급스러운 분위기로, 코스·파스타·스테이크와 와인 페어링을 곁들이기 좋아요. 상대가 격식 있는 자리나 주차 편의를 중시할 때 잘 맞습니다.  - 갈마살롱: 갈마동 쪽에서 트렌디한 무드를 내기 좋은 양식당으로, 테이블 수가 많지 않아 사전 예약을 권장합니다.  - 데이지하우스: 대흥동·원도심 권역에서 비주얼 좋은 생면 파스타와 라자냐를 즐길 수 있어 대화 물꼬를 트기 편합니다.  후기 기반으로는 차분한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -456,7 +609,24 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "리해 봤어요. 검색 결과의 평점과 목록은 시점에 따라 달라질 수 있으니, 방문 전 영업시간과 휴무일을 확인하세요.  **한정식·백반** - **담온식당 (둔산동)**: 둔산동에서 정식 스타일의 한 상을 받고 싶을 때 좋은 곳으로 소개되어 있어요. 담온식당 (한식, ★4.3)으로 평가받고 있어요. - **조선보리밥**: 다이닝코드에서 보리밥 ★4.7로 가장 높은 평가를 받은 곳 중 하나예요. - **"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "대전 한식 맛집으로는 **수테**, **우슬**, **담온식당**을 추천해요. 수테는 들기름 전복내장 비빔 한상, 우슬은 한우 육회와 감자전, 담온식당은 강된장 비빔밥과 떡갈비 정식을 즐길 수 있습니다. [1, 2, 3]  ### 수테 - [수테](https://map.naver.com/p/entry/place"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "구성 | | 묵 전문 | 솔밭묵집 | 도토리묵을 전문으로 하며, 보리밥, 묵사발 등 다양한 묵 요리 제공 |  ### 기타 추천 장소  *   담온식당은 연어샐러드, 수제비, 전복장, 고추장 불고기 등 다채로운 메뉴를 한 상에서 즐길 수 있는 곳입니다.[9] *   남도한식쌈뷔페는 10,000원에 양념게장과 제육볶음 등 다양한 반찬을 쌈 채소와 함께 즐길 수 있는 가성비 좋은 뷔페입니다.[8] *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -499,7 +669,19 @@
             "serpapi/naver-ai-mode": 2,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 맛집 추천해 줘",
+              "text": "즐길 수 있는 **미도인 대전은행**, 샤브샤브와 칼국수를 함께 먹을 수 있는 **화산샤브칼국수 대전은행점**, 스테이크와 파스타를 내는 **알바노어반 대전둔산점**을 추천해요. [1, 2, 3]  ### 미도인 대전은행 - [미도인 대전은행](https://map.naver.com/p/entry/place/1560872591?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "철판스테이크**는 33,000원, **옥수수크림뇨끼**는 17,000원입니다. 스테이크에 곁들일 메뉴로 뇨끼를 고르기 좋아요. [3]  ### 알바노어반 대전둔산점 - [알바노어반 대전둔산점](https://map.naver.com/p/entry/place/2086073826?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **2인 라이트 세트**는 39,300원, **2인 스테이"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -543,7 +725,14 @@
             "serpapi/google-ai-overview": 2,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "터**는 19,900원, **트러플 크림 뇨끼**는 12,900원입니다. 스테이크와 뇨끼를 함께 먹고 싶을 때 고르기 좋아요. [7]  ### 볼로니아 대전둔산점 - [볼로니아 대전둔산점](https://map.naver.com/p/entry/place/2065000799?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **뇨끼 세트**는 43,000원, **모시조개 봉골레 파스"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -587,7 +776,19 @@
             "serpapi/naver-ai-mode": 2,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "**2인 스테이크 세트**는 65,900원입니다. 둘이서 가볍게 먹을지, 스테이크를 중심으로 식사할지에 따라 고르기 좋아요. [4]  ### 만보우노 - [만보우노](https://map.naver.com/p/entry/place/1290627456?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **숙성 한우안심 스테이크**는 69,000원, **참나물 돼지라구 파"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "대전 소개팅 장소로는 둔산동의 **플레이트 둔산점**, 만년동의 **만보우노**, 탄방동의 **트리니티 비스트로**를 추천해요. 플레이트 둔산점은 파스타와 피자를, 만보우노는 스테이크와 파스타를, 트리니티 비스트로는 파스타와 스테이크 세트를 즐길 수 있습니다. [1, 2, 3]  ### 추천 소개팅 맛집  #### 플레이트"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -633,7 +834,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "니다.  **평점 기준 인기 식당 (다이닝코드)** - **동은성**: 냄비짬뽕으로 평점 4.8점을 받았습니다. 동은성 (냄비짬뽕 ★4.8), 린린 (중식당 ★4.8), 희락반점 (짜장면 ★4.5) 등 682곳의 전체 순위가 집계되어 있습니다. - **린린**: 중식당으로 4.8점입니다. - **희락반점**: 짜장면으로 4.5점입니다.  **대전시청 '다시찾는 100선' (2022~2023년 시"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "맛이 배어있고 해물이 푸짐한 쟁반짜장·쟁반짬뽕을 가성비 좋게 즐길 수 있습니다.  ### 3. 깔끔한 분위기와 트렌디한 개성 있는 중식 * **린린 (유성구 도룡동)**   * **특징:** 도심 속 깔끔하고 세련된 분위기에서 수준 높은 중식 요리를 즐길 수 있는 곳입니다 (구 랑망).    * **추천 메뉴:** 고슬고슬하고 깔끔한 볶음밥류(EXO 볶음밥 등)와 독창적인 소스의 탕수육·유린기"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "## 3. 깔끔한 식사·모임 라인  - 메이문: 단품과 코스 메뉴를 갖추고 있어 가족 식사나 분위기 있는 중식당을 찾을 때 어울려요.  - 린린: 유린기 등 요리류와 깔끔한 분위기로 언급되는 곳이에요.  ## 한눈에 비교  구분 | 대표 식당 | 포인트 | 확인해야 할 점  노포/요리 | 태화장 | 역사·멘보샤·주차 편의 | 브레이크타임·휴무일  짬뽕/24시 | 만홍반점 유성본사직영점 | 2"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -679,7 +897,24 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "추천 목록(2022~2023년)에 올라 있어요. - **인흥해장국(동구 인동)**: 소내장탕과 선짓국이 주메뉴예요.  **빵·디저트** - **성심당 본점(중구 은행동)**과 **성심당 DCC점(유성구 도룡동)**: 빅데이터 순위에서 각각 1위와 2위에 올랐어요. DCC점은 대기 줄이 부담스러울 때 대안으로 언급되기도 해요.  **특색 있는 맛집** - **왕관식당(중앙로역 인근)**: 30년 넘는 전"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 맛집 추천해 줘",
+              "text": "기 좋아요. ([daejeontour.co.kr](https://daejeontour.co.kr/month_djt/20?page=1)) - **성심당 본점(중구 은행동)** — 식사보다는 빵·간식 코스로 추천! 튀김소보로 같은 대표 빵을 사려는 손님이 많아 줄이 길 수 있어요. ([vegemil.co.kr](https://www.vegemil.co.kr/webzine/Q4_2025/sub14.aspx)"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "- 광천식당: 두루치기로 유명하지만 매운맛·감칠맛 호불호가 갈리는 편이라 방문 전 후기를 함께 보는 게 좋아요.  ## 빵·면·특색 메뉴  - 성심당 본점: 튀김소보로·튀소구마 등으로 유명한 대전 대표 베이커리예요.  - 토미야: 쫄깃한 면발의 우동으로 평가가 좋고, 현장 웨이팅이 생길 수 있어요.  - 이태리국시 대전: 한식 요소를 접목한 이탈리안 메뉴를 선보이며, 주말엔 붐비는 편이에요.  ## 고"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -726,7 +961,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=49C0ELhov30T&utm_source=openai)) - **메이문 — 깔끔한 분위기에서 식사**     유성구 원신흥동에 있어요. 삼선짬뽕이나 사천탕면 같은 면 요리부터 코스까지 메뉴 폭이 넓고, 주차도 가능한 것으로 안내돼 있어요. ([diningcode.com](https://www.diningcode.com/"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "탕수육 조합으로 언급되며, 매장 앞 주차가 협소해 인근 공영/구청 주차 안내를 참고하는 편이 좋아요.  ## 3. 깔끔한 식사·모임 라인  - 메이문: 단품과 코스 메뉴를 갖추고 있어 가족 식사나 분위기 있는 중식당을 찾을 때 어울려요.  - 린린: 유린기 등 요리류와 깔끔한 분위기로 언급되는 곳이에요.  ## 한눈에 비교  구분 | 대표 식당 | 포인트 | 확인해야 할 점  노포/요리 | 태화장"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "*는 60,000원입니다. 탕수육을 곁들일 요리로 고른다면 등심탕수육이, 멘보샤를 메인으로 즐기고 싶다면 멘보샤가 잘 맞아요. [9]  ### 메이문 - [메이문](https://map.naver.com/p/entry/place/33991352?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **메이문 짬뽕**은 9,000원이고, **굴짬뽕**은 10,000원입니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -769,7 +1021,24 @@
             "serpapi/naver-ai-mode": 2,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "는 69,000원, **참나물 돼지라구 파스타**는 27,000원입니다. 스테이크와 함께 돼지라구 파스타를 곁들일 수 있어요. [5]  ### 캘리캘리 - [캘리캘리](https://map.naver.com/p/entry/place/1383054305?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **홈메이드 라자냐**는 20,000원, **트러플 머쉬룸 크림 파스타"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "또 | | 르몽탁 | 죽동 | 르꼬르동 블루 출신 셰프, 분위기 좋고 맛 훌륭 | 참숯 양갈비 스테이크, 훈연 베이컨과 대파 까르보나라 | | 캘리캘리 | 선화동 | 미국 감성 인테리어, 트러플머쉬룸크림 파스타 추천 | 트러플머쉬룸크림 파스타, 고구마프라이즈 |  ### 식당별 주요 특징 요약  *   콘트라와 코튼은 갈마동에 위치하며, 콘트라는 고즈넉한 분위기에서 파스타와 리조또를 즐기기 좋고,"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "선화점이 잘 맞아요. 학센과 루꼴라 파스타를 함께 주문할 수 있고, 매콤한 맛을 좋아한다면 매콤 하프 로제 학센도 있습니다. [4]  #### 캘리캘리 - [캘리캘리](https://map.naver.com/p/entry/place/1383054305?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **피자를 중심으로 가볍게 먹고 싶을 때** 고르기 좋아요. 페퍼로니"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -812,7 +1081,24 @@
             "google/gemini-3.5-flash-lite": 2,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "*방문 팁:**  소개해 드린 곳들 중 상당수는 주말이나 저녁 피크 타임에 웨이팅이 있거나 예약이 필수인 경우가 많습니다. 방문하시기 전에 **네이버 예약** 가능 여부를 미리 확인하고 가시는 것을 추천합니다!"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "디저트 카페)를 미리 1~2곳 알아두세요. 3. **예약은 필수:** 주말이나 저녁 피크 타임에는 좋은 자리를 잡기 위해 미리 캐치테이블이나 네이버 예약을 활용해 조용한 자리로 예약해 두시는 것을 추천합니다."
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "스큐 로제 파스타는 16,000원이고, 립아이 스테이크는 300g에 45,000원입니다. [10]  ### 방문 전 체크사항  세 곳 모두 **네이버 예약**을 지원해요. 저녁 약속이라면 마지막 주문 시간을 확인하고, 일요일에 만난다면 만보우노는 정기휴무라 피하는 편이 좋아요. [1, 2, 3]    선호하시는 메뉴나 음식 종류가 있으신가요? 취향을 알려주시면 분위기 좋은 곳으로 더 세밀하게 추천해 드"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -858,7 +1144,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": ".  **돈카츠·라멘·이자카야** - **와와돈 (중구)**: 대전 중구 일식을 대표하는 돈까스 맛집으로 손색이 없다는 평이 있습니다. - **하쿠류코쿠류 본점 (중구)**: 라멘을 좋아하는 분들께 추천되는 곳입니다. - **세웅이네 가족식당 (중촌동)**: 모둠초밥과 마늘돈카츠가 주메뉴입니다. - **카리코 (궁동·도룡동)**: 빅데이터 맛집 순위에서 일식 카테고리에 올라 있습니다. - **연 이자카야 ("
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "덮밥이나 연어 덮밥**처럼 덮밥을 중심으로 고르기 좋아요. 매운 규동이나 차슈 덮밥도 있어 취향에 따라 고를 수 있습니다. [5]  #### 하쿠류코쿠류 본점 - [하쿠류코쿠류 본점](https://map.naver.com/p/entry/place/1530069797?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **해산물 나베와 라멘**을 함께 즐길 수 있어요. 늦은 저녁"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -904,7 +1202,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "전 후기를 함께 보는 게 좋아요.  ## 빵·면·특색 메뉴  - 성심당 본점: 튀김소보로·튀소구마 등으로 유명한 대전 대표 베이커리예요.  - 토미야: 쫄깃한 면발의 우동으로 평가가 좋고, 현장 웨이팅이 생길 수 있어요.  - 이태리국시 대전: 한식 요소를 접목한 이탈리안 메뉴를 선보이며, 주말엔 붐비는 편이에요.  ## 고기·모임(둔산·유성권)  - 임대장 대전둔산점: 늦은 시간까지 운영하고 고"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "고리에 올라 있습니다. - **연 이자카야 (둔산동)**: 이자카야 인기 검색 상위권에 꾸준히 올라 있습니다.  **우동·소바·기타** - **토미야 (둔산동)**: 우동과 소바로 인기가 많습니다. - **와타요업 갈마본점 (갈마동)**: 텐동 계열로 유명합니다. - **미세노센세 (탄방동)**: 카레와 카레우동이 대표 메뉴입니다. - **삼동소바 노은점**, **모미지 대전봉명본점**: 일식 추"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=oHnx9WhR0EBm&utm_source=openai)) - **토미야 — 서구 월평동**: 사누키 우동 전문점이에요. 초밥이나 코스보다 면 요리가 당길 때 추천해요. ([tabling.co.kr](https://www.tabling.co.kr/restaurant/11024?utm_source=openai)) - **토"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -947,7 +1262,24 @@
             "anthropic/claude-haiku-5.5": 2,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "들이기 좋은 오리훈제 집이에요. - **산내돌짜장**: 자연 가까운 곳에서 드라이브 겸 식사하기 좋다고 소개되어 있어요.  **중식** - **중국성**: 정통 중화요리를 즐길 수 있는 곳으로 소개되어 있고, 모임 장소로도 괜찮아요. - **짬뽕예술관 본점(서구 정림동)**: 옛날짬뽕이 대표 메뉴예요.  **기타** - **가양막창(유성구 죽동)**: 돼지막창과 소곱창을 팔아요. - **제주돼지"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "을 갖추고 있어 드라이브 겸 방문하기 좋습니다. - **도어블 (중구)**: 카페 느낌의 분위기가 특징인 중식당으로 소개되어 있습니다. - **중국성**: 정통 중화요리를 즐길 수 있는 대전의 대표적인 맛집으로 소개되며, 모임 장소로도 적합하다고 합니다.  **상황별 추천** - **짬뽕 맛집을 찾는다면**: 동은성, 설짬뽕, 이비가짬뽕 - **짜장면을 찾는다면**: 희락반점, 자유대반점 - **"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "추천 메뉴:** 유니짜장, 짬뽕뿐만 아니라 알찬 새우 속과 얇은 튀김옷으로 유명한 **멘보샤**와 각종 전통 요리류가 인기가 많습니다. * **중국성 (동구 대전로)**   * **특징:** 화교가 운영하는 40년 전통의 정통 중식당으로 중소벤처기업부 '백년가게'에도 선정된 곳입니다.    * **추천 메뉴:** 깊고 진한 춘장 맛을 느낄 수 있는 짜장면류와 깔끔하면서도 진한 국물의 짬뽕이 대표적"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -990,7 +1322,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "자카야)로 추천해 드립니다. 선호하는 분위기와 메뉴에 따라 선택해 보세요!  ---  ### 1. 스시·오마카세 (기념일, 특별한 날) * **스시호산 / 메시호산**   * 대전에서 가장 유명한 하이엔드급 스시야 중 하나인 '스시호산'의 명성을 이어가는 곳들입니다.    * 신선한 제철 횟감과 셰프의 섬세한 손길을 느낄 수 있어 예약이 치열하지만, 그만큼 만족도가 높기로 유명합니다. * **스시오"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1035,7 +1374,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "대전에서 **양식** 찾으시면 취향별로 이 네 곳 추천해요.  - **트리니티 비스트로 — 탄방동**     생면 파스타·뇨끼 좋아하면 추천! 트러플 크림 뇨끼, 라구 파스타가 대표 메뉴로 언급되고 분위기도 데이트나 조용한 모임에 잘 어울려요. ([diningcode.com](https://www.diningcode.com/profil"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "대전 소개팅 장소로는 둔산동의 **플레이트 둔산점**, 만년동의 **만보우노**, 탄방동의 **트리니티 비스트로**를 추천해요. 플레이트 둔산점은 파스타와 피자를, 만보우노는 스테이크와 파스타를, 트리니티 비스트로는 파스타와 스테이크 세트를 즐길 수 있습니다. [1, 2, 3]  ### 추천 소개팅 맛집  #### 플레이트 둔산점 - [플레이트 둔산점](htt"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1078,7 +1429,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 맛집 추천해 줘",
+              "text": "*특징:** 물총조개(동죽)를 산더미처럼 넣어 국물이 매우 시원하고 감칠맛이 폭발합니다. 쫄깃한 면발과 매콤한 김치의 조화가 좋습니다. * **복수분식 (중구 대흥동 등)**   * **대표 메뉴:** 얼큰이칼국수, 두부두루치기   * **특징:** 얼큰하고 걸쭉한 국물에 쑥갓이 듬뿍 올라가는 대전식 얼큰이칼국수의 대표주자 중 한 곳입니다.  ### 2. 든든한 국밥 & 한식 * **원조태평소국밥"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "our.co.kr](https://daejeontour.co.kr/food_djt/40?page=2&utm_source=openai)) - **복수분식** — 중구. **얼큰이칼국수·두부두루치기** 조합을 찾는다면 좋아요. 매운맛 단계가 있으니 취향에 맞춰 주문하세요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=drev77y0iXd9"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1121,7 +1484,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "보리굴비), 수육, 다양한 계절 반찬과 전 등을 한 상 가득 맛볼 수 있습니다.  ### 2. 푸짐하고 가성비 좋은 밥상 & 로컬 맛집 * **효자한식뷔페 (동구 대전동 / 대전역 인근)**   * **특징:** 대전역 근처에서 가성비 좋게 다양한 한식을 맛볼 수 있는 실속형 뷔페입니다.   * **대표 메뉴:** 제육볶음, 불고기, 각종 전과 잡채뿐만 아니라 간장게장·양념게장, 셀프 라면 코너까지 알"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "가족 외식에 적합 | | 솥밥 전문 | 유원솥밥 | 모던한 분위기에서 고기, 생선 등 다양한 재료의 솥밥을 즐길 수 있음 | | 한식 뷔페 | 효자한식뷔페 | 9,900원에 간장게장, 양념게장, 새우장 등 다양한 반찬 무한리필 | | 정식/한정식 | 모밥 | 어머니가 지어주신 밥이라는 의미로, 정갈하고 다양한 반찬 구성 | | 묵 전문 | 솔밭묵집 | 도토리묵을 전문으로 하며, 보리밥, 묵사발 등 다양"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1164,7 +1539,19 @@
             "serpapi/naver-ai-overview": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "-|---|---|---| | 콘트라 | 갈마동 | 깔끔하고 고즈넉한 분위기, 파스타/리조또 맛 훌륭 | 비프 웰링턴, 볼로네제 파스타 | | 비스트로퍼블릭 | 어은동 | 유럽 작은 레스토랑 같은 분위기, 데이트/소규모 모임 적합 | 명란 올리브 오일 스파게티니 | | 코튼 | 갈마동 | 분위기 좋고 크리스마스/기념일에 적합, QR 주문 편리 | 코튼 뇨끼, 수비드 항정살 스테이크 | | 알바노어반 대전"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=jYZRYM0a9btS&utm_source=openai)) - **비스트로퍼블릭 — 어은동**: 파스타와 라자냐, 와인을 곁들일 수 있는 차분한 이탈리안 레스토랑. 둔산동보다 조금 덜 번잡한 곳을 원할 때 좋아요. 일요일 휴무로 안내되어 있어 방문 전 확인을 추천해요. ([diningcode.com](https://www.din"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1207,7 +1594,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "0원, **용 세트**는 5 ~ 6인용으로 99,000원입니다. 여러 명이 함께 방문한다면 인원에 맞춰 세트를 고르기 좋아요. [3]  ### 진웨이성 유성온천점 - [진웨이성 유성온천점](https://map.naver.com/p/entry/place/1409660097?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **고추돌짜장**은 25,000원이고, **고추짜장**은 1"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "옛날 탕수육, 짬뽕 | | 희락반점 | 100년 전통의 노포 분위기, 담백한 맛 | 유니짜장, 볶음밥 |  ### 식당별 세부 정보  *   진웨이성 유성온천점은 돌짜장, 탕수육, 어향가지 등이 대표 메뉴이며, 공기밥과 짬뽕국물, 계란후라이를 셀프로 이용할 수 있는 것이 장점입니다.[3] *   호룡각은 짬뽕 국물의 깊은 감칠맛이 뛰어나며, 크림짬뽕이나 짜장면 등 면 요리 선택의 폭이 넓습니다.[4] [5]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1250,7 +1649,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "니다. 메뉴는 오마카세 하나뿐이고 오너셰프의 접객이 차분하다는 평이 많습니다. 디너 오마카세는 250,000원으로 표기되어 있었습니다. - **오마카세 스시오우 (둔산동)**: 런치 오마카세 75,000원, 디너 오마카세 140,000원으로 확인됩니다. 코스 구성이 알차고 양이 많아 부모님을 모시거나 기념일에 가기 좋다는 평이 있습니다. - **스시 정수 (상대동)**: 오마카세가 처음인 사람을 데려가기 좋"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1293,7 +1699,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=HaiMp2eUuKxu&utm_source=openai)) - **시장스시 — 서구 만년동**: 두툼한 초밥과 오마카세로 알려진 곳이에요. 인기 있는 편이라 방문 전 예약 여부를 확인해 보세요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=jy4ZXKeES39"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "서구 둔산동에서 접시 균일가(1,500원대 소개) 콘셉트로 회전초밥을 즐길 수 있는 곳이라 혼자 가거나 부담 없이 들르기 좋아요.  - 내동 시장스시: 서구 내동에서 두툼한 네타 위주의 초밥(평일 점심 18,000원, 특초밥 23,000원, 특상초밥 33,000원 등 후기 기준)으로 언급되며, 예약제 운영 안내가 있으니 사전 문의가 안전해요.  ## 오마카세 · 코스 · 룸 모임  - 서구 계룡로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1336,7 +1754,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "3위에 올랐어요. 대전 동구 삼성동에 있는 칼국수집이고, 둘이 간다면 물총 1개와 칼국수 1개를 함께 주문하는 조합도 추천되고 있어요. - **대선칼국수**: 대기가 긴 편인 칼국수집이에요. 세 명 이상이면 수육과 오징어두루치기도 함께 먹기 좋다고 해요. - **목동칼국수**: 매운 두부요리와 면 조합을 찾는다면 괜찮은 선택이에요.  **국밥·해장** - **원조태평소국밥(유성구 봉명동)**: 본관은"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "24시간 영업하는 순대국밥집으로 첫 끼나 든든한 한 끼로 많이 찾아요.  - 천리집: 순대국 계열로 리뷰가 꾸준히 쌓인 로컬 식당이에요.  - 대선칼국수: 대전 칼국수 라인업에서 자주 거론되는 곳으로, 대전시청 다시찾는 100선 목록에도 올라 있어요.  - 광천식당: 두루치기로 유명하지만 매운맛·감칠맛 호불호가 갈리는 편이라 방문 전 후기를 함께 보는 게 좋아요.  ## 빵·면·특색 메뉴  - 성심당"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1379,7 +1809,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 맛집 추천해 줘",
+              "text": "대전에서 널리 사랑받는 대표 맛집들을 카테고리별로 추천해 드립니다.  ---  ### 1. 대전의 소울푸드 (칼국수 & 두부두루치기) * **광천식당 (중구 선화동)**   * **대표 메뉴:** 두부두루치기, 수육, 칼국수   * **특징:** 매콤하고 진한 양념의 두부두루치기가 유명한 노포입니다. 남은 양념에 국수 사리를 비벼 먹거나 공기밥을 볶아 먹는 것이 필수 코스입니다. * **오씨칼국수"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "쌓인 로컬 식당이에요.  - 대선칼국수: 대전 칼국수 라인업에서 자주 거론되는 곳으로, 대전시청 다시찾는 100선 목록에도 올라 있어요.  - 광천식당: 두루치기로 유명하지만 매운맛·감칠맛 호불호가 갈리는 편이라 방문 전 후기를 함께 보는 게 좋아요.  ## 빵·면·특색 메뉴  - 성심당 본점: 튀김소보로·튀소구마 등으로 유명한 대전 대표 베이커리예요.  - 토미야: 쫄깃한 면발의 우동으로 평가가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1422,7 +1864,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "%3Fentry%3Dpai)  **우렁 강된장 케일 쌈밥**은 12,500원이고, 술밥이 당긴다면 우렁 강된장 술밥도 있어요. [4]  ### 일이이사 대전봉명본점 - [일이이사 대전봉명본점](https://map.naver.com/p/entry/place/1331883271?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **맑은 샤브 전골**과 **얼큰한 버섯 전골**이 있어,"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "니다.  ### 한식 맛집 유형별 추천[1] [2]  | 맛집 유형 | 추천 식당 | 주요 특징 | |---|---|---| | 퓨전 한식 | 일이이사 대전봉명본점 | 한식과 양식의 매력을 더한 메뉴, 가족 외식에 적합 | | 솥밥 전문 | 유원솥밥 | 모던한 분위기에서 고기, 생선 등 다양한 재료의 솥밥을 즐길 수 있음 | | 한식 뷔페 | 효자한식뷔페 | 9,900원에 간장게장, 양념게장, 새우장 등 다양한"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1466,7 +1920,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "**오마카세키친 (둔산동)**: 브레이크타임이 있고 주차장이 협소하다는 점을 참고하세요. 여러 가지가 나오는 정식 메뉴가 인기입니다. - **스시타케 (죽동)**: 일식 기반의 코스형 식사로, 바 시설이 없어 정식 오마카세는 진행하지 않는다는 안내가 있으니 메뉴를 미리 확인하세요.  **초밥·스시 (합리적인 가격)** - **재주초밥 (둔산동)**: 카이센동과 후토마끼로 알려져 있습니다. (대전시"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "니다.  ### 대전 일식 맛집 종류 및 특징 | 구분 | 추천 식당 | 주요 메뉴 및 특징 | |---|---|---| | 오마카세/스시 | 스시타케 | 제철 재료를 활용한 사시미와 스시 코스 제공 | | 덮밥/가정식 | 우오미 | 우오미동, 장어덮밥(히츠마부시) 등 정갈한 일본 가정식 | | 초밥/가성비 | 스시랑카 | 가성비 좋은 점심특선과 아보카도 생연어덮밥 제공 | | 돈카츠/덮밥 | 하루"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1509,7 +1975,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "어 있어 데이트나 모임 장소로 좋습니다.   * 런치 및 디너 코스로 다양한 사시미와 스시, 전복요리 등을 풍부하게 즐길 수 있습니다. * **라쿠엔 (유성구 도룡동)**   * 골프존 조이마루 별관에 위치한 아담한 규모의 다찌 전용 오마카세 전문점입니다.    * 차분한 분위기 속에서 합리적인 가격대에 높은 퀄리티의 스시 코스를 즐길 수 있습니다.  ### 2. 텐동 및 일식 덮밥 (캐주얼한 식"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "대전 일식당으로는 **회담 관평점**, **몽상 대전둔산본점**, **라쿠엔**을 추천해요. 회담은 관평동에서 회 코스를 즐기기 좋고, 몽상은 둔산동에서 덮밥과 오차즈케를, 라쿠엔은 봉명동에서 런치와 디너 코스를 즐기기 좋습니다. [1, 2, 3]  ### 추천 일식당  #### 회담 관평점 - [회담 관평점](https:/"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1554,7 +2032,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "* - **오디너리너드**: 마라전골이 대표 메뉴이고 평점은 4.9입니다. 오디너리너드 (마라전골 ★4.9), 갈마살롱 (스파게티 ★4.7), 데이지하우스 (파스타 ★4.5) 순으로 소개되어 있습니다. - **갈마살롱, 데이지하우스**: 위 목록에 함께 올라 있는 파스타·스파게티 식당입니다. - **대전역 근처**: 매쉬잇 (파스타 ★4.6), 치앙마이방콕 (태국음식 ★4.4), 무글 (브런치 ★4.4"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "때 잘 맞습니다.  - 갈마살롱: 갈마동 쪽에서 트렌디한 무드를 내기 좋은 양식당으로, 테이블 수가 많지 않아 사전 예약을 권장합니다.  - 데이지하우스: 대흥동·원도심 권역에서 비주얼 좋은 생면 파스타와 라자냐를 즐길 수 있어 대화 물꼬를 트기 편합니다.  후기 기반으로는 차분한 오픈 키친 무드의 애프터글로우도 소개팅 후보로 자주 꼽히며, 전체 순위나 카페·주점까지 넓혀 보려면 다이닝코드 대전 소개"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1594,7 +2084,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 맛집 추천해 줘",
+              "text": "try%3Dpai)  **약방카레**와 **칠리치즈카레**가 있고, 코코넛치킨카레우동도 있어요. 매주 월요일은 정기휴무입니다. [6]  ### 해태관 - [해태관](https://map.naver.com/p/entry/place/2016532536?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **해물냉짬뽕**이나 **알곤이 해물짬뽕**처럼 해산물이 들어간 짬뽕을"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "대전 중식당으로는 **해태관**, **마천취**, **호룡각 대전대흥직영점**을 추천해요. 해태관은 해물냉짬뽕과 고추유린기, 마천취는 동파육과 탕수육, 호룡각은 고추짬뽕과 크림짬뽕을 즐길 수 있습니다. [1, 2, 3]  ### 해태관 - [해태관](https://map.nav"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1637,7 +2139,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "도둑 게장에 신선한 육회와 꽃게탕까지 함께 세트로 즐길 수 있어 만족도가 높습니다.  ### 3. 특별한 분위기의 퓨전 한식 & 다이닝 * **비범 (동구 소제동)**   * **특징:** 대전역 인근 소제동 한옥 거리의 고즈넉한 분위기에서 독창적인 한식을 즐길 수 있는 퓨전 한식당입니다.   * **대표 메뉴:** 크림 튀김 수육, 고추장 동파육, 우렁강된장케일쌈밥, 아보카도 육회비빔밥 등 익"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "entry%3Dpai)  **건나물 우렁 강된장 비빔밥**은 11,000원이고, 아이와 함께라면 어린이 떡갈비 정식도 있어요. [3]  ### 비범 - [비범](https://map.naver.com/p/entry/place/1617575885?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **우렁 강된장 케일 쌈밥**은 12,500원이고, 술밥이 당긴다면 우렁"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1680,7 +2194,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "류코쿠류: 대흥동 쪽에서 사시미·나베·튀김 등 술안주와 식사를 함께하기 좋은 이자카야로 꼽혀요.  ## 가정식 · 덮밥 · 가벼운 한 끼  - 몽상 대전둔산본점: 둔산동에서 사케동·오차즈케·규카츠 같은 일본 가정식 메뉴를 정갈하게 즐기기 좋은 곳으로 소개돼요. (대전 일식 맛집 모음)  구분 | 대표 매장 | 위치/권역 | 특징  초밥/후토마키 | 초미당 세번째 | 동구 용운동 | 데이트·식사, 깔끔한 구성"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "대전 일식당으로는 **회담 관평점**, **몽상 대전둔산본점**, **라쿠엔**을 추천해요. 회담은 관평동에서 회 코스를 즐기기 좋고, 몽상은 둔산동에서 덮밥과 오차즈케를, 라쿠엔은 봉명동에서 런치와 디너 코스를 즐기기 좋습니다. [1, 2, 3]  ### 추천 일식당  #### 회담 관평점 - [회담 관평점"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1721,7 +2247,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 맛집 추천해 줘",
+              "text": "대전에서는 스테이크 덮밥과 파스타를 즐길 수 있는 **미도인 대전은행**, 샤브샤브와 칼국수를 함께 먹을 수 있는 **화산샤브칼국수 대전은행점**, 스테이크와 파스타를 내는 **알바노어반 대전둔산점**을 추천해요. [1, 2, 3]  ### 미도인 대전은행 - [미도인 대전은행](https://map.naver.com/p/entry/place/1560872591?entry=pai&place"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "%3Dpai)  **규카츠 정식** 외에도 치즈카츠 정식과 커리크림우동이 있어요. 덮밥을 원한다면 우삼겹덮밥도 선택지입니다. [7]  #### 화산샤브칼국수 대전은행점 - [화산샤브칼국수 대전은행점](https://map.naver.com/p/entry/place/1675237987?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **샤브샤브와 새우튀김**을 함께 즐길 수 있어요. 미"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1765,7 +2303,19 @@
             "serpapi/naver-ai-mode": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "**는 43,000원, **모시조개 봉골레 파스타**는 16,000원입니다. 뇨끼 세트를 주문하고 봉골레 파스타를 곁들일 수 있어요.  ### 비스트로디 - [비스트로디](https://map.naver.com/p/entry/place/2084350489?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **들기름 감태 까르보나라**는 16,000원, **미나리 된장 봉골"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "대전 **소개팅 첫 식사**라면 너무 시끄럽거나 부담스럽지 않은 곳 위주로 추천할게요.  - **비스트로디 — 둔산동**: 파스타·리조또 중심의 깔끔한 양식집. 갤러리아 타임월드 근처라 만나기 편하고, 대화 나누기 좋은 분위기라 **무난한 첫 픽**이에요. 커플 세트도 있고, 주차는 인근 유료주차장을 확인해야 해요. ([diningcode.com](htt"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1808,7 +2358,8 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1851,7 +2402,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=hoPu46FcTOxk&utm_source=openai)) - **르몽탁 — 죽동**     파스타와 뇨끼, 라자냐 쪽으로 찾을 때 괜찮은 선택지예요. 재료 소진으로 일찍 마감할 수 있다는 안내가 있어 방문 전 확인을 권해요. ([diningcode.com](https://www.diningcode.com/profile."
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "| 치즈까스, 해물볶음우동 | | 도톰도톰 | 대흥동 | 다양한 양식 메뉴, 맵기 조절 가능, 분위기 좋음 | 들기름 비프 크림 리조또 | | 르몽탁 | 죽동 | 르꼬르동 블루 출신 셰프, 분위기 좋고 맛 훌륭 | 참숯 양갈비 스테이크, 훈연 베이컨과 대파 까르보나라 | | 캘리캘리 | 선화동 | 미국 감성 인테리어, 트러플머쉬룸크림 파스타 추천 | 트러플머쉬룸크림 파스타, 고구마프라이즈 |  #"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1894,7 +2457,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "- **푸통푸통** (동구 용운동): 찹쌀탕수육으로 알려져 있습니다. - **설짬뽕** (서구 관저동): 직화짬뽕과 꼬막짬뽕을 냅니다. - **자유대반점** (서구 둔산동): 자장면과 팔보잡탕밥이 있습니다. - **짬뽕예술관 본점** (서구 정림동): 옛날짬뽕을 냅니다. - **권영철 콩짬뽕** (유성구 구암동): 오징어콩짬뽕이 특징입니다. - **메이웨이차이나** (유성구 지족동): 자장면과 차돌짬"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=7O7CyBrwKN1k&utm_source=openai)) - **자유대반점 — 둔산동에서 간짜장·짬뽕**     둔산동 시청역 근처예요. 간짜장과 차돌짬뽕이 언급되는 곳이라, 둔산동에서 든든하게 한 끼 먹고 싶을 때 후보로 좋아요. ([youtube.com](https://www.youtube.com/watch?v=nOBK"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1937,7 +2512,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "리원 (둔산로)**: 냉면·막국수가 유명하고 평점은 4.0이에요. - **백반예찬 (대전 서구)**: 한식 뷔페로 ★4.3를 받았어요. - **남도한식쌈뷔페 (대전 서구)**: 한식 쌈뷔페로 ★4.4를 받았어요.  **국밥·탕·찌개** - **원조태평소국밥**: 식신에서 4.1점을 받았어요. - **대들보함흥면옥**: 함흥냉면 집으로, 식신 평점 4.1 수준이에요. (검색 결과에는 4.0으로도 표기되어"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "추천 장소  *   담온식당은 연어샐러드, 수제비, 전복장, 고추장 불고기 등 다채로운 메뉴를 한 상에서 즐길 수 있는 곳입니다.[9] *   남도한식쌈뷔페는 10,000원에 양념게장과 제육볶음 등 다양한 반찬을 쌈 채소와 함께 즐길 수 있는 가성비 좋은 뷔페입니다.[8] *   한상 요리주점인 한상은 2인 기준 26,000원으로 당일 준비되는 한식 오마카세 스타일의 안주를 즐길 수 있습니다.[10]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1980,7 +2567,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "빅데이터 순위에서 각각 1위와 2위에 올랐어요. DCC점은 대기 줄이 부담스러울 때 대안으로 언급되기도 해요.  **특색 있는 맛집** - **왕관식당(중앙로역 인근)**: 30년 넘는 전통이 있고, 하루 2시간만 영업하는 곳이에요. 양념간장을 넣어 먹는 콩나물밥과 한우 육회만 판매해요. 영업 시간이 매우 짧으니 방문 전 확인이 필수예요. - **도덕봉가든(유성구 수통골 인근)**: 수통골 드라이브"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 맛집 추천해 줘",
+              "text": "들에게 해장국이나 든든한 한 끼로 큰 사랑을 받는 곳입니다. 맑으면서도 깊은 국물 맛의 소국밥과 저렴하고 신선한 육사시미가 인기입니다. * **왕관식당 (동구 인동)**   * **대표 메뉴:** 콩나물밥, 육회   * **특징:** 점심 시간에만 짧게 영업하는 경우가 많지만, 고소한 콩나물밥 위에 얹어 먹는 신선한 육회의 조합이 훌륭해 현지인들이 줄 서서 찾는 맛집입니다.  ### 3. 분식 및"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2020,7 +2619,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "유성구 봉명동)**: 본관은 공유 순위 1위를 차지할 만큼 지인 추천이 많은 곳이에요. 해장이나 이른 식사에 적합하다고 알려져 있어요. - **신미식당(동구 삼성동)**: 선지국밥과 손칼국수가 대표 메뉴예요. 대전시청 추천 목록(2022~2023년)에 올라 있어요. - **인흥해장국(동구 인동)**: 소내장탕과 선짓국이 주메뉴예요.  **빵·디저트** - **성심당 본점(중구 은행동)**과 **성심"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "1 수준이에요. (검색 결과에는 4.0으로도 표기되어 있어요.) - **서울북어 (중구 중촌동)**: 북어탕, 북어찜을 내는 곳이에요. - **신미식당 (동구 삼성동)**: 선지국밥과 손칼국수를 함께 팔아요. - **묵은지갈비김치찌개 (동구 낭월동)**: 갈비김치찌개로 알려진 곳이에요.  **칼국수·국수** - **신도칼국수 본점 (동구 정동)**: 대표 메뉴는 칼국수예요. - **한밭칼국수 (중구"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2065,7 +2676,19 @@
             "openai/gpt-6-luna": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 맛집 추천해 줘",
+              "text": "어요. ([vegemil.co.kr](https://www.vegemil.co.kr/webzine/Q4_2025/sub14.aspx)) - **신도칼국수 본점(동구 정동)** — 사골·멸치 육수에 들깻가루를 더한 묵직한 스타일. 대전역과 가까워요. ([daejeontour.co.kr](https://daejeontour.co.kr/month_djt/20?page=1)) - **감자바위골(중구 문창동)**"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "선지국밥과 손칼국수를 함께 팔아요. - **묵은지갈비김치찌개 (동구 낭월동)**: 갈비김치찌개로 알려진 곳이에요.  **칼국수·국수** - **신도칼국수 본점 (동구 정동)**: 대표 메뉴는 칼국수예요. - **한밭칼국수 (중구 은행동)**: 두부탕이 유명해서 두부탕을 먹어야 한밭에 갔다 왔다고 말할 수 있다는 평이 있어요. 1980년대 초에 문을 연 오래된 식당이에요. - **공주칼국수 (괴정동)**:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2107,7 +2730,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 맛집 추천해 줘",
+              "text": ")  **평일 점심 스테이크 플래터**는 1인 2만 9천 원입니다. 저녁에는 평일 데일리 디너 코스와 시그니처 코스가 있어요. [4]  ### 다이너 대전둔산점 - [다이너 대전둔산점](https://map.naver.com/p/entry/place/2036437013?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **비스큐 로제 파스타**와 **갈비 리조또**가 있고, 30"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "싶다면** 솟닷이 잘 맞아요. 명란 크림 솥밥은 15,000원이고, 스테이크·솥밥·파스타 2인 세트는 48,000원입니다. [9]  #### 다이너 대전둔산점 - [다이너 대전둔산점](https://map.naver.com/p/entry/place/2036437013?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **점심에 브런치 느낌으로 만나고 싶다면** 다이너 대전둔산점"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2151,7 +2786,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "- **짬뽕예술관 본점** (서구 정림동): 옛날짬뽕을 냅니다. - **권영철 콩짬뽕** (유성구 구암동): 오징어콩짬뽕이 특징입니다. - **메이웨이차이나** (유성구 지족동): 자장면과 차돌짬뽕을 냅니다. - **이비가짬뽕 유성본점** (유성구 궁동): 백짬뽕과 이비가짬뽕을 냅니다.  **지역별 참고 (식신)** - **도마동 (서구)**: 식신은 경남성, 매일반점, 24시 금래원 등 식신이 엄선한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2194,7 +2836,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "같은 목록에 초밥 전문점으로 올라 있습니다. - **연스시 (노은동)**: 이용자 리뷰가 많은 편입니다.  **돈카츠·라멘·이자카야** - **와와돈 (중구)**: 대전 중구 일식을 대표하는 돈까스 맛집으로 손색이 없다는 평이 있습니다. - **하쿠류코쿠류 본점 (중구)**: 라멘을 좋아하는 분들께 추천되는 곳입니다. - **세웅이네 가족식당 (중촌동)**: 모둠초밥과 마늘돈카츠가 주메뉴입니다."
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=FNPbrowvlpVC&utm_source=openai)) - **와와돈 — 중구 은행동**: 돈카츠와 사케동 등 메뉴가 다양해서, 성심당이나 은행동 나들이와 묶기 편해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=P67fKxuxQU4E&utm_sourc"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2234,7 +2888,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "에 있는 브런치 카페 겸 식당으로 소개되어 있습니다. 시민과 전문가들이 추천한 대전맛집(2022-2023년) 목록에 포함되어 있습니다. - **도프차일드키친 (중구 대흥동)**: 시금치새우파스타와 봉골레파스타를 내세웁니다. 같은 목록에 있습니다. - **도군함박 (서구 둔산동)**: 함박스테이크와 카레가 주메뉴입니다. - **랑골로 (유성구 도룡동)**: 까르보나라가 유명합니다. - **준코테이블 (유성"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "와 함께 방문하기 좋다는 후기가 있습니다. - **오묘 대흥점**: 소개팅 장소로 분위기가 좋고 콜키지가 가능하다고 소개된 술집입니다. - **도프차일드키친 (중구 대흥동)**: 시금치새우파스타와 봉골레파스타가 대표 메뉴입니다. - **타볼라타 (유성구 도룡동)**: 파스타와 피자를 파는 곳으로, 대전시 맛집 가이드에 올라 있습니다.  원하시는 분위기(조용함, 이탈리안, 술 한잔, 캐주얼 등)나 지역(둔"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2277,7 +2943,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "니다.  **리뷰 많은 파스타집 (다이닝코드 기준)** - 다이닝코드에서는 가림소담 (스파게티 ★4.5), 도프차일드키친 (파스타 ★4.6), 애프터글로우 (파스타 ★4.7) 등이 상위권에 올라 있습니다. - 대전역 주변에서는 매쉬잇(파스타 ★4.6), 뽀빠이(파스타 ★4.4) 등이 높은 평가를 받고 있습니다. - 서구 지역에서는 씨멘트(파스타 ★4.9), 헤이스팅스(파스타 ★4.5) 등이 눈에 띕니다"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "흥동·원도심 권역에서 비주얼 좋은 생면 파스타와 라자냐를 즐길 수 있어 대화 물꼬를 트기 편합니다.  후기 기반으로는 차분한 오픈 키친 무드의 애프터글로우도 소개팅 후보로 자주 꼽히며, 전체 순위나 카페·주점까지 넓혀 보려면 다이닝코드 대전 소개팅 맛집 Top100에서 조건을 비교해 볼 수 있습니다.  ## 한눈에 비교  매장명 | 권역 | 예상 가격대(1인) | 평점 | 영업시간(참고) | 특징·메모"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2317,7 +2995,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "(스파게티 ★4.5), 도프차일드키친 (파스타 ★4.6), 애프터글로우 (파스타 ★4.7) 등이 상위권에 올라 있습니다. - 대전역 주변에서는 매쉬잇(파스타 ★4.6), 뽀빠이(파스타 ★4.4) 등이 높은 평가를 받고 있습니다. - 서구 지역에서는 씨멘트(파스타 ★4.9), 헤이스팅스(파스타 ★4.5) 등이 눈에 띕니다.  **참고 사항** - 식신 평점과 다이닝코드 평점은 기준이 달라 직접 비교"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "순으로 소개되어 있습니다. - **갈마살롱, 데이지하우스**: 위 목록에 함께 올라 있는 파스타·스파게티 식당입니다. - **대전역 근처**: 매쉬잇 (파스타 ★4.6), 치앙마이방콕 (태국음식 ★4.4), 무글 (브런치 ★4.4)이 소개팅 명소 목록에 올라 있습니다. - **카페**: 한밭카페 (카페 ★4.8)가 소개팅 장소 상위권에 있습니다.  **이탈리안 분위기를 원할 때 (둔산동)** -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2360,7 +3050,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "리 (유성구 농대로)**: 이탈리안 음식점으로 평점 4.0입니다. - **모루 (서구 봉우로)**: 브런치 식당으로 평점 4.2입니다. - **삐아또 (중구 중앙로)**: 이탈리안 음식점으로 평점 3.9입니다.  **리뷰 많은 파스타집 (다이닝코드 기준)** - 다이닝코드에서는 가림소담 (스파게티 ★4.5), 도프차일드키친 (파스타 ★4.6), 애프터글로우 (파스타 ★4.7) 등이 상위권에 올라"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "000원 등)와 파스타(15,000~18,000원대)를 세트 구성으로 즐기기 좋은 시내 레스토랑이에요. 매일 11:00~21:00 운영.  - 삐아또: 오래된 가정식 이탈리안 분위기에 부담 덜한 가격대로 가볍게 들르기 좋아요. 매일 11:00~21:00 운영.  ## 유성·도룡·죽동권 (가족 외식·쇼핑 연계)  - 매드포갈릭 대전신세계아트앤사이언스점: 주차 스트레스 적고 스테이크·파스타·세트 구성"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2400,7 +3102,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "다고 소개되어 있어요.  **중식** - **중국성**: 정통 중화요리를 즐길 수 있는 곳으로 소개되어 있고, 모임 장소로도 괜찮아요. - **짬뽕예술관 본점(서구 정림동)**: 옛날짬뽕이 대표 메뉴예요.  **기타** - **가양막창(유성구 죽동)**: 돼지막창과 소곱창을 팔아요. - **제주돼지 고맛(서구 월평동)**: 오겹살과 목살이 주메뉴예요. - **에이스분식(대전역 근처 중앙시장 입구)**: 튀"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "**설짬뽕** (서구 관저동): 직화짬뽕과 꼬막짬뽕을 냅니다. - **자유대반점** (서구 둔산동): 자장면과 팔보잡탕밥이 있습니다. - **짬뽕예술관 본점** (서구 정림동): 옛날짬뽕을 냅니다. - **권영철 콩짬뽕** (유성구 구암동): 오징어콩짬뽕이 특징입니다. - **메이웨이차이나** (유성구 지족동): 자장면과 차돌짬뽕을 냅니다. - **이비가짬뽕 유성본점** (유성구 궁동): 백짬뽕과 이비가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2440,7 +3154,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "다. - **랑골로 (유성구 도룡동)**: 까르보나라가 유명합니다. - **준코테이블 (유성구 궁동)**: 파스타와 피자를 판매합니다. - **타볼라타 (유성구 도룡동)**: 파스타와 피자 전문점입니다. - **피제리아다알리 (유성구 지족동)**: 마르게리따 피자와 알리오올리오가 대표 메뉴입니다.  **평점 기반 인기 식당 (식신)** - **설해돈 (서구 둔산/탄방)**: 경양식 전문점으로, 식신"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "고 콜키지가 가능하다고 소개된 술집입니다. - **도프차일드키친 (중구 대흥동)**: 시금치새우파스타와 봉골레파스타가 대표 메뉴입니다. - **타볼라타 (유성구 도룡동)**: 파스타와 피자를 파는 곳으로, 대전시 맛집 가이드에 올라 있습니다.  원하시는 분위기(조용함, 이탈리안, 술 한잔, 캐주얼 등)나 지역(둔산동, 대전역, 유성 등)을 알려주시면 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2480,7 +3206,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "매우 짧으니 방문 전 확인이 필수예요. - **도덕봉가든(유성구 수통골 인근)**: 수통골 드라이브와 곁들이기 좋은 오리훈제 집이에요. - **산내돌짜장**: 자연 가까운 곳에서 드라이브 겸 식사하기 좋다고 소개되어 있어요.  **중식** - **중국성**: 정통 중화요리를 즐길 수 있는 곳으로 소개되어 있고, 모임 장소로도 괜찮아요. - **짬뽕예술관 본점(서구 정림동)**: 옛날짬뽕이 대표 메뉴예"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "식신은 경남성, 매일반점, 24시 금래원 등 식신이 엄선한 18곳을 소개합니다. 24시간 운영하는 금래원은 늦은 시간에 가기 좋습니다. - **산내돌짜장 (중구 산내)**: 돌짜장이 유명하고, 공기 맑은 곳에 위치해 있으며 넓은 주차장과 깔끔하고 쾌적한 매장을 갖추고 있어 드라이브 겸 방문하기 좋습니다. - **도어블 (중구)**: 카페 느낌의 분위기가 특징인 중식당으로 소개되어 있습니다. - **중"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2520,7 +3258,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 맛집 추천해 줘",
+              "text": "대전에서는 스테이크 덮밥과 파스타를 즐길 수 있는 **미도인 대전은행**, 샤브샤브와 칼국수를 함께 먹을 수 있는 **화산샤브칼국수 대전은행점**, 스테이크와 파스타를 내는 **알바노어반 대전둔산점**을 추천해요. [1, 2, 3]  ### 미도인 대전은행 - [미도인 대전은행](https://map.naver.com"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2561,7 +3306,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "맛집 유형[1] [3]  | 지역 | 추천 메뉴/특징 | 주요 식당 예시 | |---|---|---| | 둔산동 | 직화뼈구이, 목뼈 요리 | 뼈칼집 대전둔산점 | | 은행동 | 오코노미야키, 타코야키 | 은행동 오사카 오코노미야키 | | 동구/서대전역 | 두부오징어두루치기, 양념족발 | 적덕식당 | | 중구 | 꼬막구이, 칼국수, 두루치기 | 정다운포차, 진로집 |  ### 주요 맛집 정보 요약  *"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2602,7 +3354,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "한식 맛집들을 분위기와 목적에 따라 몇 가지 유형으로 추천해 드립니다.  ---  ### 1. 부모님 모시고 가기 좋은 곳 & 한정식 * **일정 (서구 만년동)**   * **특징:** 깔끔하고 정갈한 룸 형태의 식사 공간이 잘 마련되어 있어 가족 모임이나 중요한 손님 접대용으로 인기가 많은 한정식집입니다.   * **대표 메뉴:** 굴비정식(보리굴비), 수육, 다양한 계절 반찬과 전 등을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2644,7 +3403,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "도가 높습니다.  ## 대전시 인증 3대·30년 전통 한식당  오래 이어온 손맛이나 지역 색깔이 뚜렷한 곳을 찾을 때 참고하기 좋습니다.  - 황해면옥식당 (대덕구 한남로149번길 1): 냉면 중심의 전통 한식당입니다.  - 홍천식당 (유성구 계룡로74번길 8): 콩나물비빔밥으로 알려진 곳입니다.  - 만수불고기 (유성구 장대로 38): 돼지주물럭 위주의 메뉴를 다룹니다.  - 금평식당 (서구 장안로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2684,7 +3450,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "대전 한식 맛집으로는 **수테**, **우슬**, **담온식당**을 추천해요. 수테는 들기름 전복내장 비빔 한상, 우슬은 한우 육회와 감자전, 담온식당은 강된장 비빔밥과 떡갈비 정식을 즐길 수 있습니다. [1, 2, 3]  ### 수테 - [수테](https://map.naver"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2724,7 +3497,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "023년 기준이라 영업 여부와 메뉴는 방문 전에 확인하는 것이 좋습니다.  **시민·전문가 추천 목록 (대전시 '대전의 맛' 기준)** - **팡시온 (동구 신촌동)**: 게살로제파스타와 피자가 대표 메뉴입니다. 대청호반에 있는 브런치 카페 겸 식당으로 소개되어 있습니다. 시민과 전문가들이 추천한 대전맛집(2022-2023년) 목록에 포함되어 있습니다. - **도프차일드키친 (중구 대흥동)**:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2764,7 +3544,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "# 대전 양식 맛집 추천 리스트[1] [2]  | 식당 이름 | 위치 지역 | 주요 특징 | 추천 메뉴 | |---|---|---|---| | 콘트라 | 갈마동 | 깔끔하고 고즈넉한 분위기, 파스타/리조또 맛 훌륭 | 비프 웰링턴, 볼로네제 파스타 | | 비스트로퍼블릭 | 어은동 | 유럽 작은 레스토랑 같은 분위기, 데이트/소규모 모임 적합 | 명란 올리브 오일 스파게티니 | | 코튼 | 갈마동"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2804,7 +3591,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "에서 확인된 곳을 정리했고, 평점과 운영 여부는 방문 전에 한 번 더 확인하시길 권합니다.  **평점 기준 인기 식당 (다이닝코드)** - **동은성**: 냄비짬뽕으로 평점 4.8점을 받았습니다. 동은성 (냄비짬뽕 ★4.8), 린린 (중식당 ★4.8), 희락반점 (짜장면 ★4.5) 등 682곳의 전체 순위가 집계되어 있습니다. - **린린**: 중식당으로 4.8점입니다. - **희락반점**: 짜장"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2844,7 +3638,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "대전에서 **메뉴별로 골라 가기 좋은 일식집**을 추천하면요.  - **스시무희 — 중구 대흥동**: 초밥에 계란찜·튀김·우동 등이 곁들여지는 코스식 구성이 특징이에요. 성심당 본점 근처에서 초밥을 먹고 싶을 때 후보로 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2884,7 +3685,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "토마키 맛집으로 데이트나 식사 모두 무난하게 어울려요. 리뷰 기준 초밥·후토마키·바라즈시 구성이 1만 5천~1만 6천원대 선으로 소개됐어요. (초미당 세번째 후기)  - 천스시: 서구 둔산동에서 접시 균일가(1,500원대 소개) 콘셉트로 회전초밥을 즐길 수 있는 곳이라 혼자 가거나 부담 없이 들르기 좋아요.  - 내동 시장스시: 서구 내동에서 두툼한 네타 위주의 초밥(평일 점심 18,000원, 특초밥 2"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2924,7 +3732,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "대전 일식당으로는 **회담 관평점**, **몽상 대전둔산본점**, **라쿠엔**을 추천해요. 회담은 관평동에서 회 코스를 즐기기 좋고, 몽상은 둔산동에서 덮밥과 오차즈케를, 라쿠엔은 봉명동에서 런치와 디너 코스를 즐기기 좋습니다. [1, 2, 3]  ### 추천 일식당  #### 회"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2964,7 +3779,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "금은 문을 닫았거나 메뉴가 바뀌었을 수 있으니, 방문 전에 영업 여부를 확인하세요.  **평점 기준으로 많이 찾는 곳 (다이닝코드)** - **오디너리너드**: 마라전골이 대표 메뉴이고 평점은 4.9입니다. 오디너리너드 (마라전골 ★4.9), 갈마살롱 (스파게티 ★4.7), 데이지하우스 (파스타 ★4.5) 순으로 소개되어 있습니다. - **갈마살롱, 데이지하우스**: 위 목록에 함께 올라 있는 파스타·"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3004,7 +3826,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "리해 드릴게요.  ## 로컬·전통 한식  - 원조태평소국밥 본점: 24시간 운영하며 소국밥·내장탕과 육사시미 조합으로 손꼽히는 곳이에요.  - 오문창순대국밥: 24시간 영업하는 순대국밥집으로 첫 끼나 든든한 한 끼로 많이 찾아요.  - 천리집: 순대국 계열로 리뷰가 꾸준히 쌓인 로컬 식당이에요.  - 대선칼국수: 대전 칼국수 라인업에서 자주 거론되는 곳으로, 대전시청 다시찾는 100선 목록에도 올라 있어"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3044,7 +3873,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "식당 예시 | |---|---|---| | 둔산동 | 직화뼈구이, 목뼈 요리 | 뼈칼집 대전둔산점 | | 은행동 | 오코노미야키, 타코야키 | 은행동 오사카 오코노미야키 | | 동구/서대전역 | 두부오징어두루치기, 양념족발 | 적덕식당 | | 중구 | 꼬막구이, 칼국수, 두루치기 | 정다운포차, 진로집 |  ### 주요 맛집 정보 요약  *   뼈칼집 대전둔산점은 직화뼈구이와 함께 어묵꼬치탕, 눈꽃우유빙수 등의 서비"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3084,7 +3920,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "**: 둔산동에서 정식 스타일의 한 상을 받고 싶을 때 좋은 곳으로 소개되어 있어요. 담온식당 (한식, ★4.3)으로 평가받고 있어요. - **조선보리밥**: 다이닝코드에서 보리밥 ★4.7로 가장 높은 평가를 받은 곳 중 하나예요. - **귀빈돌솥밥 (둔산/탄방)**: 한정식 메뉴로 3.9점의 평점을 받고 있어요. - **사리원 (둔산로)**: 냉면·막국수가 유명하고 평점은 4.0이에요. - **백반"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3124,7 +3967,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "지역 색깔이 뚜렷한 곳을 찾을 때 참고하기 좋습니다.  - 황해면옥식당 (대덕구 한남로149번길 1): 냉면 중심의 전통 한식당입니다.  - 홍천식당 (유성구 계룡로74번길 8): 콩나물비빔밥으로 알려진 곳입니다.  - 만수불고기 (유성구 장대로 38): 돼지주물럭 위주의 메뉴를 다룹니다.  - 금평식당 (서구 장안로 53): 추어탕을 찾는 분들에게 꼽힙니다.  자세한 명단과 변동 사항은 대전광역"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3166,7 +4016,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "대전 한식 맛집으로는 **수테**, **우슬**, **담온식당**을 추천해요. 수테는 들기름 전복내장 비빔 한상, 우슬은 한우 육회와 감자전, 담온식당은 강된장 비빔밥과 떡갈비 정식을 즐길 수 있습니다. [1, 2, 3]  ### 수테 - [수테](https://map.naver.com/p/e"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3206,7 +4063,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "|---|---|---| | 퓨전 한식 | 일이이사 대전봉명본점 | 한식과 양식의 매력을 더한 메뉴, 가족 외식에 적합 | | 솥밥 전문 | 유원솥밥 | 모던한 분위기에서 고기, 생선 등 다양한 재료의 솥밥을 즐길 수 있음 | | 한식 뷔페 | 효자한식뷔페 | 9,900원에 간장게장, 양념게장, 새우장 등 다양한 반찬 무한리필 | | 정식/한정식 | 모밥 | 어머니가 지어주신 밥이라는 의미로, 정"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3246,7 +4110,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "입니다. 숯불 갈비 피자, 돌판 파스타 등 호불호 없이 즐길 수 있는 이색적인 메뉴가 많아 대전에서 오래토록 사랑받고 있는 맛집입니다. * **파스타바밍 (갈마동)**   * **특징:** 매장에서 직접 뽑는 신선한 생면 파스타와 고급스러운 비프 웰링턴을 즐길 수 있는 프렌치 비스트로입니다. 분위기가 차분하고 아늑하며, 콜키지 프리(병수 제한 없음) 서비스도 제공되어 와인과 함께 양식을 즐기기 좋습니"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3286,7 +4157,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "는 생면 파스타와 스테이크, 피자를 함께 즐길 수 있고 1인당 대략 1만~2만 원대 구성이 강점이에요. 매일 11:00~21:30 운영.  - THE MUA: 수제잠봉 크림파스타(15,900원), 생면 한우 라자냐(19,900원), 한우 1등급 채끝등심 스테이크(59,900원) 등 뇨끼·파스타 평이 좋은 곳이에요. 월 09:00~17:00, 화~일 11:00~21:00(브레이크타임 15:00~17:00)"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3326,7 +4204,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "대전에서 양식을 즐기려면 **이태리국시 대전**, **컴히얼 대전봉명점**, **갈마살롱**을 추천해요. 이태리국시는 불고기쌈피자와 돌솥파스타가 있고, 컴히얼은 치즈휠파스타와 스테이크를, 갈마살롱은 철판스테이크와 옥수수크림뇨끼를 선보입니다. [1, 2, 3]  ### 이태리국시 대전 - [이태리국시 대전](https:/"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3367,7 +4252,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "rdView.do?boardGubun=itsdj01&boardSeq=3853&menuSeq=5933&utm_source=openai)) - **호랑 — 요리도 함께 먹고 싶을 때**     서구 괴정동, 한민시장 근처예요. 탕수육·유린기·칠리새우가 함께 나오는 세트가 있어 여러 가지 맛보기 좋고, 짜장·짬뽕 식사도 가능해요. ([diningcode.com](https://www.diningcod"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3408,7 +4300,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "대전 중식당으로는 **해태관**, **마천취**, **호룡각 대전대흥직영점**을 추천해요. 해태관은 해물냉짬뽕과 고추유린기, 마천취는 동파육과 탕수육, 호룡각은 고추짬뽕과 크림짬뽕을 즐길 수 있습니다. [1, 2, 3]  ### 해태관 - [해태관](https://map.naver.com/p/"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3448,7 +4347,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "| 주요 특징 | 추천 메뉴 | |---|---|---| | 진웨이성 | 가성비가 좋고 셀프바 이용 가능 | 돌짜장, 탕수육, 어향가지 | | 호룡각 | 짬뽕 국물의 깊은 맛이 특징 | 짬뽕, 미니 탕수육 | | 홍리성 | 추억의 옛날 탕수육과 진한 국물 | 옛날 탕수육, 짬뽕 | | 희락반점 | 100년 전통의 노포 분위기, 담백한 맛 | 유니짜장, 볶음밥 |  ### 식당별 세부 정보  *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3488,7 +4394,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "천해 드립니다. 선호하는 분위기와 메뉴에 따라 선택해 보세요!  ---  ### 1. 스시·오마카세 (기념일, 특별한 날) * **스시호산 / 메시호산**   * 대전에서 가장 유명한 하이엔드급 스시야 중 하나인 '스시호산'의 명성을 이어가는 곳들입니다.    * 신선한 제철 횟감과 셰프의 섬세한 손길을 느낄 수 있어 예약이 치열하지만, 그만큼 만족도가 높기로 유명합니다. * **스시오우 (둔산동)"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3531,7 +4444,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "사 모두 무난하게 어울려요. 리뷰 기준 초밥·후토마키·바라즈시 구성이 1만 5천~1만 6천원대 선으로 소개됐어요. (초미당 세번째 후기)  - 천스시: 서구 둔산동에서 접시 균일가(1,500원대 소개) 콘셉트로 회전초밥을 즐길 수 있는 곳이라 혼자 가거나 부담 없이 들르기 좋아요.  - 내동 시장스시: 서구 내동에서 두툼한 네타 위주의 초밥(평일 점심 18,000원, 특초밥 23,000원, 특상초"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3571,7 +4491,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "뉴 및 특징 | |---|---|---| | 오마카세/스시 | 스시타케 | 제철 재료를 활용한 사시미와 스시 코스 제공 | | 덮밥/가정식 | 우오미 | 우오미동, 장어덮밥(히츠마부시) 등 정갈한 일본 가정식 | | 초밥/가성비 | 스시랑카 | 가성비 좋은 점심특선과 아보카도 생연어덮밥 제공 | | 돈카츠/덮밥 | 하루엔소쿠 | 돈까스덮밥(카츠동), 우동 등 든든한 일식 메뉴 |  ### 세부 추"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3611,7 +4538,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -3651,7 +4579,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": ", 라구 파스타·피자·리조또 구성이 탄탄해 첫 만남에 무난합니다. 주차 지원 여부는 방문 전 매장에 한 번 더 확인하는 편이 안전합니다.  - 더빛나: 도룡동 TJB 인근의 차분하고 고급스러운 분위기로, 코스·파스타·스테이크와 와인 페어링을 곁들이기 좋아요. 상대가 격식 있는 자리나 주차 편의를 중시할 때 잘 맞습니다.  - 갈마살롱: 갈마동 쪽에서 트렌디한 무드를 내기 좋은 양식당으로, 테이블"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3692,7 +4627,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "천되고 있어요. - **대선칼국수**: 대기가 긴 편인 칼국수집이에요. 세 명 이상이면 수육과 오징어두루치기도 함께 먹기 좋다고 해요. - **목동칼국수**: 매운 두부요리와 면 조합을 찾는다면 괜찮은 선택이에요.  **국밥·해장** - **원조태평소국밥(유성구 봉명동)**: 본관은 공유 순위 1위를 차지할 만큼 지인 추천이 많은 곳이에요. 해장이나 이른 식사에 적합하다고 알려져 있어요. - **신미"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3732,7 +4674,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "장탕과 육사시미 조합으로 손꼽히는 곳이에요.  - 오문창순대국밥: 24시간 영업하는 순대국밥집으로 첫 끼나 든든한 한 끼로 많이 찾아요.  - 천리집: 순대국 계열로 리뷰가 꾸준히 쌓인 로컬 식당이에요.  - 대선칼국수: 대전 칼국수 라인업에서 자주 거론되는 곳으로, 대전시청 다시찾는 100선 목록에도 올라 있어요.  - 광천식당: 두루치기로 유명하지만 매운맛·감칠맛 호불호가 갈리는 편이라 방문"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3772,7 +4721,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "대전에는 둔산동의 뼈칼집, 은행동의 오코노미야키, 서대전역 근처의 적덕식당 등 다양한 종류의 맛집들이 있습니다.  ### 대전 지역별 추천 맛집 유형[1] [3]  | 지역 | 추천 메뉴/특징 | 주요 식당 예시 | |---|---|---| | 둔산동 | 직화뼈구이, 목뼈 요리 | 뼈칼집 대전둔산점 | | 은행동 | 오코노"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3812,7 +4768,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "한식, ★4.3)으로 평가받고 있어요. - **조선보리밥**: 다이닝코드에서 보리밥 ★4.7로 가장 높은 평가를 받은 곳 중 하나예요. - **귀빈돌솥밥 (둔산/탄방)**: 한정식 메뉴로 3.9점의 평점을 받고 있어요. - **사리원 (둔산로)**: 냉면·막국수가 유명하고 평점은 4.0이에요. - **백반예찬 (대전 서구)**: 한식 뷔페로 ★4.3를 받았어요. - **남도한식쌈뷔페 (대전 서구)**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3852,7 +4815,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "* 제육볶음, 불고기, 각종 전과 잡채뿐만 아니라 간장게장·양념게장, 셀프 라면 코너까지 알차게 구성되어 있어 취향껏 즐기기 좋습니다. * **여보게웃게 본점 (서구 도안동)**   * **특징:** 대전에서 간장게장·양념게장 맛집으로 유명한 곳입니다.   * **대표 메뉴:** 짭조름하고 달달한 밥도둑 게장에 신선한 육회와 꽃게탕까지 함께 세트로 즐길 수 있어 만족도가 높습니다.  ### 3. 특별한 분"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3892,7 +4862,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=drev77y0iXd9&utm_source=openai)) - **조선돌솥밥** — 중구 대흥동. 나물 반찬과 **영양·오곡 돌솥밥**으로 든든하게 먹기 좋은 곳이에요. 성심당 본점 근처라 함께 들르기도 편해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=dP"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3932,7 +4909,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "구 한남로149번길 1): 냉면 중심의 전통 한식당입니다.  - 홍천식당 (유성구 계룡로74번길 8): 콩나물비빔밥으로 알려진 곳입니다.  - 만수불고기 (유성구 장대로 38): 돼지주물럭 위주의 메뉴를 다룹니다.  - 금평식당 (서구 장안로 53): 추어탕을 찾는 분들에게 꼽힙니다.  자세한 명단과 변동 사항은 대전광역시 3대 30년 전통업소 안내에서 확인할 수 있습니다.  ## 정식·한정식 및 모"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3972,7 +4956,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "록에 포함되어 있습니다. - **도프차일드키친 (중구 대흥동)**: 시금치새우파스타와 봉골레파스타를 내세웁니다. 같은 목록에 있습니다. - **도군함박 (서구 둔산동)**: 함박스테이크와 카레가 주메뉴입니다. - **랑골로 (유성구 도룡동)**: 까르보나라가 유명합니다. - **준코테이블 (유성구 궁동)**: 파스타와 피자를 판매합니다. - **타볼라타 (유성구 도룡동)**: 파스타와 피자 전문점입"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4012,7 +5003,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -4052,7 +5044,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "파스타 | | 비스트로퍼블릭 | 어은동 | 유럽 작은 레스토랑 같은 분위기, 데이트/소규모 모임 적합 | 명란 올리브 오일 스파게티니 | | 코튼 | 갈마동 | 분위기 좋고 크리스마스/기념일에 적합, QR 주문 편리 | 코튼 뇨끼, 수비드 항정살 스테이크 | | 알바노어반 대전 둔산점 | 둔산동 | 특별한 메뉴 보유, 해산물 상태 좋음, 예약 추천 | 4인 세트메뉴 | | 티디엘(tdl) |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4092,7 +5091,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "맛을 느낄 수 있는 짜장면류와 깔끔하면서도 진한 국물의 짬뽕이 대표적입니다.  ### 2. 진한 춘장과 불향 가득한 간짜장·요리 맛집 * **만향 (중구 태평동)**   * **특징:** 오랜 대중의 입맛을 사로잡아 온 2대째 이어지는 노포 스타일의 중식당입니다.    * **추천 메뉴:** 갓 볶아내어 아삭한 채소 식감과 꾸덕하고 짭조름한 춘장 맛이 일품인 **간짜장** 마니아들 사이에서 평"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4132,7 +5138,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "대전 중식당으로는 **해태관**, **마천취**, **호룡각 대전대흥직영점**을 추천해요. 해태관은 해물냉짬뽕과 고추유린기, 마천취는 동파육과 탕수육, 호룡각은 고추짬뽕과 크림짬뽕을 즐길 수 있습니다. [1, 2, 3]  ### 해태관 - [해태관](https://map.naver.com/p/entry/place/20165"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4173,7 +5186,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": ", 디너 오마카세 140,000원으로 확인됩니다. 코스 구성이 알차고 양이 많아 부모님을 모시거나 기념일에 가기 좋다는 평이 있습니다. - **스시 정수 (상대동)**: 오마카세가 처음인 사람을 데려가기 좋다는 후기가 많습니다. 주차장이 따로 없어 근처 골목에 대야 합니다. - **오마카세키친 (둔산동)**: 브레이크타임이 있고 주차장이 협소하다는 점을 참고하세요. 여러 가지가 나오는 정식 메뉴가 인"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4215,7 +5235,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=jy4ZXKeES39j&utm_source=openai)) - **요리야 이키 — 유성구 봉명동**: 제철 재료를 활용한 일식 코스가 눈에 띄어요. 데이트나 기념일처럼 차분하게 식사하고 싶을 때 잘 어울립니다. ([diningcode.com](https://www.diningcode.com/profile.php?rid=oHnx"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4255,7 +5282,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "용한 사시미와 스시 코스 제공 | | 덮밥/가정식 | 우오미 | 우오미동, 장어덮밥(히츠마부시) 등 정갈한 일본 가정식 | | 초밥/가성비 | 스시랑카 | 가성비 좋은 점심특선과 아보카도 생연어덮밥 제공 | | 돈카츠/덮밥 | 하루엔소쿠 | 돈까스덮밥(카츠동), 우동 등 든든한 일식 메뉴 |  ### 세부 추천 정보 *   대전 대흥동의 우오미는 아늑한 분위기에서 우오미동이나 연어소금구이 같은 정갈"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4295,7 +5329,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "분위기에서 코스 요리를 즐길 수 있는 곳입니다. 너무 시끄럽지 않고 차분하게 대화에 집중할 수 있어 진중한 만남을 원할 때 추천합니다. * **매드포갈릭 (둔산동 타임월드 인근)**   * **특징:** 맛과 서비스가 어느 정도 검증되어 있는 프랜차이즈 레스토랑입니다. 깔끔한 인테리어와 실패 없는 메뉴 구성으로 무난하게 호불호 없이 가기 좋습니다.  ---  ### 2. 유성구 봉명동 / 갈마동 (캐"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4336,7 +5377,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 맛집 추천해 줘",
+              "text": "가까워요. ([daejeontour.co.kr](https://daejeontour.co.kr/month_djt/20?page=1)) - **감자바위골(중구 문창동)** — 바지락칼국수와 두툼한 감자전이 인기. 한화생명볼파크 근처에서 식사할 때 들르기 좋아요. ([daejeontour.co.kr](https://daejeontour.co.kr/month_djt/20?page=1)) - **성심당 본"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4376,7 +5424,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 맛집 추천해 줘",
+              "text": "*부터 4인 피스트 세트까지 있어 인원에 맞춰 고르기 좋아요. 스테이크를 함께 먹고 싶다면 시그니처 스테이크 세트도 있습니다. [3]  ### 칸스테이크하우스 - [칸스테이크하우스](https://map.naver.com/p/entry/place/35075858?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **평일 점심 스테이크 플래터**는 1인 2만 9천 원입니다. 저녁"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4416,7 +5471,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "은행동 오사카 오코노미야키 | | 동구/서대전역 | 두부오징어두루치기, 양념족발 | 적덕식당 | | 중구 | 꼬막구이, 칼국수, 두루치기 | 정다운포차, 진로집 |  ### 주요 맛집 정보 요약  *   뼈칼집 대전둔산점은 직화뼈구이와 함께 어묵꼬치탕, 눈꽃우유빙수 등의 서비스를 제공하며, 모임 장소로 추천됩니다.[1] *   적덕식당은 50년 전통을 자랑하며, 두부오징어두루치기와 양념족발이 인기"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4458,7 +5520,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "★4.7로 가장 높은 평가를 받은 곳 중 하나예요. - **귀빈돌솥밥 (둔산/탄방)**: 한정식 메뉴로 3.9점의 평점을 받고 있어요. - **사리원 (둔산로)**: 냉면·막국수가 유명하고 평점은 4.0이에요. - **백반예찬 (대전 서구)**: 한식 뷔페로 ★4.3를 받았어요. - **남도한식쌈뷔페 (대전 서구)**: 한식 쌈뷔페로 ★4.4를 받았어요.  **국밥·탕·찌개** - **원조태평소국"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4500,7 +5569,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=dPTtqxrBH1Jc&utm_source=openai)) - **인정원** — 중구, 오룡역 인근. **보리굴비 등이 나오는 한정식 코스**를 즐기기 좋고, 룸과 주차장이 있어 가족 모임에도 잘 맞아요. 예약을 권해요. ([korean.visitkorea.or.kr](https://korean.visitkorea.or."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4542,7 +5618,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "성구 계룡로74번길 8): 콩나물비빔밥으로 알려진 곳입니다.  - 만수불고기 (유성구 장대로 38): 돼지주물럭 위주의 메뉴를 다룹니다.  - 금평식당 (서구 장안로 53): 추어탕을 찾는 분들에게 꼽힙니다.  자세한 명단과 변동 사항은 대전광역시 3대 30년 전통업소 안내에서 확인할 수 있습니다.  ## 정식·한정식 및 모임용 한식  - 다솜차반: 한옥 분위기와 정식 구성(오리훈제·수육·보리굴비"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4582,7 +5665,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "즐길 수 있음 | | 한식 뷔페 | 효자한식뷔페 | 9,900원에 간장게장, 양념게장, 새우장 등 다양한 반찬 무한리필 | | 정식/한정식 | 모밥 | 어머니가 지어주신 밥이라는 의미로, 정갈하고 다양한 반찬 구성 | | 묵 전문 | 솔밭묵집 | 도토리묵을 전문으로 하며, 보리밥, 묵사발 등 다양한 묵 요리 제공 |  ### 기타 추천 장소  *   담온식당은 연어샐러드, 수제비, 전복장, 고추"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4622,7 +5712,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "새우파스타와 봉골레파스타를 내세웁니다. 같은 목록에 있습니다. - **도군함박 (서구 둔산동)**: 함박스테이크와 카레가 주메뉴입니다. - **랑골로 (유성구 도룡동)**: 까르보나라가 유명합니다. - **준코테이블 (유성구 궁동)**: 파스타와 피자를 판매합니다. - **타볼라타 (유성구 도룡동)**: 파스타와 피자 전문점입니다. - **피제리아다알리 (유성구 지족동)**: 마르게리따 피자와 알"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4662,7 +5759,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -4702,7 +5800,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "**추천 메뉴:** 갓 볶아내어 아삭한 채소 식감과 꾸덕하고 짭조름한 춘장 맛이 일품인 **간짜장** 마니아들 사이에서 평이 좋습니다. * **중국대반점 / 중화각 (동구 중앙시장 일대)**   * **특징:** 대전 중앙시장 노포 중식 투어에서 빠지지 않는 실속 있는 중식당들입니다.   * **추천 메뉴:** 단맛보다는 짭조름하고 고소한 춘장 본연의 맛이 살아있는 간짜장과, 불맛이 배어있고 해물이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4742,7 +5847,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "과 탕수육이 대표 메뉴로 꼽혀요. (참고: 일부 순위 페이지에선 영업 상태 표기가 엇갈릴 수 있어 방문 전 확인이 안전해요.)  - 홍리성 / 홍운장: 오래된 화교 중식당으로 간짜장·짬뽕·탕수육 비교 코스로 많이 거론돼요.  ## 2. 짬뽕·해장·가성비 라인  - 만홍반점 유성본사직영점 (유성구 문화원로): 24시간 운영이라 늦은 시간이나 해장·아침 식사 대안으로 무난하고, 불향 짬뽕밥류가 인기예"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4782,7 +5894,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "**스시 정수 (상대동)**: 오마카세가 처음인 사람을 데려가기 좋다는 후기가 많습니다. 주차장이 따로 없어 근처 골목에 대야 합니다. - **오마카세키친 (둔산동)**: 브레이크타임이 있고 주차장이 협소하다는 점을 참고하세요. 여러 가지가 나오는 정식 메뉴가 인기입니다. - **스시타케 (죽동)**: 일식 기반의 코스형 식사로, 바 시설이 없어 정식 오마카세는 진행하지 않는다는 안내가 있으니 메뉴를"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4822,7 +5941,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "에서 가성비 런치 오마카세(후기 기준 1인 35,000원대)로 거론되는 곳으로, 일요일은 점심 영업 여부나 정기 휴무 일정을 확인해야 해요. (정도 런치 오마카세 후기)  - 어선재: 유성구 봉명동 사이언스타운 인근의 룸 중심 코스·횟집으로 가족 모임이나 접대용으로 자주 언급돼요. (후기 기준 매주 일요일 휴무 안내가 있어 방문 전 확인이 필요해요.)  - 하쿠류코쿠류: 대흥동 쪽에서 사시미·나"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4864,7 +5990,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "*런치와 디너 코스**가 따로 있어 방문 시간에 맞춰 고르기 좋아요. 어린이 동반이 어렵다면 노키즈존이라는 점을 참고하세요. [3]  #### 고치소사마 대전 봉명 - [고치소사마 대전 봉명](https://map.naver.com/p/entry/place/1499515312?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **연어 초밥과 숙성 생연어회**를 함께 즐길 수 있어요."
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4905,7 +6038,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "히츠마부시) 등 정갈한 일본 가정식 | | 초밥/가성비 | 스시랑카 | 가성비 좋은 점심특선과 아보카도 생연어덮밥 제공 | | 돈카츠/덮밥 | 하루엔소쿠 | 돈까스덮밥(카츠동), 우동 등 든든한 일식 메뉴 |  ### 세부 추천 정보 *   대전 대흥동의 우오미는 아늑한 분위기에서 우오미동이나 연어소금구이 같은 정갈한 일본 가정식을 즐기기 좋습니다.[3] [9] *   죽동의 스시타케는 고급스러운 코"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4945,7 +6085,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "**봉명동 일대 양식/다이닝 레스토랑**   * 봉명동 거리에는 조용하고 예쁜 파스타·화덕피자 전문점들이 많습니다. (예: 화덕피자로 유명한 *알텐데* 등) 음식을 쉐어하면서 자연스럽게 친밀감을 형성하기 좋습니다. * **갈마동(갈리단길) 일대 감성 맛집 & 와인바**   * 아기자기하고 조용한 개인 레스토랑과 분위기 좋은 와인바들이 밀집해 있습니다. 첫 식사 후 가볍게 근처 예쁜 카페나 바(Ba"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4985,7 +6132,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=OpEk5eVD0Zjv&utm_source=openai)) - **일이이사 — 봉명동**: 갈비스테이크나 퓨전 한식처럼 메뉴가 독특해서 대화 소재가 생기기 좋아요. 예약 가능하고 주차 공간도 있지만 넉넉하지 않을 수 있어요. ([diningcode.com](https://www.diningcode.com/profile.ph"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5025,7 +6179,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "* 2인 파스타 세트나 2인 스테이크 세트를 살펴보세요. 파스타 세트는 43,000원, 스테이크 세트는 69,000원입니다. [3]  #### 고담 대전선화점 - [고담 대전선화점](https://map.naver.com/p/entry/place/1870244137?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **저녁에 술 한잔 곁들이고 싶다면** 고담 대전선화점이 잘 맞"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -5066,7 +6227,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "/탄방)**: 한정식 메뉴로 3.9점의 평점을 받고 있어요. - **사리원 (둔산로)**: 냉면·막국수가 유명하고 평점은 4.0이에요. - **백반예찬 (대전 서구)**: 한식 뷔페로 ★4.3를 받았어요. - **남도한식쌈뷔페 (대전 서구)**: 한식 쌈뷔페로 ★4.4를 받았어요.  **국밥·탕·찌개** - **원조태평소국밥**: 식신에서 4.1점을 받았어요. - **대들보함흥면옥**: 함흥냉면 집"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5106,7 +6274,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "꼽힙니다.  자세한 명단과 변동 사항은 대전광역시 3대 30년 전통업소 안내에서 확인할 수 있습니다.  ## 정식·한정식 및 모임용 한식  - 다솜차반: 한옥 분위기와 정식 구성(오리훈제·수육·보리굴비 등)이 언급되는 곳입니다.  - 예지원: 룸 위주 구성으로 가족 외식이나 모임용 한정식 후보로 거론됩니다.  - 경복궁 대전점: 사전 예약제로 운영되는 한정식 코스를 갖추고 있습니다.  ## 대전역·"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5146,7 +6321,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "장 등 다양한 반찬 무한리필 | | 정식/한정식 | 모밥 | 어머니가 지어주신 밥이라는 의미로, 정갈하고 다양한 반찬 구성 | | 묵 전문 | 솔밭묵집 | 도토리묵을 전문으로 하며, 보리밥, 묵사발 등 다양한 묵 요리 제공 |  ### 기타 추천 장소  *   담온식당은 연어샐러드, 수제비, 전복장, 고추장 불고기 등 다채로운 메뉴를 한 상에서 즐길 수 있는 곳입니다.[9] *   남도한식쌈뷔페는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5186,7 +6368,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "- **도군함박 (서구 둔산동)**: 함박스테이크와 카레가 주메뉴입니다. - **랑골로 (유성구 도룡동)**: 까르보나라가 유명합니다. - **준코테이블 (유성구 궁동)**: 파스타와 피자를 판매합니다. - **타볼라타 (유성구 도룡동)**: 파스타와 피자 전문점입니다. - **피제리아다알리 (유성구 지족동)**: 마르게리따 피자와 알리오올리오가 대표 메뉴입니다.  **평점 기반 인기 식당 (식신)*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5226,7 +6415,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "덕에서 구워낸 쫄깃한 도원과 신선한 재료의 조화가 훌륭해 피자 덕후들이 자주 찾는 곳입니다.  ### 3. 대전역 / 은행동 (원도심) * **윤씨밀방 (대흥동/은행동 인근)**   * **특징:** 함박스테이크와 파스타 등으로 유명한 아기자기한 양식당입니다. 가격 부담이 적으면서도 정성 가득한 수제 양식 요리를 맛볼 수 있어 원도심 데이트 맛집으로 인기가 많습니다.  ---  💡 **방문 팁:**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5266,7 +6462,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "수비드 항정살 스테이크 | | 알바노어반 대전 둔산점 | 둔산동 | 특별한 메뉴 보유, 해산물 상태 좋음, 예약 추천 | 4인 세트메뉴 | | 티디엘(tdl) | 갈마동 | 귀여운 비주얼의 메뉴, 클래식 라자냐 추천 | 김치볶음밥과 치즈 오믈렛, 클래식 라자냐 | | 파스타부오노 충남대점 | 궁동 | 가성비 좋고 캐주얼한 분위기, 다양한 메뉴 | 허니모짜렐라 피자, 김치볶음밥 | | 홍익돈까스 노은하기점"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5306,7 +6509,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "시찾는 100선' (2022~2023년 시민·전문가 추천)** - **태화장** (동구 정동): 유니자장과 삼선짬뽕이 대표 메뉴입니다. - **푸통푸통** (동구 용운동): 찹쌀탕수육으로 알려져 있습니다. - **설짬뽕** (서구 관저동): 직화짬뽕과 꼬막짬뽕을 냅니다. - **자유대반점** (서구 둔산동): 자장면과 팔보잡탕밥이 있습니다. - **짬뽕예술관 본점** (서구 정림동): 옛날짬뽕을 냅"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5346,7 +6556,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "** 갓 볶아내어 아삭한 채소 식감과 꾸덕하고 짭조름한 춘장 맛이 일품인 **간짜장** 마니아들 사이에서 평이 좋습니다. * **중국대반점 / 중화각 (동구 중앙시장 일대)**   * **특징:** 대전 중앙시장 노포 중식 투어에서 빠지지 않는 실속 있는 중식당들입니다.   * **추천 메뉴:** 단맛보다는 짭조름하고 고소한 춘장 본연의 맛이 살아있는 간짜장과, 불맛이 배어있고 해물이 푸짐한 쟁반"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5386,7 +6603,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": ".)  - 홍리성 / 홍운장: 오래된 화교 중식당으로 간짜장·짬뽕·탕수육 비교 코스로 많이 거론돼요.  ## 2. 짬뽕·해장·가성비 라인  - 만홍반점 유성본사직영점 (유성구 문화원로): 24시간 운영이라 늦은 시간이나 해장·아침 식사 대안으로 무난하고, 불향 짬뽕밥류가 인기예요.  - 필짬뽕 (대덕구 오정동): 바지락·표고버섯 기반 짬뽕과 미니탕수육 조합으로 언급되며, 매장 앞 주차가 협소해 인근 공영/구청 주"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5426,7 +6650,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "*고추짜장**은 1 ~ 5단계 중 매운맛을 고를 수 있어요. 돌짜장보다 매운맛을 직접 조절하고 싶다면 고추짜장이 잘 맞습니다. [4]  ### 불타는반점 본점 - [불타는반점 본점](https://map.naver.com/p/entry/place/2032845227?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **짬뽕정식**은 14,000원이고, **짜장정식**은 12,0"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5466,7 +6697,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "분한 분위기 속에서 합리적인 가격대에 높은 퀄리티의 스시 코스를 즐길 수 있습니다.  ### 2. 텐동 및 일식 덮밥 (캐주얼한 식사) * **와타요업 (둔산동/갈마동 인근)**   * 대전에서 텐동으로 아주 유명한 대표 맛집입니다.    * 바삭하게 튀겨낸 다양한 튀김과 특제 소스가 어우러져 든든하고 맛있는 한 끼를 즐길 수 있습니다. (웨이팅이 있을 수 있음) * **요우란 (중구 선화동)**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5506,7 +6744,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "bling.co.kr](https://www.tabling.co.kr/restaurant/11024?utm_source=openai)) - **토모카츠 — 유성구 신성동**: 등심·안심 등 돈카츠가 중심인 곳이에요. 든든하게 한 끼 먹고 싶을 때 좋습니다. ([diningcode.com](https://www.diningcode.com/profile.php?rid=FNPbrowvlpVC&utm_so"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5546,7 +6791,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "기준 1인 35,000원대)로 거론되는 곳으로, 일요일은 점심 영업 여부나 정기 휴무 일정을 확인해야 해요. (정도 런치 오마카세 후기)  - 어선재: 유성구 봉명동 사이언스타운 인근의 룸 중심 코스·횟집으로 가족 모임이나 접대용으로 자주 언급돼요. (후기 기준 매주 일요일 휴무 안내가 있어 방문 전 확인이 필요해요.)  - 하쿠류코쿠류: 대흥동 쪽에서 사시미·나베·튀김 등 술안주와 식사를 함께하"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5586,7 +6838,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "**연어 초밥과 숙성 생연어회**를 함께 즐길 수 있어요. 연어볼은 3개와 4개 구성이 있어 인원에 맞춰 고르기 좋습니다. [4]  #### 모쿠요비 일본식 덮밥 봉명점 - [모쿠요비 일본식 덮밥 봉명점](https://map.naver.com/p/entry/place/537649879?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **스테이크 덮밥이나 연어 덮밥**처럼 덮밥을 중심으"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5628,7 +6887,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": ".[3] [9] *   죽동의 스시타케는 고급스러운 코스 요리를 경험할 수 있는 오마카세 맛집으로 알려져 있습니다.[2] *   유성구 궁동의 아토(ATO)는 고등어봉초밥이나 후토마끼 등 특별한 일식 메뉴를 맛볼 수 있는 곳입니다.[5] *   유성온천역 근처의 하루엔소쿠는 돈까스덮밥이나 우동 등 기본에 충실한 든든한 한 끼를 제공합니다.[8]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5670,7 +6936,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "**갈마살롱, 데이지하우스**: 위 목록에 함께 올라 있는 파스타·스파게티 식당입니다. - **대전역 근처**: 매쉬잇 (파스타 ★4.6), 치앙마이방콕 (태국음식 ★4.4), 무글 (브런치 ★4.4)이 소개팅 명소 목록에 올라 있습니다. - **카페**: 한밭카페 (카페 ★4.8)가 소개팅 장소 상위권에 있습니다.  **이탈리안 분위기를 원할 때 (둔산동)** - **EATME**: 둔산동에 있는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5710,7 +6983,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "한 대형 카페나 디저트 카페)를 미리 1~2곳 알아두세요. 3. **예약은 필수:** 주말이나 저녁 피크 타임에는 좋은 자리를 잡기 위해 미리 캐치테이블이나 네이버 예약을 활용해 조용한 자리로 예약해 두시는 것을 추천합니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5750,7 +7030,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "요. - **신미식당(동구 삼성동)**: 선지국밥과 손칼국수가 대표 메뉴예요. 대전시청 추천 목록(2022~2023년)에 올라 있어요. - **인흥해장국(동구 인동)**: 소내장탕과 선짓국이 주메뉴예요.  **빵·디저트** - **성심당 본점(중구 은행동)**과 **성심당 DCC점(유성구 도룡동)**: 빅데이터 순위에서 각각 1위와 2위에 올랐어요. DCC점은 대기 줄이 부담스러울 때 대안으로 언급되"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5790,7 +7077,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 맛집 추천해 줘",
+              "text": ", 고소한 콩나물밥 위에 얹어 먹는 신선한 육회의 조합이 훌륭해 현지인들이 줄 서서 찾는 맛집입니다.  ### 3. 분식 및 이색 맛집 * **바로그집 (중구 은행동 - 중앙로 지하상가)**   * **대표 메뉴:** 아이스크림 떡볶이   * **특징:** 떡볶이 양념에 신기할 정도로 부드럽고 독특한 풍미(크림·아이스크림 같은 감칠맛)가 배어 있어 대전 시민들의 학창 시절 추억이 담긴 유명 분식집입"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -5831,7 +7125,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 맛집 추천해 줘",
+              "text": ")  **비스큐 로제 파스타**와 **갈비 리조또**가 있고, 300g 립아이 스테이크도 있어요. 반려동물 동반이 가능합니다. [5]  ### 카레약방 - [카레약방](https://map.naver.com/p/entry/place/2086702176?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **약방카레**와 **칠리치즈카레**가 있고, 코코넛치킨카레우동도 있어"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5871,7 +7172,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "임 장소로 추천됩니다.[1] *   적덕식당은 50년 전통을 자랑하며, 두부오징어두루치기와 양념족발이 인기 있는 곳입니다.[4] [9] *   원조태평소국밥 둔산점은 소국밥과 한우 육사시미를 맛볼 수 있는 곳으로, 둔산동 지역에서 알려져 있습니다.[7] [10] *   홍명상회는 오류동에 위치하며, 겨울철 방어회나 숙성회, 민물새우탕 등을 즐길 수 있는 노포 맛집입니다.[10]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5911,7 +7219,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "있습니다.  ## 정식·한정식 및 모임용 한식  - 다솜차반: 한옥 분위기와 정식 구성(오리훈제·수육·보리굴비 등)이 언급되는 곳입니다.  - 예지원: 룸 위주 구성으로 가족 외식이나 모임용 한정식 후보로 거론됩니다.  - 경복궁 대전점: 사전 예약제로 운영되는 한정식 코스를 갖추고 있습니다.  ## 대전역·원도심 및 일상 한식  - 별난집 (대전역 인근): 두부두루치기·녹두전 등으로 알려진 로컬"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5951,7 +7266,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "pai)  **맑은 샤브 전골**과 **얼큰한 버섯 전골**이 있어, 함께 먹는 메뉴를 고를 때 취향에 맞춰 선택하기 좋아요. [5]  ### 백년보리밥왕감자탕 - [백년보리밥왕감자탕](https://map.naver.com/p/entry/place/2063182127?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **시래기 뼈다귀 보리밥 정식**은 11,900원이고, 2인용"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5991,7 +7313,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "세트메뉴 | | 티디엘(tdl) | 갈마동 | 귀여운 비주얼의 메뉴, 클래식 라자냐 추천 | 김치볶음밥과 치즈 오믈렛, 클래식 라자냐 | | 파스타부오노 충남대점 | 궁동 | 가성비 좋고 캐주얼한 분위기, 다양한 메뉴 | 허니모짜렐라 피자, 김치볶음밥 | | 홍익돈까스 노은하기점 | 하기동 | 가격 대비 양이 넉넉함, 가족 외식에 적합 | 치즈까스, 해물볶음우동 | | 도톰도톰 | 대흥동 | 다양한 양식 메뉴"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6031,7 +7360,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -6071,7 +7401,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "홍반점 유성본사직영점 (유성구 문화원로): 24시간 운영이라 늦은 시간이나 해장·아침 식사 대안으로 무난하고, 불향 짬뽕밥류가 인기예요.  - 필짬뽕 (대덕구 오정동): 바지락·표고버섯 기반 짬뽕과 미니탕수육 조합으로 언급되며, 매장 앞 주차가 협소해 인근 공영/구청 주차 안내를 참고하는 편이 좋아요.  ## 3. 깔끔한 식사·모임 라인  - 메이문: 단품과 코스 메뉴를 갖추고 있어 가족 식사나"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6111,7 +7448,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "14,000원이고, **짜장정식**은 12,000원입니다. 면 요리에 곁들일 요리까지 한 끼로 먹고 싶을 때 고르기 좋아요. [5]  ### 학짬뽕 대전점 - [학짬뽕 대전점](https://map.naver.com/p/entry/place/1130117054?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **동죽백짬뽕**은 10,000원이고, **옛날케첩탕수육**은 소"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -6152,7 +7496,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "식사로, 바 시설이 없어 정식 오마카세는 진행하지 않는다는 안내가 있으니 메뉴를 미리 확인하세요.  **초밥·스시 (합리적인 가격)** - **재주초밥 (둔산동)**: 카이센동과 후토마끼로 알려져 있습니다. (대전시 '대전의 맛' 목록 기준) - **스시 유이 (봉명동)**, **안도스시 (죽동)**: 같은 목록에 초밥 전문점으로 올라 있습니다. - **연스시 (노은동)**: 이용자 리뷰가 많은 편"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6192,7 +7543,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": ".    * 바삭하게 튀겨낸 다양한 튀김과 특제 소스가 어우러져 든든하고 맛있는 한 끼를 즐길 수 있습니다. (웨이팅이 있을 수 있음) * **요우란 (중구 선화동)**   * 힙한 감성의 선화동 거리에 위치한 쿠로텐동(장어, 새우 등이 올라가는 텐동) 맛집입니다.   * 분위기와 맛 모두 잡은 곳으로 인기가 많습니다.  ### 3. 숙성회·이색 일식 * **자가제면 우동집들 (예: 한밭대정부청사"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6232,7 +7590,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "목록에 함께 올라 있는 파스타·스파게티 식당입니다. - **대전역 근처**: 매쉬잇 (파스타 ★4.6), 치앙마이방콕 (태국음식 ★4.4), 무글 (브런치 ★4.4)이 소개팅 명소 목록에 올라 있습니다. - **카페**: 한밭카페 (카페 ★4.8)가 소개팅 장소 상위권에 있습니다.  **이탈리안 분위기를 원할 때 (둔산동)** - **EATME**: 둔산동에 있는 이탈리안 식당으로, 한 블로그"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6272,7 +7637,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "볍게 먹고 싶을 때** 고르기 좋아요. 페퍼로니 피자부터 바질리코타 피자까지 선택지가 있고, 콜드 부라타 파스타도 있습니다. [5]  #### 규카츠정 도안점 - [규카츠정 도안점](https://map.naver.com/p/entry/place/1718003620?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **파스타보다 밥 메뉴가 당긴다면** 규카츠 정식이나 규카츠 카"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6314,7 +7686,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 맛집 추천해 줘",
+              "text": "신기할 정도로 부드럽고 독특한 풍미(크림·아이스크림 같은 감칠맛)가 배어 있어 대전 시민들의 학창 시절 추억이 담긴 유명 분식집입니다. * **농민순대 (중구 문화동)**   * **대표 메뉴:** 순국밥, 내장곱창전갈, 막창구이   * **특징:** 가성비가 훌륭하고 잡내 없이 진한 국물의 순대국밥과 야외 감성에서 즐기는 막창구이로 항상 인기가 많은 로컬 핫플입니다.  ### 4. 디저트 (필수"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6354,7 +7733,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "[9] *   원조태평소국밥 둔산점은 소국밥과 한우 육사시미를 맛볼 수 있는 곳으로, 둔산동 지역에서 알려져 있습니다.[7] [10] *   홍명상회는 오류동에 위치하며, 겨울철 방어회나 숙성회, 민물새우탕 등을 즐길 수 있는 노포 맛집입니다.[10]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6396,7 +7782,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "구성(오리훈제·수육·보리굴비 등)이 언급되는 곳입니다.  - 예지원: 룸 위주 구성으로 가족 외식이나 모임용 한정식 후보로 거론됩니다.  - 경복궁 대전점: 사전 예약제로 운영되는 한정식 코스를 갖추고 있습니다.  ## 대전역·원도심 및 일상 한식  - 별난집 (대전역 인근): 두부두루치기·녹두전 등으로 알려진 로컬 한식당입니다.  - 토박이 (중구 은행동): 오삼불고기·제육볶음·부대찌개 등 백반 느낌"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -6439,7 +7832,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "ry%3Dpai)  **시래기 뼈다귀 보리밥 정식**은 11,900원이고, 2인용 솥뚜껑 시래기 감자탕은 29,000원입니다. [6]  ### 대선칼국수 본점 - [대선칼국수 본점](https://map.naver.com/p/entry/place/10985984?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  칼국수는 9,000원이고, **오징어 두부두루치기**는 30,000"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6479,7 +7879,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "플레이트: 다양한 면 선택이 가능한 생면 파스타와 철판 스테이크·뇨끼로 유명한 선화동 골목 맛집이에요. 매일 11:30~21:30 운영.  - 성심당 플라잉팬: 참나무 화덕피자(클래식 루꼴라 21,000원 등)와 파스타(15,000~18,000원대)를 세트 구성으로 즐기기 좋은 시내 레스토랑이에요. 매일 11:00~21:00 운영.  - 삐아또: 오래된 가정식 이탈리안 분위기에 부담 덜한 가격대로 가볍게"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6519,7 +7926,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "00원, **트러플 머쉬룸 크림 파스타**는 15,900원입니다. 라자냐와 크림 파스타 중 취향에 맞는 메뉴를 고르기 좋아요. [6]  ### 씨멘트 궁동충남대점 - [씨멘트 궁동충남대점](https://map.naver.com/p/entry/place/1285819299?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **스테이크 플래터**는 19,900원, **트러플 크림 뇨"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6559,7 +7973,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": ", 클래식 라자냐 | | 파스타부오노 충남대점 | 궁동 | 가성비 좋고 캐주얼한 분위기, 다양한 메뉴 | 허니모짜렐라 피자, 김치볶음밥 | | 홍익돈까스 노은하기점 | 하기동 | 가격 대비 양이 넉넉함, 가족 외식에 적합 | 치즈까스, 해물볶음우동 | | 도톰도톰 | 대흥동 | 다양한 양식 메뉴, 맵기 조절 가능, 분위기 좋음 | 들기름 비프 크림 리조또 | | 르몽탁 | 죽동 | 르꼬르동 블루 출신 셰프, 분"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6601,7 +8022,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "**추천 메뉴:** 고슬고슬하고 깔끔한 볶음밥류(EXO 볶음밥 등)와 독창적인 소스의 탕수육·유린기 등 요리류의 평이 매우 좋습니다. * **모던차이 (유성구 문지동)**   * **특징:** 깔끔한 인테리어와 위생적인 오픈 주방으로 정직하게 조리하는 중식당입니다.   * **추천 메뉴:** 주문즉시 웍에 볶아 불향과 감칠맛이 가득한 해물짬뽕과 밸런스 좋은 간짜장이 인기 메뉴입니다.  ---  *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6641,7 +8069,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "첩탕수육**은 소 15,000원, 대 27,000원입니다. 백짬뽕에 익숙한 케첩 소스 탕수육을 곁들이고 싶을 때 잘 어울려요. [6]  ### 호산 - [호산](https://map.naver.com/p/entry/place/2022719404?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **광동식 우육탕면**은 14,000원이고, **흑식초 탕수육**은 32,"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -6682,7 +8117,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "·스시 (합리적인 가격)** - **재주초밥 (둔산동)**: 카이센동과 후토마끼로 알려져 있습니다. (대전시 '대전의 맛' 목록 기준) - **스시 유이 (봉명동)**, **안도스시 (죽동)**: 같은 목록에 초밥 전문점으로 올라 있습니다. - **연스시 (노은동)**: 이용자 리뷰가 많은 편입니다.  **돈카츠·라멘·이자카야** - **와와돈 (중구)**: 대전 중구 일식을 대표하는 돈까스 맛집으로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6722,7 +8164,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "깃하고 탱글한 면발의 붓카케 우동, 마제우동 등을 좋아하신다면 대전 도심 내 유명 자가제면 일식 우동 전문점들도 실패 없는 선택입니다. * **한사라**   * 깔끔하고 신선한 숙성회와 다양한 일식 안주를 즐길 수 있는 숙성회·이자카야 맛집입니다.  ---  💡 **Tip:** 대전의 유명 오마카세나 인기 일식당들은 사전 예약이 필수인 경우가 많으니, 방문 전에 캐치테이블이나 네이버 예약을 미리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6762,7 +8211,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "*해산물 나베와 라멘**을 함께 즐길 수 있어요. 늦은 저녁에 방문한다면 다음 날 새벽 2시까지 운영하는 일정을 참고하세요. [6]  #### 고베규카츠 대전은행점 - [고베규카츠 대전은행점](https://map.naver.com/p/entry/place/1780792210?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **규카츠 정식** 외에도 치즈카츠 정식과 커리크림우동이"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -6803,7 +8259,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "쉬잇 (파스타 ★4.6), 치앙마이방콕 (태국음식 ★4.4), 무글 (브런치 ★4.4)이 소개팅 명소 목록에 올라 있습니다. - **카페**: 한밭카페 (카페 ★4.8)가 소개팅 장소 상위권에 있습니다.  **이탈리안 분위기를 원할 때 (둔산동)** - **EATME**: 둔산동에 있는 이탈리안 식당으로, 한 블로그 글에서는 창가 자리에서 피자와 와인을 즐기기 좋은 곳으로 소개했습니다. - **펠리"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -6844,7 +8307,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "규카츠 정식이나 규카츠 카레 정식을 고를 수 있어요. 규카츠 정식은 15,000원, 규카츠 카레 정식은 17,000원입니다. [6]  #### 미쇼쿠 - [미쇼쿠](https://map.naver.com/p/entry/place/1953571588?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **저녁에 회나 초밥을 곁들이고 싶다면** 미쇼쿠가 잘 맞아요. 대표 메"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6884,7 +8354,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "라 있어요. - **인흥해장국(동구 인동)**: 소내장탕과 선짓국이 주메뉴예요.  **빵·디저트** - **성심당 본점(중구 은행동)**과 **성심당 DCC점(유성구 도룡동)**: 빅데이터 순위에서 각각 1위와 2위에 올랐어요. DCC점은 대기 줄이 부담스러울 때 대안으로 언급되기도 해요.  **특색 있는 맛집** - **왕관식당(중앙로역 인근)**: 30년 넘는 전통이 있고, 하루 2시간만 영업하는 곳이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6924,7 +8401,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "대전 맛집 추천해 줘",
+              "text": "내 없이 진한 국물의 순대국밥과 야외 감성에서 즐기는 막창구이로 항상 인기가 많은 로컬 핫플입니다.  ### 4. 디저트 (필수 코스) * **성심당 (중구 본점 및 대전 전역)**   * **대표 메뉴:** 튀김소보로, 부르스리, 망고시즌 케이크, 명란바게트 등   * **특징:** 대전 여행의 알파이자 오메가입니다. 본점이나 대전역점에서 갓 나온 빵을 맛보는 것을 추천합니다.  ---  여행"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -6965,7 +8449,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 맛집 추천해 줘",
+              "text": "**이나 **알곤이 해물짬뽕**처럼 해산물이 들어간 짬뽕을 고를 수 있어요. 스테이크트러플간짜장은 2인분 3만 5천 원입니다. [7]  ### 포앤박 대전점 - [포앤박 대전점](https://map.naver.com/p/entry/place/2061977625?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **소고기 양지 쌀국수**와 **닭반마리쌀국수**가 있어요. 매운"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -7006,7 +8497,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "(대전 서구)**: 한식 쌈뷔페로 ★4.4를 받았어요.  **국밥·탕·찌개** - **원조태평소국밥**: 식신에서 4.1점을 받았어요. - **대들보함흥면옥**: 함흥냉면 집으로, 식신 평점 4.1 수준이에요. (검색 결과에는 4.0으로도 표기되어 있어요.) - **서울북어 (중구 중촌동)**: 북어탕, 북어찜을 내는 곳이에요. - **신미식당 (동구 삼성동)**: 선지국밥과 손칼국수를 함께 팔아요. -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7046,7 +8544,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "정식 후보로 거론됩니다.  - 경복궁 대전점: 사전 예약제로 운영되는 한정식 코스를 갖추고 있습니다.  ## 대전역·원도심 및 일상 한식  - 별난집 (대전역 인근): 두부두루치기·녹두전 등으로 알려진 로컬 한식당입니다.  - 토박이 (중구 은행동): 오삼불고기·제육볶음·부대찌개 등 백반 느낌의 메뉴가 거론됩니다.  - 교동면옥 대전중리점 (대덕구 중리동): 석갈비와 한우된장찌개 세트 같은 식사"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7086,7 +8591,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "수는 9,000원이고, **오징어 두부두루치기**는 30,000원이에요. 칼국수와 두루치기를 함께 나눠 먹기 좋은 조합입니다. [7]  ### 괴정동공주칼국수 - [괴정동공주칼국수](https://map.naver.com/p/entry/place/13571470?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **얼큰이칼국수**와 **흰칼국수**는 각각 8,000원이에요. 칼"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7128,7 +8640,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "남도한식쌈뷔페는 10,000원에 양념게장과 제육볶음 등 다양한 반찬을 쌈 채소와 함께 즐길 수 있는 가성비 좋은 뷔페입니다.[8] *   한상 요리주점인 한상은 2인 기준 26,000원으로 당일 준비되는 한식 오마카세 스타일의 안주를 즐길 수 있습니다.[10]"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -7171,7 +8690,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "- **피제리아다알리 (유성구 지족동)**: 마르게리따 피자와 알리오올리오가 대표 메뉴입니다.  **평점 기반 인기 식당 (식신)** - **설해돈 (서구 둔산/탄방)**: 경양식 전문점으로, 식신 평점은 3.9입니다. 리뷰어들은 매운갈비찜과 치즈돈가스를 함께 맛볼 수 있다는 점을 특징으로 꼽습니다. - **누오보나폴리 (유성구 농대로)**: 이탈리안 음식점으로 평점 4.0입니다. - **모루"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7211,7 +8737,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "렐라 피자, 김치볶음밥 | | 홍익돈까스 노은하기점 | 하기동 | 가격 대비 양이 넉넉함, 가족 외식에 적합 | 치즈까스, 해물볶음우동 | | 도톰도톰 | 대흥동 | 다양한 양식 메뉴, 맵기 조절 가능, 분위기 좋음 | 들기름 비프 크림 리조또 | | 르몽탁 | 죽동 | 르꼬르동 블루 출신 셰프, 분위기 좋고 맛 훌륭 | 참숯 양갈비 스테이크, 훈연 베이컨과 대파 까르보나라 | | 캘리캘리 | 선화"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7251,7 +8784,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "**재주초밥 (둔산동)**: 카이센동과 후토마끼로 알려져 있습니다. (대전시 '대전의 맛' 목록 기준) - **스시 유이 (봉명동)**, **안도스시 (죽동)**: 같은 목록에 초밥 전문점으로 올라 있습니다. - **연스시 (노은동)**: 이용자 리뷰가 많은 편입니다.  **돈카츠·라멘·이자카야** - **와와돈 (중구)**: 대전 중구 일식을 대표하는 돈까스 맛집으로 손색이 없다는 평이 있습니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7291,7 +8831,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "있습니다. - **카페**: 한밭카페 (카페 ★4.8)가 소개팅 장소 상위권에 있습니다.  **이탈리안 분위기를 원할 때 (둔산동)** - **EATME**: 둔산동에 있는 이탈리안 식당으로, 한 블로그 글에서는 창가 자리에서 피자와 와인을 즐기기 좋은 곳으로 소개했습니다. - **펠리체**: 같은 글에서 고풍스러운 입구와 우아한 분위기가 있는 이탈리안 레스토랑으로 소개되었습니다.  **조용하고 정갈"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7331,7 +8878,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": "있어요.  - 이태리국시 대전: 한식 요소를 접목한 이탈리안 메뉴를 선보이며, 주말엔 붐비는 편이에요.  ## 고기·모임(둔산·유성권)  - 임대장 대전둔산점: 늦은 시간까지 운영하고 고기를 구워주는 스타일이라 저녁 모임용으로 무난해요.  - 백송한우 대전유성점: 예산이 넉넉할 때 한우 중심으로 잡기 좋은 곳이에요.  더 많은 로컬 리스트가 궁금하다면 대전맛집리스트 현지인 추천 같은 후기 모음도 함께 훑어"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -7372,7 +8926,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 맛집 추천해 줘",
+              "text": "*소고기 양지 쌀국수**와 **닭반마리쌀국수**가 있어요. 매운 국물이 당긴다면 매운 양지쌀국수나 마라 사파쌀국수도 있습니다. [8]  ### 눈꽃샤브 도룡직영점 - [눈꽃샤브 도룡직영점](https://map.naver.com/p/entry/place/2096880427?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **점심특선 4가지 코스 샤브칼국수**는 1만 900원입니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7412,7 +8973,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "받았어요. - **대들보함흥면옥**: 함흥냉면 집으로, 식신 평점 4.1 수준이에요. (검색 결과에는 4.0으로도 표기되어 있어요.) - **서울북어 (중구 중촌동)**: 북어탕, 북어찜을 내는 곳이에요. - **신미식당 (동구 삼성동)**: 선지국밥과 손칼국수를 함께 팔아요. - **묵은지갈비김치찌개 (동구 낭월동)**: 갈비김치찌개로 알려진 곳이에요.  **칼국수·국수** - **신도칼국수 본"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7452,7 +9020,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "갖추고 있습니다.  ## 대전역·원도심 및 일상 한식  - 별난집 (대전역 인근): 두부두루치기·녹두전 등으로 알려진 로컬 한식당입니다.  - 토박이 (중구 은행동): 오삼불고기·제육볶음·부대찌개 등 백반 느낌의 메뉴가 거론됩니다.  - 교동면옥 대전중리점 (대덕구 중리동): 석갈비와 한우된장찌개 세트 같은 식사 메뉴를 운영합니다.  현지 후기나 세부 메뉴 분위기는 대전 한정식 맛집 Top100과"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7492,7 +9067,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "**: 경양식 전문점으로, 식신 평점은 3.9입니다. 리뷰어들은 매운갈비찜과 치즈돈가스를 함께 맛볼 수 있다는 점을 특징으로 꼽습니다. - **누오보나폴리 (유성구 농대로)**: 이탈리안 음식점으로 평점 4.0입니다. - **모루 (서구 봉우로)**: 브런치 식당으로 평점 4.2입니다. - **삐아또 (중구 중앙로)**: 이탈리안 음식점으로 평점 3.9입니다.  **리뷰 많은 파스타집 (다이닝코드 기준"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7532,7 +9114,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "분위기에 부담 덜한 가격대로 가볍게 들르기 좋아요. 매일 11:00~21:00 운영.  ## 유성·도룡·죽동권 (가족 외식·쇼핑 연계)  - 매드포갈릭 대전신세계아트앤사이언스점: 주차 스트레스 적고 스테이크·파스타·세트 구성이 안정적이라 가족 단위나 격식 있는 외식에 무난해요. 매일 11:00~21:30 운영.  - 라까사: 샐러드·피자·파스타·스테이크를 고루 갖춰 죽동 인근 데이트나 모임용으로 꼽혀요. 월~토 11:30~"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -7573,7 +9162,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "- **자유대반점** (서구 둔산동): 자장면과 팔보잡탕밥이 있습니다. - **짬뽕예술관 본점** (서구 정림동): 옛날짬뽕을 냅니다. - **권영철 콩짬뽕** (유성구 구암동): 오징어콩짬뽕이 특징입니다. - **메이웨이차이나** (유성구 지족동): 자장면과 차돌짬뽕을 냅니다. - **이비가짬뽕 유성본점** (유성구 궁동): 백짬뽕과 이비가짬뽕을 냅니다.  **지역별 참고 (식신)** - **도마동 ("
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7613,7 +9209,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": ",000원이고, **울면**도 8,000원입니다. 짜장면과 울면의 가격이 같아, 면 요리를 바꿔 먹고 싶을 때 고르기 좋아요. [8]  ### 태원 - [태원](https://map.naver.com/p/entry/place/16234399?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **등심탕수육**은 27,000원이고, **멘보샤**는 60,000원입니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7655,7 +9258,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "시 '대전의 맛' 목록 기준) - **스시 유이 (봉명동)**, **안도스시 (죽동)**: 같은 목록에 초밥 전문점으로 올라 있습니다. - **연스시 (노은동)**: 이용자 리뷰가 많은 편입니다.  **돈카츠·라멘·이자카야** - **와와돈 (중구)**: 대전 중구 일식을 대표하는 돈까스 맛집으로 손색이 없다는 평이 있습니다. - **하쿠류코쿠류 본점 (중구)**: 라멘을 좋아하는 분들께 추천되는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7695,7 +9305,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "**샤브샤브와 새우튀김**을 함께 즐길 수 있어요. 미나리샤브나 마라로제샤브처럼 국물 메뉴를 취향에 따라 고를 수 있습니다. [8]  #### 닻 - [닻](https://map.naver.com/p/entry/place/1511669849?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **점심에는 닻마카세**, 저녁에는 사시미와 초밥 코스를 고를 수 있어요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7735,7 +9352,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "**EATME**: 둔산동에 있는 이탈리안 식당으로, 한 블로그 글에서는 창가 자리에서 피자와 와인을 즐기기 좋은 곳으로 소개했습니다. - **펠리체**: 같은 글에서 고풍스러운 입구와 우아한 분위기가 있는 이탈리안 레스토랑으로 소개되었습니다.  **조용하고 정갈한 식사를 원할 때 (커뮤니티 후기)** - **도룡동 올림**: 정갈한 요리를 원할 때 추천된 곳입니다. 우리은행 대덕특구점 근처에 있"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7775,7 +9399,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "먹고 싶다면** 이태리국시 대전이 잘 맞아요. 숯불불고기쌈피자는 25,000원이고, 곱창치즈돌솥파스타는 27,000원입니다. [8]  #### 솟닷 - [솟닷](https://map.naver.com/p/entry/place/2090692800?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **솥밥을 메인으로 먹고 싶다면** 솟닷이 잘 맞아요. 명란 크림 솥밥은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7815,7 +9446,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "2시간만 영업하는 곳이에요. 양념간장을 넣어 먹는 콩나물밥과 한우 육회만 판매해요. 영업 시간이 매우 짧으니 방문 전 확인이 필수예요. - **도덕봉가든(유성구 수통골 인근)**: 수통골 드라이브와 곁들이기 좋은 오리훈제 집이에요. - **산내돌짜장**: 자연 가까운 곳에서 드라이브 겸 식사하기 좋다고 소개되어 있어요.  **중식** - **중국성**: 정통 중화요리를 즐길 수 있는 곳으로 소개되어"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7855,7 +9493,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 맛집 추천해 줘",
+              "text": ".  ## 고기·모임(둔산·유성권)  - 임대장 대전둔산점: 늦은 시간까지 운영하고 고기를 구워주는 스타일이라 저녁 모임용으로 무난해요.  - 백송한우 대전유성점: 예산이 넉넉할 때 한우 중심으로 잡기 좋은 곳이에요.  더 많은 로컬 리스트가 궁금하다면 대전맛집리스트 현지인 추천 같은 후기 모음도 함께 훑어보세요.  원하는 동선이나 지역 (대전역·원도심, 둔산동, 유성구 등), 선호 메뉴·예산, 동행 인원을"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -7896,7 +9541,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 맛집 추천해 줘",
+              "text": "지 코스 샤브칼국수**는 1만 900원입니다. 육회나 육사시미를 곁들이고 싶다면 눈꽃샤브 육회 세트와 육사시미 세트가 있어요. [9]  ### 진원소우 대전봉명점 - [진원소우 대전봉명점](https://map.naver.com/p/entry/place/1023340865?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **소고기된장술밥**은 6천 원이고, 소고기된장찌개는 4천"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -7937,7 +9589,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "·녹두전 등으로 알려진 로컬 한식당입니다.  - 토박이 (중구 은행동): 오삼불고기·제육볶음·부대찌개 등 백반 느낌의 메뉴가 거론됩니다.  - 교동면옥 대전중리점 (대덕구 중리동): 석갈비와 한우된장찌개 세트 같은 식사 메뉴를 운영합니다.  현지 후기나 세부 메뉴 분위기는 대전 한정식 맛집 Top100과 대전역 한식 맛집 Top100, 대전 찐맛집 블로그 정리에서 비교해 보실 수 있고, 영업시간·휴무·예약 여"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -7978,7 +9637,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "가스를 함께 맛볼 수 있다는 점을 특징으로 꼽습니다. - **누오보나폴리 (유성구 농대로)**: 이탈리안 음식점으로 평점 4.0입니다. - **모루 (서구 봉우로)**: 브런치 식당으로 평점 4.2입니다. - **삐아또 (중구 중앙로)**: 이탈리안 음식점으로 평점 3.9입니다.  **리뷰 많은 파스타집 (다이닝코드 기준)** - 다이닝코드에서는 가림소담 (스파게티 ★4.5), 도프차일드키친 ("
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8018,7 +9684,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": ": 주차 스트레스 적고 스테이크·파스타·세트 구성이 안정적이라 가족 단위나 격식 있는 외식에 무난해요. 매일 11:00~21:30 운영.  - 라까사: 샐러드·피자·파스타·스테이크를 고루 갖춰 죽동 인근 데이트나 모임용으로 꼽혀요. 월~토 11:30~22:00(브레이크타임 15:00~17:00).  - 웨스턴키친 마가리타: 1~3인 위주 캐주얼한 분위기에 1만 원대 파스타·리조또가 강점이에요. 매"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8058,7 +9731,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "**, 저녁에는 사시미와 초밥 코스를 고를 수 있어요. 초밥은 포장도 가능하지만, 포장 주문은 매장에 문의하는 편이 좋아요. [9]  #### 갓포회담 대전봉명점 - [갓포회담 대전봉명점](https://map.naver.com/p/entry/place/1839008469?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **점심 코스와 저녁 코스**가 따로 있고, 저녁 코스는 낮"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -8099,7 +9779,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "고풍스러운 입구와 우아한 분위기가 있는 이탈리안 레스토랑으로 소개되었습니다.  **조용하고 정갈한 식사를 원할 때 (커뮤니티 후기)** - **도룡동 올림**: 정갈한 요리를 원할 때 추천된 곳입니다. 우리은행 대덕특구점 근처에 있습니다. - **둔산동 케렌시아**: 특이한 음식을 찾을 때 언급된 곳입니다. - **둔산동 인생참치**: 참치를 좋아하는 두 사람이라면 고려해볼 만하다는 의견이 있었습니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8139,7 +9826,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "울북어 (중구 중촌동)**: 북어탕, 북어찜을 내는 곳이에요. - **신미식당 (동구 삼성동)**: 선지국밥과 손칼국수를 함께 팔아요. - **묵은지갈비김치찌개 (동구 낭월동)**: 갈비김치찌개로 알려진 곳이에요.  **칼국수·국수** - **신도칼국수 본점 (동구 정동)**: 대표 메뉴는 칼국수예요. - **한밭칼국수 (중구 은행동)**: 두부탕이 유명해서 두부탕을 먹어야 한밭에 갔다 왔다고 말할 수 있다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8179,7 +9873,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "자·파스타·스테이크를 고루 갖춰 죽동 인근 데이트나 모임용으로 꼽혀요. 월~토 11:30~22:00(브레이크타임 15:00~17:00).  - 웨스턴키친 마가리타: 1~3인 위주 캐주얼한 분위기에 1만 원대 파스타·리조또가 강점이에요. 매일 16:30~21:30 운영.  ## 한눈에 비교  매장명 | 권역 | 대표 강점 | 평점 (리뷰) | 가격대 감각  플레이트 둔산점 | 둔산 | 생면 파스타·스테이크·피자"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8219,7 +9920,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "영철 콩짬뽕** (유성구 구암동): 오징어콩짬뽕이 특징입니다. - **메이웨이차이나** (유성구 지족동): 자장면과 차돌짬뽕을 냅니다. - **이비가짬뽕 유성본점** (유성구 궁동): 백짬뽕과 이비가짬뽕을 냅니다.  **지역별 참고 (식신)** - **도마동 (서구)**: 식신은 경남성, 매일반점, 24시 금래원 등 식신이 엄선한 18곳을 소개합니다. 24시간 운영하는 금래원은 늦은 시간에 가기 좋습니다. -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8259,7 +9967,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "원할 때 (커뮤니티 후기)** - **도룡동 올림**: 정갈한 요리를 원할 때 추천된 곳입니다. 우리은행 대덕특구점 근처에 있습니다. - **둔산동 케렌시아**: 특이한 음식을 찾을 때 언급된 곳입니다. - **둔산동 인생참치**: 참치를 좋아하는 두 사람이라면 고려해볼 만하다는 의견이 있었습니다. - **이탈리안 코스 (신성동 쪽)**: 한 후기에서는 코스 요리에 파스타 하나를 추가하는 조합이 무난하다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8301,7 +10016,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "- **삐아또 (중구 중앙로)**: 이탈리안 음식점으로 평점 3.9입니다.  **리뷰 많은 파스타집 (다이닝코드 기준)** - 다이닝코드에서는 가림소담 (스파게티 ★4.5), 도프차일드키친 (파스타 ★4.6), 애프터글로우 (파스타 ★4.7) 등이 상위권에 올라 있습니다. - 대전역 주변에서는 매쉬잇(파스타 ★4.6), 뽀빠이(파스타 ★4.4) 등이 높은 평가를 받고 있습니다. - 서구 지역에서는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8341,7 +10063,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "크 | 5.0 (101) | 2만~3만 원대  플레이트 | 선화/은행 | 커스텀 생면·철판 스테이크 | 4.9 (356) | 1만~2만 원대  매드포갈릭 신세계점 | 도룡 | 쇼핑몰 주차·세트 외식 | 4.9 (574) | 중상~세트 중심  라까사 | 죽동 | 균형 잡힌 이탈리안 코스·단품 | 4.8 (30) | 2만~5만 원대  원하는 조건을 알려주시면 동선·예산에 딱 맞는 2~3곳으로 압축해 드릴게요:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8383,7 +10112,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "**이비가짬뽕 유성본점** (유성구 궁동): 백짬뽕과 이비가짬뽕을 냅니다.  **지역별 참고 (식신)** - **도마동 (서구)**: 식신은 경남성, 매일반점, 24시 금래원 등 식신이 엄선한 18곳을 소개합니다. 24시간 운영하는 금래원은 늦은 시간에 가기 좋습니다. - **산내돌짜장 (중구 산내)**: 돌짜장이 유명하고, 공기 맑은 곳에 위치해 있으며 넓은 주차장과 깔끔하고 쾌적한 매장을 갖"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8423,7 +10159,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "표하는 돈까스 맛집으로 손색이 없다는 평이 있습니다. - **하쿠류코쿠류 본점 (중구)**: 라멘을 좋아하는 분들께 추천되는 곳입니다. - **세웅이네 가족식당 (중촌동)**: 모둠초밥과 마늘돈카츠가 주메뉴입니다. - **카리코 (궁동·도룡동)**: 빅데이터 맛집 순위에서 일식 카테고리에 올라 있습니다. - **연 이자카야 (둔산동)**: 이자카야 인기 검색 상위권에 꾸준히 올라 있습니다.  **우동·소바·"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8463,7 +10206,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "때 추천된 곳입니다. 우리은행 대덕특구점 근처에 있습니다. - **둔산동 케렌시아**: 특이한 음식을 찾을 때 언급된 곳입니다. - **둔산동 인생참치**: 참치를 좋아하는 두 사람이라면 고려해볼 만하다는 의견이 있었습니다. - **이탈리안 코스 (신성동 쪽)**: 한 후기에서는 코스 요리에 파스타 하나를 추가하는 조합이 무난하다고 했고, 2인 기준으로 하우스 와인을 곁들이면 10만 원 안팎이 든다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8504,7 +10254,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "낭월동)**: 갈비김치찌개로 알려진 곳이에요.  **칼국수·국수** - **신도칼국수 본점 (동구 정동)**: 대표 메뉴는 칼국수예요. - **한밭칼국수 (중구 은행동)**: 두부탕이 유명해서 두부탕을 먹어야 한밭에 갔다 왔다고 말할 수 있다는 평이 있어요. 1980년대 초에 문을 연 오래된 식당이에요. - **공주칼국수 (괴정동)**: 매콤한 쭈꾸미구이와 얼큰한 칼국수가 인기예요. - **칼국수와지"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8544,7 +10301,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "가짬뽕 유성본점** (유성구 궁동): 백짬뽕과 이비가짬뽕을 냅니다.  **지역별 참고 (식신)** - **도마동 (서구)**: 식신은 경남성, 매일반점, 24시 금래원 등 식신이 엄선한 18곳을 소개합니다. 24시간 운영하는 금래원은 늦은 시간에 가기 좋습니다. - **산내돌짜장 (중구 산내)**: 돌짜장이 유명하고, 공기 맑은 곳에 위치해 있으며 넓은 주차장과 깔끔하고 쾌적한 매장을 갖추고 있어"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8584,7 +10348,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "(중구)**: 라멘을 좋아하는 분들께 추천되는 곳입니다. - **세웅이네 가족식당 (중촌동)**: 모둠초밥과 마늘돈카츠가 주메뉴입니다. - **카리코 (궁동·도룡동)**: 빅데이터 맛집 순위에서 일식 카테고리에 올라 있습니다. - **연 이자카야 (둔산동)**: 이자카야 인기 검색 상위권에 꾸준히 올라 있습니다.  **우동·소바·기타** - **토미야 (둔산동)**: 우동과 소바로 인기가 많습니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8624,7 +10395,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "를 추가하는 조합이 무난하다고 했고, 2인 기준으로 하우스 와인을 곁들이면 10만 원 안팎이 든다고 했습니다.  **유성·기타 지역** - **3MK (구 쓰리몽키즈)**: 유성구 문화원로에 있으며, 바로 옆 카페 세븐팩토리와 함께 방문하기 좋다는 후기가 있습니다. - **오묘 대흥점**: 소개팅 장소로 분위기가 좋고 콜키지가 가능하다고 소개된 술집입니다. - **도프차일드키친 (중구 대흥동)**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8664,7 +10442,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "는 곳으로 소개되어 있고, 모임 장소로도 괜찮아요. - **짬뽕예술관 본점(서구 정림동)**: 옛날짬뽕이 대표 메뉴예요.  **기타** - **가양막창(유성구 죽동)**: 돼지막창과 소곱창을 팔아요. - **제주돼지 고맛(서구 월평동)**: 오겹살과 목살이 주메뉴예요. - **에이스분식(대전역 근처 중앙시장 입구)**: 튀김을 주문할 때마다 다시 튀겨줘서 따끈하게 먹을 수 있어요.  **동선별 추천"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8704,7 +10489,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "*: 두부탕이 유명해서 두부탕을 먹어야 한밭에 갔다 왔다고 말할 수 있다는 평이 있어요. 1980년대 초에 문을 연 오래된 식당이에요. - **공주칼국수 (괴정동)**: 매콤한 쭈꾸미구이와 얼큰한 칼국수가 인기예요. - **칼국수와지짐이 (중구 보문로)**: 다이닝코드 기준 4.2점대의 칼국수 집이에요.  **고기·구이** - **현암뚝방구이 (동구 삼성동)**: 돼지고추장구이 전문점이에요. - **"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8744,7 +10536,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": "(유성구 궁동): 백짬뽕과 이비가짬뽕을 냅니다.  **지역별 참고 (식신)** - **도마동 (서구)**: 식신은 경남성, 매일반점, 24시 금래원 등 식신이 엄선한 18곳을 소개합니다. 24시간 운영하는 금래원은 늦은 시간에 가기 좋습니다. - **산내돌짜장 (중구 산내)**: 돌짜장이 유명하고, 공기 맑은 곳에 위치해 있으며 넓은 주차장과 깔끔하고 쾌적한 매장을 갖추고 있어 드라이브 겸 방문"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8784,7 +10583,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "**: 모둠초밥과 마늘돈카츠가 주메뉴입니다. - **카리코 (궁동·도룡동)**: 빅데이터 맛집 순위에서 일식 카테고리에 올라 있습니다. - **연 이자카야 (둔산동)**: 이자카야 인기 검색 상위권에 꾸준히 올라 있습니다.  **우동·소바·기타** - **토미야 (둔산동)**: 우동과 소바로 인기가 많습니다. - **와타요업 갈마본점 (갈마동)**: 텐동 계열로 유명합니다. - **미세노센세 (탄방동)"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8824,7 +10630,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "면 10만 원 안팎이 든다고 했습니다.  **유성·기타 지역** - **3MK (구 쓰리몽키즈)**: 유성구 문화원로에 있으며, 바로 옆 카페 세븐팩토리와 함께 방문하기 좋다는 후기가 있습니다. - **오묘 대흥점**: 소개팅 장소로 분위기가 좋고 콜키지가 가능하다고 소개된 술집입니다. - **도프차일드키친 (중구 대흥동)**: 시금치새우파스타와 봉골레파스타가 대표 메뉴입니다. - **타볼라타 (유성"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8864,7 +10677,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "술관 본점(서구 정림동)**: 옛날짬뽕이 대표 메뉴예요.  **기타** - **가양막창(유성구 죽동)**: 돼지막창과 소곱창을 팔아요. - **제주돼지 고맛(서구 월평동)**: 오겹살과 목살이 주메뉴예요. - **에이스분식(대전역 근처 중앙시장 입구)**: 튀김을 주문할 때마다 다시 튀겨줘서 따끈하게 먹을 수 있어요.  **동선별 추천** - 성심당 → 오씨칼국수 → 원조태평소국밥 정도로 묶으면 대전 대"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8904,7 +10724,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "있어요. 1980년대 초에 문을 연 오래된 식당이에요. - **공주칼국수 (괴정동)**: 매콤한 쭈꾸미구이와 얼큰한 칼국수가 인기예요. - **칼국수와지짐이 (중구 보문로)**: 다이닝코드 기준 4.2점대의 칼국수 집이에요.  **고기·구이** - **현암뚝방구이 (동구 삼성동)**: 돼지고추장구이 전문점이에요. - **삼호정**: 한우 생등심 주물럭이 맛있다고 소개되어 있어요.  **특별히 찾는 목적이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8944,7 +10771,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "차일드키친 (파스타 ★4.6), 애프터글로우 (파스타 ★4.7) 등이 상위권에 올라 있습니다. - 대전역 주변에서는 매쉬잇(파스타 ★4.6), 뽀빠이(파스타 ★4.4) 등이 높은 평가를 받고 있습니다. - 서구 지역에서는 씨멘트(파스타 ★4.9), 헤이스팅스(파스타 ★4.5) 등이 눈에 띕니다.  **참고 사항** - 식신 평점과 다이닝코드 평점은 기준이 달라 직접 비교하기 어렵습니다. - 가성비"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8984,7 +10818,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 소개팅 맛집 추천해 줘",
+              "text": "** - **3MK (구 쓰리몽키즈)**: 유성구 문화원로에 있으며, 바로 옆 카페 세븐팩토리와 함께 방문하기 좋다는 후기가 있습니다. - **오묘 대흥점**: 소개팅 장소로 분위기가 좋고 콜키지가 가능하다고 소개된 술집입니다. - **도프차일드키친 (중구 대흥동)**: 시금치새우파스타와 봉골레파스타가 대표 메뉴입니다. - **타볼라타 (유성구 도룡동)**: 파스타와 피자를 파는 곳으로, 대전시 맛집"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -9024,7 +10865,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 맛집 추천해 줘",
+              "text": "- **가양막창(유성구 죽동)**: 돼지막창과 소곱창을 팔아요. - **제주돼지 고맛(서구 월평동)**: 오겹살과 목살이 주메뉴예요. - **에이스분식(대전역 근처 중앙시장 입구)**: 튀김을 주문할 때마다 다시 튀겨줘서 따끈하게 먹을 수 있어요.  **동선별 추천** - 성심당 → 오씨칼국수 → 원조태평소국밥 정도로 묶으면 대전 대표 맛집을 한 번에 둘러볼 수 있어요. - 중앙로·은행동 쪽이라면"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -9064,7 +10912,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "얼큰한 칼국수가 인기예요. - **칼국수와지짐이 (중구 보문로)**: 다이닝코드 기준 4.2점대의 칼국수 집이에요.  **고기·구이** - **현암뚝방구이 (동구 삼성동)**: 돼지고추장구이 전문점이에요. - **삼호정**: 한우 생등심 주물럭이 맛있다고 소개되어 있어요.  **특별히 찾는 목적이 있다면** - 든든한 한 상 대접: 담온식당, 남도한식쌈뷔페 - 가성비 칼국수: 신도칼국수, 한밭칼국수 -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -9104,7 +10959,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "올라 있습니다. - 대전역 주변에서는 매쉬잇(파스타 ★4.6), 뽀빠이(파스타 ★4.4) 등이 높은 평가를 받고 있습니다. - 서구 지역에서는 씨멘트(파스타 ★4.9), 헤이스팅스(파스타 ★4.5) 등이 눈에 띕니다.  **참고 사항** - 식신 평점과 다이닝코드 평점은 기준이 달라 직접 비교하기 어렵습니다. - 가성비 좋은 돈가스를 원하면 설해돈이나 아저씨돈까스(중구, 식신 평점 3.5)를 고려"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -9144,7 +11006,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 중식 맛집 추천해 줘",
+              "text": ": 돌짜장이 유명하고, 공기 맑은 곳에 위치해 있으며 넓은 주차장과 깔끔하고 쾌적한 매장을 갖추고 있어 드라이브 겸 방문하기 좋습니다. - **도어블 (중구)**: 카페 느낌의 분위기가 특징인 중식당으로 소개되어 있습니다. - **중국성**: 정통 중화요리를 즐길 수 있는 대전의 대표적인 맛집으로 소개되며, 모임 장소로도 적합하다고 합니다.  **상황별 추천** - **짬뽕 맛집을 찾는다면**:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -9184,7 +11053,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -9224,7 +11094,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 한식 맛집 추천해 줘",
+              "text": "다이닝코드 기준 4.2점대의 칼국수 집이에요.  **고기·구이** - **현암뚝방구이 (동구 삼성동)**: 돼지고추장구이 전문점이에요. - **삼호정**: 한우 생등심 주물럭이 맛있다고 소개되어 있어요.  **특별히 찾는 목적이 있다면** - 든든한 한 상 대접: 담온식당, 남도한식쌈뷔페 - 가성비 칼국수: 신도칼국수, 한밭칼국수 - 해장·국밥: 원조태평소국밥, 서울북어  어떤 메뉴를 원하시는지,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -9266,7 +11143,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "주변에서는 매쉬잇(파스타 ★4.6), 뽀빠이(파스타 ★4.4) 등이 높은 평가를 받고 있습니다. - 서구 지역에서는 씨멘트(파스타 ★4.9), 헤이스팅스(파스타 ★4.5) 등이 눈에 띕니다.  **참고 사항** - 식신 평점과 다이닝코드 평점은 기준이 달라 직접 비교하기 어렵습니다. - 가성비 좋은 돈가스를 원하면 설해돈이나 아저씨돈까스(중구, 식신 평점 3.5)를 고려해 볼 만합니다. - 데이트나"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -9306,7 +11190,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "타** - **토미야 (둔산동)**: 우동과 소바로 인기가 많습니다. - **와타요업 갈마본점 (갈마동)**: 텐동 계열로 유명합니다. - **미세노센세 (탄방동)**: 카레와 카레우동이 대표 메뉴입니다. - **삼동소바 노은점**, **모미지 대전봉명본점**: 일식 추천 목록에 함께 올라 있습니다.  **참고** - 위 목록은 여러 플랫폼의 순위와 후기를 종합한 것이라, 최신 영업 상황이 바뀌었을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -9346,7 +11237,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 양식 맛집 추천해 줘",
+              "text": "니다.  **참고 사항** - 식신 평점과 다이닝코드 평점은 기준이 달라 직접 비교하기 어렵습니다. - 가성비 좋은 돈가스를 원하면 설해돈이나 아저씨돈까스(중구, 식신 평점 3.5)를 고려해 볼 만합니다. - 데이트나 분위기 있는 식사라면 다이닝코드의 상위 파스타집을 우선 살펴보는 것을 추천합니다.  특정 종류(파스타, 스테이크, 돈가스 등)나 지역(유성, 둔산, 대흥 등)을 알려주시면 더 좁혀서 추천"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -9386,7 +11284,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "- **와타요업 갈마본점 (갈마동)**: 텐동 계열로 유명합니다. - **미세노센세 (탄방동)**: 카레와 카레우동이 대표 메뉴입니다. - **삼동소바 노은점**, **모미지 대전봉명본점**: 일식 추천 목록에 함께 올라 있습니다.  **참고** - 위 목록은 여러 플랫폼의 순위와 후기를 종합한 것이라, 최신 영업 상황이 바뀌었을 수 있습니다. - 데이트나 기념일이면 오마카세나 이자카야, 혼밥이나 점심이면"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -9426,7 +11331,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "대전 일식 맛집 추천해 줘",
+              "text": "(갈마동)**: 텐동 계열로 유명합니다. - **미세노센세 (탄방동)**: 카레와 카레우동이 대표 메뉴입니다. - **삼동소바 노은점**, **모미지 대전봉명본점**: 일식 추천 목록에 함께 올라 있습니다.  **참고** - 위 목록은 여러 플랫폼의 순위와 후기를 종합한 것이라, 최신 영업 상황이 바뀌었을 수 있습니다. - 데이트나 기념일이면 오마카세나 이자카야, 혼밥이나 점심이면 초밥이나 돈카츠 쪽이 무난합"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",

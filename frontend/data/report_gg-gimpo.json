@@ -1,7 +1,7 @@
 {
   "region_slug": "gg-gimpo",
   "region_name_ko": "김포시",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 131,
@@ -38,7 +38,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "심스테이크 피자(29,900원).    - 장점: 세트 메뉴 구성이 명확하고 반려견 동반·주차가 수월합니다.  ## 데이트·정통 이탈리안  - cuocere(쿠오체레) (경기도 김포시 김포한강1로 247)    - 특징: 화덕피자와 파스타·리조또 위주로 평점이 높고, 스테이크나 피크 타임은 사전 예약·웨이팅을 고려하는 편이 안전합니다. 영업시간 화~토 11:00~15:00, 17:00~21:00.  -"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -85,7 +92,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "1)  ## 고기 · 데이트 · 로컬  - 지리산: 한돈 수제돼지갈비와 식사 메뉴를 찾는 코스로 언급돼요. (통진읍 조강로56번길 86)  - 이그조틱 김포장기점: 장기동 쪽 파스타·리조또·피자 중심의 양식 분위기로 데이트 코스에 어울려요. (김포한강1로97번길 16)  ## 한눈에 비교  구분 | 매장명 | 대표 메뉴 | 비고  생선·보양 | 박서방네 코다리 김포본점 | 시래기코다리찜, 코다리강정 | 월 휴"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 맛집 추천해 줘",
+              "text": "*초밥 뷔페**예요. 성인 기준 평일 점심은 31,900원, 평일 저녁은 35,900원, 주말과 공휴일은 39,900원입니다. [3]  ### 이그조틱 김포장기점 - [이그조틱 김포장기점](https://map.naver.com/p/entry/place/1794004550?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **트러플 크림 파스타**와 해산물 로제 파스타가 있어요."
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "김포에서 양식을 즐기려면 **레스토랑 폴리아 김포 운양점**, **이그조틱 김포장기점**, **멜하**를 추천해요. 폴리아는 스테이크와 화덕피자, 이그조틱은 파스타, 멜하는 파스타와 샐러드를 즐길 수 있으며, 세 곳 모두 네이버 예약을 지원합니다. [1, 2, 3]  ### 레스토랑 폴리아 김포 운양점 - [레스토랑 폴리아 김포 운양"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -131,7 +155,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "4. 데이트** - **메이쓰리**: 코스요리와 스테이크가 중심이에요. 꽃게 로제파스타도 유명하며, 육즙 가득한 스테이크 역시 맛있다. - **레스토랑 폴리아 김포 운양점**: 화덕 피자와 와인이 있어 기념일 식사에 어울려요. - **뱀부포레스트**: 대나무숲과 한강 뷰를 즐길 수 있는 대형 브런치 카페예요. 2층 **뱀부와고등어**에서는 생선구이를 먹을 수 있어요.  **5. 특색 있는 메뉴** - **뱀부와고등어*"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 맛집 추천해 줘",
+              "text": "김포에서는 스테이크와 화덕피자를 즐길 수 있는 **레스토랑 폴리아 김포 운양점**, 파스타와 피자를 선보이는 **카페드첼시**, 초밥 뷔페인 **고메스퀘어 김포구래점**을 추천해요. [1, 2, 3]  ### 레스토랑 폴리아 김포 운양점 - [레스토랑 폴리아 김포 운양점](https://map.naver.com/p/entry/"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "김포에서 양식을 즐기려면 **레스토랑 폴리아 김포 운양점**, **이그조틱 김포장기점**, **멜하**를 추천해요. 폴리아는 스테이크와 화덕피자, 이그조틱은 파스타, 멜하는 파스타와 샐러드를 즐길 수 있으며, 세 곳 모두 네이버 예약을 지원합니다. [1, 2, 3]  ### 레스토랑 폴리아 김포 운양점 -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -177,7 +218,24 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "ningcode.com/profile.php?rid=H4GgYidtTVE0&utm_source=openai)) - **솥밥에 반찬 푸짐하게 — 태정한상**     운양동에 있고, 솥밥 한상에 셀프 반찬 코너가 있어 든든하게 먹기 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=cIeNHbISBqi5&utm_source=openai"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "김포에서는 운양동의 **태정한상**에서 보리밥이나 솥밥을, **마니산산채 김포운양점**에서 한상차림을 즐길 수 있어요. 양촌읍의 **칠중하가든 김포점**에서는 간장게장이나 보리굴비 정식을 맛볼 수 있습니다. [1, 2, 3]  ### 태정한상 - [태정한상](https://map."
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "식 맛집들이 있습니다.  ### 김포 지역 한식 맛집 추천[1] [2]  | 식당 이름 | 주요 메뉴 | 특징 | |---|---|---| | 태정한상 | 보라밥한상, 솥밥 | 무한리필 셀프바가 있으며 아이와 함께 방문하기 좋습니다. | | 온정 | 솥밥 종류 | 정갈한 솥밥과 미역국이 함께 나오며, 가족 외식에 적합합니다. | | 한상집 | 제육볶음, 보리밥 | 가성비가 좋고, 1인분 양이 많아"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -225,7 +283,24 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "뀔 수 있으니 방문 전에 확인하세요.  **1. 김포시 공식 인증 맛집 (2026년 신규)** - 김포시가 시민 추천을 바탕으로 고른 곳으로, 성미옥, 대관령 곱창본가, 설반에프앤씨, 미호소바가 올해 새로 선정됐어요. 이어 위생 상태와 시설 관리 수준 등을 점검하는 추가 심사를 거쳐 최종 4개 업소가 선정됐다. 믿고 가기 좋은 선택지예요.  **2. 가성비 점심** - **청산면옥**: 김포 북변"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 맛집 추천해 줘",
+              "text": "김포에서 **메뉴별로 고르기 좋은 곳** 몇 군데 추천할게요.  - **성미옥 — 돼지국밥·수육**     장기동에 있는 한식집이에요. 뜨끈한 국밥이나 든든한 한 끼가 당길 때 추천해요. 2026년 김포시 ‘김포맛집’ 신규 지정 업소 중 하나예요. ([daangn.com](https://www.daangn.com/kr/loca"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "*   운양동 감자탕 하남정은 진하고 얼큰한 국물의 대왕 뼈감자탕이 대표적이며, 해장이나 가족 외식에 추천됩니다.[1] *   장기동 돼지국밥 성미옥은 삼겹살과 목살을 얇게 썰어 넣은 국밥이 있으며, 면과 밥이 무한 리필되는 점이 장점입니다.[1] *   구래동 육고집은 숙성 삼겹살과 목살을 판매하며, 3시간 무료 주차장이 제공되어 방문이 편리합니다.[3] *   장기동 담구리샤브칼국수는 미나리를"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -271,7 +346,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": ": 차돌과 통 갑오징어를 올린 짬뽕으로 알려져 있고, 간짜장과 탕수육도 많이 주문합니다. 김포시 통진읍 서암로 157 1층에 있습니다. - **띠디 (구래동)**: 해물 중심의 진한 짬뽕과 직접 뽑은 면의 쫄깃한 식감이 호평을 받습니다. 사각 탕수육도 이색 메뉴로 언급됩니다. - **수빈관 김포통진본점**: 짬뽕 종류가 다양하고, 누룽지짬뽕과 해물누룽지탕도 있습니다. 위치는 경기도 김포시 통진읍"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "들과 미식가들 사이에서 평이 좋은 중식 맛집들을 스타일별로 몇 곳 추천해 드립니다.  ---  ### 1. 개성 있는 요리와 짬뽕 맛집 * **띠디 (구래동)**   * **특징:** 독창적인 비주얼의 해물 짬뽕(가리비 등)과 독특한 식감의 사각 탕수육으로 유명한 웨이팅 맛집입니다.    * **추천 이유:** 정통 중식당 느낌보다는 젊은 감각의 셰프가 재료 본연의 맛과 불맛을 살려 한 그릇씩"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "| 상해루 | 숙주탕수육 등 독특한 요리, 미니 메뉴 | 숙주탕수육 (25,000원), 옥돔찜 | 걸포동, 평일 미니 메뉴 이용 가능 | | 띠디 | 깊고 진한 국물의 짬뽕, 이색 탕수육 | 짬뽕, 특급 짜장면 | 통진(마송), 웨이팅이 긴 인기 맛집 |  ### 기타 추천 맛집 정보  *   김포공항 근처에서는 롯데몰 내 'Chai797Plus'에서 진하고 얼큰한 고기짬뽕이나 유니짜장을 즐길"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -319,7 +411,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "룽지짬뽕과 해물누룽지탕도 있습니다. 위치는 경기도 김포시 통진읍 김포대로 2374입니다.  **단체 모임이나 넓은 자리가 필요할 때** - **장강 (양촌)**: 넓은 홀과 단체석을 갖추고 있고, 갑오징어짬뽕이 대표 메뉴로 알려져 있습니다. 쟁반짜장은 1인 주문도 가능한 것으로 소개됩니다. 위치는 양촌읍 향동로 5 2층입니다.  **담백하거나 가성비를 찾을 때** - **중화요리 세심 (장기동)"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "해 매니아층이 두터운 곳입니다. (보통 예약 및 조리 시간이 필요할 수 있습니다.)  ### 2. 홀 중심의 인기 노포 및 전통 중식당 * **장강 (양촌읍)**   * **특징:** 배달을 하지 않고 오직 홀 영업에만 집중하는 내공 있는 중식당입니다.   * **추천 이유:** 넓은 홀과 단체석이 잘 되어 있어 가족 모임이나 회식으로 좋으며, 깊은 국물의 짬뽕과 1인 주문도 가능한 쟁반짜장 등"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "(HONG LIN) | 세련되고 모던한 분위기, 유자 퓨전 메뉴 | 퓨전스타일 유자탕수육, 깐풍기 | 운양역 부근, 주말 웨이팅 있음 | | 장강 | 넓은 홀과 단체석, 짬뽕 강세 | 갑오징어짬뽕, 해물쟁반짜장 | 양촌읍 일대, 전용 주차장 보유 | | 취산 풍무본점 | 고급스러운 코스요리, 룸 완비 | A코스 (1인 48,000원), 깐쇼새우 | 풍무동, 가족 모임 및 상견례에 적합 | |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -362,7 +471,24 @@
             "openai/gpt-6-luna": 2,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "eIndex=1&pageUnit=8&searchCnd=all&tourNo=2334&utm_source=openai)) - **푸짐한 갈비탕 — 설반**     양촌읍에 있는 갈비탕·갈비찜 전문점이고, 김포시가 **2026년 신규 김포맛집으로 지정**한 곳 중 하나예요. 점심엔 대기가 있을 수 있어요. ([gimpo.go.kr](https://www.gimpo.go.kr/news/selectBbs"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 맛집 추천해 줘",
+              "text": "꽉 찬 맛있는 간장게장을 맛볼 수 있는 한식당입니다. 정갈한 밑반찬과 함께 든든하게 한 끼 하기에 좋아 가족 외식 장소로 추천합니다. * **설반**   * **특징:** 갈비탕, 신갈탕 등 진하고 든든한 국물 요리를 선보이는 곳입니다. 고기가 아낌없이 들어가 있어 보양식으로도 인기가 높습니다.  ### 2. 분식 / 로컬 추억의 맛 * **오달통분식**   * **특징:** 김포 북변동에 위"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 맛집 추천해 줘",
+              "text": "file/%EB%AF%B8%ED%98%B8%EC%86%8C%EB%B0%94-x58cvvp6frnw/?utm_source=openai)) - **설반 — 갈비탕·신갈탕**     양촌읍 쪽이라 차로 가기 편한 편이고, 고기 푸짐한 탕을 찾을 때 좋아요. 2026년 김포시 신규 지정 업소예요. ([forekorea.com](https://forekorea.com/travel/view.php?trav"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -408,7 +534,14 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "있습니다.  ### 김포 지역 양식 맛집 추천[1] [2]  | 식당 이름 | 주요 특징 | 추천 메뉴/분위기 | |---|---|---| | 포크 웨이즈 | 미국 통나무집 같은 분위기, 빈티지한 인테리어 | 바질 쉬림프 파스타, 홈메이드 함박스테이크 | | 멜하 | 1인 셰프가 요리, 식전빵 무료 제공 | 새우 크림 파스타, 스테이크 | | 셀리에 | 와인 곁들이기 좋음, 콜키지 1병 무료 | 리코타"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -454,7 +587,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "단골집). 다만 피자가 시판 피자 같았다는 혹평도 있어 호불호가 갈립니다 (피자는 화덕피자가 아닌 시판피자를 렌지에 돌리신거 같구요). - **뚜띠쿠치나 김포한강점**: 다이닝코드 기준 파스타 맛집으로 평점 4.6을 받았습니다 (뚜띠쿠치나 김포한강점(파스타, ★4.6)). - **쿠오체레 (장기동 카페거리)**: 식신에 양식·레스토랑으로 분류된 곳입니다. 한 후기에서는 화덕피자 완전 정통 이탈리아 스타일이라는"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "김포에서 양식 즐기기 좋은 곳들은 레스토랑 폴리아, 쿠오체레, 코지하우스 김포풍무점, 뚜띠쿠치나 김포한강점 등이 대표적입니다. 분위기·예산·동행에 맞춰 고르기 쉽도록 정리했습니다.  ## 한눈에 비교하기  매장명 | 위치 | 평점(후기) | 가격대 | 특징  레스토랑 폴리아 | 운양동(김포한강11로438번길) | 4.9 (420) | 2만~7만 원 | 숙"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "안심스테이크, 페퍼로니 피자 | | 이그조틱 김포장기점 | 크리스마스 분위기, 뇨끼 맛집 | 양송이 트러플 뇨끼, 해산물 로제 파스타 | | 뚜띠쿠치나 김포한강점 | 넓고 쾌적한 공간, 화덕 피자/파스타 | 트러플 모둠 버섯 크림 파스타, 화덕 피자 | | 더비스트로조선 김포한강점 | 기념일/데이트에 적합, 한식 재료 활용 메뉴 | 청양새우올리오, 한우스지토마토리조또 |  ### 식당별 세부 정보  *   포"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -500,7 +650,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "본연의 맛과 불맛을 살려 한 그릇씩 정성스럽게 볶아내는 곳으로 인기가 높습니다. (재료 소진이나 웨이팅이 길 수 있으니 참고하세요.) * **신간짬뽕 (사우동/북변동 일대 등)**   * **특징:** 매운맛을 좋아하는 분들이라면 꼭 찾는 간짬뽕 전문점입니다.   * **추천 이유:** 국물 없는 매콤 칼칼한 간짬뽕과 쫄깃한 탕수육 조합이 훌륭해 매니아층이 두터운 곳입니다. (보통 예약 및 조리"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": ":30~20:00  도원반점 김포구래 직영점 | 구래동 | 코스·식사류, 요리류 | 10,000~20,000원 | 매일 11:00~22:00  신간짬뽕 | 사우동 | 매운 간짬뽕, 짬뽕, 탕수육 | 10,000~20,000원 | 화~일 11:30~21:00  ## 추천 포인트별 상세  ## 가족 모임·주차 편의  - 홍린: 모담공원 인근의 깔끔한 중식당으로 볶음짬뽕(10,000원), 짬뽕밥(11,0"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": ".[10] *   김포공항 근처의 '도일처'는 굴탕면이 시그니처이며, 룸이 있는 공간에서 단체 식사가 가능합니다.[6] *   김포 사우동의 '신간짬뽕'은 간짬뽕이 추천되며, 공기밥이 무료로 제공되는 것이 특징입니다.[9]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -545,7 +712,24 @@
             "anthropic/claude-haiku-5.5": 2,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": ", 한돈고추장구이, 한우불고기 등 돌솥밥, 한돈고추장구이, 한상정식, 한우불고기를 내는 곳으로, 다이닝코드 기준 ★4.5를 받았습니다. - **장릉골 토속음식**: 김포시 선정 맛집으로 소개됩니다. 공간이 넓고 주차가 편해 가족 모임에 적합하다는 평이 있습니다. 영업시간은 10:00~21:30입니다. - **남도애꽃**: 간장게장, 보리굴비, 황태구이 등 한상 메뉴가 있습니다.  **해장·전골·한상** -"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "i)  **양촌정식**은 21,000원이고, 2인 이상 주문할 수 있어요. 곁들임으로 가자미구이 두 마리는 6,000원입니다. [5]  ### 장릉골 토속음식 - [장릉골 토속음식](https://map.naver.com/p/entry/place/1767454141?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **장릉산정식**은 20,000원이고, **녹두닭한마리**는 1"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "요. 보쌈 반반과 점심정식이 인기예요. - **더그릴육선 김포구래점**: 저녁에 소고기를 구워 먹기 좋고 냉면도 함께 먹을 수 있어요. - **장릉골 토속음식**: 한식 코스요리 식당이에요. 영업시간은 10:00~21:30(라스트오더 20:30)이고, 연중무휴예요.  **4. 데이트** - **메이쓰리**: 코스요리와 스테이크가 중심이에요. 꽃게 로제파스타도 유명하며, 육즙 가득한 스테이크 역시 맛있다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -588,7 +772,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "김포에서 평점과 현지 반응이 좋은 중식당은 홍린, 진흥관, 연식당, 도원반점 김포구래 직영점 등이 꼽힙니다. 원하는 분위기(가족 모임·주차, 불향·퓨전, 가성비 코스 등)에 맞춰 고르면 실패 확률이 낮습니다.  ## 한눈에 비교하기  매장명 | 권역 | 대표 메뉴 | 가격대(1인 식사 기준) |"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "## 김포 중식 맛집 추천 목록[1] [2]  | 식당 이름 | 주요 특징 | 추천 메뉴 | 위치/특징 | |---|---|---|---| | 홍린 (HONG LIN) | 세련되고 모던한 분위기, 유자 퓨전 메뉴 | 퓨전스타일 유자탕수육, 깐풍기 | 운양역 부근, 주말 웨이팅 있음 | | 장강 | 넓은 홀과 단체석, 짬뽕 강세 | 갑오징어짬뽕, 해물쟁반짜장 | 양촌읍 일대, 전용 주차장 보유 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -631,7 +827,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "니다. 검색된 후기 사이트 자료는 시기가 조금씩 다르니 방문 전에 영업 여부와 메뉴를 확인하세요.  **파스타·화덕피자 (이탈리안)** - **레스토랑 폴리아 (운양동)**: 화덕 피자와 파스타가 주력인 이탈리안 식당입니다. 피자 화덕을 운영하고 테라스 좌석이 있으며, 식후 커피나 허브차가 제공됩니다. 후기에서는 김포에서 파스타나 화덕피자가 당길 때 떠올리는 단골집이라는 평이 많습니다 (김포에서 파스타나"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "김포에서 양식 즐기기 좋은 곳들은 레스토랑 폴리아, 쿠오체레, 코지하우스 김포풍무점, 뚜띠쿠치나 김포한강점 등이 대표적입니다. 분위기·예산·동행에 맞춰 고르기 쉽도록 정리했습니다.  ## 한눈에 비교하기  매장명 | 위치 | 평점(후기) | 가격대 | 특징  레스토랑 폴리아 | 운양동(김포한강11로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -674,7 +882,14 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "김포는 동네가 넓어서 **먹고 싶은 메뉴 기준**으로 골라보면 좋아요.  - **정갈한 한정식·부모님 식사 — 모담 김포본점**     운양동 김포아트빌리지 근처예요. 한식 코스처럼 다양하게 나와서 가족 모임이나 부모님과 식사하기 좋습니다. ([diningcode.com](https://www.diningcode.com/profile.php?rid=H4GgYidtTVE0&"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -717,7 +932,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "김포에서 양식을 즐기려면 **레스토랑 폴리아 김포 운양점**, **이그조틱 김포장기점**, **멜하**를 추천해요. 폴리아는 스테이크와 화덕피자, 이그조틱은 파스타, 멜하는 파스타와 샐러드를 즐길 수 있으며, 세 곳 모두 네이버 예약을 지원합니다. [1, 2, 3]  ### 레스토랑 폴리아 김포 운양점 - [레스토랑 폴리아 김포 운양점](https"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "---|---|---| | 포크 웨이즈 | 미국 통나무집 같은 분위기, 빈티지한 인테리어 | 바질 쉬림프 파스타, 홈메이드 함박스테이크 | | 멜하 | 1인 셰프가 요리, 식전빵 무료 제공 | 새우 크림 파스타, 스테이크 | | 셀리에 | 와인 곁들이기 좋음, 콜키지 1병 무료 | 리코타와 바질 파스타, 감자 뇨끼 | | 메이에르 | 고급스럽고 세련된 인테리어, 뇨끼/파스타 전문 | 단호박 뇨끼"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -760,7 +987,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "유:** 깔끔하고 정갈한 요리를 맛볼 수 있어 장기동 주민들에게 평이 좋은 중식당입니다.  ### 3. 가성비 좋은 코스 및 모임 장소 * **취애루 (걸포동)**   * **특징:** 유산슬, 어향동고(또는 새우류), 탕수육, 식사까지 알차게 구성된 세트 메뉴를 합리적인 가격에 선보이는 가성비 맛집입니다.   * **추천 이유:** 다양한 중식 요리를 부담 없는 가격으로 코스처럼 즐길 수 있어"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "김포에서 **중식 메뉴와 분위기별로** 골라보면 이 정도예요.  - **여럿이 요리 나눠 먹기 — 취애루 (걸포동)**     유산슬·어향동고·탕수육에 짜장이나 짬뽕을 곁들이는 세트가 있어 가족 외식이나 모임에 잘 맞아요. 주소는 **김포시 걸포로 153**입니다. ([diningcode.com](https://www.diningcode.com/prof"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -803,7 +1042,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 맛집 추천해 줘",
+              "text": "(https://forekorea.com/travel/view.php?travel_idx=45851&utm_source=openai)) - **대관령곱창본가 — 곱창구이·곱창전골**     사우동에서 저녁에 곱창이나 술 한잔할 곳 찾는다면 후보로 추천해요. 김포시 관광 페이지에도 대표 메뉴가 모둠곱창과 전골로 소개돼 있어요. ([gimpo.go.kr](https://www.gimpo.go.kr/cultu"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -847,7 +1093,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "*1. 김포시 공식 인증 맛집 (2026년 신규)** - 김포시가 시민 추천을 바탕으로 고른 곳으로, 성미옥, 대관령 곱창본가, 설반에프앤씨, 미호소바가 올해 새로 선정됐어요. 이어 위생 상태와 시설 관리 수준 등을 점검하는 추가 심사를 거쳐 최종 4개 업소가 선정됐다. 믿고 가기 좋은 선택지예요.  **2. 가성비 점심** - **청산면옥**: 김포 북변동의 칡냉면, 바지락칼국수 전문점이에요. 칡"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 맛집 추천해 줘",
+              "text": "%EC%9E%A5%EA%B8%B0%EB%B3%B8%EB%8F%99+%EB%A7%9B%EC%A7%91&utm_source=openai)) - **미호소바 — 마제소바·판모밀**     장기동의 면 요리집. 진한 비빔면 스타일이면 마제소바, 담백하고 시원한 메뉴를 원하면 판모밀을 골라보세요. 여기도 2026년 김포시 신규 지정 맛집이에요. ([daangn.com](https://www.daangn.co"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -890,7 +1148,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 맛집 추천해 줘",
+              "text": "푸짐하게 들어가 국물이 시원하고 칼국수 면이 쫄깃한 곳입니다. 해물을 먼저 건져 먹고 칼국수 면을 끓여 먹는 방식로 인기가 많습니다. * **소쇄원간장게장 (구 상궁전)**   * **특징:** 짜지 않고 알이 꽉 찬 맛있는 간장게장을 맛볼 수 있는 한식당입니다. 정갈한 밑반찬과 함께 든든하게 한 끼 하기에 좋아 가족 외식 장소로 추천합니다. * **설반**   * **특징:** 갈비탕, 신갈탕 등 진"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "물 · 술자리  - 순살아구찜과 해물칼국수 위주로 맵기·간 조절이 가능해 모임용으로 자주 꼽혀요. (김포한강8로 420, 1층 101호)  - 소쇄원간장게장: 간장 베이스 양념 게장을 찾는다면 후보로 넣어볼 만해요. (하성면 금포로1915번길 53)  - 군자대한곱창 걸포북변역점: 한우곱창전골(14,900원, 2인 이상)이나 차돌박이/염통(9,900원, 2인 이상)으로 가볍게 한잔하기 좋아요. (걸포동"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -933,7 +1203,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "어간 메뉴와 해산물 메뉴 중 고르기 좋아요. 새우 유자 샐러드도 있어 파스타에 상큼한 샐러드를 곁들이고 싶을 때 잘 맞습니다. [3]  ### 셀리에 - [셀리에](https://map.naver.com/p/entry/place/1637236502?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **감자 뇨끼**와 비프 라구 라자냐가 있어 파스타 외에도 면 요리를 고"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "어 | 바질 쉬림프 파스타, 홈메이드 함박스테이크 | | 멜하 | 1인 셰프가 요리, 식전빵 무료 제공 | 새우 크림 파스타, 스테이크 | | 셀리에 | 와인 곁들이기 좋음, 콜키지 1병 무료 | 리코타와 바질 파스타, 감자 뇨끼 | | 메이에르 | 고급스럽고 세련된 인테리어, 뇨끼/파스타 전문 | 단호박 뇨끼, 해물아라비아따 | | 폴리아 김포 운양점 | 화덕 피자 전문, 가족 모임에 적합 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -976,7 +1258,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 맛집 추천해 줘",
+              "text": "**트러플 크림 파스타**와 해산물 로제 파스타가 있어요. 파스타 외에 부라타 치즈 샐러드도 있어 가볍게 곁들이기 좋습니다. [4]  ### 코지하우스 김포풍무점 - [코지하우스 김포풍무점](https://map.naver.com/p/entry/place/2032632291?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **10달러 스테이크**가 메뉴에 올라와 있어, 스테이크를"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "김포에서 양식 즐기기 좋은 곳들은 레스토랑 폴리아, 쿠오체레, 코지하우스 김포풍무점, 뚜띠쿠치나 김포한강점 등이 대표적입니다. 분위기·예산·동행에 맞춰 고르기 쉽도록 정리했습니다.  ## 한눈에 비교하기  매장명 | 위치 | 평점(후기) | 가격대 | 특징  레스토랑 폴리아 | 운양동(김포한강11로438번길) | 4.9 (420)"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1021,7 +1315,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "매일 11:00~21:30(명절·추석 당일 및 전날 휴무) 운영하며 평일 점심 특선(14,000원)과 룸·단체 모임 수요가 언급됩니다.  - 양촌시골밥상 (양촌읍) — 반찬과 보쌈·생선구이·불백 등을 곁들이는 든든한 시골밥상 스타일. 양촌시골밥상 방문기 기준 경기 김포시 양촌읍 김포한강4로 387(1~2층)에 있으며 평일 11:00~21:00(브레이크타임 15:00~17:00), 주말 11:00~21"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "*은 18,000원이고, **한방게장 솥밥정식**은 2인 43,000원입니다. 화덕구이와 게장 중 취향에 맞춰 고르기 좋아요. [4]  ### 양촌시골밥상 - [양촌시골밥상](https://map.naver.com/p/entry/place/1838768919?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **양촌정식**은 21,000원이고, 2인 이상 주문할 수 있어요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1064,7 +1370,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "프 라구 라자냐가 있어 파스타 외에도 면 요리를 고를 수 있어요. 고기 요리를 원한다면 돈마호크나 살치살 스테이크도 있습니다. [4]  ### 블루스모크 김포본점 - [블루스모크 김포본점](https://map.naver.com/p/entry/place/1095914324?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **텍사스식 바비큐**를 즐기고 싶다면 비프립이나 포크립 플"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1107,7 +1420,14 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "김포에서 평점과 현지 반응이 좋은 중식당은 홍린, 진흥관, 연식당, 도원반점 김포구래 직영점 등이 꼽힙니다. 원하는 분위기(가족 모임·주차, 불향·퓨전, 가성비 코스 등)에 맞춰 고르면 실패 확률이 낮습니다.  ## 한눈에 비교하기  매장명 | 권역 | 대표 메뉴 | 가격대(1인 식사 기준) | 영업시간  홍린 | 운양동 | 볶음짬뽕, 차돌"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1152,7 +1472,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "신 공지와 브레이크타임을 확인해 보세요.    - 주소: 경기도 김포시 김포한강11로140번길 71 · 전화: 050-71320-9082  - 희래: 장기동 한강신도시 쪽에서 소고기간짜장, 짬뽕, 찹쌀탕수육 등으로 재방문 후기가 이어지는 곳입니다. 방문 전 영업시간과 휴무일은 매장 확인이 필요합니다.    - 주소: 경기도 김포시 장기동 439-1 (1층)  ## 구래·사우권 특징 메뉴  - 도"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "를 때 **해물·매운·순한 맛** 중에서 선택할 수 있어요. 차돌짬뽕은 13,000원이고, 갑오징어짬뽕은 15,000원입니다. [4]  ### 희래 - [희래](https://map.naver.com/p/entry/place/1143536802?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **문어돌판짜장**은 31,000원이고, 탄탄면은 일반과 비빔 두 가지가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1195,7 +1527,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "(하성면)**: 대나무숲과 한강 뷰를 즐기는 대형 브런치 카페입니다. 파스타, 피자, 샐러드와 자체 베이커리를 함께 즐길 수 있습니다. - **비딸레 (장기동)**: 브런치와 파스타를 함께 하는 곳으로 검색 결과에 함께 나왔습니다.  **피자 위주로 가볍게** - **위즈피자샵 김포구래점**: 가족 점심이나 가벼운 피자 런치에 적합하다는 평이 많습니다. - **라라코스트, 빽보이피자 (구래동)**"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "크림 꼰낄리오니 * **추천 포인트:** 매장 분위기가 깔끔하고 고급스러워 데이트나 기념일에 방문하기 좋습니다. (예약 권장)  ### 2. 비딸레 (풍무동 / 방송 출연 맛집) * **특징:** 방송(토요일은 밥이 좋아 등)에도 소개된 적이 있는 유명한 이탈리안 레스토랑입니다. 아늑하고 감성적인 분위기 속에서 수준 높은 파스타와 피자, 스테이크를 즐길 수 있습니다. * **대표 메뉴:** 각종"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1238,7 +1582,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "선택지가 다양한 편입니다. - **한들한식부페**: 다이닝코드에서 한식뷔페 ★5.0으로 표시됩니다.  **가볍게 식사하기 좋은 곳** - **오달통분식**: 현지인들이 많이 찾는 분식집으로 소개됩니다. - **가천린포크구이**: 한옥에서 고기를 구워 먹을 수 있고 모임 장소로 괜찮다는 평이 있습니다.  **참고:** 위 정보는 식신과 다이닝코드 등 여러 사이트의 검색 시점 데이터입니다. 특히 평점은"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 맛집 추천해 줘",
+              "text": "든한 국물 요리를 선보이는 곳입니다. 고기가 아낌없이 들어가 있어 보양식으로도 인기가 높습니다.  ### 2. 분식 / 로컬 추억의 맛 * **오달통분식**   * **특징:** 김포 북변동에 위치한 오랜 역사 노포 분식집입니다. 짜장과 고추장 양념의 중간쯤 되는 달달한 즉석떡볶이와 라면사리를 저렴한 가격에 즐길 수 있어 추억의 맛으로 유명합니다.  ### 3. 양식 및 이색 맛집 * **쿠오체레 ("
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1281,7 +1637,14 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "해산물 로제 파스타 | | 뚜띠쿠치나 김포한강점 | 넓고 쾌적한 공간, 화덕 피자/파스타 | 트러플 모둠 버섯 크림 파스타, 화덕 피자 | | 더비스트로조선 김포한강점 | 기념일/데이트에 적합, 한식 재료 활용 메뉴 | 청양새우올리오, 한우스지토마토리조또 |  ### 식당별 세부 정보  *   포크 웨이즈는 고촌읍에 위치하며, 바질 쉬림프 파스타나 홈메이드 함박스테이크를 추천하며 분위기가 좋은 곳으로 언급됩니다.["
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1321,7 +1684,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "*: 김포 북변동의 칡냉면, 바지락칼국수 전문점이에요. 칡 냉면이 가장 인기 있는 메뉴이며, 칼국수나 손 만두도 즐겨 찾는 메뉴입니다. - **위즈피자샵 김포구래점**: 평일 런치 가성비가 좋다는 평이에요. - **콩심**: 김포의 저렴한 국밥집으로 소개되고 있어요. 기본 콩나물국밥 1인분 6,000원으로 가격이 매우 저렴한 곳이다. - **포아이니**: 쌀국수 전문점으로, 저렴한 가격으로 쌀국수를 맛볼 수 있"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "있습니다. - **비딸레 (장기동)**: 브런치와 파스타를 함께 하는 곳으로 검색 결과에 함께 나왔습니다.  **피자 위주로 가볍게** - **위즈피자샵 김포구래점**: 가족 점심이나 가벼운 피자 런치에 적합하다는 평이 많습니다. - **라라코스트, 빽보이피자 (구래동)**: 구래동 일대에 피자 맛집이 몰려 있어 여러 곳을 비교해 보기 좋습니다.  **데이트나 특별한 날이라면** - 분위기를 중시한다면 **폴리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1364,7 +1739,14 @@
             "serpapi/naver-ai-mode": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "entry%3Dpai)  **간장게장정식**과 **전복장정식**은 각각 45,000원입니다. 유아의자가 있고 포장도 가능해요. [3]  ### 뱀부와고등어 x 포구식당 - [뱀부와고등어 x 포구식당](https://map.naver.com/p/entry/place/1918167487?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **고등어 화덕구이 솥밥정식**은 18,000원이고,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1404,7 +1786,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "속음식**: 한식 코스요리 식당이에요. 영업시간은 10:00~21:30(라스트오더 20:30)이고, 연중무휴예요.  **4. 데이트** - **메이쓰리**: 코스요리와 스테이크가 중심이에요. 꽃게 로제파스타도 유명하며, 육즙 가득한 스테이크 역시 맛있다. - **레스토랑 폴리아 김포 운양점**: 화덕 피자와 와인이 있어 기념일 식사에 어울려요. - **뱀부포레스트**: 대나무숲과 한강 뷰를 즐길 수"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "있어 가성비 좋은 파스타집으로 자주 언급됩니다. 한 후기는 가성비로는 최고인 것 같다고 평가했습니다.  **스테이크·패밀리 레스토랑** - **메이쓰리**: 스테이크와 통창 뷰로 완성하는 캐주얼 다이닝으로, 안심·채끝 스테이크와 봉골레 파스타 등을 냅니다. - **라라코스트 김포구래점**: 이탈리안 요리를 중심으로 한 패밀리 레스토랑입니다. 파스타, 스테이크, 피자, 필라프를 갖추고 있으며 메뉴가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1444,7 +1838,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "명하며, 육즙 가득한 스테이크 역시 맛있다. - **레스토랑 폴리아 김포 운양점**: 화덕 피자와 와인이 있어 기념일 식사에 어울려요. - **뱀부포레스트**: 대나무숲과 한강 뷰를 즐길 수 있는 대형 브런치 카페예요. 2층 **뱀부와고등어**에서는 생선구이를 먹을 수 있어요.  **5. 특색 있는 메뉴** - **뱀부와고등어**: 화덕·숯불 생선구이와 정갈한 한상이 특징이에요. - **신대박집**:"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "타, 스테이크, 피자, 필라프를 갖추고 있으며 메뉴가 다양하고 매장이 넓고 깔끔하다는 후기가 있습니다.  **브런치·분위기 좋은 곳** - **뱀부포레스트 (하성면)**: 대나무숲과 한강 뷰를 즐기는 대형 브런치 카페입니다. 파스타, 피자, 샐러드와 자체 베이커리를 함께 즐길 수 있습니다. - **비딸레 (장기동)**: 브런치와 파스타를 함께 하는 곳으로 검색 결과에 함께 나왔습니다.  **피자 위주로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1484,7 +1890,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "라 아래처럼 고르시면 됩니다. 평점과 영업시간은 수시로 바뀌니 방문 전에 한 번 더 확인하세요.  **한정식·정식 (모임, 상차림)** - **김포금쌀밥집 지미재**: 돌솥밥, 한돈고추장구이, 한우불고기 등 돌솥밥, 한돈고추장구이, 한상정식, 한우불고기를 내는 곳으로, 다이닝코드 기준 ★4.5를 받았습니다. - **장릉골 토속음식**: 김포시 선정 맛집으로 소개됩니다. 공간이 넓고 주차가 편해 가족 모임에 적"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1524,7 +1937,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "취향에 맞는 메뉴에 따라 골라보실 수 있도록 몇 가지 카테고리로 정리해 드립니다.  ---  ### 1. 든든한 한정식 & 정갈한 밥상 * **수리산두꺼비 (운양점)**   * **특징:** 국내산 콩을 갈아 만든 진하고 고소한 두부 요리와 숯불 향이 은은하게 배어난 숯불고추장불고기, 숯불보리굴비 등을 맛볼 수 있는 곳입니다.    * **추천 이유:** 부모님을 모시고 가거나 남녀노소 호불호 없이 깔끔한 한 끼"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1564,7 +1984,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1604,7 +2025,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "서 등장합니다. 다만 출처가 블로그와 맛집 플랫폼이라 영업 여부와 메뉴는 방문 전에 확인하시는 게 좋습니다.  **짬뽕이 맛있는 곳** - **고수짬뽕 (통진)**: 차돌과 통 갑오징어를 올린 짬뽕으로 알려져 있고, 간짜장과 탕수육도 많이 주문합니다. 김포시 통진읍 서암로 157 1층에 있습니다. - **띠디 (구래동)**: 해물 중심의 진한 짬뽕과 직접 뽑은 면의 쫄깃한 식감이 호평을 받습니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1644,7 +2072,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "김포에서는 **진심반점**의 해물돌짜장, **순정반점 구래점**의 찹쌀탕수육, **정덕수 셰프의 미성각**의 꿔바로우를 추천해요. 진심반점은 통진읍에, 순정반점 구래점은 구래동에, 미성각은 양촌읍에 있습니다. [1, 2, 3]  ### 진심반점 - [진심반점](https:"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1685,7 +2120,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 맛집 추천해 줘",
+              "text": "는 로컬 맛집들이 많습니다. 카테고리별로 현지인들에게 평이 좋은 김포 맛집들을 추천해 드릴게요!  ---  ### 1. 한식 / 식사류 * **박승광해물손칼국수**   * **특징:** 신선한 해물이 냄비가 넘치도록 푸짐하게 들어가 국물이 시원하고 칼국수 면이 쫄깃한 곳입니다. 해물을 먼저 건져 먹고 칼국수 면을 끓여 먹는 방식로 인기가 많습니다. * **소쇄원간장게장 (구 상궁전)**   * **특징:**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1725,7 +2167,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "김포에서 상황과 취향에 맞춰 고르기 좋은 맛집들을 골라봤어요.  ## 가족 외식 · 보양식  - 박서방네 코다리 김포본점: 매콤한 시래기 코다리찜과 코다리강정, 볶음밥 조합이 인기예요. (양촌읍 석모로 85 / 월요일 휴무, 브레이크타임 15:30~17:00)  - 대머리장어: 국내산 민물장어와 볏짚 불향을 입힌 꼼장어를 찾는 사람이 많아요. (양촌읍 석모로45번길 1"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1765,7 +2214,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "코스 | 장기동 | | 기타 | 양식, 브런치, 한식 등 | 구래동, 장기동 |  ### 주요 맛집 정보[1] [3]  *   운양동 감자탕 하남정은 진하고 얼큰한 국물의 대왕 뼈감자탕이 대표적이며, 해장이나 가족 외식에 추천됩니다.[1] *   장기동 돼지국밥 성미옥은 삼겹살과 목살을 얇게 썰어 넣은 국밥이 있으며, 면과 밥이 무한 리필되는 점이 장점입니다.[1] *   구래동 육고집은 숙성"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1807,7 +2263,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "김포에서 분위기와 메뉴별로 골라보면 이 정도 추천해요.  - **데이트·기념일 — 오로르(장기동)**: 프렌치·이탈리안 스타일. **트러플 뇨끼, 라자냐, 스테이크** 쪽이 많이 언급돼요. 조용하고 깔끔한 분위기를 원할 때 좋아 보여요. 경기 김포시 해평로 125-36. ([matple.com](https://matple.com/plac"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1847,7 +2310,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "* **추천 이유:** 부모님을 모시고 가거나 남녀노소 호불호 없이 깔끔한 한 끼를 즐기기 좋은 가족 외식 장소로 인기가 많습니다. * **이마리명품청국장 (대곶면)**   * **특징:** 구수하고 진한 생청국장과 함께 제육볶음, 미니보쌈, 도토리전, 묵무침 등 푸짐한 구성의 한상차림(이마리 정식)을 선보이는 맛집입니다.   * **추천 이유:** 슴슴하면서도 깊은 맛의 청국장을 좋아하신다면 꼭 들러"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1887,7 +2357,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "김포에서는 운양동의 **태정한상**에서 보리밥이나 솥밥을, **마니산산채 김포운양점**에서 한상차림을 즐길 수 있어요. 양촌읍의 **칠중하가든 김포점**에서는 간장게장이나 보리굴비 정식을 맛볼 수 있습니다. [1, 2, 3]  ### 태정한상 - [태정한상](https://map.naver.com/p/entry/place/20174"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1927,7 +2404,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "뉴 | 특징 | |---|---|---| | 태정한상 | 보라밥한상, 솥밥 | 무한리필 셀프바가 있으며 아이와 함께 방문하기 좋습니다. | | 온정 | 솥밥 종류 | 정갈한 솥밥과 미역국이 함께 나오며, 가족 외식에 적합합니다. | | 한상집 | 제육볶음, 보리밥 | 가성비가 좋고, 1인분 양이 많아 점심 식사로 추천됩니다. | | 오미 | 어탕, 솥밥 | 11,000원에 김포금쌀 솥밥이 제공되"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1969,7 +2453,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "iningcode.com/profile.php?rid=Y4LD5E3pPoql&utm_source=openai)) - **짜장면·짬뽕 한 끼 — 세심 (김포한강신도시 쪽)**     옛날짜장, 고추짜장 같은 식사 메뉴가 있고 혼밥하기에도 괜찮은 곳으로 소개돼요. 주소는 **김포시 김포한강2로24번길 116-66**입니다. ([eatrank.co.kr](https://eatrank.co.kr/%EB"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2009,7 +2500,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "김포에서 평점과 현지 반응이 좋은 중식당은 홍린, 진흥관, 연식당, 도원반점 김포구래 직영점 등이 꼽힙니다. 원하는 분위기(가족 모임·주차, 불향·퓨전, 가성비 코스 등)에 맞춰 고르면 실패 확률이 낮습니다.  ## 한눈에 비교하기  매장명 | 권역 | 대표 메뉴 | 가격대(1인 식사 기준) | 영업시간"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2049,7 +2547,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "김포에서는 **진심반점**의 해물돌짜장, **순정반점 구래점**의 찹쌀탕수육, **정덕수 셰프의 미성각**의 꿔바로우를 추천해요. 진심반점은 통진읍에, 순정반점 구래점은 구래동에, 미성각은 양촌읍에 있습니다. [1, 2, 3]  ### 진심반점 - [진심반점](https://map.naver.com/p/ent"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2091,7 +2596,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "매콤한 시래기 코다리찜과 코다리강정, 볶음밥 조합이 인기예요. (양촌읍 석모로 85 / 월요일 휴무, 브레이크타임 15:30~17:00)  - 대머리장어: 국내산 민물장어와 볏짚 불향을 입힌 꼼장어를 찾는 사람이 많아요. (양촌읍 석모로45번길 14 / 화요일 휴무)  - 금송아지 김포점: 소불고기전골(17,000원) 등 식사 메뉴 구성이 무난해 점심이나 가족 식사로 무난해요. (양촌읍 누산리 515"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2131,7 +2643,8 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2171,7 +2684,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "25-36. ([matple.com](https://matple.com/place-detail?id=4wVeMGjw)) - **파스타·뇨끼 — 버터앤페퍼(구래동)**: **치즈 인 더 뇨끼**와 로마식 까르보나라가 대표 메뉴로 꼽혀요. 구래역 근처고, 1인 셰프 운영이라 여유 있게 식사하는 편이 좋겠어요. ([diningcode.com](https://www.diningcode.com/profile."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2211,7 +2731,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "포시 선정 맛집으로 소개됩니다. 공간이 넓고 주차가 편해 가족 모임에 적합하다는 평이 있습니다. 영업시간은 10:00~21:30입니다. - **남도애꽃**: 간장게장, 보리굴비, 황태구이 등 한상 메뉴가 있습니다.  **해장·전골·한상** - **본대가 김포구래점**: 연중무휴 24시간 운영이라 늦은 밤이나 새벽 해장에 좋습니다. 감자탕과 보쌈을 함께 먹을 수 있습니다. - **옥된장 김포구래점**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2251,7 +2778,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "이유:** 슴슴하면서도 깊은 맛의 청국장을 좋아하신다면 꼭 들러볼 만한 한식 전문점입니다.  ### 2. 깔끔한 국물 & 든든한 보양식 * **도하정 (양촌읍)**   * **특징:** 맑고 깊은 국물의 곰탕과 깔끔한 평양식 메밀냉면, 육회비빔밥 등을 판매하는 한식당입니다.   * **추천 이유:** 잡내 없이 담백하고 정갈한 국물 요리를 선호하는 분들께 평이 좋으며, 김포시 모범 음식점 등으로도"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2294,7 +2828,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": ".diningcode.com/profile.php?rid=cIeNHbISBqi5&utm_source=openai)) - **곰탕·육회비빔밥 — 도하정 김포본점**     양촌읍 석모리 쪽이에요. 맑은 곰탕이나 해장 곰탕처럼 국물 한 끼가 당길 때 추천합니다. ([gimpo.go.kr](https://www.gimpo.go.kr/culture/selectTourCntntsWebView.do?ctgry=&ke"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2337,7 +2878,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "맞는 구성. 모담 김포 본점 후기 기준으로 모담상·소반상·수라상·보리굴비정식 등이 안내되어 있고, 룸은 미리 예약하는 편이 안전합니다.  - 남도뜰 (장기동) — 보리굴비·특선 메뉴 위주의 한식집으로, 김포 한정식 추천 모음 기준 매일 11:00~21:30(명절·추석 당일 및 전날 휴무) 운영하며 평일 점심 특선(14,000원)과 룸·단체 모임 수요가 언급됩니다.  - 양촌시골밥상 (양촌읍) —"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2377,7 +2925,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "김포에서는 운양동의 **태정한상**에서 보리밥이나 솥밥을, **마니산산채 김포운양점**에서 한상차림을 즐길 수 있어요. 양촌읍의 **칠중하가든 김포점**에서는 간장게장이나 보리굴비 정식을 맛볼 수 있습니다. [1, 2, 3]  ### 태정한상 - [태정한상](https://map.naver.com/p/entry/place/2017450161?entry=pai&placePath=%2Fhome%3Fe"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2417,7 +2972,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "가 있으며 아이와 함께 방문하기 좋습니다. | | 온정 | 솥밥 종류 | 정갈한 솥밥과 미역국이 함께 나오며, 가족 외식에 적합합니다. | | 한상집 | 제육볶음, 보리밥 | 가성비가 좋고, 1인분 양이 많아 점심 식사로 추천됩니다. | | 오미 | 어탕, 솥밥 | 11,000원에 김포금쌀 솥밥이 제공되는 가성비 맛집입니다. | | 황금코다리 김포본점 | 코다리 시래기 조림 | 코다리찜이 주력이며"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2457,7 +3019,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "*띠디 (구래동)**: 해물 중심의 진한 짬뽕과 직접 뽑은 면의 쫄깃한 식감이 호평을 받습니다. 사각 탕수육도 이색 메뉴로 언급됩니다. - **수빈관 김포통진본점**: 짬뽕 종류가 다양하고, 누룽지짬뽕과 해물누룽지탕도 있습니다. 위치는 경기도 김포시 통진읍 김포대로 2374입니다.  **단체 모임이나 넓은 자리가 필요할 때** - **장강 (양촌)**: 넓은 홀과 단체석을 갖추고 있고, 갑오징어짬뽕이 대표 메"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2497,7 +3066,8 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2537,7 +3107,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "김포에서 평점과 현지 반응이 좋은 중식당은 홍린, 진흥관, 연식당, 도원반점 김포구래 직영점 등이 꼽힙니다. 원하는 분위기(가족 모임·주차, 불향·퓨전, 가성비 코스 등)에 맞춰 고르면 실패 확률이 낮습니다.  ## 한눈에 비교하기  매장명 | 권역 | 대표 메뉴 | 가격대(1인 식사 기준) | 영업시간  홍린 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2581,7 +3158,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "김포에서는 **진심반점**의 해물돌짜장, **순정반점 구래점**의 찹쌀탕수육, **정덕수 셰프의 미성각**의 꿔바로우를 추천해요. 진심반점은 통진읍에, 순정반점 구래점은 구래동에, 미성각은 양촌읍에 있습니다. [1, 2, 3]  ### 진심반점 - [진심반점](https://map.naver.com/p/entry/place/2038870764?entr"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2621,7 +3205,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "근, 주말 웨이팅 있음 | | 장강 | 넓은 홀과 단체석, 짬뽕 강세 | 갑오징어짬뽕, 해물쟁반짜장 | 양촌읍 일대, 전용 주차장 보유 | | 취산 풍무본점 | 고급스러운 코스요리, 룸 완비 | A코스 (1인 48,000원), 깐쇼새우 | 풍무동, 가족 모임 및 상견례에 적합 | | 상해루 | 숙주탕수육 등 독특한 요리, 미니 메뉴 | 숙주탕수육 (25,000원), 옥돔찜 | 걸포동, 평일 미니 메뉴 이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2661,7 +3252,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "인하세요.  **1. 김포시 공식 인증 맛집 (2026년 신규)** - 김포시가 시민 추천을 바탕으로 고른 곳으로, 성미옥, 대관령 곱창본가, 설반에프앤씨, 미호소바가 올해 새로 선정됐어요. 이어 위생 상태와 시설 관리 수준 등을 점검하는 추가 심사를 거쳐 최종 4개 업소가 선정됐다. 믿고 가기 좋은 선택지예요.  **2. 가성비 점심** - **청산면옥**: 김포 북변동의 칡냉면, 바지락칼국수 전문점"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2701,7 +3299,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "00)  - 대머리장어: 국내산 민물장어와 볏짚 불향을 입힌 꼼장어를 찾는 사람이 많아요. (양촌읍 석모로45번길 14 / 화요일 휴무)  - 금송아지 김포점: 소불고기전골(17,000원) 등 식사 메뉴 구성이 무난해 점심이나 가족 식사로 무난해요. (양촌읍 누산리 515-1)  ## 해산물 · 술자리  - 순살아구찜과 해물칼국수 위주로 맵기·간 조절이 가능해 모임용으로 자주 꼽혀요. (김포한강8로 420"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2741,7 +3346,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 맛집 추천해 줘",
+              "text": "포에서는 스테이크와 화덕피자를 즐길 수 있는 **레스토랑 폴리아 김포 운양점**, 파스타와 피자를 선보이는 **카페드첼시**, 초밥 뷔페인 **고메스퀘어 김포구래점**을 추천해요. [1, 2, 3]  ### 레스토랑 폴리아 김포 운양점 - [레스토랑 폴리아 김포 운양점](https://map.naver.com/p/entry/place/1395585480?entry=pai&placePath=%2Fhome%3Fen"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2781,7 +3393,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "*   장기동 돼지국밥 성미옥은 삼겹살과 목살을 얇게 썰어 넣은 국밥이 있으며, 면과 밥이 무한 리필되는 점이 장점입니다.[1] *   구래동 육고집은 숙성 삼겹살과 목살을 판매하며, 3시간 무료 주차장이 제공되어 방문이 편리합니다.[3] *   장기동 담구리샤브칼국수는 미나리를 듬뿍 올린 시그니처 코스가 있으며, 칼국수와 죽까지 든든하게 즐길 수 있습니다.[9]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2821,7 +3440,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "수제 파스타, 화덕피자류 * **추천 포인트:** 음식 플레이팅이 예쁘고 맛의 밸런스가 좋아 실패 없는 양식 맛집으로 불립니다.  ### 3. 5테이블 (운양동) * **특징:** 이름처럼 아담하고 프라이빗한 분위기를 자랑하는 예약제 중심의 양식당입니다. 조용하고 차분한 분위기에서 코스 요리나 완성도 높은 이탈리안 요리를 즐길 수 있습니다. * **대표 메뉴:** 파스타, 스테이크, 수제 식전빵 및"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2861,7 +3487,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "com](https://www.diningcode.com/profile.php?rid=2tktLEr57luW)) - **가성비·푸짐한 식사 — 주쉐프(풍무동)**: 파스타와 리조또 종류가 다양하고, 후기에는 양이 넉넉하다는 평이 있어요. 풍무역 가까운 곳을 찾을 때 후보로 괜찮아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=Orv"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2901,7 +3534,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2941,7 +3575,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "추천 이유:** 잡내 없이 담백하고 정갈한 국물 요리를 선호하는 분들께 평이 좋으며, 김포시 모범 음식점 등으로도 잘 알려져 있습니다. * **설반 (통진읍/기타 지역)**   * **특징:** 거대한 왕갈비가 들어간 영양신갈탕, 갈비찜, 갈곱전골 등으로 유명한 곳입니다.   * **추천 이유:** 얼큰하고 진한 국물에 푹 고아진 고기를 든든하게 즐길 수 있어 해장이나 보양식으로 인기가 높습니다.  ### 3. 칼국"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2981,7 +3622,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "께 나오며, 가족 외식에 적합합니다. | | 한상집 | 제육볶음, 보리밥 | 가성비가 좋고, 1인분 양이 많아 점심 식사로 추천됩니다. | | 오미 | 어탕, 솥밥 | 11,000원에 김포금쌀 솥밥이 제공되는 가성비 맛집입니다. | | 황금코다리 김포본점 | 코다리 시래기 조림 | 코다리찜이 주력이며, 셀프바와 후식까지 제공됩니다. |  ### 기타 추천 식당 정보  *   김포공항 국제선 근처"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3022,7 +3670,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "과 단체석이 잘 되어 있어 가족 모임이나 회식으로 좋으며, 깊은 국물의 짬뽕과 1인 주문도 가능한 쟁반짜장 등이 두루 인기가 좋습니다. * **중식당ON (장기동)**   * **특징:** 김포시에서 인증한 모범 맛집 중 하나로, 15년 이상 경력의 셰프가 모든 소스를 직접 만드는 곳입니다.   * **추천 이유:** 깔끔하고 정갈한 요리를 맛볼 수 있어 장기동 주민들에게 평이 좋은 중식당입니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3062,7 +3717,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "iningcode.com/profile.php?rid=5Uh2nVcwRZkR&utm_source=openai)) - **룸 있는 가족 모임 — 차이나몽 김포 (운양동)**     개별 룸과 단체석이 있어 부모님 모시고 가거나 모임 장소 찾을 때 살펴볼 만해요. **전원로 1 메디프라자 5층**입니다. ([diningcode.com](https://www.diningcode.com/profile.ph"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3102,7 +3764,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "꿔바로우**는 24,000원이고, 어향가지는 25,000원입니다. 평일에는 점심 세트도 있어 혼자 방문할 때 고르기 좋아요. [3]  ### 태양 김포통진점 - [태양 김포통진점](https://map.naver.com/p/entry/place/1568256897?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  짬뽕을 고를 때 **해물·매운·순한 맛** 중에서 선택할 수 있"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3144,7 +3813,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "취산 풍무본점 | 고급스러운 코스요리, 룸 완비 | A코스 (1인 48,000원), 깐쇼새우 | 풍무동, 가족 모임 및 상견례에 적합 | | 상해루 | 숙주탕수육 등 독특한 요리, 미니 메뉴 | 숙주탕수육 (25,000원), 옥돔찜 | 걸포동, 평일 미니 메뉴 이용 가능 | | 띠디 | 깊고 진한 국물의 짬뽕, 이색 탕수육 | 짬뽕, 특급 짜장면 | 통진(마송), 웨이팅이 긴 인기 맛집 |  #"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3184,7 +3860,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "점이 장점입니다.[1] *   구래동 육고집은 숙성 삼겹살과 목살을 판매하며, 3시간 무료 주차장이 제공되어 방문이 편리합니다.[3] *   장기동 담구리샤브칼국수는 미나리를 듬뿍 올린 시그니처 코스가 있으며, 칼국수와 죽까지 든든하게 즐길 수 있습니다.[9]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3224,7 +3907,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "카페거리)**: 식신에 양식·레스토랑으로 분류된 곳입니다. 한 후기에서는 화덕피자 완전 정통 이탈리아 스타일이라는 평가가 있었습니다. - **뚝배기이탈리아 김포점 (장기동)**: 피자와 파스타를 함께 먹기 좋은 곳으로, 피자, 문어파스타가 맛있었어요라는 후기가 있습니다. - **팍스타 김포본점 (장기동)**: 샐러드, 파스타, 피자, 볶음밥을 고루 갖춘 곳입니다. 우삼겹오일파스타가 베스트 메뉴라고 소개"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3264,7 +3954,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "료 제공 | 새우 크림 파스타, 스테이크 | | 셀리에 | 와인 곁들이기 좋음, 콜키지 1병 무료 | 리코타와 바질 파스타, 감자 뇨끼 | | 메이에르 | 고급스럽고 세련된 인테리어, 뇨끼/파스타 전문 | 단호박 뇨끼, 해물아라비아따 | | 폴리아 김포 운양점 | 화덕 피자 전문, 가족 모임에 적합 | 안심스테이크, 페퍼로니 피자 | | 이그조틱 김포장기점 | 크리스마스 분위기, 뇨끼 맛집 | 양송"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3304,7 +4001,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -3344,7 +4042,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "얼큰하고 진한 국물에 푹 고아진 고기를 든든하게 즐길 수 있어 해장이나 보양식으로 인기가 높습니다.  ### 3. 칼국수 & 만두전골 * **락원이북만두 (장기동)**   * **특징:** 속이 꽉 찬 이북식 만두로 유명한 만두전골 및 칼국수 전문점입니다.   * **추천 이유:** 깔끔하고 깊은 사골 육수에 빚어낸 손만두가 들어가 자극적이지 않으면서도 속 편한 한식을 즐길 수 있습니다.  ---"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3384,7 +4089,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "=all&searchKrwd=%EB%B8%8C%EB%9E%9C%EB%93%9C&utm_source=openai)) - **보리굴비·한상차림 — 남도의뜰**     장기동에서 보리굴비와 솥밥을 곁들인 한식을 찾을 때 괜찮은 선택이에요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=TakqDVkgSKWl&utm_source=openai))"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3424,7 +4136,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": ":00(브레이크타임 15:00~17:00), 주말 11:00~21:00(브레이크타임 15:30~16:30, 라스트오더 20:00)입니다.  - 담터한정식 (통진읍) — 정갈한 한정식과 김포 금쌀·직접 담근 김치 등을 내세우는 외곽 코스. 경기 김포시 통진읍 서암리 774(031-985-5337), 매일 10:30~21:00(매월 첫째 주 화요일 휴무, 브레이크타임 없음)로 안내되어 있습니다.  ##"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3466,7 +4185,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "1인분 양이 많아 점심 식사로 추천됩니다. | | 오미 | 어탕, 솥밥 | 11,000원에 김포금쌀 솥밥이 제공되는 가성비 맛집입니다. | | 황금코다리 김포본점 | 코다리 시래기 조림 | 코다리찜이 주력이며, 셀프바와 후식까지 제공됩니다. |  ### 기타 추천 식당 정보  *   김포공항 국제선 근처에서는 정테이블에서 제육덮밥이나 차돌된장찌개와 같은 한식 메뉴를 이용할 수 있습니다.[6] *   김포 양촌"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3506,7 +4232,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "있습니다. 쟁반짜장은 1인 주문도 가능한 것으로 소개됩니다. 위치는 양촌읍 향동로 5 2층입니다.  **담백하거나 가성비를 찾을 때** - **중화요리 세심 (장기동)**: 사골 베이스의 담백한 중식으로 가성비가 좋다는 평가가 있습니다. - **도원중식뷔페 김포 구래점**: 다양한 메뉴를 무제한으로 먹을 수 있는 뷔페형 식당입니다.  **이색 메뉴나 코스 요리를 원할 때** - **도원반점**, **라연"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3546,7 +4279,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "와 시설 관리 수준 등을 점검하는 추가 심사를 거쳐 최종 4개 업소가 선정됐다. 믿고 가기 좋은 선택지예요.  **2. 가성비 점심** - **청산면옥**: 김포 북변동의 칡냉면, 바지락칼국수 전문점이에요. 칡 냉면이 가장 인기 있는 메뉴이며, 칼국수나 손 만두도 즐겨 찾는 메뉴입니다. - **위즈피자샵 김포구래점**: 평일 런치 가성비가 좋다는 평이에요. - **콩심**: 김포의 저렴한 국밥집으로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3586,7 +4326,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "김포 맛집 추천해 줘",
+              "text": "=&key=&pageIndex=1&pageUnit=8&searchCnd=all&tourNo=2462&utm_source=openai)) - **민규태 해물칼국수 — 해물칼국수·통오징어파전**     대명항이나 김포함상공원 쪽 나들이와 묶기 좋은 선택이에요. 해물칼국수와 통오징어파전이 대표 메뉴로 소개돼 있어요. ([diningcode.com](https://www.diningcode.com/profile.p"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3626,7 +4373,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "420, 1층 101호)  - 소쇄원간장게장: 간장 베이스 양념 게장을 찾는다면 후보로 넣어볼 만해요. (하성면 금포로1915번길 53)  - 군자대한곱창 걸포북변역점: 한우곱창전골(14,900원, 2인 이상)이나 차돌박이/염통(9,900원, 2인 이상)으로 가볍게 한잔하기 좋아요. (걸포동 335-1)  ## 고기 · 데이트 · 로컬  - 지리산: 한돈 수제돼지갈비와 식사 메뉴를 찾는 코스로 언급돼요. (통진읍"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3666,7 +4420,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "**뚝배기이탈리아 김포점 (장기동)**: 피자와 파스타를 함께 먹기 좋은 곳으로, 피자, 문어파스타가 맛있었어요라는 후기가 있습니다. - **팍스타 김포본점 (장기동)**: 샐러드, 파스타, 피자, 볶음밥을 고루 갖춘 곳입니다. 우삼겹오일파스타가 베스트 메뉴라고 소개되어 있습니다. - **롤링파스타 김포구래점**: 구래역 근처에 있어 가성비 좋은 파스타집으로 자주 언급됩니다. 한 후기는 가성비로는 최고인"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3706,7 +4467,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "바비큐 플래터 * **추천 포인트:** 매장이 넓고 우드톤의 캐주얼한 감성이라 가족 외식이나 단체 모임 장소로 인기가 많습니다.  ### 5. 텍사스로드하우스 (고촌읍 김포현대프리미엄아울렛) * **특징:** 김현아(김포 현대프리미엄아울렛) 쇼핑과 함께 방문하기 좋은 정통 스테이크 전문 패밀리레스토랑입니다. * **대표 메뉴:** 수제 스테이크, 립아이, 식전빵(버터 크림소스와 조합이 훌륭함) * **추천"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3747,7 +4515,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "김포구래점**: 수육전골과 전 중심의 한상 메뉴가 있습니다. 전골은 모래시계로 조리 타이밍을 맞춘다고 합니다.  **간장게장·솥밥** - **소쇄원 간장게장 김포본가**: 다이닝코드 기준 간장게장 ★4.3입니다. - **소시랑**: 솥밥이 대표 메뉴이며 솥밥 ★4.7을 기록했습니다.  **고기구이** - **하누소 현대프리미엄아울렛김포점**: 소고기구이 전문으로 소고기구이 ★4.0입니다.  **뷔페** - **더"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3787,7 +4562,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "다리 시래기 조림 | 코다리찜이 주력이며, 셀프바와 후식까지 제공됩니다. |  ### 기타 추천 식당 정보  *   김포공항 국제선 근처에서는 정테이블에서 제육덮밥이나 차돌된장찌개와 같은 한식 메뉴를 이용할 수 있습니다.[6] *   김포 양촌 지역에는 콩심팥심 김포본점에서 나물보리밥, 팥죽 등 다양한 한식 메뉴를 즐길 수 있습니다.[8] *   김포 롯데몰 인근의 온정은 솥밥 종류가 다양하며, 아"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3829,7 +4611,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "*담백하거나 가성비를 찾을 때** - **중화요리 세심 (장기동)**: 사골 베이스의 담백한 중식으로 가성비가 좋다는 평가가 있습니다. - **도원중식뷔페 김포 구래점**: 다양한 메뉴를 무제한으로 먹을 수 있는 뷔페형 식당입니다.  **이색 메뉴나 코스 요리를 원할 때** - **도원반점**, **라연**, **만리장성** 등은 다이닝코드에서 높은 평점으로 확인되는 식당입니다. 다만 평점 기준 정보만 있어 메뉴"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3871,7 +4660,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "니다.   * **추천 이유:** 다양한 중식 요리를 부담 없는 가격으로 코스처럼 즐길 수 있어 가족 외식이나 모임 장소로 추천합니다. * **대동관 (월곶면)**   * **특징:** 강화도 방향 김포대로 라인에 위치해 있어 드라이브 코스로 들르기 좋은 중식당입니다.   * **추천 이유:** 진하고 얼큰한 국물의 짬뽕과 기본에 충실한 짜장면 등 기본기가 탄탄해 오며 가며 들르기 좋습니다.  -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3911,7 +4707,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "육 | 짬뽕, 특급 짜장면 | 통진(마송), 웨이팅이 긴 인기 맛집 |  ### 기타 추천 맛집 정보  *   김포공항 근처에서는 롯데몰 내 'Chai797Plus'에서 진하고 얼큰한 고기짬뽕이나 유니짜장을 즐길 수 있습니다.[10] *   김포공항 근처의 '도일처'는 굴탕면이 시그니처이며, 룸이 있는 공간에서 단체 식사가 가능합니다.[6] *   김포 사우동의 '신간짬뽕'은 간짬뽕이 추천되며, 공기밥이 무료로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3951,7 +4754,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 맛집 추천해 줘",
+              "text": ":** 정통 이탈리안 요리를 선보이는 곳으로, 파스타와 피자 등 완성도 높은 양식을 분위기 있게 즐길 수 있어 데이트 코스로 좋습니다. * **프롬하와이 (라베니체)**   * **특징:** 김포 장기동 라베니체 수로변에 위치해 있어 이국적인 하와이안 분위기를 느낄 수 있는 곳입니다. 빅아일랜드 같은 푸짐한 플래터 메뉴가 유명합니다.  ### 4. 뷰와 베이커리가 좋은 대형 카페 (핫플) * **아보"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3991,7 +4801,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "인 이상)이나 차돌박이/염통(9,900원, 2인 이상)으로 가볍게 한잔하기 좋아요. (걸포동 335-1)  ## 고기 · 데이트 · 로컬  - 지리산: 한돈 수제돼지갈비와 식사 메뉴를 찾는 코스로 언급돼요. (통진읍 조강로56번길 86)  - 이그조틱 김포장기점: 장기동 쪽 파스타·리조또·피자 중심의 양식 분위기로 데이트 코스에 어울려요. (김포한강1로97번길 16)  ## 한눈에 비교  구분 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4031,7 +4848,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 맛집 추천해 줘",
+              "text": "y%3Dpai)  **10달러 스테이크**가 메뉴에 올라와 있어, 스테이크를 비교적 부담 없이 맛보고 싶을 때 살펴볼 만해요. [5]  ### 아웃백스테이크하우스 김포점 - [아웃백스테이크하우스 김포점](https://map.naver.com/p/entry/place/36369466?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  스테이크와 함께 **투움바 파스타**를 곁들일 수 있어요"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4072,7 +4896,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "김포본점 (장기동)**: 샐러드, 파스타, 피자, 볶음밥을 고루 갖춘 곳입니다. 우삼겹오일파스타가 베스트 메뉴라고 소개되어 있습니다. - **롤링파스타 김포구래점**: 구래역 근처에 있어 가성비 좋은 파스타집으로 자주 언급됩니다. 한 후기는 가성비로는 최고인 것 같다고 평가했습니다.  **스테이크·패밀리 레스토랑** - **메이쓰리**: 스테이크와 통창 뷰로 완성하는 캐주얼 다이닝으로, 안심·채끝 스테이크와"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4113,7 +4944,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "조리 타이밍을 맞춘다고 합니다.  **간장게장·솥밥** - **소쇄원 간장게장 김포본가**: 다이닝코드 기준 간장게장 ★4.3입니다. - **소시랑**: 솥밥이 대표 메뉴이며 솥밥 ★4.7을 기록했습니다.  **고기구이** - **하누소 현대프리미엄아울렛김포점**: 소고기구이 전문으로 소고기구이 ★4.0입니다.  **뷔페** - **더밥 한식뷔페 구래동점**: 가성비가 좋고 선택지가 다양한 편입"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4153,7 +4991,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "*장릉산정식**은 20,000원이고, **녹두닭한마리**는 16,000원입니다. 탕수육 대신 옹심이탕수육을 고를 수도 있어요. [6]  ### 해물솥밥모랑 김포걸포점 - [해물솥밥모랑 김포걸포점](https://map.naver.com/p/entry/place/2092717006?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **해물솥밥**은 15,000원이고, **게딱지장솥밥**"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4194,7 +5039,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "김포공항 국제선 근처에서는 정테이블에서 제육덮밥이나 차돌된장찌개와 같은 한식 메뉴를 이용할 수 있습니다.[6] *   김포 양촌 지역에는 콩심팥심 김포본점에서 나물보리밥, 팥죽 등 다양한 한식 메뉴를 즐길 수 있습니다.[8] *   김포 롯데몰 인근의 온정은 솥밥 종류가 다양하며, 아기의자가 구비되어 있어 가족 단위 방문에 용이합니다.[2] [9]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4234,7 +5086,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "**도원중식뷔페 김포 구래점**: 다양한 메뉴를 무제한으로 먹을 수 있는 뷔페형 식당입니다.  **이색 메뉴나 코스 요리를 원할 때** - **도원반점**, **라연**, **만리장성** 등은 다이닝코드에서 높은 평점으로 확인되는 식당입니다. 다만 평점 기준 정보만 있어 메뉴 구성은 따로 확인이 필요합니다.  **쇼핑 나들이 중이라면** - **청담반점 현대프리미엄아울렛 김포점**: 현대프리미엄아울"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4276,7 +5135,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "제해물짬뽕**은 14,000원이고, 굴탕면은 13,000원입니다. 겨울 코스는 2인 이상 주문할 수 있고 19,000원이에요. [6]  ### 진짬뽕 김포직영점 - [진짬뽕 김포직영점](https://map.naver.com/p/entry/place/1751140233?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **수제짬뽕순두부**는 13,000원이고, 꼬막짬뽕은 14,0"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4316,7 +5182,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "항 근처에서는 롯데몰 내 'Chai797Plus'에서 진하고 얼큰한 고기짬뽕이나 유니짜장을 즐길 수 있습니다.[10] *   김포공항 근처의 '도일처'는 굴탕면이 시그니처이며, 룸이 있는 공간에서 단체 식사가 가능합니다.[6] *   김포 사우동의 '신간짬뽕'은 간짬뽕이 추천되며, 공기밥이 무료로 제공되는 것이 특징입니다.[9]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4356,7 +5229,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "인기 있는 메뉴이며, 칼국수나 손 만두도 즐겨 찾는 메뉴입니다. - **위즈피자샵 김포구래점**: 평일 런치 가성비가 좋다는 평이에요. - **콩심**: 김포의 저렴한 국밥집으로 소개되고 있어요. 기본 콩나물국밥 1인분 6,000원으로 가격이 매우 저렴한 곳이다. - **포아이니**: 쌀국수 전문점으로, 저렴한 가격으로 쌀국수를 맛볼 수 있어서 점심때 즐겨찾는 곳이다.  **3. 가족 외식·저녁"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4396,7 +5276,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 맛집 추천해 줘",
+              "text": "기를 느낄 수 있는 곳입니다. 빅아일랜드 같은 푸짐한 플래터 메뉴가 유명합니다.  ### 4. 뷰와 베이커리가 좋은 대형 카페 (핫플) * **아보고가**   * **특징:** 피라미드를 연상시키는 독특하고 웅장한 건축 외관으로 유명한 하성면의 베이커리 카페입니다. 맛있는 빵과 크림라떼류를 즐기며 멋진 인생샷을 남기기 좋습니다. * **포지티브 스페이스 566**   * **특징:** 세계 최대 규"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4437,7 +5324,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "*: 다이닝코드 기준 간장게장 ★4.3입니다. - **소시랑**: 솥밥이 대표 메뉴이며 솥밥 ★4.7을 기록했습니다.  **고기구이** - **하누소 현대프리미엄아울렛김포점**: 소고기구이 전문으로 소고기구이 ★4.0입니다.  **뷔페** - **더밥 한식뷔페 구래동점**: 가성비가 좋고 선택지가 다양한 편입니다. - **한들한식부페**: 다이닝코드에서 한식뷔페 ★5.0으로 표시됩니다.  **가볍게 식사하기 좋은 곳**"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4478,7 +5372,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "0원이고, **게딱지장솥밥**은 12,000원입니다. 굴솥밥과 굴국밥은 계절 메뉴로 안내돼 있어요. [7]  ### 그 외 추천 한식뷔페 - [고촌한식부페](https://map.naver.com/p/entry/place/20014246?entry=pai&placePath=%2Fhome%3Fentry%3Dpai) - [참미 한식뷔페](https://map.naver.com/p/entry/place/15"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4518,7 +5419,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "포 구래점**: 다양한 메뉴를 무제한으로 먹을 수 있는 뷔페형 식당입니다.  **이색 메뉴나 코스 요리를 원할 때** - **도원반점**, **라연**, **만리장성** 등은 다이닝코드에서 높은 평점으로 확인되는 식당입니다. 다만 평점 기준 정보만 있어 메뉴 구성은 따로 확인이 필요합니다.  **쇼핑 나들이 중이라면** - **청담반점 현대프리미엄아울렛 김포점**: 현대프리미엄아울렛 2층에 있어"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4559,7 +5467,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "에요. - **콩심**: 김포의 저렴한 국밥집으로 소개되고 있어요. 기본 콩나물국밥 1인분 6,000원으로 가격이 매우 저렴한 곳이다. - **포아이니**: 쌀국수 전문점으로, 저렴한 가격으로 쌀국수를 맛볼 수 있어서 점심때 즐겨찾는 곳이다.  **3. 가족 외식·저녁 식사** - **박만배아리랑보쌈 김포통진점**: 가족 외식이나 아이 동반 식사에 어울려요. 보쌈 반반과 점심정식이 인기예요. - *"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4600,7 +5515,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -4640,7 +5556,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "김포 맛집 추천해 줘",
+              "text": "시래기코다리찜, 코다리강정 | 월 휴무, 주차 가능  장어·꼼장어 | 대머리장어 | 민물장어, 볏짚꼼장어 | 화 휴무, 무료주차  해산물 | 아구어 구래점 | 순살아구찜, 해물칼국수 | 맵기 조절, 건물 내 주차  양식·데이트 | 이그조틱 김포장기점 | 크림파스타, 리조또, 피자 | 장기동 상권  더 자세한 목록은 김포맛집 목록이나 김포 맛집 베스트 10, 방송·지역 동선 정리는 경기도 김포 맛집 추천"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4680,7 +5603,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 맛집 추천해 줘",
+              "text": "*커플 A세트**는 67,000원입니다. 둘이서 식사한다면 커플 세트 대신 런치 세트를 고르는 편이 예산을 아끼는 방법이에요. [7]  ### 인생화로 - [인생화로](https://map.naver.com/p/entry/place/1322627335?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **숙성 삼겹살**과 목살을 고를 수 있고, 한우등심도 있어요. 고기"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4721,7 +5651,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "레스토랑** - **메이쓰리**: 스테이크와 통창 뷰로 완성하는 캐주얼 다이닝으로, 안심·채끝 스테이크와 봉골레 파스타 등을 냅니다. - **라라코스트 김포구래점**: 이탈리안 요리를 중심으로 한 패밀리 레스토랑입니다. 파스타, 스테이크, 피자, 필라프를 갖추고 있으며 메뉴가 다양하고 매장이 넓고 깔끔하다는 후기가 있습니다.  **브런치·분위기 좋은 곳** - **뱀부포레스트 (하성면)**: 대나무숲과 한강"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4761,7 +5698,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "기록했습니다.  **고기구이** - **하누소 현대프리미엄아울렛김포점**: 소고기구이 전문으로 소고기구이 ★4.0입니다.  **뷔페** - **더밥 한식뷔페 구래동점**: 가성비가 좋고 선택지가 다양한 편입니다. - **한들한식부페**: 다이닝코드에서 한식뷔페 ★5.0으로 표시됩니다.  **가볍게 식사하기 좋은 곳** - **오달통분식**: 현지인들이 많이 찾는 분식집으로 소개됩니다. - **가천린포크구이**:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4801,7 +5745,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": ".naver.com/p/entry/place/20014246?entry=pai&placePath=%2Fhome%3Fentry%3Dpai) - [참미 한식뷔페](https://map.naver.com/p/entry/place/1518681027?entry=pai&placePath=%2Fhome%3Fentry%3Dpai) - [그옛날그맛집](https://map.naver.com/p/entry/place/3"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4841,7 +5792,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "다양한 메뉴를 무제한으로 먹을 수 있는 뷔페형 식당입니다.  **이색 메뉴나 코스 요리를 원할 때** - **도원반점**, **라연**, **만리장성** 등은 다이닝코드에서 높은 평점으로 확인되는 식당입니다. 다만 평점 기준 정보만 있어 메뉴 구성은 따로 확인이 필요합니다.  **쇼핑 나들이 중이라면** - **청담반점 현대프리미엄아울렛 김포점**: 현대프리미엄아울렛 2층에 있어 쇼핑 동선에서 세"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4881,7 +5839,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "포아이니**: 쌀국수 전문점으로, 저렴한 가격으로 쌀국수를 맛볼 수 있어서 점심때 즐겨찾는 곳이다.  **3. 가족 외식·저녁 식사** - **박만배아리랑보쌈 김포통진점**: 가족 외식이나 아이 동반 식사에 어울려요. 보쌈 반반과 점심정식이 인기예요. - **더그릴육선 김포구래점**: 저녁에 소고기를 구워 먹기 좋고 냉면도 함께 먹을 수 있어요. - **장릉골 토속음식**: 한식 코스요리 식당이에요. 영업시간은 10"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4922,7 +5887,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "김포 맛집 추천해 줘",
+              "text": "대 규모 수준으로 기네스에 오른 초대형 카페입니다. 엄청난 스케일의 인테리어와 다양한 베이커리, 식사 메뉴를 동시에 즐길 수 있습니다. * **수산공원 / 글린공원**   * **특징:** 대형 실내 미디어아트나 실내 자연 친화적 컨셉(식물원 느낌)으로 꾸며져 있어 가족 단위 방문객이나 아이와 함께 가기 좋은 김포 대표 카페들입니다.  ---  방문하시려는 목적(가족 외식, 데이트, 드라이브 등)이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4962,7 +5934,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 맛집 추천해 줘",
+              "text": ")  **숙성 삼겹살**과 목살을 고를 수 있고, 한우등심도 있어요. 고기 구이에 곁들일 메뉴로는 통삼겹살이 소개돼 있습니다. [8]  ### 자투라 - [자투라](https://map.naver.com/p/entry/place/2083189038?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **밤 티라미슈라떼**와 흑임자라떼가 있어요. 식사 후에는 삼색 떡 플레"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5002,7 +5981,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "고기구이 전문으로 소고기구이 ★4.0입니다.  **뷔페** - **더밥 한식뷔페 구래동점**: 가성비가 좋고 선택지가 다양한 편입니다. - **한들한식부페**: 다이닝코드에서 한식뷔페 ★5.0으로 표시됩니다.  **가볍게 식사하기 좋은 곳** - **오달통분식**: 현지인들이 많이 찾는 분식집으로 소개됩니다. - **가천린포크구이**: 한옥에서 고기를 구워 먹을 수 있고 모임 장소로 괜찮다는 평이 있습"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5042,7 +6028,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "aver.com/p/entry/place/1518681027?entry=pai&placePath=%2Fhome%3Fentry%3Dpai) - [그옛날그맛집](https://map.naver.com/p/entry/place/32087365?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **고촌한식부페**는 1인 8,500원, **참미 한식뷔페**는 대인 9,000원과 소인"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5082,7 +6075,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 중식 맛집 추천해 줘",
+              "text": "서 높은 평점으로 확인되는 식당입니다. 다만 평점 기준 정보만 있어 메뉴 구성은 따로 확인이 필요합니다.  **쇼핑 나들이 중이라면** - **청담반점 현대프리미엄아울렛 김포점**: 현대프리미엄아울렛 2층에 있어 쇼핑 동선에서 세트 메뉴로 식사하기 편합니다.  취향을 알려주시면 더 좁혀 드릴 수 있습니다. 예를 들어 \"얼큰한 짬뽕\", \"가족 모임\", \"혼밥\", \"데이트\" 중 어떤 상황인지 말씀해 주세요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5122,7 +6122,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "외식·저녁 식사** - **박만배아리랑보쌈 김포통진점**: 가족 외식이나 아이 동반 식사에 어울려요. 보쌈 반반과 점심정식이 인기예요. - **더그릴육선 김포구래점**: 저녁에 소고기를 구워 먹기 좋고 냉면도 함께 먹을 수 있어요. - **장릉골 토속음식**: 한식 코스요리 식당이에요. 영업시간은 10:00~21:30(라스트오더 20:30)이고, 연중무휴예요.  **4. 데이트** - **메이쓰리**: 코스요리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5162,7 +6169,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -5202,7 +6210,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "김포 맛집 추천해 줘",
+              "text": "3Dpai)  **밤 티라미슈라떼**와 흑임자라떼가 있어요. 식사 후에는 삼색 떡 플레이트를 곁들여 디저트를 즐기기 좋습니다. [9]  ### 언캐니 - [언캐니](https://map.naver.com/p/entry/place/2050077548?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **오믈렛 플래터와 커피 또는 탄산음료**를 묶은 메뉴가 있어 브런치로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5242,7 +6257,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 한식 맛집 추천해 줘",
+              "text": "한식뷔페 ★5.0으로 표시됩니다.  **가볍게 식사하기 좋은 곳** - **오달통분식**: 현지인들이 많이 찾는 분식집으로 소개됩니다. - **가천린포크구이**: 한옥에서 고기를 구워 먹을 수 있고 모임 장소로 괜찮다는 평이 있습니다.  **참고:** 위 정보는 식신과 다이닝코드 등 여러 사이트의 검색 시점 데이터입니다. 특히 평점은 리뷰 수에 따라 크게 달라질 수 있습니다. 가족 모임이면 주차와 좌석을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5282,7 +6304,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 양식 맛집 추천해 줘",
+              "text": "**피자 위주로 가볍게** - **위즈피자샵 김포구래점**: 가족 점심이나 가벼운 피자 런치에 적합하다는 평이 많습니다. - **라라코스트, 빽보이피자 (구래동)**: 구래동 일대에 피자 맛집이 몰려 있어 여러 곳을 비교해 보기 좋습니다.  **데이트나 특별한 날이라면** - 분위기를 중시한다면 **폴리아**나 **메이쓰리**를 먼저 보세요. 가족 외식이면 **라라코스트**나 **팍스타**가 무난합"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -5323,7 +6352,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "는 생선구이를 먹을 수 있어요.  **5. 특색 있는 메뉴** - **뱀부와고등어**: 화덕·숯불 생선구이와 정갈한 한상이 특징이에요. - **신대박집**: 솥뚜껑 닭볶음탕 맛집으로 소개되고 있어요. - **회춘원**: 흑염소탕 중심의 보양식이고, 포장도 인기예요. - **진미식당**: 꽃게장이 유명한 곳으로 소개되고 있어요(김포 지점 여부는 확인이 필요해요).  **방문 팁** - 상황에 맞게 고"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -5367,7 +6403,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "김포 맛집 추천해 줘",
+              "text": "**뱀부와고등어**: 화덕·숯불 생선구이와 정갈한 한상이 특징이에요. - **신대박집**: 솥뚜껑 닭볶음탕 맛집으로 소개되고 있어요. - **회춘원**: 흑염소탕 중심의 보양식이고, 포장도 인기예요. - **진미식당**: 꽃게장이 유명한 곳으로 소개되고 있어요(김포 지점 여부는 확인이 필요해요).  **방문 팁** - 상황에 맞게 고르려면 가족 외식은 박만배아리랑보쌈이나 뱀부포레스트, 데이트는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5407,7 +6450,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",

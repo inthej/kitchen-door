@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-seongbuk",
   "region_name_ko": "성북구",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 44,
@@ -35,7 +35,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "성북 맛집 추천해 줘",
+              "text": "성북구 기준으로, **동네와 메뉴를 나눠서** 골라봤어.  - **성북동집** — 따뜻한 국물 생각날 때. 손칼국수와 고기·김치만두가 대표 메뉴고, 칼국수와 만두를 같이 먹는 **칼만두**도 있어. 재료가 떨어지면 일찍 마감할 수 있어. 성북로24길 4, 월요일 휴무로 안내돼 있어. ([financialpost.co.kr]"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "성북 맛집 추천해 줘",
+              "text": "성북구에서는 쌍다리돼지불백 본점(돼지불백 13,000원), 성북동집(칼국수 12,000원), 금왕돈까스 본점(등심돈까스 13,000원) 처럼 오래된 한식·분식·경양식 노포를 중심으로 고르기 좋습니다.  ## 한식·불백·보리밥  - 쌍다리돼지불백 본점: 연탄불 향이 살아 있는 돼지불백과 쌈 채소, 낙지볶음으로 유명한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -80,7 +92,8 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -123,7 +136,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "성북 맛집 추천해 줘",
+              "text": "이태준 가옥을 그대로 사용하는 전통 한옥 카페 겸 찻집입니다. 고즈넉한 정취 속에서 맛보는 진한 단호박 빙수와 대추차가 유명합니다. *   **쌍다리돼지불백**     *   **대표 메뉴:** 돼지불백     *   **특징:** 오랜 역사 노포로, 연탄 불향이 은은하게 배어 있는 돼지불백을 백반 한 상으로 든든하게 즐길 수 있는 기사식당 겸 맛집입니다. *   **국시집**     *   **대표 메"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "성북 맛집 추천해 줘",
+              "text": "기와 함께 파스타, 뇨끼 등의 메뉴를 제공하고, 성북동 문화식당도 연말 모임이나 데이트에 적합합니다.[1] [3] *   한식 및 고기 요리: 쌍다리돼지불백은 돼지불백을 전문으로 하며, 성북동 국시집은 1960년대부터 자리 잡은 노포로 국수와 수육 등을 맛볼 수 있습니다.[2] [7] *   가족 외식 및 든든한 식사: 성북구청 근처의 한우설렁탕 식당은 룸이 마련되어 있어 가족 외식에 좋으며, 갈비탕 등"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -168,7 +193,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "성북 맛집 추천해 줘",
+              "text": "고, 성북동 문화식당도 연말 모임이나 데이트에 적합합니다.[1] [3] *   한식 및 고기 요리: 쌍다리돼지불백은 돼지불백을 전문으로 하며, 성북동 국시집은 1960년대부터 자리 잡은 노포로 국수와 수육 등을 맛볼 수 있습니다.[2] [7] *   가족 외식 및 든든한 식사: 성북구청 근처의 한우설렁탕 식당은 룸이 마련되어 있어 가족 외식에 좋으며, 갈비탕 등이 인기 메뉴입니다.[4] *   가성비 및"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -211,7 +243,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "**육골목 돌곶이점**: 석관동에 있으며, 한돈 삼겹살을 합리적인 가격에 먹을 수 있다고 소개되어 있습니다.  **한식·든든한 식사** - **선동보리밥**: 보리밥, 영양솥밥, 낙지볶음, 감자전 등 다양한 한식 메뉴를 제공합니다. - **춘향골남원추어탕 성북구청점**: 보양식이 필요할 때 찾기 좋다는 평가가 있습니다. - **삼청각**: 성북구의 한정식 식당으로 소개되어 있습니다.  **성북동 분위"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "성북 맛집 추천해 줘",
+              "text": "사식당 스타일 맛집입니다. 평점 4.0(1,413명), 주소는 서울특별시 성북구 성북로23길 4이며 주차 공간이 비교적 넉넉한 편입니다.  - 선동보리밥: 제철 나물과 비벼 먹는 보리밥(12,000원)과 감자전·파전 등 집밥 느낌의 한 끼를 찾는 분들께 잘 맞습니다. 평점 3.9(405명), 주소는 서울특별시 성북구 성북동 성북로 134-4입니다.  ## 칼국수·국수  - 성북동집: 진하고 개운한 육"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -256,7 +300,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "할 때 찾기 좋다는 평가가 있습니다. - **삼청각**: 성북구의 한정식 식당으로 소개되어 있습니다.  **성북동 분위기·전통 찻집** - **수연산방**: 성북동 고택을 개조한 전통찻집입니다. 상허 이태준이 1933년부터 1946년까지 머물며 집필한 곳이라는 점이 알려져 있습니다. - **봉 파레트**: 성북동 한옥을 리모델링한 곳으로, 1층은 오픈 키친이고 2층은 다락방 분위기입니다. 길상사와"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "성북 맛집 추천해 줘",
+              "text": "소하고 진한 닭백숙 위에 쫄깃한 누룽지 죽이 통째로 올라와 몸보신용으로 완벽합니다. 부모님을 모시고 가기에도 좋은 대표 명소입니다. *   **수연산방**     *   **대표 메뉴:** 단호박 빙수, 전통 차     *   **특징:** 작가 상허 이태준 가옥을 그대로 사용하는 전통 한옥 카페 겸 찻집입니다. 고즈넉한 정취 속에서 맛보는 진한 단호박 빙수와 대추차가 유명합니다. *   **쌍다리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -301,7 +357,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "다. - **잭아저씨족발보쌈 본점**: 성신여대 근처에서 족발과 보쌈을 무한리필로 먹을 수 있습니다.  **분위기 있는 식사·브런치** - **빌라드코스테스**: 월곡역 인근에 있으며, 빠에야와 트러플 뇨끼가 유명하고 반려견 동반이 가능합니다. - **포도집**: 브런치 감성과 차분한 대화에 맞는 곳으로 소개되어 있습니다.  원하시는 상황(데이트, 가족 모임, 혼밥, 예산 등)이나 음식 종류를 알려주시면"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "성북 맛집 추천해 줘",
+              "text": "자냐와 파스타를 즐길 수 있는 **셰프전쟁 벤베누토**, 양갈비와 소고기 메뉴가 있는 **양슐랭 성신여대점**, 빠에야와 파스타를 선보이는 **빌라드코스테스**를 추천해요. [1, 2, 3]  ### 셰프전쟁 벤베누토 - [셰프전쟁 벤베누토](https://map.naver.com/p/entry/place/1792268055?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -343,7 +411,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "수 있는 곳을 정리했습니다. 영업시간과 메뉴는 바뀔 수 있으니 방문 전에 지도 앱에서 확인하세요.  **가족 외식·주차가 편할 때** - **매드포갈릭 현대미아점**: 현대백화점 미아점 9층 식당가에 있으며 스테이크와 파스타를 즐길 수 있습니다. 주차 편의성이 좋다는 평가가 있습니다.  **단체 모임·회식** - **회식의달인 종암점**: 대규모 모임이나 무한리필을 찾는다면 고려할 만합니다. - **제주고깃집"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -383,7 +458,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "성북 맛집 추천해 줘",
+              "text": "역입니다.   지역별/동별로 대표적인 성북 맛집들을 추천해 드릴게요!  ---  ### 1. 성북동 (고즈넉한 분위기, 전통 맛집) *   **성북동누룽지백숙**     *   **대표 메뉴:** 누룽지백숙, 막국수     *   **특징:** 고소하고 진한 닭백숙 위에 쫄깃한 누룽지 죽이 통째로 올라와 몸보신용으로 완벽합니다. 부모님을 모시고 가기에도 좋은 대표 명소입니다. *   **수연산방**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -423,7 +505,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "성북 맛집 추천해 줘",
+              "text": "성북구에서는 쌍다리돼지불백 본점(돼지불백 13,000원), 성북동집(칼국수 12,000원), 금왕돈까스 본점(등심돈까스 13,000원) 처럼 오래된 한식·분식·경양식 노포를 중심으로 고르기 좋습니다.  ## 한식·불백·보리밥  - 쌍다리돼지불백 본점: 연탄불 향이 살아 있는 돼지불"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -465,7 +554,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "성북 맛집 추천해 줘",
+              "text": "성북구에서는 라자냐와 파스타를 즐길 수 있는 **셰프전쟁 벤베누토**, 양갈비와 소고기 메뉴가 있는 **양슐랭 성신여대점**, 빠에야와 파스타를 선보이는 **빌라드코스테스**를 추천해요. [1, 2, 3]  ### 셰프전쟁 벤베누토 - [셰프전쟁 벤베누토](https://map.naver.com/p/entry/pl"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -505,7 +601,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "성북 맛집 추천해 줘",
+              "text": "천 유형별 안내 성북 지역의 맛집들은 방문 목적에 따라 다음과 같이 구분하여 고려해 볼 수 있습니다.  *   분위기 좋은 데이트/모임 장소: 운치(Wnch)는 성북천 옆에 위치하며 예쁜 분위기와 함께 파스타, 뇨끼 등의 메뉴를 제공하고, 성북동 문화식당도 연말 모임이나 데이트에 적합합니다.[1] [3] *   한식 및 고기 요리: 쌍다리돼지불백은 돼지불백을 전문으로 하며, 성북동 국시집은 1960년대부터"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -545,7 +648,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "점 미아점 9층 식당가에 있으며 스테이크와 파스타를 즐길 수 있습니다. 주차 편의성이 좋다는 평가가 있습니다.  **단체 모임·회식** - **회식의달인 종암점**: 대규모 모임이나 무한리필을 찾는다면 고려할 만합니다. - **제주고깃집 성북구청점**: 회식이나 단체 자리를 우선으로 한다면 후보가 됩니다.  **고기·구이** - **방목**: 한성대학교 인근의 고기 맛집으로, 대학가답게 저렴한 가격에 푸짐한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -585,7 +695,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "성북 맛집 추천해 줘",
+              "text": "성북구에서는 라자냐와 파스타를 즐길 수 있는 **셰프전쟁 벤베누토**, 양갈비와 소고기 메뉴가 있는 **양슐랭 성신여대점**, 빠에야와 파스타를 선보이는 **빌라드코스테스**를 추천해요. [1, 2, 3]  ### 셰프전쟁 벤베누토 - [셰프전쟁 벤베누토](https://map.naver.com/p/entry/place/1792268055?entry=pai&placeP"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -625,7 +742,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "성북 맛집 추천해 줘",
+              "text": "*   분위기 좋은 데이트/모임 장소: 운치(Wnch)는 성북천 옆에 위치하며 예쁜 분위기와 함께 파스타, 뇨끼 등의 메뉴를 제공하고, 성북동 문화식당도 연말 모임이나 데이트에 적합합니다.[1] [3] *   한식 및 고기 요리: 쌍다리돼지불백은 돼지불백을 전문으로 하며, 성북동 국시집은 1960년대부터 자리 잡은 노포로 국수와 수육 등을 맛볼 수 있습니다.[2] [7] *   가족 외식 및 든든한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -667,7 +791,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "좋다는 평가가 있습니다.  **단체 모임·회식** - **회식의달인 종암점**: 대규모 모임이나 무한리필을 찾는다면 고려할 만합니다. - **제주고깃집 성북구청점**: 회식이나 단체 자리를 우선으로 한다면 후보가 됩니다.  **고기·구이** - **방목**: 한성대학교 인근의 고기 맛집으로, 대학가답게 저렴한 가격에 푸짐한 식사를 할 수 있습니다. 대표 메뉴는 목살입니다. - **강경불고기 성북월곡점**: 초"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -707,7 +838,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "성북 맛집 추천해 줘",
+              "text": "ps://m.menupan.com/restaurant/onepage.asp?acode=J103961&utm_source=openai)) - **한원** — 한성대입구역 근처 중식. 짜장·쟁반짜장 같은 식사 메뉴에 **수제 군만두**를 곁들이기 좋아 보여. 성북로5길 12, 브레이크타임과 수요일 휴무로 안내돼 있어. ([diningcode.com](https://www.diningcode.com/"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -749,7 +887,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "찾는다면 고려할 만합니다. - **제주고깃집 성북구청점**: 회식이나 단체 자리를 우선으로 한다면 후보가 됩니다.  **고기·구이** - **방목**: 한성대학교 인근의 고기 맛집으로, 대학가답게 저렴한 가격에 푸짐한 식사를 할 수 있습니다. 대표 메뉴는 목살입니다. - **강경불고기 성북월곡점**: 초벌 불고기와 다양한 쌈채소가 특징입니다. - **육골목 돌곶이점**: 석관동에 있으며, 한돈"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -791,7 +936,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "성북 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=kEAcVDcgEOx4&utm_source=openai)) - **성원식당** — 정릉역 근처에서 푸짐한 집밥 스타일 한 끼. **쌈밥정식**이나 제육덮밥을 찾을 때 후보로 좋아. 아리랑로19길 15, 일요일 휴무로 안내돼 있어. ([diningcode.com](https://www.diningcode.com/profile"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -831,7 +983,8 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -871,7 +1024,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "- **방목**: 한성대학교 인근의 고기 맛집으로, 대학가답게 저렴한 가격에 푸짐한 식사를 할 수 있습니다. 대표 메뉴는 목살입니다. - **강경불고기 성북월곡점**: 초벌 불고기와 다양한 쌈채소가 특징입니다. - **육골목 돌곶이점**: 석관동에 있으며, 한돈 삼겹살을 합리적인 가격에 먹을 수 있다고 소개되어 있습니다.  **한식·든든한 식사** - **선동보리밥**: 보리밥, 영양솥밥, 낙지볶음, 감자전"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -913,7 +1073,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "성북 맛집 추천해 줘",
+              "text": "러지는 전통 안동국수 전문점으로, 깔끔하고 깊은 맛을 냅니다.  ---  ### 2. 성신여대·돈암동 (노포와 트렌디한 골목 맛집) *   **태조감자국**     *   **대표 메뉴:** 감자국(감자탕)     *   **특징:** 1958년부터 영업해 온 3대 전통의 감자탕 명가입니다. 진하고 깊은 국물 맛에 세대를 불문하고 많은 사랑을 받는 곳입니다. *   **공푸 (중식)**     *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -953,7 +1120,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "성북 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=nyZS23vBFEg4&utm_source=openai)) - **불타는돼지** — 정릉에서 저녁에 고기 먹고 싶을 때. 오겹살을 연탄불에 구워 먹는 동네 고깃집 분위기고, 저녁엔 웨이팅이 있을 수 있어. 아리랑로 120-4. ([diningcode.com](https://www.diningcode.com/profile.ph"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -995,7 +1169,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "성북 맛집 추천해 줘",
+              "text": ")와 만두·수육으로 꼽히는 곳입니다. 평점 4.1(658명), 주소는 서울특별시 성북구 성북로24길 4이며 대기 줄이 생길 수 있습니다.  - 밀양손칼국수: 손칼국수(10,000원)와 수육·전 조합이 좋은 동선동 인근 맛집입니다. 평점 4.3(278명), 주소는 서울특별시 성북구 동선동3가 139입니다.  - 성북동칼국수: 성북로 라인에서 깔끔한 칼국수와 만두·전골류를 즐기기 편한 곳으로 평점 4.2("
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1037,7 +1218,8 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1077,7 +1259,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "푸짐한 식사를 할 수 있습니다. 대표 메뉴는 목살입니다. - **강경불고기 성북월곡점**: 초벌 불고기와 다양한 쌈채소가 특징입니다. - **육골목 돌곶이점**: 석관동에 있으며, 한돈 삼겹살을 합리적인 가격에 먹을 수 있다고 소개되어 있습니다.  **한식·든든한 식사** - **선동보리밥**: 보리밥, 영양솥밥, 낙지볶음, 감자전 등 다양한 한식 메뉴를 제공합니다. - **춘향골남원추어탕 성북구청점**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1117,7 +1306,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "성북 맛집 추천해 줘",
+              "text": ":** 1958년부터 영업해 온 3대 전통의 감자탕 명가입니다. 진하고 깊은 국물 맛에 세대를 불문하고 많은 사랑을 받는 곳입니다. *   **공푸 (중식)**     *   **대표 메뉴:** 차돌짬뽕, 유린기, 탕수육     *   **특징:** 진하고 칼칼한 국물의 차돌짬뽕과 바삭한 튀김옷의 유린기가 유명한 중식당입니다. 방송에도 자주 소개된 인기 맛집입니다. *   **제제집 / 온달왕돈"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1159,7 +1355,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "성북 맛집 추천해 줘",
+              "text": "0,000원)와 수육·전 조합이 좋은 동선동 인근 맛집입니다. 평점 4.3(278명), 주소는 서울특별시 성북구 동선동3가 139입니다.  - 성북동칼국수: 성북로 라인에서 깔끔한 칼국수와 만두·전골류를 즐기기 편한 곳으로 평점 4.2(87명), 주소는 서울특별시 성북구 성북동 성북로 5-7입니다.  ## 돈까스·경양식  - 금왕돈까스 본점: 돈까스·치킨까스·함박스테이크를 한 번에 맛보는 금왕정식(16"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1201,7 +1404,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "성북 맛집 추천해 줘",
+              "text": "마늘 양념구이**는 160g에 26,000원입니다. 점심에는 한우 육회비빔밥이 12,000원이라 가볍게 한 끼 먹기 좋아요. [5]  ### 레토 - [레토](https://map.naver.com/p/entry/place/2011764988?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **구름 새우 로제 파스타**는 18,000원, 수비드 연어 레몬 크림 파"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1243,7 +1453,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "성북 맛집 추천해 줘",
+              "text": "성북구청 근처의 한우설렁탕 식당은 룸이 마련되어 있어 가족 외식에 좋으며, 갈비탕 등이 인기 메뉴입니다.[4] *   가성비 및 국물 요리: 성북동 칼만두국은 만둣국과 칼만두국 등이 10,000원대로 제공되어 가성비가 좋고, 산책 전 든든한 한 끼로 추천됩니다.[10]  ### 주요 추천 식당 정보 비교[1] [2] | 식당명 | 주요 메뉴 | 특징 | | :--- | :--- | :--- | | 운치("
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1283,7 +1500,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "성북 맛집 추천해 줘",
+              "text": "**특징:** 진하고 칼칼한 국물의 차돌짬뽕과 바삭한 튀김옷의 유린기가 유명한 중식당입니다. 방송에도 자주 소개된 인기 맛집입니다. *   **제제집 / 온달왕돈까스 등**     *   성신여대 골목 사이사이에는 아기자기한 양식당, 퓨전 요리집, 그리고 오랜 전통의 경양식 돈까스 집들이 밀집해 있어 골목 투어하는 재미가 있습니다.  ---  ### 3. 고려대·안암동 (가성비 및 학생·로컬 맛집"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1325,7 +1549,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "성북 맛집 추천해 줘",
+              "text": "(16,000원)과 등심돈까스(13,000원)가 대표적입니다. 평점 3.6(1,711명), 주소는 서울특별시 성북구 성북로 138입니다.  - 서울왕돈까스: 생등심 왕돈까스(13,000원)와 스프·정식 구성으로 가족 외식이나 무난한 한 끼에 적합합니다. 평점 3.8(1,067명), 주소는 서울특별시 성북구 성북동 131-85입니다.  식당명 | 대표 메뉴·가격 | 평점 | 위치  쌍다리돼지불백 본점 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1367,7 +1598,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "성북 맛집 추천해 줘",
+              "text": "크림 파스타는 20,000원입니다. 파스타 대신 스테이크를 먹고 싶다면 프라임 부채살 수비드 스테이크가 27,000원이에요. [6]  ### 성북동면옥집 - [성북동면옥집](https://map.naver.com/p/entry/place/37101627?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **왕갈비찜**은 59,000원, 왕갈비탕은 18,000원입니다. 냉면"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1409,7 +1647,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "있습니다.  **한식·든든한 식사** - **선동보리밥**: 보리밥, 영양솥밥, 낙지볶음, 감자전 등 다양한 한식 메뉴를 제공합니다. - **춘향골남원추어탕 성북구청점**: 보양식이 필요할 때 찾기 좋다는 평가가 있습니다. - **삼청각**: 성북구의 한정식 식당으로 소개되어 있습니다.  **성북동 분위기·전통 찻집** - **수연산방**: 성북동 고택을 개조한 전통찻집입니다. 상허 이태준이 1933년부터 1946"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1451,7 +1696,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "성북 맛집 추천해 줘",
+              "text": "* 진하고 칼칼한 국물의 차돌짬뽕과 바삭한 튀김옷의 유린기가 유명한 중식당입니다. 방송에도 자주 소개된 인기 맛집입니다. *   **제제집 / 온달왕돈까스 등**     *   성신여대 골목 사이사이에는 아기자기한 양식당, 퓨전 요리집, 그리고 오랜 전통의 경양식 돈까스 집들이 밀집해 있어 골목 투어하는 재미가 있습니다.  ---  ### 3. 고려대·안암동 (가성비 및 학생·로컬 맛집) *   **고"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1493,7 +1745,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": ", 감자전 등 다양한 한식 메뉴를 제공합니다. - **춘향골남원추어탕 성북구청점**: 보양식이 필요할 때 찾기 좋다는 평가가 있습니다. - **삼청각**: 성북구의 한정식 식당으로 소개되어 있습니다.  **성북동 분위기·전통 찻집** - **수연산방**: 성북동 고택을 개조한 전통찻집입니다. 상허 이태준이 1933년부터 1946년까지 머물며 집필한 곳이라는 점이 알려져 있습니다. - **봉 파레트"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1535,7 +1794,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "성북 맛집 추천해 줘",
+              "text": "양식 돈까스 집들이 밀집해 있어 골목 투어하는 재미가 있습니다.  ---  ### 3. 고려대·안암동 (가성비 및 학생·로컬 맛집) *   **고른햇살**     *   **대표 메뉴:** 참치김밥, 치즈라볶이, 제육김밥     *   **특징:** 고려대 학생들과 주민들에게 사랑받는 전설적인 분식집입니다. 아낌없이 재료가 들어간 뚱뚱한 김밥과 매콤달콤한 떡볶이 조합이 훌륭합니다. *   **비양지"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1577,7 +1843,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "성북 맛집 추천해 줘",
+              "text": "려대 학생들과 주민들에게 사랑받는 전설적인 분식집입니다. 아낌없이 재료가 들어간 뚱뚱한 김밥과 매콤달콤한 떡볶이 조합이 훌륭합니다. *   **비양지식당**     *   **대표 메뉴:** 곰탕, 수육     *   **특징:** 깔끔하고 진한 국물의 곰탕으로 유명한 곳으로, 든든하게 한 끼 식사나 해장하기에 좋은 로컬 맛집입니다.  ---  **💡 방문 팁:**  성북동 지역(누룽지백숙, 수연산방"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1617,7 +1890,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "방**: 성북동 고택을 개조한 전통찻집입니다. 상허 이태준이 1933년부터 1946년까지 머물며 집필한 곳이라는 점이 알려져 있습니다. - **봉 파레트**: 성북동 한옥을 리모델링한 곳으로, 1층은 오픈 키친이고 2층은 다락방 분위기입니다. 길상사와 간송미술관 근처에 있습니다. - **차담**: 국민대학교 명원박물관 안에 있는 한옥 찻집으로, 정자와 연못이 보이는 테라스가 특징입니다.  **간편하게"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1657,7 +1937,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "파레트**: 성북동 한옥을 리모델링한 곳으로, 1층은 오픈 키친이고 2층은 다락방 분위기입니다. 길상사와 간송미술관 근처에 있습니다. - **차담**: 국민대학교 명원박물관 안에 있는 한옥 찻집으로, 정자와 연못이 보이는 테라스가 특징입니다.  **간편하게 먹기 좋은 곳** - **메리킹 서울북부점**: 하월곡동 이마트 하월곡점 4층에 있는 샤브샤브 뷔페입니다. 초밥, 월남쌈, 샐러드바가 함께"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1697,7 +1984,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "*차담**: 국민대학교 명원박물관 안에 있는 한옥 찻집으로, 정자와 연못이 보이는 테라스가 특징입니다.  **간편하게 먹기 좋은 곳** - **메리킹 서울북부점**: 하월곡동 이마트 하월곡점 4층에 있는 샤브샤브 뷔페입니다. 초밥, 월남쌈, 샐러드바가 함께 나옵니다. - **옛날중국집**: 성북동에서 40년 넘게 운영해 온 중국집으로, 짜장면, 짬뽕, 탕수육이 대표 메뉴입니다. - **잭아저씨족발보쌈 본점*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1737,7 +2031,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1777,7 +2072,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "드바가 함께 나옵니다. - **옛날중국집**: 성북동에서 40년 넘게 운영해 온 중국집으로, 짜장면, 짬뽕, 탕수육이 대표 메뉴입니다. - **잭아저씨족발보쌈 본점**: 성신여대 근처에서 족발과 보쌈을 무한리필로 먹을 수 있습니다.  **분위기 있는 식사·브런치** - **빌라드코스테스**: 월곡역 인근에 있으며, 빠에야와 트러플 뇨끼가 유명하고 반려견 동반이 가능합니다. - **포도집**: 브런치 감성과 차분"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1817,7 +2119,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "성북 맛집 추천해 줘",
+              "text": "위기 있는 식사·브런치** - **빌라드코스테스**: 월곡역 인근에 있으며, 빠에야와 트러플 뇨끼가 유명하고 반려견 동반이 가능합니다. - **포도집**: 브런치 감성과 차분한 대화에 맞는 곳으로 소개되어 있습니다.  원하시는 상황(데이트, 가족 모임, 혼밥, 예산 등)이나 음식 종류를 알려주시면 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",

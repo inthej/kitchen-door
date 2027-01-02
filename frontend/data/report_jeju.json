@@ -1,7 +1,7 @@
 {
   "region_slug": "jeju",
   "region_name_ko": "제주특별자치도",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 209,
@@ -41,7 +41,24 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "detail/view?contentsid=CNTS_200000000014105&menuId=DOM_000001818000000004)) - **소렉 — 제주시 연동**     스테이크나 랍스터에 와인 곁들이고 싶은 날 추천해요. 파스타·리소토도 있어 메뉴 선택지가 다양해요. ([visitjeju.net](https://www.visitjeju.net/kr/detail/view?contentsid"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "제주시 중심 기준으로 분위기·가성비·와인 페어링이 좋은 양식당은 연동 키친글라, 소렉, cameo, 컬쳐드 입니다.  ## 지역·스타일별 추천  ## 제주시내 (공항·연동·이도·아라)  - 연동 키친글라: 제주 식재료를 활용한 이탈리안·프렌치 비스트로로, 관자 바질 파스타와 스테이크·뇨끼 평점이 높습니다. (제주시 연동12길 25-1"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "제주 양식 맛집으로는 **제주시청한양**, **소렉**, **둘레길 서귀포중문본점**을 추천해요. 제주시청한양은 랍스터 스테이크 파스타와 솥밥을, 소렉은 스테이크와 파스타를, 둘레길은 제주 흑돼지 오믈렛과 고등어 파스타를 즐길 수 있습니다. [1, 2, 3]  ### 제주시 추천 양식 맛집  ####"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -87,7 +104,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "수와 회덮밥으로 유명합니다.  **고기국수·해장국·향토음식** - **자매국수(제주시)**: 고기국수로 현지인들이 자주 찾는 곳입니다. - **우진해장국(구제주 삼도이동)**: 고사리육개장과 몸국을 아침 해장으로 먹기 좋습니다. 고사리육개장 11,000원이고, 매일 06:00에 문을 엽니다. - **고국수 공항본점(제주공항 근처)**: 생면 고기국수를 10,000원에 먹을 수 있어 출발 전 식사로 좋"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "는 곳들입니다. 고기의 질과 사이드(김치찌개 등)의 조화가 좋습니다.  ### 2. 향토음식 & 국밥 (아침 식사 또는 든든한 한 끼) * **우진해장국 (제주시):** 고사리육개장으로 전국적으로 유명한 곳입니다. 푹 끓여내어 걸쭉하고 부드러운 식감이 마치 보양식을 먹는 듯하며, 슴슴하면서도 진한 감칠맛이 특징입니다. (대기가 길 수 있으니 포장 서비스를 이용하는 것도 팁) * **가시식당 또는 표선"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "정리했어요. 정보는 리뷰 사이트와 블로그 기준이라 방문 전에 영업시간과 메뉴 가격을 한 번 더 확인하시는 게 좋아요.  **제주시** - **우진해장국 (삼도이동)**: 고사리육개장과 몸국이 대표 메뉴예요. 매일 06:00–22:00에 문을 열어 아침 해장으로 가기 좋아요. - **뽀빠이 (삼도이동)**: 점심특선은 단돈 10,000원에 다양한 한식 반찬과 집밥 스타일의 요리를 무제한으로 즐길 수"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -133,7 +167,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "제주에서 **일식** 찾으시면 취향·동선별로 여기부터 보세요.  - **스시 호시카이 — 제주시 오라동**     제주 해산물을 활용한 스시·오마카세를 즐기고 싶은 날 추천해요. 특별한 식사에 잘 어울리고, 방문 전 예약을 확인해 보세요. ([visitjeju.net](https://www.visitjeju.net/kr/detail/"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "로 평점과 후기가 검증된 곳들을 묶어 정리해 드릴게요.  ## 한눈에 보는 비교  매장명 | 권역 | 주력 스타일 | 가격대(참고) | 평점  스시 호시카이 | 제주시 오라동 | 스시 오마카세 | 10만원 이상 (런치 13만 원/디너 23만 원) | 4.6/5  갓포제호 | 제주시 이도이동 | 갓포·숙성 사시미 | 3만~6만 원대 | 4.5/5  꽃담초밥 | 제주시 오라동 | 초밥·사시미·사케 | 2만~"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -181,7 +227,24 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "중식 스타일인 '비빔짬뽕(간짬뽕)'이나 요리류(팔보채, 깐풍기 등)를 잘하기로 유명해 정통 노포의 내공을 느끼고 싶을 때 추천합니다. * **송림반점 (제주시 원도심 / 관덕로)**   * **특징:** 화려하지 않지만 세월의 흔적이 느껴지는 동네 중국집으로, 바삭하고 폭신한 식감의 고기튀김(덴뿌라)과 옛날 감성의 짜장면·간짜장으로 로컬 단골들이 많은 곳입니다.  ### 3. 이국적인 중화권 및"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "제주도에서 **중식 먹고 싶을 때 가볼 만한 곳**을 지역별로 골라봤어요.  - **송림반점 — 제주시 구도심**     오래된 동네 중국집 분위기를 찾는다면 추천해요. 간짜장·볶음밥처럼 기본 메뉴를 편하게 먹기 좋고, 점심 장사 위주라 늦게 가면 문 닫았을 수 있어요. ([diningcode.com](https://www.diningcod"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "제주시 기준으로는 송림반점(원도심 노포·가성비)과 임성반점(용담·해산물 짬뽕) 을 가장 먼저 추천하고, 분위기나 코스·특별 메뉴를 원하면 르 쉬느아나 료신 쪽을 살펴보면 좋습니다.  ## 노포 · 가성비 중식  - (제주시 관덕로 2-1) — 수십 년 이어온 원도심 노포로 간"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -229,7 +292,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "중식당 8곳 중 하나로 소개되었고, 추천 메뉴는 고추짬뽕과 탕수육입니다. 영상 게시 시점이 오래되어 지금도 같은지는 확인이 필요합니다. - **임성반점**: 짬뽕이 인기 있고, 옆에서 만두도 즐길 수 있다는 소개가 있습니다. - **Boyeong Restaurant**: 트립어드바이저에서 동네 중국집으로 소개되며, 간짬뽕이 인기 메뉴로 언급됩니다. - **유일반점**: 제주시에서 50년 역사를 가진"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "탕수육을 특이하게 소금에 찍어 먹는 조합이 유명합니다.   * *영업시간이 보통 점심 장사 위주로 짧은 편이므로 확인 후 방문 추천.* * **임성반점 (제주시 용담동 / 제주공항 근처)**   * **특징:** 제주공항 근처에 있어 여행 시작이나 마무리 코스로 들르기 좋습니다. 해산물이 듬뿍 들어가 깔끔하고 칼칼한 국물의 '고추짬뽕'과 유니짜장 스타일의 간짜장이 인기 메뉴입니다. * **그시절그짬"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "제주시 기준으로는 송림반점(원도심 노포·가성비)과 임성반점(용담·해산물 짬뽕) 을 가장 먼저 추천하고, 분위기나 코스·특별 메뉴를 원하면 르 쉬느아나 료신 쪽을 살펴보면 좋습니다.  ## 노포 · 가성비 중식  - (제주시 관덕로 2-1) — 수십 년 이어온 원도심 노포로 간짜장·짬뽕·볶음밥이 부담 없는 가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -272,7 +352,19 @@
             "anthropic/claude-haiku-5.5": 2,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "으로 많이 찾는 곳입니다.  **애월·협재 쪽** - **이춘옥원조고등어쌈밥(애월)**: 고등어묵은지찜과 고등어쌈밥이 대표 메뉴입니다. - **수선화식당 협재본점(협재)**: 흑돼지 경양식 돈까스를 먹을 수 있습니다.  **카페** - **소색채본(대정 방면)**: 1월부터 유채꽃을 볼 수 있고, 음료와 디저트 평이 좋습니다.  **여행 스타일별 추천** - 처음 제주에 간다면: 흑돼지 + 고기국수 + 갈치조"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "점**: 파스타와 오믈렛 등 양식을 파는 곳으로, 제주 흑돼지 오믈렛이 대표 메뉴입니다. 아이와 함께 가거나 데이트 식사로 괜찮습니다. - **수선화식당 협재본점**: 흑돼지 경양식 돈까스(14,000원)를 내는 곳으로 자료에 소개되어 있습니다(제주도 해녀세자매 협재본점통갈치조림, 협재칼국수 등과 함께 협재 일대 식당으로 나와 있습니다.). - **아우스(aus)**: 제주시 인다13길에 있는 양식집으로, 제"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -315,7 +407,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "제주 중식당으로는 돌문어 짬뽕을 맛볼 수 있는 **제주홍랑짬뽕**, 숙주탕수육과 우렁이짬뽕이 있는 **강정중국집**, 고추돌짜장과 흑돼지탕수육을 선보이는 **금용 함덕점**을 추천해요. [1, 2, 3]  ### 제주홍랑짬뽕 - [제주홍랑짬뽕](https://map.naver.com/p/entry/place/2"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "| 주요 특징 | 추천 메뉴 | |---|---|---| | 홍성방 | 서비스 곰탕이 시원하고 진함 | 해물짬뽕, 볶음밥, 수제군만두 | | 제주홍랑짬뽕 | 푸짐한 해산물이 들어간 돌문어짬뽕 | 돌문어짬뽕, 트러플 돌문어 튀김 | | 동백반점 노형점 | 다양한 짬뽕 종류와 깔끔한 분위기 | 마라짬뽕, 새우볶음밥, 탕수육 | | 제주 효동반점 | 자가제면에 간짬뽕과 간짜장을 잘 볶음 | 간짬뽕, 간짜장"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -358,7 +462,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "에 속합니다. 제주신라호텔 더파크뷰 (뷔페 ★4.7), 섬소나이 (짬뽕 ★4.5), 소리원 (짜장면 ★4.2) 순으로 소개되어 있어요. - **고서방짬뽕**: 한 유튜브 영상에서 제주 중식당 8곳 중 하나로 소개되었고, 추천 메뉴는 고추짬뽕과 탕수육입니다. 영상 게시 시점이 오래되어 지금도 같은지는 확인이 필요합니다. - **임성반점**: 짬뽕이 인기 있고, 옆에서 만두도 즐길 수 있다는 소개가 있습"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "집들이 많습니다. 지역별·스타일별로 가볼 만한 대표 중식 맛집들을 소개해 드립니다.  ---  ### 1. 진한 국물과 짬뽕·로컬 맛집 * **고서방짬뽕 (제주시 아라동)**   * **특징:** 제주도민들 사이에서 줄 서서 먹는 짬뽕 맛집입니다. 캡사이신을 쓰지 않고 채소와 해산물의 자연스러운 맛으로 깔끔하게 매운맛을 내는 것이 특징입니다. 제주 흑돼지로 만든 두툼한 등심 탕수육을 특이하게 소금에"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -401,7 +517,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "식까지 카테고리별로 소개해 드립니다. 여행 동선에 맞춰 참고해 보세요!  ---  ### 1. 정갈한 제주 향토 음식 & 쌈밥 정식 *   **낭뜰에쉼팡 (조천읍)**     *   **특징:** 제주 도민들과 여행객 모두에게 사랑받는 곳으로, 신선한 쌈 야채와 함께 흑돼지 불고기, 제육볶음, 콩요리 등을 즐길 수 있는 정식 맛집입니다.      *   **추천 메뉴:** 낭뜰정식, 흑돼지 고추장 불"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "으로 유명해요.  - 제주한정식 (제주시 오라이동): 솥밥과 정식 메뉴 구성이 다양해 시내·공항 근처에서 무난하게 들르기 좋아요.  - 상춘재·낭뜰에쉼팡: 정갈한 솥밥·한정식 계열로 후기 평점이 높은 편이에요.  ## 가성비·현지인 집밥 스타일  - 비빔밥·들깨수제비 10,000원, 연잎밥 13,000원대 메뉴로 부담 없이 찾기 좋아요.  - 백리향: 고등어 정식·찌개류 중심의 식사 집으로 동쪽 해안"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -444,7 +572,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "림과 제주 한정식을 한 번에 즐기기 좋은 곳이에요. 제주시 임항로 30, 10:00–14:50, 17:00–21:30, 평점 4.7/5.  - 명진전복: 구좌 해안 쪽 전복뚝배기·전복죽으로 유명한 곳입니다. 제주시 구좌읍 해맞이해안로 1282, 09:30–20:30(화요일 휴무), 평점 4.1/5.  - 순옥이네 명가: 물회·전복 요리로 접근성이 좋은 제주시내 식당이에요. 제주시 도공로 8, 08:"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "3] [8] *   흑돼지: 서귀포 지역의 제주탐몽과 같이 현지인이 추천하는 곳에서 두툼한 고기를 맛볼 수 있습니다.[9] *   전복 요리: 명진전복의 전복돌솥밥이나 선채향의 전복죽 등이 있으며, 동쪽 해안도로와 함께 방문하기 좋습니다.[3] [7] *   기타: 갈치조림이나 통갈치구이, 해물라면, 다양한 베이커리류(마농바게트 등)도 인기 있는 메뉴입니다.[2] [4]  ### 지역별 추천 맛집"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -487,7 +627,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "자연산 숙성회를 비롯해 참치 뱃살, 우니 초밥, 딱새우장, 금태찜 등 서울 고급 오마카세 부럽지 않은 풍성하고 알찬 코스를 자랑합니다. * **갓포제호 (제주시 이도이동)**   * **특징:** 훌륭한 퀄리티의 사시미와 다양한 일식 요리를 즐길 수 있는 갓포요리 전문점입니다. 수족관 없는 숙성회의 진수를 느낄 수 있으며, 정교하고 아름다운 상차림으로 술 한잔 기울이며 분위기를 내기 좋습니다.  #"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "격대(참고) | 평점  스시 호시카이 | 제주시 오라동 | 스시 오마카세 | 10만원 이상 (런치 13만 원/디너 23만 원) | 4.6/5  갓포제호 | 제주시 이도이동 | 갓포·숙성 사시미 | 3만~6만 원대 | 4.5/5  꽃담초밥 | 제주시 오라동 | 초밥·사시미·사케 | 2만~3만 원대 | 4.7/5  부온 | 제주시 구남동 | 텐동·소바·연어덮밥 | 1만~2만 원대 | 4.4/5  스시애"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -530,7 +682,14 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "짬뽕 | 돌문어짬뽕, 트러플 돌문어 튀김 | | 동백반점 노형점 | 다양한 짬뽕 종류와 깔끔한 분위기 | 마라짬뽕, 새우볶음밥, 탕수육 | | 제주 효동반점 | 자가제면에 간짬뽕과 간짜장을 잘 볶음 | 간짬뽕, 간짜장, 탕수육 | | 설화 | 탕수육과 해물볶음짜장이 맛있음 | 매콤탕수육, 해물볶음짜장 | | 화란 | 바다를 보며 식사 가능, 다양한 면 요리 | 우육면, 해물짬뽕, 탄탄면 |  ### 식당"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -573,7 +732,8 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -613,7 +773,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 맛집 추천해 줘",
+              "text": "면 **흑돼지 모둠**이나 흑가브리살을 골라보세요. 흑돼지 묵은지 김치찌개와 멜젓볶음밥도 있어 구이와 함께 곁들이기 좋아요. [6]  #### 할매고등어쌈밥 함덕본점 - [할매고등어쌈밥 함덕본점](https://map.naver.com/p/entry/place/2018303926?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **묵은지고등어쌈밥**은 공깃밥이 포함된 17,000원"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "제주시에서는 **할매고등어쌈밥 함덕본점**의 묵은지고등어쌈밥과 **우진해장국**의 고사리육개장을 추천해요. 서귀포시에서는 **구석집 서귀포중문본점**의 꼬막비빔밥과 흑돼지김치찌개를 맛볼 수 있습니다. [1, 2, 3]  ### 제주시 지역 한식 맛집  #### 할매고등어쌈밥 함덕본점 -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -656,7 +828,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "있습니다. 브레이크타임(15:00–17:00)이 있으니 방문 시간을 확인하세요.  **양식 전반 평가가 높은 곳 (다이닝코드 기준)** - **아카이브 제주**: 양식, 이탈리안 레스토랑으로 난산리에 있습니다. - **이에프쿠치나 협재**: 화덕피자와 양식을 파는 곳으로 협재에 있습니다. - **루딕 제주**, **페를로**(안덕면, 파스타·이탈리안) 등도 다이닝코드 양식 순위에 올라 있습니다.  **참"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -699,7 +878,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "있어요. [6]  #### 영업 시간과 휴무일 **매주 수요일은 정기휴무**입니다. 오후 3시부터 5시까지는 쉬는 시간이에요. [6]  ### 홍성방 - [홍성방](https://map.naver.com/p/entry/place/16938848?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  대정읍 하모리에서 **고추잡채와 꽃빵**을 포장해 먹고 싶을 때 좋아요. 포"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "실 수 있습니다.  ### 제주 중식 맛집 추천 목록[1] [2]  | 식당 이름 | 주요 특징 | 추천 메뉴 | |---|---|---| | 홍성방 | 서비스 곰탕이 시원하고 진함 | 해물짬뽕, 볶음밥, 수제군만두 | | 제주홍랑짬뽕 | 푸짐한 해산물이 들어간 돌문어짬뽕 | 돌문어짬뽕, 트러플 돌문어 튀김 | | 동백반점 노형점 | 다양한 짬뽕 종류와 깔끔한 분위기 | 마라짬뽕, 새우볶음밥, 탕"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -742,7 +933,14 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": ", **흑돼지 두루치기는 제주산 목살**을 사용해요. 갈치국이나 전복죽도 있어 쌈밥 외에 다른 제주 음식을 고르기 좋습니다. [5]  #### 한라갈치 제주공항점 - [한라갈치 제주공항점](https://map.naver.com/p/entry/place/1380704952?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **한라갈치세트**는 인원수에 맞춰 2인부터 5인까지 고를"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -785,7 +983,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "- **초리**: 초밥이 특히 좋다고 소개됐고, 크림치즈새우초밥이 대표 메뉴로 언급됩니다. 추천 메뉴 : 초밥(특히 크림치즈새우초밥) - **오오치**: 사시미와 멘치카츠, 야키토리가 소개됐습니다. 추천 메뉴 : 사시미, 멘치카츠 야키토리  **애월·한림 지역** - 제주 도민 추천 목록에서 정갈하게 한 상으로 차려 나오는 일식집과 갈비 맛집은 도민은 물론, 여행자의 입맛까지 사로잡았다는 설명이"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "입니다. 신선한 숙성 사시미와 카이센동, 깔끔한 코스 요리를 선보여 성산 쪽 여행 중 분위기 좋은 곳에서 식사하고 싶을 때 추천합니다. * **오오치 (제주시 내)**   * **특징:** 정통 일식 요리와 사시미, 바삭하고 육즙 가득한 멘치카츠 등이 유명한 일식 주점입니다. 다양한 사케 및 주류 라인업을 갖추고 있어 분위기 있게 일식 안주를 즐기기에 좋습니다.  ---  💡 **Tip:** 제주"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -828,7 +1038,14 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "나 바다장어 텐동처럼 튀김 덮밥을 즐기기 좋아요. 메밀 소바와 연어 사시미도 있어 덮밥 대신 다른 메뉴를 고를 수도 있습니다. [3]  ### 제주나기 애월본점 - [제주나기 애월본점](https://map.naver.com/p/entry/place/1958356181?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **나고야식 장어덮밥인 히츠마부시**를 먹고 싶다면 이곳이 잘"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -871,7 +1088,19 @@
             "serpapi/google-ai-overview": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "·단품 식사를 함께 보기 좋아요. 제주시 애월읍 애월해안로 646, 11:00–23:00, 평점 4.3/5.  ## 아침·국수·로컬 밥상  - 바당길: 한림 쪽에서 전복뚝배기·보말칼국수·죽류로 아침이나 점심을 해결하기 좋습니다. 제주시 한림읍 한림서길 18 1층, 08:00–15:00(목요일 15:30까지), 평점 4.4/5.  - 올래국수 본점: 고기국수 위주로 빠르게 한 끼 먹기 좋은 곳이에요"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "정겨운 곳입니다.      *   **추천 메뉴:** 엄마정식, 옥돔정식, 갈치정식  ### 3. 향긋한 바다의 맛 (보말·칼국수) *   **바당길 (한림읍)**     *   **특징:** 제주 바다의 향이 진하게 배어나는 보말죽과 톳칼국수를 아침이나 점심으로 속 편하게 즐길 수 있는 곳입니다. 현지인 비중이 높습니다.     *   **추천 메뉴:** 보말죽, 톳칼국수  ### 4. 특별하고"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -914,7 +1143,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "낄 수 있으며, 정교하고 아름다운 상차림으로 술 한잔 기울이며 분위기를 내기 좋습니다.  ### 3. 캐주얼한 일식 다이닝 및 이자카야 * **해일리 청명 (서귀포시 성산읍)**   * **특징:** 성산일출봉 근처에 위치한 프리미엄 일식 다이닝입니다. 신선한 숙성 사시미와 카이센동, 깔끔한 코스 요리를 선보여 성산 쪽 여행 중 분위기 좋은 곳에서 식사하고 싶을 때 추천합니다. * **오오치 (제주시"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "3Dpai)  **연어초밥과 활어초밥**을 각각 주문할 수 있고, 여러 종류를 한 번에 맛보고 싶다면 산요스시 세트가 있어요. [5]  ### 해일리 청명 - [해일리 청명](https://map.naver.com/p/entry/place/2028371375?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **해산물 덮밥인 카이센동**이나 여러 종류의 생선을 한 그릇에 담"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -957,7 +1198,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "리안 레스토랑으로 난산리에 있습니다. - **이에프쿠치나 협재**: 화덕피자와 양식을 파는 곳으로 협재에 있습니다. - **루딕 제주**, **페를로**(안덕면, 파스타·이탈리안) 등도 다이닝코드 양식 순위에 올라 있습니다.  **참고** - 맛집노트의 제주 맛집 목록은 2026년 10월 기준으로 정리된 자료입니다. - 특정 분위기(데이트, 가족 식사, 바다 전망 등)를 말씀해 주시면 그에 맞춰"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "([diningcode.com](https://www.diningcode.com/profile.php?rid=sKOWcCrRv1UH)) - **페를로 — 안덕·서남쪽**     제주 식재료를 활용한 이탈리안 요리와 화덕피자를 맛볼 수 있어요. 산방산이나 안덕 쪽 둘러볼 때 들르기 좋아요. ([visitjeju.net](https://www.visitjeju.net/kr/detail/view?con"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1000,7 +1253,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "정으로 운영하는 인기 맛집이에요. 메뉴 공지는 SNS로 올라와요. - **제주세호해장국 표선점**: 한우 소머리해장국이 대표 메뉴예요. - **함덕회춘 (함덕)**, **상춘재**: 다이닝코드에서 한식 평점이 높게 나온 곳이에요. 상춘재는 솥밥이 유명해요.  **음식별로 찾는다면** - **전복죽·전복솥밥**: 이춘옥원조고등어쌈밥 애월본점(전복죽 15,000원), 제주오성(순살갈치조림과 전복솥밥)"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "제주에서 취향과 동선에 맞춰 고르기 좋은 한식 맛집들을 정리해 봤어요.  ## 푸짐한 한정식·반상  - 함덕회춘 (제주시 조천읍 함덕리): 돔베고기, 고등어구이, 흑돼지 떡갈비 등이 나오는 12첩반상(2인상 기준 30,000원대)으로 유명해요.  - 제주한정식 (제주시 오라이동): 솥밥과 정식 메뉴 구성이 다양해 시내·공항 근처에서 무난하게 들르기 좋아요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1040,7 +1305,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "업합니다. - **제주도 해녀세자매 협재본점(협재)**: 통갈치조림(소)을 파는 곳으로, 바다를 보며 식사할 수 있는 점이 장점입니다. - **고집돌우럭(함덕, 중문 등)**: 우럭조림과 제주식 생선 한 상이 대표 메뉴이며, 부모님과 함께 가는 식사로 추천됩니다. - **성산바다풍경(성산일출봉점)**: 갈치조림과 해물뚝배기를 먹을 수 있어 성산일출봉 나들이 때 들르기 좋습니다.  **해산물·회** -"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "식당**: 공항 근처에서 한정식이나 집밥을 찾을 때 후보로 볼 만해요. 다이닝코드 목록에 올라 있어요.  **서귀포시 / 제주 남부** - **고집돌우럭 (중문점·함덕점)**: 우럭조림과 제주 한상이 대표 메뉴예요. 2인부터 주문 가능한 런치 세트가 있어요. - **성산바다풍경 (성산일출봉점)**: 갈치조림과 해물뚝배기를 파는 곳이에요. 수요일은 정기 휴무예요. - **바굥식당 (위미리)**: 정갈한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1083,7 +1360,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "피자는 23,000원, 스테이크 매콤 치즈 리조또는 19,000원입니다. 통흑후추 명란 알리오 올리오는 18,000원이에요. [7]  #### BISTRO 낭 - [BISTRO 낭](https://map.naver.com/p/entry/place/81071660?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  한우 안심 스테이크는 55,000원, 제주 돌문어 알리오 올리오는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1125,7 +1409,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "니다. - **고집돌우럭(함덕, 중문 등)**: 우럭조림과 제주식 생선 한 상이 대표 메뉴이며, 부모님과 함께 가는 식사로 추천됩니다. - **성산바다풍경(성산일출봉점)**: 갈치조림과 해물뚝배기를 먹을 수 있어 성산일출봉 나들이 때 들르기 좋습니다.  **해산물·회** - **시골못난이투(제주시내)**: 가성비와 맛을 함께 잡은 횟집으로 소개되며, 현지인들이 숨은 맛집으로 꼽습니다. - **해담은(제"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "주 남부** - **고집돌우럭 (중문점·함덕점)**: 우럭조림과 제주 한상이 대표 메뉴예요. 2인부터 주문 가능한 런치 세트가 있어요. - **성산바다풍경 (성산일출봉점)**: 갈치조림과 해물뚝배기를 파는 곳이에요. 수요일은 정기 휴무예요. - **바굥식당 (위미리)**: 정갈한 1인 한식 정식을 하루 30인분 한정으로 운영하는 인기 맛집이에요. 메뉴 공지는 SNS로 올라와요. - **제주세호해장국 표"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1168,7 +1464,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "에요. 메뉴 공지는 SNS로 올라와요. - **제주세호해장국 표선점**: 한우 소머리해장국이 대표 메뉴예요. - **함덕회춘 (함덕)**, **상춘재**: 다이닝코드에서 한식 평점이 높게 나온 곳이에요. 상춘재는 솥밥이 유명해요.  **음식별로 찾는다면** - **전복죽·전복솥밥**: 이춘옥원조고등어쌈밥 애월본점(전복죽 15,000원), 제주오성(순살갈치조림과 전복솥밥) - **고사리육개장·몸국*"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "0원대)으로 유명해요.  - 제주한정식 (제주시 오라이동): 솥밥과 정식 메뉴 구성이 다양해 시내·공항 근처에서 무난하게 들르기 좋아요.  - 상춘재·낭뜰에쉼팡: 정갈한 솥밥·한정식 계열로 후기 평점이 높은 편이에요.  ## 가성비·현지인 집밥 스타일  - 비빔밥·들깨수제비 10,000원, 연잎밥 13,000원대 메뉴로 부담 없이 찾기 좋아요.  - 백리향: 고등어 정식·찌개류 중심의 식사 집으로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1208,7 +1516,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1251,7 +1560,19 @@
             "openai/gpt-6-luna": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 맛집 추천해 줘",
+              "text": "_000000000020099&menuId=DOM_000001719002000000&utm_source=openai)) - **고사리육개장 — 김재훈고사리육개장** *(제주시 이도이동)*     고사리를 넣어 푹 끓인 걸쭉한 제주 향토 음식이 궁금하다면 추천. **08:00~15:00, 토요일 휴무**로 안내돼 있습니다. ([visitjeju.net](https://www.visitjeju.net/kr/de"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "복솥밥**: 이춘옥원조고등어쌈밥 애월본점(전복죽 15,000원), 제주오성(순살갈치조림과 전복솥밥) - **고사리육개장·몸국**: 우진해장국, 김재훈고사리육개장(이도이동, 평일 오전 위주 영업) - **흑돼지 구이(저녁 식사용)**: 금돈가 애월해안도로 본점, 고도칸 애월점 - **한우**: 한라축산정육식당 노형점(한우곰탕), 자연샤브(서귀포)  **참고** - 처음 가신다면 아침 해장이나 점심 한정식이 부"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1291,7 +1612,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "0,000원에 다양한 한식 반찬과 집밥 스타일의 요리를 무제한으로 즐길 수 있어 가성비 좋은 점심 메뉴예요. 저녁에는 호프로 운영돼요. - **이춘옥원조고등어쌈밥 제주애월본점 (애월)**: 전복죽, 전복뚝배기 같은 해물 메뉴가 있어요. 애월해안도로 간장게장 해물장 전문점으로 소개되고 있어요. - **미포집 (애월해안도로)**: 애월해안도로에 있어 바다를 바라보며 식사할 수 있고, 한상 차림이 푸짐하다는 평이 있어요. -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1331,7 +1659,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "제주 맛집을 메뉴별, 지역별로 정리했습니다. 영업시간과 가격은 자주 바뀌니 방문 전에 확인하세요.  **흑돼지** - **만복흑돼지(서귀포)**: 방문자 리뷰에서 흑돼지 맛집으로 자주 꼽히며, 삼겹 목살 세트가 특히 인기 메뉴로 언급됩니다. - **금돈가 애월 본점(애월)**: 애월해안도로 근처에서 흑돼지 근고기(600g)를 파는데, 가격은 64,000원입니다. 매일 11:00–"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1371,7 +1706,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "맛집**까지 카테고리별로 추천해 드립니다. 여행 동선과 취향에 맞춰 골라보세요!  ---  ### 1. 흑돼지 (제주 방문 필수 메뉴) * **숙성도 (중문점/애월점 등):** 두툼한 흑돼지를 직원분들이 완벽한 그릴링으로 직접 구워줍니다. 육즙이 가득하고 목살과 삼겹살의 부드러움이 일품입니다. (인기가 많아 테이블링 등 사전 예약이나 오픈런 추천) * **돈이랑 / 숙성 흑돼지 전문점들:** 연탄"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1411,7 +1753,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "림·구좌/서귀포)에 맞춰 고르는 게 가장 좋습니다. 현재 계신 제주시권 및 주변 위주로 검증된 곳들을 정리했습니다.  ## 해산물·한정식  - 고집돌우럭 제주공항점: 공항 근처에서 돌우럭 조림과 제주 한정식을 한 번에 즐기기 좋은 곳이에요. 제주시 임항로 30, 10:00–14:50, 17:00–21:30, 평점 4.7/5.  - 명진전복: 구좌 해안 쪽 전복뚝배기·전복죽으로 유명한 곳입니다. 제주시 구좌읍 해"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1451,7 +1800,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 맛집 추천해 줘",
+              "text": "제주에서는 **우녁집 서귀포 올레시장점**에서 제주 특수부위 구이를, **미송식탁**에서 흑돼지볶음이나 찌개를 즐겨보세요. **태산감자탕 제주본점**에서는 감자탕과 뼈해장국을 맛볼 수 있어요. [1, 2, 3]  ### 추천 맛집별 특징과 대표 메뉴  #### 우녁집 서귀포 올레시장점 -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1491,7 +1847,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "제주도민들이 직접 경험하고 재방문한 '찐 맛집'들이 다수 소개되고 있습니다.[2]  ### 주요 추천 메뉴 및 식당 종류 *   고기국수: 동진식당(8,500원)이나 제주 미담 등에서 맛볼 수 있으며, 진한 국물과 넉넉한 양이 특징입니다.[3] [8] *   흑돼지: 서귀포 지역의 제주탐몽과 같이 현지인이 추천하는 곳에서 두툼한 고기를 맛볼 수 있습니다.[9] *   전복 요리: 명진전복의 전복"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1531,7 +1894,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "습니다. 가격과 영업시간은 자료 시점 이후 바뀌었을 수 있으니 방문 전에 지도 앱에서 확인하세요.  **제주시 (월정리·협재·금능)** - **달이뜨는식탁 월정리점**: 양식, 흑돼지돈까스, 파스타를 내며 월정리해수욕장 근처에 있습니다. 두꺼운 흑돼지돈까스가 대표 메뉴이고, 화요일은 정기 휴무입니다. - **둘레길 협재금능점**: 파스타와 오믈렛 등 양식을 파는 곳으로, 제주 흑돼지 오믈렛이 대표 메뉴입니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1571,7 +1941,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "양식 맛집**들이 많습니다. 지역별로 방문하기 좋은 대표적인 양식 맛집들을 추천해 드릴게요.  ---  ### 1. 제주시 / 시내권  * **파뷔노 파스타바 (제주시 이도이동)**   * **특징:** 구제주 시청 인근에 위치한 오픈 키친 형태의 파스타 바입니다. 깔끔한 분위기에서 셰프가 조리하는 과정을 직접 보며 수준 높은 생면 파스타와 와인을 즐기기 좋습니다. 데이트 코스로도 인기가 많습니다. * *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1611,7 +1988,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "제주시 중심 기준으로 분위기·가성비·와인 페어링이 좋은 양식당은 연동 키친글라, 소렉, cameo, 컬쳐드 입니다.  ## 지역·스타일별 추천  ## 제주시내 (공항·연동·이도·아라)  - 연동 키친글라: 제주 식재료를 활용한 이탈리안·프렌치 비스트로로, 관자 바질 파스타와 스테이크·뇨끼 평점이 높습니다. (제주시 연동12길"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1651,7 +2035,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "제주 양식 맛집으로는 **제주시청한양**, **소렉**, **둘레길 서귀포중문본점**을 추천해요. 제주시청한양은 랍스터 스테이크 파스타와 솥밥을, 소렉은 스테이크와 파스타를, 둘레길은 제주 흑돼지 오믈렛과 고등어 파스타를 즐길 수 있습니다. [1, 2, 3]  ### 제주시 추천 양식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1691,7 +2082,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "지역별 추천 양식 맛집[1] [2]  | 지역 | 추천 맛집 | 주요 메뉴 및 특징 | |---|---|---| | 제주시 (시내/노형) | 제주 베르아르(Verar) | 파스타, 한우 채끝 스테이크, 바스크치즈케이크 등 기념일에 적합한 분위기 | | 제주시 (조천) | 아끈식당 | 치즈크레이프, 비프 머쉬룸 크림 파스타 등 아늑한 분위기의 파스타 맛집 | | 제주시 (노형) | 마농 | 마늘향 바게트, 연어샐러드"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1731,7 +2129,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "다. 다만 출처마다 정보의 시점이 달라서, 방문 전에 영업 여부와 메뉴를 확인하시는 게 좋아요.  **짬뽕·짜장 위주의 동네 중식당** - **섬소나이**: 다이닝코드에서 짬뽕 평점 4.5로 높은 편에 속합니다. 제주신라호텔 더파크뷰 (뷔페 ★4.7), 섬소나이 (짬뽕 ★4.5), 소리원 (짜장면 ★4.2) 순으로 소개되어 있어요. - **고서방짬뽕**: 한 유튜브 영상에서 제주 중식당 8곳 중 하"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1771,7 +2176,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "제주 **향토 한식** 위주로 지역별로 골라봤어요.  - **제주시·공항 근처 — 앞뱅디식당**     각재기국·멜국처럼 제주다운 생선국을 먹고 싶을 때 추천해요. 멜조림, 돔베고기 같은 메뉴도 있어요. **제주시 선덕로 32**. ([visitjeju.net](https://www.visitjeju.net/kr/detail/view?con"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1811,7 +2223,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "지찌개, 옥돔구이 등 집밥 같은 정갈한 한식 제공 | 편안하고 정성 가득한 식사를 원하는 분 |  ### 추천 맛집 정보[1] [3]  *   한양동식당은 1인 12,000원에 갈치구이와 돔베고기를 포함한 한식 뷔페를 제공하며, 제주 서쪽 한경면에 위치해 있습니다.[8] *   이승악식당은 1인 10,000원으로 운영되며, 매일 메뉴가 바뀌는 다양한 한식 뷔페를 즐길 수 있습니다.[9] [10] *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1851,7 +2270,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "과 설명 위주라 정확한 최신 정보는 부족하니, 방문 전 네이버 지도에서 영업 여부와 시간을 꼭 확인하세요.  **제주시내 일본음식점** - **담이자카야**: 사시미와 나가사키짬뽕이 추천 메뉴로 소개됐습니다. 추천 메뉴 : 사시미, 나가사키짬뽕 - **타베니**: 카레정식이 추천 메뉴입니다. 타베니 ( https://naver.me/xIe6idwt ) / 추천 메뉴 : 카레정식 - **초리**: 초밥"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1891,7 +2317,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "제주 일식집으로는 우동과 흑돼지 카레를 즐길 수 있는 **중문우동한그릇 서귀포본점**, 돈가스와 덮밥을 파는 **스스럼**, 소바와 텐동을 선보이는 **부온 구남점**을 추천해요. [1, 2, 3]  ### 중문우동한그릇 서귀포본점 - [중문우동한그릇 서귀포본점](https://map.naver.com/p/entry/place/1"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1932,7 +2365,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "들이 추천되고 있습니다.  ### 지역별 추천 일식 맛집 정보 | 지역 | 추천 식당 | 주요 특징 | |---|---|---| | 서귀포 | 아리초밥 | 현지인이 추천하는 곳으로, 깔끔하고 넓은 내부에서 초밥과 텐동을 즐길 수 있습니다. | | 서귀포 | 코우(KOU) | 동네 단골들이 찾는 아담한 곳으로, 금태솥밥과 초밥이 인기 있으며 예약이 필요합니다. | | 서귀포 | 제주고로 무릉 본점 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1972,7 +2412,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "등):** 두툼한 흑돼지를 직원분들이 완벽한 그릴링으로 직접 구워줍니다. 육즙이 가득하고 목살과 삼겹살의 부드러움이 일품입니다. (인기가 많아 테이블링 등 사전 예약이나 오픈런 추천) * **돈이랑 / 숙성 흑돼지 전문점들:** 연탄불에 멜젓을 자글자글 끓여 찍어 먹는 정통 제주식 흑돼지를 즐길 수 있는 곳들입니다. 고기의 질과 사이드(김치찌개 등)의 조화가 좋습니다.  ### 2. 향토음식 & 국"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2012,7 +2459,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 맛집 추천해 줘",
+              "text": "제주에서는 **우녁집 서귀포 올레시장점**에서 제주 특수부위 구이를, **미송식탁**에서 흑돼지볶음이나 찌개를 즐겨보세요. **태산감자탕 제주본점**에서는 감자탕과 뼈해장국을 맛볼 수 있어요. [1, 2, 3]  ### 추천 맛집별 특징과 대표 메뉴  #### 우녁집 서귀포 올레시장점 - [우녁집 서귀포 올레시장점](https:/"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2052,7 +2506,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "ok_low",
@@ -2093,7 +2548,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": ": 양식, 흑돼지돈까스, 파스타를 내며 월정리해수욕장 근처에 있습니다. 두꺼운 흑돼지돈까스가 대표 메뉴이고, 화요일은 정기 휴무입니다. - **둘레길 협재금능점**: 파스타와 오믈렛 등 양식을 파는 곳으로, 제주 흑돼지 오믈렛이 대표 메뉴입니다. 아이와 함께 가거나 데이트 식사로 괜찮습니다. - **수선화식당 협재본점**: 흑돼지 경양식 돈까스(14,000원)를 내는 곳으로 자료에 소개되어 있습니다(제주도"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2133,7 +2595,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "깔끔한 분위기에서 셰프가 조리하는 과정을 직접 보며 수준 높은 생면 파스타와 와인을 즐기기 좋습니다. 데이트 코스로도 인기가 많습니다. * **버터 투 마이 브레드 (제주시)**   * **특징:** 현지인과 여행객 모두에게 평이 좋은 브런치 및 양식당입니다. 낙지 아란치니, 체다치즈 라구파스타 등 독창적이면서도 훌륭한 퀄리티의 메뉴들을 선보입니다.  ### 2. 서쪽 (한림 / 애월 쪽)  * **아니따 파스"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2173,7 +2642,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "/노형) | 제주 베르아르(Verar) | 파스타, 한우 채끝 스테이크, 바스크치즈케이크 등 기념일에 적합한 분위기 | | 제주시 (조천) | 아끈식당 | 치즈크레이프, 비프 머쉬룸 크림 파스타 등 아늑한 분위기의 파스타 맛집 | | 제주시 (노형) | 마농 | 마늘향 바게트, 연어샐러드, 피자 등 깔끔한 맛과 후식 서비스가 장점 | | 제주시 (연동) | 소렉 | 알리오올리오, 루꼴라 하몽 피자,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2213,7 +2689,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "를 확인하시는 게 좋아요.  **짬뽕·짜장 위주의 동네 중식당** - **섬소나이**: 다이닝코드에서 짬뽕 평점 4.5로 높은 편에 속합니다. 제주신라호텔 더파크뷰 (뷔페 ★4.7), 섬소나이 (짬뽕 ★4.5), 소리원 (짜장면 ★4.2) 순으로 소개되어 있어요. - **고서방짬뽕**: 한 유튜브 영상에서 제주 중식당 8곳 중 하나로 소개되었고, 추천 메뉴는 고추짬뽕과 탕수육입니다. 영상 게시 시점이 오래되어"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2254,7 +2737,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=k3JX3JAvYt0n&utm_source=openai)) - **신춘반점 — 제주시 화북동**     동네 중식당 스타일로, 짬뽕이나 해물잡채밥이 당길 때 후보로 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=3QwhaeeePjZh&utm_source"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2296,7 +2786,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "제주 중식당으로는 돌문어 짬뽕을 맛볼 수 있는 **제주홍랑짬뽕**, 숙주탕수육과 우렁이짬뽕이 있는 **강정중국집**, 고추돌짜장과 흑돼지탕수육을 선보이는 **금용 함덕점**을 추천해요. [1, 2, 3]  ### 제주홍랑짬뽕 - [제주홍랑짬뽕](https://map.naver.com/p/entry/place/2075382864?entry=pai&placePat"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2338,7 +2835,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "*우진해장국 (삼도이동)**: 고사리육개장과 몸국이 대표 메뉴예요. 매일 06:00–22:00에 문을 열어 아침 해장으로 가기 좋아요. - **뽀빠이 (삼도이동)**: 점심특선은 단돈 10,000원에 다양한 한식 반찬과 집밥 스타일의 요리를 무제한으로 즐길 수 있어 가성비 좋은 점심 메뉴예요. 저녁에는 호프로 운영돼요. - **이춘옥원조고등어쌈밥 제주애월본점 (애월)**: 전복죽, 전복뚝배기 같은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2378,7 +2882,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "육볶음, 콩요리 등을 즐길 수 있는 정식 맛집입니다.      *   **추천 메뉴:** 낭뜰정식, 흑돼지 고추장 불고기, 곤드레밥 *   **종달수다뜰 (구좌읍)**     *   **특징:** 성산·구좌 쪽 동부 여행 시 들르기 좋은 곳입니다. 깔끔하고 푸짐한 13첩 반상과 매콤달콤한 고등어조림, 돌솥밥의 조화가 훌륭합니다.     *   **추천 메뉴:** 전복돌솥밥세트, 고등어조림  ### 2"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2418,7 +2929,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "ww.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000018305))  - **서귀포 시내 — 삼보식당**     전복뚝배기, 옥돔구이, 자리물회 등 바다 재료를 쓴 한 상을 찾는다면 좋아요. **서귀포시 중정로 25**. 매달 둘째·넷째 수요일은 쉬는 날로 안내돼 있어요. ([visitjeju.net](https://visitjeju.net/kr/d"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2458,7 +2976,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2500,7 +3019,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "*   한양동식당은 1인 12,000원에 갈치구이와 돔베고기를 포함한 한식 뷔페를 제공하며, 제주 서쪽 한경면에 위치해 있습니다.[8] *   이승악식당은 1인 10,000원으로 운영되며, 매일 메뉴가 바뀌는 다양한 한식 뷔페를 즐길 수 있습니다.[9] [10] *   노형동의 한라갈치 등에서는 순살로 주문 가능한 갈치조림을 제공하며, 공항에서 가까워 여행 마지막 날 방문하기 좋습니다.[3] *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2540,7 +3066,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "**제주시내 일본음식점** - **담이자카야**: 사시미와 나가사키짬뽕이 추천 메뉴로 소개됐습니다. 추천 메뉴 : 사시미, 나가사키짬뽕 - **타베니**: 카레정식이 추천 메뉴입니다. 타베니 ( https://naver.me/xIe6idwt ) / 추천 메뉴 : 카레정식 - **초리**: 초밥이 특히 좋다고 소개됐고, 크림치즈새우초밥이 대표 메뉴로 언급됩니다. 추천 메뉴 : 초밥(특히 크림치즈새우"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2580,7 +3113,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": ". 장기 숙성 적초(아카스)를 사용하는 샤리(밥)와 제주 고유의 색을 담은 정갈한 플레이팅이 돋보입니다. 특별한 날 방문하기 좋습니다. * **하찌 (서귀포시)**   * **특징:** 서귀포 지역에서 평이 좋은 스시 오마카세 전문점입니다. 오랜 호텔 경력을 지닌 셰프님이 제주 특유의 다채로운 어종과 식재료를 활용해 섬세하고 완성도 높은 코스 요리를 선보입니다.  ### 2. 고급 숙성회 및 일"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2620,7 +3160,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "tsid=CNTS_000000000001031&menuId=DOM_000001719001000000&utm_source=openai)) - **청기요이 — 제주시 연북로**     오마카세까지는 부담스럽고 신선한 해산물 덮밥이나 스시 정식이 당길 때 좋아요. 대표 메뉴로 특 카이센동과 스시 정식이 소개돼 있어요. ([onuljeju.com](https://onuljeju.com/place/cmp00"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2660,7 +3207,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "제주 일식집으로는 우동과 흑돼지 카레를 즐길 수 있는 **중문우동한그릇 서귀포본점**, 돈가스와 덮밥을 파는 **스스럼**, 소바와 텐동을 선보이는 **부온 구남점**을 추천해요. [1, 2, 3]  ### 중문우동한그릇 서귀포본점 - [중문우동한그릇 서귀포본점](https://map.naver.com/p/entry/place/16931917?entry=pai&pla"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2700,7 +3254,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "--|---| | 서귀포 | 아리초밥 | 현지인이 추천하는 곳으로, 깔끔하고 넓은 내부에서 초밥과 텐동을 즐길 수 있습니다. | | 서귀포 | 코우(KOU) | 동네 단골들이 찾는 아담한 곳으로, 금태솥밥과 초밥이 인기 있으며 예약이 필요합니다. | | 서귀포 | 제주고로 무릉 본점 | 신선한 연어, 참치, 아보카도가 들어간 고로덮밥이 있으며, 혼밥하기 좋은 분위기입니다. | | 제주시 | 명가일식 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2740,7 +3301,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "월)**: 애월해안도로 근처에서 흑돼지 근고기(600g)를 파는데, 가격은 64,000원입니다. 매일 11:00–22:30 영업합니다. - **바다풍경정육식당(용담, 제주공항 근처)**: 도착이나 출발 전에 들르기 좋은 흑돼지구이 식당입니다.  **갈치조림·생선요리** - **성심조림 제주공항점(연동)**: 제주마농갈치조림을 1인 15,000원에 먹을 수 있어 혼밥하기 좋습니다. 매일 10:00–22:00"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2782,7 +3350,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "링으로 직접 구워줍니다. 육즙이 가득하고 목살과 삼겹살의 부드러움이 일품입니다. (인기가 많아 테이블링 등 사전 예약이나 오픈런 추천) * **돈이랑 / 숙성 흑돼지 전문점들:** 연탄불에 멜젓을 자글자글 끓여 찍어 먹는 정통 제주식 흑돼지를 즐길 수 있는 곳들입니다. 고기의 질과 사이드(김치찌개 등)의 조화가 좋습니다.  ### 2. 향토음식 & 국밥 (아침 식사 또는 든든한 한 끼) * **우"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2822,7 +3397,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "쪽 전복뚝배기·전복죽으로 유명한 곳입니다. 제주시 구좌읍 해맞이해안로 1282, 09:30–20:30(화요일 휴무), 평점 4.1/5.  - 순옥이네 명가: 물회·전복 요리로 접근성이 좋은 제주시내 식당이에요. 제주시 도공로 8, 08:30–21:00, 평점 4.3/5.  ## 흑돼지·고기  - 협재흑돼지 이어돈가 제주협재점: 서쪽 협재 일대에서 흑돼지를 찾는다면 후보로 둘 만합니다. 제주시 한림읍 한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2862,7 +3444,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 맛집 추천해 줘",
+              "text": "제주에서는 **우녁집 서귀포 올레시장점**에서 제주 특수부위 구이를, **미송식탁**에서 흑돼지볶음이나 찌개를 즐겨보세요. **태산감자탕 제주본점**에서는 감자탕과 뼈해장국을 맛볼 수 있어요. [1, 2, 3]  ### 추천 맛집별 특징과 대표 메뉴  #### 우녁집 서귀포 올레시장점 - [우녁집 서귀포 올레시장점](https://map.naver.com/p/entry/place/1688926"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2902,7 +3491,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "동진식당(8,500원)이나 제주 미담 등에서 맛볼 수 있으며, 진한 국물과 넉넉한 양이 특징입니다.[3] [8] *   흑돼지: 서귀포 지역의 제주탐몽과 같이 현지인이 추천하는 곳에서 두툼한 고기를 맛볼 수 있습니다.[9] *   전복 요리: 명진전복의 전복돌솥밥이나 선채향의 전복죽 등이 있으며, 동쪽 해안도로와 함께 방문하기 좋습니다.[3] [7] *   기타: 갈치조림이나 통갈치구이, 해물라면,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2942,7 +3538,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "낙지 아란치니, 체다치즈 라구파스타 등 독창적이면서도 훌륭한 퀄리티의 메뉴들을 선보입니다.  ### 2. 서쪽 (한림 / 애월 쪽)  * **아니따 파스타 (제주시 한림읍 금악리)**   * **특징:** 예능 프로그램에 소개되며 유명해진 곳으로, 매일 직접 뽑는 신선한 **생면**으로 파스타를 만드는 집입니다. 대표 메뉴인 **감태페스토파스타**와 **흑돼지라구파스타**는 제주 색깔을 잘 살린"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2982,7 +3585,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "제주시 중심 기준으로 분위기·가성비·와인 페어링이 좋은 양식당은 연동 키친글라, 소렉, cameo, 컬쳐드 입니다.  ## 지역·스타일별 추천  ## 제주시내 (공항·연동·이도·아라)  - 연동 키친글라: 제주 식재료를 활용한 이탈리안·프렌치 비스트로로, 관자 바질 파스타와 스테이크·뇨끼 평점이 높습니다. (제주시 연동12길 25-1, 4.9점)"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3022,7 +3632,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "제주 양식 맛집으로는 **제주시청한양**, **소렉**, **둘레길 서귀포중문본점**을 추천해요. 제주시청한양은 랍스터 스테이크 파스타와 솥밥을, 소렉은 스테이크와 파스타를, 둘레길은 제주 흑돼지 오믈렛과 고등어 파스타를 즐길 수 있습니다. [1, 2, 3]  ### 제주시 추천 양식 맛집  #### 제주시청한양 - [제주시청한양"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3062,7 +3679,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "위기 | | 제주시 (조천) | 아끈식당 | 치즈크레이프, 비프 머쉬룸 크림 파스타 등 아늑한 분위기의 파스타 맛집 | | 제주시 (노형) | 마농 | 마늘향 바게트, 연어샐러드, 피자 등 깔끔한 맛과 후식 서비스가 장점 | | 제주시 (연동) | 소렉 | 알리오올리오, 루꼴라 하몽 피자, 딱새우 감바스 등 재료 본연의 풍미가 좋은 곳 | | 서귀포 (중문) | 델루버 | 돈까스, 파스타, 오믈"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3102,7 +3726,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "**섬소나이**: 다이닝코드에서 짬뽕 평점 4.5로 높은 편에 속합니다. 제주신라호텔 더파크뷰 (뷔페 ★4.7), 섬소나이 (짬뽕 ★4.5), 소리원 (짜장면 ★4.2) 순으로 소개되어 있어요. - **고서방짬뽕**: 한 유튜브 영상에서 제주 중식당 8곳 중 하나로 소개되었고, 추천 메뉴는 고추짬뽕과 탕수육입니다. 영상 게시 시점이 오래되어 지금도 같은지는 확인이 필요합니다. - **임성반점**:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3142,7 +3773,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "마무리 코스로 들르기 좋습니다. 해산물이 듬뿍 들어가 깔끔하고 칼칼한 국물의 '고추짬뽕'과 유니짜장 스타일의 간짜장이 인기 메뉴입니다. * **그시절그짬뽕 (제주시 한림읍)**   * **특징:** 짬뽕 마니아들 사이에서 입소문이 난 곳으로, 진하고 깊은 국물 맛의 짬뽕을 맛볼 수 있는 숨은 짬뽕 강자입니다.  ### 2. 오랜 전통의 화교 노포 맛집 * **홍보석 (제주시 연동 / 도청 인근)**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3182,7 +3820,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "제주시 기준으로는 송림반점(원도심 노포·가성비)과 임성반점(용담·해산물 짬뽕) 을 가장 먼저 추천하고, 분위기나 코스·특별 메뉴를 원하면 르 쉬느아나 료신 쪽을 살펴보면 좋습니다.  ## 노포 · 가성비 중식  - (제주시 관덕로 2-1) — 수십 년 이어온 원도심 노포로 간짜장·짬뽕·볶음밥이 부담 없는 가격대(5,000~15,000원 선)로 꼽힙니다. 점심 위주(11:30~15:00/16:00"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3222,7 +3867,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "는 돌문어 짬뽕을 맛볼 수 있는 **제주홍랑짬뽕**, 숙주탕수육과 우렁이짬뽕이 있는 **강정중국집**, 고추돌짜장과 흑돼지탕수육을 선보이는 **금용 함덕점**을 추천해요. [1, 2, 3]  ### 제주홍랑짬뽕 - [제주홍랑짬뽕](https://map.naver.com/p/entry/place/2075382864?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  제주산 돌문"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3262,7 +3914,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "고 진함 | 해물짬뽕, 볶음밥, 수제군만두 | | 제주홍랑짬뽕 | 푸짐한 해산물이 들어간 돌문어짬뽕 | 돌문어짬뽕, 트러플 돌문어 튀김 | | 동백반점 노형점 | 다양한 짬뽕 종류와 깔끔한 분위기 | 마라짬뽕, 새우볶음밥, 탕수육 | | 제주 효동반점 | 자가제면에 간짬뽕과 간짜장을 잘 볶음 | 간짬뽕, 간짜장, 탕수육 | | 설화 | 탕수육과 해물볶음짜장이 맛있음 | 매콤탕수육, 해물볶음짜장 | | 화란"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3302,7 +3961,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "조화가 훌륭합니다.     *   **추천 메뉴:** 전복돌솥밥세트, 고등어조림  ### 2. 로컬 감성 가득한 두루치기 & 백반 *   **나목도식당 (표선면)**     *   **특징:** 오랜 전통을 자랑하는 가시리의 로컬 식당입니다. 관광객보다는 현지 도민들이 자주 찾는 찐 맛집으로 가성비 좋은 돼지두루치기가 유명합니다.     *   **추천 메뉴:** 돼지두루치기, 삼겹살 *   **제"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3342,7 +4008,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "/view?contentsid=CNTS_200000000012718&menuId=DOM_000001719001000000))  - **중문 — 중문고등어쌈밥**     묵은지고등어조림과 전복돌솥밥을 함께 즐기기 좋은 곳이에요. 재료가 떨어지면 일찍 마감할 수 있다고 하니 늦은 시간 방문은 확인해 보세요. **서귀포시 일주서로 1240**. ([visitjeju.net](https://www.visitje"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3382,7 +4055,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "제주시에서는 **할매고등어쌈밥 함덕본점**의 묵은지고등어쌈밥과 **우진해장국**의 고사리육개장을 추천해요. 서귀포시에서는 **구석집 서귀포중문본점**의 꼬막비빔밥과 흑돼지김치찌개를 맛볼 수 있습니다. [1, 2, 3]  ### 제주시 지역 한식 맛집  #### 할매고등어쌈밥 함덕본점 - [할매고등어쌈밥 함덕본점](https://map.naver.com/p/entry/place/201830392"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3422,7 +4102,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "- **타베니**: 카레정식이 추천 메뉴입니다. 타베니 ( https://naver.me/xIe6idwt ) / 추천 메뉴 : 카레정식 - **초리**: 초밥이 특히 좋다고 소개됐고, 크림치즈새우초밥이 대표 메뉴로 언급됩니다. 추천 메뉴 : 초밥(특히 크림치즈새우초밥) - **오오치**: 사시미와 멘치카츠, 야키토리가 소개됐습니다. 추천 메뉴 : 사시미, 멘치카츠 야키토리  **애월·한림 지역*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3462,7 +4149,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "이 제주 특유의 다채로운 어종과 식재료를 활용해 섬세하고 완성도 높은 코스 요리를 선보입니다.  ### 2. 고급 숙성회 및 일식 코스 * **제주서문수산 (제주시 서문시장 인근)**   * **특징:** 사전에 전화 예약이 필수로 꼽힐 만큼 미식가들 사이에서 평이 좋은 곳입니다. 제철 자연산 숙성회를 비롯해 참치 뱃살, 우니 초밥, 딱새우장, 금태찜 등 서울 고급 오마카세 부럽지 않은 풍성하고 알찬"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3502,7 +4196,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "m](https://onuljeju.com/place/cmp00kh5a12jdf2kfo759dhab?utm_source=openai)) - **잇칸시타 — 애월**     텐동·사케동·지라시스시 같은 일본 가정식 메뉴가 다양해요. 애월 쪽 드라이브 중 든든한 한 끼로 추천합니다. ([visitjeju.net](https://www.visitjeju.net/kr/detail/view?contentsi"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3542,7 +4243,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "이상 (런치 13만 원/디너 23만 원) | 4.6/5  갓포제호 | 제주시 이도이동 | 갓포·숙성 사시미 | 3만~6만 원대 | 4.5/5  꽃담초밥 | 제주시 오라동 | 초밥·사시미·사케 | 2만~3만 원대 | 4.7/5  부온 | 제주시 구남동 | 텐동·소바·연어덮밥 | 1만~2만 원대 | 4.4/5  스시애월 | 애월읍 장전리 | 오마카세·초밥 | 4만~5만 원대 | 4.5/5  제주나기 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3582,7 +4290,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "집으로는 우동과 흑돼지 카레를 즐길 수 있는 **중문우동한그릇 서귀포본점**, 돈가스와 덮밥을 파는 **스스럼**, 소바와 텐동을 선보이는 **부온 구남점**을 추천해요. [1, 2, 3]  ### 중문우동한그릇 서귀포본점 - [중문우동한그릇 서귀포본점](https://map.naver.com/p/entry/place/16931917?entry=pai&placePath=%2Fhome%3Fentry%3D"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3622,7 +4337,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": ". | | 서귀포 | 코우(KOU) | 동네 단골들이 찾는 아담한 곳으로, 금태솥밥과 초밥이 인기 있으며 예약이 필요합니다. | | 서귀포 | 제주고로 무릉 본점 | 신선한 연어, 참치, 아보카도가 들어간 고로덮밥이 있으며, 혼밥하기 좋은 분위기입니다. | | 제주시 | 명가일식 | 오랜 전통을 자랑하며, 룸이 잘 갖춰져 있어 상견례나 비즈니스 모임에 적합합니다. |  ### 기타 추천 및 참고 사항 *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3662,7 +4384,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "- **바다풍경정육식당(용담, 제주공항 근처)**: 도착이나 출발 전에 들르기 좋은 흑돼지구이 식당입니다.  **갈치조림·생선요리** - **성심조림 제주공항점(연동)**: 제주마농갈치조림을 1인 15,000원에 먹을 수 있어 혼밥하기 좋습니다. 매일 10:00–22:00 영업합니다. - **제주도 해녀세자매 협재본점(협재)**: 통갈치조림(소)을 파는 곳으로, 바다를 보며 식사할 수 있는 점이 장점입니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3702,7 +4431,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 맛집 추천해 줘",
+              "text": "300000000015661&menuId=DOM_000001719000000000&utm_source=openai)) - **해녀식 해산물 — 순옥이네물회** *(제주시 도두동)*     물회, 전복뚝배기, 성게미역국 등을 맛볼 수 있어요. 공항과 가까워 도착일이나 출발일에 들르기 편합니다. ([m.visitjeju.net](https://m.visitjeju.net/kr/detail/view?cont"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3742,7 +4478,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": ": 물회·전복 요리로 접근성이 좋은 제주시내 식당이에요. 제주시 도공로 8, 08:30–21:00, 평점 4.3/5.  ## 흑돼지·고기  - 협재흑돼지 이어돈가 제주협재점: 서쪽 협재 일대에서 흑돼지를 찾는다면 후보로 둘 만합니다. 제주시 한림읍 한림로 400-2, 15:00–22:00(월요일 휴무), 평점 4.3/5.  - 코시롱 애월흑돼지: 애월 해안도로 라인에서 흑돼지와 정식·단품 식사를 함께 보기 좋아요. 제주"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3782,7 +4525,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 맛집 추천해 줘",
+              "text": "*은 11,000원이고, 감자탕은 돌솥 세트와 일반 메뉴로 나뉘어요. 뼈구이는 매콤한 맛과 바비큐 맛 중 고를 수 있습니다. [3]  #### 부두식당 - [부두식당](https://map.naver.com/p/entry/place/13105260?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  대정읍에서 **고등어회나 갈치국**을 먹고 싶을 때 들르기 좋아요. 고등어"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3823,7 +4573,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "내는 곳으로 자료에 소개되어 있습니다(제주도 해녀세자매 협재본점통갈치조림, 협재칼국수 등과 함께 협재 일대 식당으로 나와 있습니다.). - **아우스(aus)**: 제주시 인다13길에 있는 양식집으로, 제주 양식을 소개하는 한 블로그 글에 실려 있습니다. 다만 해당 글이 오래된 자료라 지금도 운영 중인지 확인이 필요합니다.  **서귀포시 (대정·남원·중문)** - **트라몬토 제주오션뷰**: 해산물 오일파"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3863,7 +4620,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "와 **흑돼지라구파스타**는 제주 색깔을 잘 살린 시그니처 메뉴입니다. (※ 오후 5시 마감으로 영업시간이 비교적 이르니 참고하세요.) * **옹포83 (제주시 한림읍)**   * **특징:** 협재·한림 한적한 마을에 위치한 분위기 좋은 이탈리안 레스토랑입니다. 아늑한 분위기 속에서 맛있는 파스타와 리조또를 즐기기 좋습니다.  ### 3. 동쪽 (구좌 / 세화 / 월정리 쪽)  * **그릉그릉 파"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3903,7 +4667,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "(https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000014891)) - **스톤 — 서귀포 강정동**     파스타·뇨끼·피자·스테이크를 두루 먹기 좋은 곳이에요. 데이트나 편안한 외식 장소로 찾아볼 만해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=2IoRhz"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3943,7 +4714,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "제주시 중심 기준으로 분위기·가성비·와인 페어링이 좋은 양식당은 연동 키친글라, 소렉, cameo, 컬쳐드 입니다.  ## 지역·스타일별 추천  ## 제주시내 (공항·연동·이도·아라)  - 연동 키친글라: 제주 식재료를 활용한 이탈리안·프렌치 비스트로로, 관자 바질 파스타와 스테이크·뇨끼 평점이 높습니다. (제주시 연동12길 25-1, 4.9점)  - 소"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3983,7 +4761,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "4,500원, 송아지 포터하우스 스테이크는 550g에 121,000원입니다. 딱새우 매운 크림 파스타는 19,000원이에요. [2]  #### 양식당 - [양식당](https://map.naver.com/p/entry/place/1520266192?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  고사리 오일 파스타는 13,000원, 보말 파스타는 17,000원입니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4027,7 +4812,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "서 입소문이 난 곳으로, 진하고 깊은 국물 맛의 짬뽕을 맛볼 수 있는 숨은 짬뽕 강자입니다.  ### 2. 오랜 전통의 화교 노포 맛집 * **홍보석 (제주시 연동 / 도청 인근)**   * **특징:** 40년 이상의 역사를 자랑하는 화교 노포 중식당입니다. 제주 특유의 중식 스타일인 '비빔짬뽕(간짬뽕)'이나 요리류(팔보채, 깐풍기 등)를 잘하기로 유명해 정통 노포의 내공을 느끼고 싶을 때 추천"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4069,7 +4861,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=BH9BCC28dBTV&utm_source=openai)) - **덕성원 본점 — 서귀포시 이중섭거리 근처**     서귀포 원도심에서 오랫동안 운영해 온 중식당이라, 이중섭거리 산책과 묶기 좋아요. ([visitjeju.net](https://www.visitjeju.net/kr/detail/view?contentsid=CN"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4109,7 +4908,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "기준으로는 송림반점(원도심 노포·가성비)과 임성반점(용담·해산물 짬뽕) 을 가장 먼저 추천하고, 분위기나 코스·특별 메뉴를 원하면 르 쉬느아나 료신 쪽을 살펴보면 좋습니다.  ## 노포 · 가성비 중식  - (제주시 관덕로 2-1) — 수십 년 이어온 원도심 노포로 간짜장·짬뽕·볶음밥이 부담 없는 가격대(5,000~15,000원 선)로 꼽힙니다. 점심 위주(11:30~15:00/16:00 안팎,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4151,7 +4957,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "#### 영업 시간과 휴무일 12월 30일 수요일은 **오후 3시까지만 영업**합니다. 다른 날은 오후 8시까지 영업해요. [3]  ### 료신 시청점 - [료신 시청점](https://map.naver.com/p/entry/place/1470796204?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  제주시 이도이동에서 **흑돼지 짜장면이나 동파육**을 먹고 싶을 때"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4193,7 +5006,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "쌈밥 제주애월본점 (애월)**: 전복죽, 전복뚝배기 같은 해물 메뉴가 있어요. 애월해안도로 간장게장 해물장 전문점으로 소개되고 있어요. - **미포집 (애월해안도로)**: 애월해안도로에 있어 바다를 바라보며 식사할 수 있고, 한상 차림이 푸짐하다는 평이 있어요. - **보말칼국수 (제주공항 근처)**: 제주공항 근처에서 제주다운 한 끼 먹고 싶을 때 많이 찾는 곳이에요. - **또와제주 (서천길)"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4233,7 +5053,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "현지 도민들이 자주 찾는 찐 맛집으로 가성비 좋은 돼지두루치기가 유명합니다.     *   **추천 메뉴:** 돼지두루치기, 삼겹살 *   **제연식당 (제주시 조천읍/함덕 근처)**     *   **특징:** 할머니가 차려주신 듯한 따뜻한 백반과 생선구이를 맛볼 수 있는 정겨운 곳입니다.      *   **추천 메뉴:** 엄마정식, 옥돔정식, 갈치정식  ### 3. 향긋한 바다의 맛 (보말·칼"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4273,7 +5100,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "w.visitjeju.net/kr/detail/view?contentsid=CNTS_200000000014922))  - **성산·섭지코지 — 해왓**     갈치조림·통갈치구이·고등어회 등 생선 요리 중심이에요. **서귀포시 성산읍 신고로 30-1**. 매주 수요일 휴무로 안내돼 있어요. ([visitjeju.net](https://www.visitjeju.net/kr/detail/view?c"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4313,7 +5147,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "ntry%3Dpai)  고사리육개장 외에 **몸국**도 있어요. 제주 향토 음식을 한곳에서 맛보고 싶을 때 들르기 좋습니다. [2]  #### 바다속고등어쌈밥 제주애월본점 - [바다속고등어쌈밥 제주애월본점](https://map.naver.com/p/entry/place/33044524?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  고등어쌈밥은 **2인 기준**으로 주문할 수 있어요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4353,7 +5194,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "노형동의 한라갈치 등에서는 순살로 주문 가능한 갈치조림을 제공하며, 공항에서 가까워 여행 마지막 날 방문하기 좋습니다.[3] *   한림읍의 우리들식탁은 생콩 비지찌개나 제육볶음 등 집밥 같은 메뉴를 제공하며, 직접 키운 채소로 만든 반찬이 특징입니다.[5]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4393,7 +5241,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "jeju.net/kr/detail/view?contentsid=CNTS_200000000009793&utm_source=openai)) - **부부키친 — 성산**     소바·우동·치킨난반 등 깔끔한 일본 가정식 위주예요. 성산일출봉이나 성산항 쪽 일정에 넣기 좋아요. ([visitjeju.net](https://www.visitjeju.net/kr/detail/view?contentsid=CNT"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4433,7 +5288,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "| 갓포·숙성 사시미 | 3만~6만 원대 | 4.5/5  꽃담초밥 | 제주시 오라동 | 초밥·사시미·사케 | 2만~3만 원대 | 4.7/5  부온 | 제주시 구남동 | 텐동·소바·연어덮밥 | 1만~2만 원대 | 4.4/5  스시애월 | 애월읍 장전리 | 오마카세·초밥 | 4만~5만 원대 | 4.5/5  제주나기 | 애월읍 구엄리 | 장어덮밥(히츠마부시·아나주) | 3만~4만 원대 | 4.6/5"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4473,7 +5335,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "| 서귀포 | 제주고로 무릉 본점 | 신선한 연어, 참치, 아보카도가 들어간 고로덮밥이 있으며, 혼밥하기 좋은 분위기입니다. | | 제주시 | 명가일식 | 오랜 전통을 자랑하며, 룸이 잘 갖춰져 있어 상견례나 비즈니스 모임에 적합합니다. |  ### 기타 추천 및 참고 사항 *   분위기나 모임 목적에 따라 다양한 선택지가 있으며, 고급스러운 코스 요리를 제공하는 곳도 있습니다.[4] [7] *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4513,7 +5382,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "점(연동)**: 제주마농갈치조림을 1인 15,000원에 먹을 수 있어 혼밥하기 좋습니다. 매일 10:00–22:00 영업합니다. - **제주도 해녀세자매 협재본점(협재)**: 통갈치조림(소)을 파는 곳으로, 바다를 보며 식사할 수 있는 점이 장점입니다. - **고집돌우럭(함덕, 중문 등)**: 우럭조림과 제주식 생선 한 상이 대표 메뉴이며, 부모님과 함께 가는 식사로 추천됩니다. - **성산바다풍경(성산일출봉"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4555,7 +5431,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "운 식감이 마치 보양식을 먹는 듯하며, 슴슴하면서도 진한 감칠맛이 특징입니다. (대기가 길 수 있으니 포장 서비스를 이용하는 것도 팁) * **가시식당 또는 표선 일대 향토 식당:** 제주식 순대국밥이나 돔베고기를 로컬 스타일로 맛볼 수 있습니다. * **해월정 (구좌읍 등):** 성게보말칼국수와 보말죽 전문점입니다. 통창 오션뷰를 즐기며 진하고 고소한 바다의 맛을 느낄 수 있어 부모님을 모시고 가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4595,7 +5478,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 맛집 추천해 줘",
+              "text": "000000020103&menuId=DOM_000001719000000000&utm_source=openai)) - **제주 생선 향토음식 — 돌하르방식당** *(제주시 원도심)*     각재기국과 멜조림처럼 제주에서 즐겨 먹는 생선 요리를 맛볼 수 있어요. 동문시장·원도심과 묶어 가기 좋습니다. ([visitjeju.net](https://www.visitjeju.net/kr/detail/view?c"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4635,7 +5525,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "일대에서 흑돼지를 찾는다면 후보로 둘 만합니다. 제주시 한림읍 한림로 400-2, 15:00–22:00(월요일 휴무), 평점 4.3/5.  - 코시롱 애월흑돼지: 애월 해안도로 라인에서 흑돼지와 정식·단품 식사를 함께 보기 좋아요. 제주시 애월읍 애월해안로 646, 11:00–23:00, 평점 4.3/5.  ## 아침·국수·로컬 밥상  - 바당길: 한림 쪽에서 전복뚝배기·보말칼국수·죽류로 아침이나 점심을 해"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4675,7 +5572,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 맛집 추천해 줘",
+              "text": "서 **고등어회나 갈치국**을 먹고 싶을 때 들르기 좋아요. 고등어회정식은 40,000원이고, 갈치국은 15,000원입니다. [4]  #### 제주 우대 노형본점 - [제주 우대 노형본점](https://map.naver.com/p/entry/place/1926079787?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **짚불 우대갈비**는 2인 이상 주문할 수 있고, 짚불 흑"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4715,7 +5619,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": ": 서귀포 지역의 제주탐몽과 같이 현지인이 추천하는 곳에서 두툼한 고기를 맛볼 수 있습니다.[9] *   전복 요리: 명진전복의 전복돌솥밥이나 선채향의 전복죽 등이 있으며, 동쪽 해안도로와 함께 방문하기 좋습니다.[3] [7] *   기타: 갈치조림이나 통갈치구이, 해물라면, 다양한 베이커리류(마농바게트 등)도 인기 있는 메뉴입니다.[2] [4]  ### 지역별 추천 맛집 예시 *   제주시 공항"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4755,7 +5666,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "블로그 글에 실려 있습니다. 다만 해당 글이 오래된 자료라 지금도 운영 중인지 확인이 필요합니다.  **서귀포시 (대정·남원·중문)** - **트라몬토 제주오션뷰**: 해산물 오일파스타(17,000원)가 대표 메뉴입니다. 대정·모슬포 지역에서 바다 전망과 함께 식사하기 좋습니다. - **미미파스타**: 서귀포시 남원읍에 있으며, 인테리어가 예뻐서 데이트 코스로 넣기 좋다는 평가가 있습니다. 브레이크타임(15:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4797,7 +5715,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -4837,7 +5756,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "피자, 크림 파스타, 런치 세트 구성으로 가족·모임에 무난한 곳입니다. (제주시 아라동 승천로 81, 4.7점)  ## 서부·애월·한림  - 수르르: 수비드 흑돼지 안심 스테이크와 전복 리조토·파스타를 선보이는 애월 골목 식당입니다. (제주시 애월읍 애월로11길 14, 4.8점)  - 이에프쿠치나: 황게 파스타·돌문어 스테이크 등 해산물 활용 메뉴가 눈에 띄는 한림권 양식당입니다. (제주시 한림"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4877,7 +5803,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "일 파스타는 13,000원, 보말 파스타는 17,000원입니다. 피자를 곁들이고 싶다면 고르곤졸라 콰트로치즈 피자도 있어요. [4]  #### 밀비스트로 제주 - [밀비스트로 제주](https://map.naver.com/p/entry/place/2034730829?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  딱새우 비스크 파스타는 18,000원, 돔베고기 바냐카우더 파스"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4917,7 +5850,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "| | 제주시 (연동) | 소렉 | 알리오올리오, 루꼴라 하몽 피자, 딱새우 감바스 등 재료 본연의 풍미가 좋은 곳 | | 서귀포 (중문) | 델루버 | 돈까스, 파스타, 오믈렛 등 세트 메뉴가 있으며 정원 같은 분위기가 특징 | | 서귀포 (남원) | 로빙화 | 반반피자, 비프버거, 주물팬 토마토 치즈 스파게티 등 동화 같은 감성 | | 서귀포 (남원) | 로빙화 | 반반피자, 비프버거, 주물팬"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4957,7 +5897,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "tsid=CNTS_000000000020808&menuId=DOM_000002017006000000&utm_source=openai)) - **사해방 — 서귀포 중문**     제주 식재료를 활용한 중식을 찾거나 가족·여럿이 함께 식사할 때 후보로 괜찮아요. 공식 관광 안내에는 흑돼지짜장과 해물짬뽕 등이 소개돼 있어요. ([visitjeju.net](https://www.visitjeju.net/"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4999,7 +5946,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": ", 볶음밥 | 원도심 노포·가성비, 일요일 휴무·웨이팅 가능  임성반점 | 짬뽕, 탕수육 | 공항 인근 접근성, 일요일 휴무·주차 확인 필요  사리원 | 삼선짬뽕, 삼선짜장, 탕수육 | 연중무휴·브레이크타임 없음  료신 | 크림짬뽕, 흑돼지짜장면 | 캐주얼·특색 메뉴 선호 시  실제 방문 전에는 재료 소진이나 임시 휴무·주차 가능 여부를 매장 연락처나 지도 앱으로 한 번 더 확인하는 편이 안전합니"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5041,7 +5995,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "어요. [4]  #### 영업 시간과 휴무일 오후 3시부터 5시까지는 쉬는 시간입니다. **마지막 주문은 오후 10시**예요. [4]  ### 왕가 중화요리 - [왕가 중화요리](https://map.naver.com/p/entry/place/2099127546?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  제주시 일도2동에서 **코스 요리**를 먹고 싶을 때 고르기 좋아"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5081,7 +6042,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "한 분위기 | 마라짬뽕, 새우볶음밥, 탕수육 | | 제주 효동반점 | 자가제면에 간짬뽕과 간짜장을 잘 볶음 | 간짬뽕, 간짜장, 탕수육 | | 설화 | 탕수육과 해물볶음짜장이 맛있음 | 매콤탕수육, 해물볶음짜장 | | 화란 | 바다를 보며 식사 가능, 다양한 면 요리 | 우육면, 해물짬뽕, 탄탄면 |  ### 식당별 세부 정보  *   홍성방은 서귀포시 대정읍에 위치하며, 서비스로 제공되는 곰탕"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5121,7 +6089,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "푸짐하다는 평이 있어요. - **보말칼국수 (제주공항 근처)**: 제주공항 근처에서 제주다운 한 끼 먹고 싶을 때 많이 찾는 곳이에요. - **또와제주 (서천길)**, **마라톤식당 (서광로2길)**, **쌔맹식당**: 공항 근처에서 한정식이나 집밥을 찾을 때 후보로 볼 만해요. 다이닝코드 목록에 올라 있어요.  **서귀포시 / 제주 남부** - **고집돌우럭 (중문점·함덕점)**: 우럭조림과 제주"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5161,7 +6136,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "이에요.  ## 가성비·현지인 집밥 스타일  - 비빔밥·들깨수제비 10,000원, 연잎밥 13,000원대 메뉴로 부담 없이 찾기 좋아요.  - 백리향: 고등어 정식·찌개류 중심의 식사 집으로 동쪽 해안 동선과 잘 맞아요.  - 도시정원: 성인 12,000원대 한식뷔페 스타일로 중문 점심 코스에 참고할 만해요.  ## 특별한 코스·다이닝  - 그륻: 소수 인원 중심의 한식 소셜 다이닝 코스로, 예약"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5203,7 +6185,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "어쌈밥은 **2인 기준**으로 주문할 수 있어요. 흑돼지두루치기쌈밥도 2인 메뉴로 나와, 일행과 쌈밥을 나눠 먹기 좋습니다. [4]  #### 제주섬고등어쌈밥 - [제주섬고등어쌈밥](https://map.naver.com/p/entry/place/2037250132?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  고등어쌈밥은 2인 메뉴이고, **흑돼지 두루치기는 제주산 목살*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5243,7 +6232,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -5283,7 +6273,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "jeju.net/kr/detail/view?contentsid=CNTS_300000000015622&utm_source=openai)) - **부부요리단 — 서귀포 법환동**     장어덮밥이 생각나면 후보로 보세요. 서귀포 시내나 월드컵경기장 근처에서 식사하기 편한 위치예요. ([visitjeju.net](https://www.visitjeju.net/kr/detail/view?contentsid="
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5323,7 +6320,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "동 | 초밥·사시미·사케 | 2만~3만 원대 | 4.7/5  부온 | 제주시 구남동 | 텐동·소바·연어덮밥 | 1만~2만 원대 | 4.4/5  스시애월 | 애월읍 장전리 | 오마카세·초밥 | 4만~5만 원대 | 4.5/5  제주나기 | 애월읍 구엄리 | 장어덮밥(히츠마부시·아나주) | 3만~4만 원대 | 4.6/5  빗소리 | 구좌읍 김녕리 | 해산물 튀김·정식 | 1만~2만 원대 | 4.5/5"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5363,7 +6367,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "밥인 히츠마부시**를 먹고 싶다면 이곳이 잘 맞아요. 딱새우전복장 정식과 딱새우게장 정식은 하루 한정 메뉴로 안내돼 있습니다. [4]  ### 스시산요 - [스시산요](https://map.naver.com/p/entry/place/2041501743?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **연어초밥과 활어초밥**을 각각 주문할 수 있고, 여러 종류를 한 번"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5403,7 +6414,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "를 이용하는 것도 팁) * **가시식당 또는 표선 일대 향토 식당:** 제주식 순대국밥이나 돔베고기를 로컬 스타일로 맛볼 수 있습니다. * **해월정 (구좌읍 등):** 성게보말칼국수와 보말죽 전문점입니다. 통창 오션뷰를 즐기며 진하고 고소한 바다의 맛을 느낄 수 있어 부모님을 모시고 가기에도 좋습니다.  ### 3. 갈치조림 & 생선요리 * **성심조림 (제주시 연동):** 공항 근처에서 가성비"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5445,7 +6463,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 맛집 추천해 줘",
+              "text": "NTS_200000000014633&menuId=DOM_000001719000000000&utm_source=openai)) - **흑돼지 — 대윤흑돼지 서귀포올레시장점** *(서귀포시)*     두툼한 근고기와 멜젓을 곁들여 먹고, 식사 후 올레시장 구경하기 좋은 조합이에요. ([visitjeju.net](https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_2000"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5485,7 +6510,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 맛집 추천해 줘",
+              "text": "이상 주문할 수 있고, 짚불 흑오겹살은 21,000원입니다. 고기구이에 곁들일 메뉴로는 깍두기 볶음밥과 눈꽃쌀냉면이 있어요. [5]  #### 훈도 애월흑돼지 본점 - [훈도 애월흑돼지 본점](https://map.naver.com/p/entry/place/1925817247?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  애월에서 흑돼지를 먹고 싶다면 **흑돼지 모둠**이나 흑가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5525,7 +6557,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -5567,7 +6600,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "라몬토 제주오션뷰**: 해산물 오일파스타(17,000원)가 대표 메뉴입니다. 대정·모슬포 지역에서 바다 전망과 함께 식사하기 좋습니다. - **미미파스타**: 서귀포시 남원읍에 있으며, 인테리어가 예뻐서 데이트 코스로 넣기 좋다는 평가가 있습니다. 브레이크타임(15:00–17:00)이 있으니 방문 시간을 확인하세요.  **양식 전반 평가가 높은 곳 (다이닝코드 기준)** - **아카이브 제주**: 양"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5607,7 +6647,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "1인 셰프 소규모 파스타집입니다. 제주산 식재료를 적극 활용하며, 차분하고 조용한 분위기에서 소곤소곤 식사하기 좋은 아늑한 공간입니다. * **만월당 (제주시 구좌읍 월정리)**   * **특징:** 구좌읍 월정리 해변 근처에 위치한 돌하우스 감성의 분위기 좋은 양식당입니다. 전복 내장을 넣은 리조또나 딱새우를 활용한 파스타 등 제주 분위기를 물씬 풍기는 퓨전 이탈리안 요리를 맛볼 수 있습니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5647,7 +6694,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "르르: 수비드 흑돼지 안심 스테이크와 전복 리조토·파스타를 선보이는 애월 골목 식당입니다. (제주시 애월읍 애월로11길 14, 4.8점)  - 이에프쿠치나: 황게 파스타·돌문어 스테이크 등 해산물 활용 메뉴가 눈에 띄는 한림권 양식당입니다. (제주시 한림로 450 2층 202호, 4.8점)  ## 한눈에 비교  식당명 | 위치 | 가격대(1인 기준 추정) | 특징  연동 키친글라 | 연동 | 2만~3만"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5687,7 +6741,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "흑돼지 오믈렛은 15,900원, 제주 살찐 고등어 파스타는 17,900원입니다. 고사리 마농 봉골레도 16,900원이에요. [3]  #### 세이모키친 - [세이모키친](https://map.naver.com/p/entry/place/1519396749?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  구운 닭다리살과 트러플 크림 뇨끼는 21,000원, 비스큐 새우 파스"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5727,7 +6788,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "곳 | | 서귀포 (중문) | 델루버 | 돈까스, 파스타, 오믈렛 등 세트 메뉴가 있으며 정원 같은 분위기가 특징 | | 서귀포 (남원) | 로빙화 | 반반피자, 비프버거, 주물팬 토마토 치즈 스파게티 등 동화 같은 감성 | | 서귀포 (남원) | 로빙화 | 반반피자, 비프버거, 주물팬 토마토 치즈 스파게티 등 동화 같은 감성 | | 서귀포 (협재) | 수선화식당 | 보말파스타, 흑돼지 경양식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5767,7 +6835,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -5807,7 +6876,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "식감의 고기튀김(덴뿌라)과 옛날 감성의 짜장면·간짜장으로 로컬 단골들이 많은 곳입니다.  ### 3. 이국적인 중화권 및 아시안 중식 * **싱푸미엔관 (제주시 등)**   * **특징:** 현지의 맛을 물씬 풍기는 우육면, 루러우판(대만식 돼지고기덮밥) 등을 전문으로 하는 곳입니다. 여행 중 색다른 향토 음식이 물릴 때 가기 좋은 아시안 누들 맛집입니다. * **로이앤메이 (서귀포시 안덕면)**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5847,7 +6923,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "jeju.net/kr/detail/view?contentsid=CNTS_000000000001035&utm_source=openai)) - **용푸 — 제주신화월드**     좀 더 근사한 식사나 북경오리를 원할 때 추천해요. 북경오리는 조리 시간이 걸릴 수 있으니 미리 예약하는 편이 좋아요. ([visitjeju.net](https://www.visitjeju.net/kr/detail/view"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5887,7 +6970,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "#### 영업 시간과 휴무일 **매주 월요일은 정기휴무**입니다. 오후 3시 30분부터 4시 30분까지는 쉬는 시간이에요. [5]  ### 협재 면차롱 - [협재 면차롱](https://map.naver.com/p/entry/place/126807410?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  협재에서 **감귤탕수육이나 문어해물짬뽕**을 먹고 싶을 때 들르기 좋"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5927,7 +7017,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "면에 간짬뽕과 간짜장을 잘 볶음 | 간짬뽕, 간짜장, 탕수육 | | 설화 | 탕수육과 해물볶음짜장이 맛있음 | 매콤탕수육, 해물볶음짜장 | | 화란 | 바다를 보며 식사 가능, 다양한 면 요리 | 우육면, 해물짬뽕, 탄탄면 |  ### 식당별 세부 정보  *   홍성방은 서귀포시 대정읍에 위치하며, 서비스로 제공되는 곰탕이 매우 맛있다는 평가가 있습니다.[3] *   제주홍랑짬뽕은 제주시청 근처"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5967,7 +7064,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "**보말칼국수 (제주공항 근처)**: 제주공항 근처에서 제주다운 한 끼 먹고 싶을 때 많이 찾는 곳이에요. - **또와제주 (서천길)**, **마라톤식당 (서광로2길)**, **쌔맹식당**: 공항 근처에서 한정식이나 집밥을 찾을 때 후보로 볼 만해요. 다이닝코드 목록에 올라 있어요.  **서귀포시 / 제주 남부** - **고집돌우럭 (중문점·함덕점)**: 우럭조림과 제주 한상이 대표 메뉴예요. 2인부"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6007,7 +7111,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "입니다. 현지인 비중이 높습니다.     *   **추천 메뉴:** 보말죽, 톳칼국수  ### 4. 특별하고 세련된 한식 (예약제) *   **여정 (제주시)**     *   **특징:** 감각적인 분위기에서 정성스레 지은 솥밥과 한식을 코스나 정식 형태로 즐길 수 있는 곳입니다. 캐치테이블 등을 통한 사전 예약이 필수적이지만, 특별한 한식 경험을 원할 때 추천합니다.  ---  💡 **팁:*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6049,7 +7160,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "잎밥 13,000원대 메뉴로 부담 없이 찾기 좋아요.  - 백리향: 고등어 정식·찌개류 중심의 식사 집으로 동쪽 해안 동선과 잘 맞아요.  - 도시정원: 성인 12,000원대 한식뷔페 스타일로 중문 점심 코스에 참고할 만해요.  ## 특별한 코스·다이닝  - 그륻: 소수 인원 중심의 한식 소셜 다이닝 코스로, 예약과 주류 주문 조건이 있어 미리 확인하는 게 좋아요.  방문 전 브레이크 타임, 휴무일"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6091,7 +7209,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "통창 오션뷰를 즐기며 진하고 고소한 바다의 맛을 느낄 수 있어 부모님을 모시고 가기에도 좋습니다.  ### 3. 갈치조림 & 생선요리 * **성심조림 (제주시 연동):** 공항 근처에서 가성비 좋게 갈치조림과 구이를 즐길 수 있어 여행 첫날이나 마지막 날 방문하기 좋습니다. * **춘심이네 (서귀포 안덕면):** 뼈를 발라낸 순살 갈치조림이나 통갈치구이를 깔끔하고 푸짐하게 즐길 수 있어 가족 단위"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6131,7 +7256,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "기 있는 메뉴입니다.[2] [4]  ### 지역별 추천 맛집 예시 *   제주시 공항 근처: 은희네해장국 본점(소고기해장국 11,000원)이나 대우정(전복 돌솥밥 14,000원) 등이 추천됩니다.[3] [7] *   서귀포/남쪽: 제주탐몽(흑돼지)이나 고결 고등어(대정마늘 고결 한상) 등 지역 특색 식당이 있습니다.[5] [9] *   조천/서쪽: 나와산(기름떡 맛집)이나 집의기록상점(에그타르트)"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6173,7 +7305,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "트러플 크림 뇨끼는 21,000원, 비스큐 새우 파스타는 17,000원입니다. 바질 크림 잠봉 리조또는 12,000원이에요. [6]  #### 법환플래터 서귀포점 - [법환플래터 서귀포점](https://map.naver.com/p/entry/place/1470762297?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  문어 포테이토 피자는 23,000원, 스테이크 매콤 치즈 리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6213,7 +7352,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "있습니다. - **Boyeong Restaurant**: 트립어드바이저에서 동네 중국집으로 소개되며, 간짬뽕이 인기 메뉴로 언급됩니다. - **유일반점**: 제주시에서 50년 역사를 가진 중식당으로 소개되어 있습니다.  **특색 있는 중식당** - **더회전훠궈**: 훠궈 전문점으로 소개되어 있어요. 여럿이 함께 가기 좋습니다. - **반티엔야오 카오위 제주점**: 제주시 노형동에 있으며, 마라맛"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6253,7 +7399,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "루러우판(대만식 돼지고기덮밥) 등을 전문으로 하는 곳입니다. 여행 중 색다른 향토 음식이 물릴 때 가기 좋은 아시안 누들 맛집입니다. * **로이앤메이 (서귀포시 안덕면)**   * **특징:** 예약 혹은 여유를 가지고 방문하게 되는 오리엔탈/중식 코스 요리 전문점입니다. 아름다운 정원 뷰 속에서 수준 높은 가정식 중화요리를 코스로 즐길 수 있어 특별한 날 방문하기 좋습니다.  ---  **💡 여"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6293,7 +7446,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "가 있습니다.[7] *   화란은 바다를 보며 식사할 수 있는 곳으로, 우육면이나 탄탄면 등 다양한 면 요리를 즐길 수 있습니다.[9] *   애월로반점은 애월 해안도로 근처에 있으며, 깔끔하고 깊은 감칠맛의 매운 고추짬뽕이 특징입니다.[10]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6333,7 +7493,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": ": 제주공항 근처에서 제주다운 한 끼 먹고 싶을 때 많이 찾는 곳이에요. - **또와제주 (서천길)**, **마라톤식당 (서광로2길)**, **쌔맹식당**: 공항 근처에서 한정식이나 집밥을 찾을 때 후보로 볼 만해요. 다이닝코드 목록에 올라 있어요.  **서귀포시 / 제주 남부** - **고집돌우럭 (중문점·함덕점)**: 우럭조림과 제주 한상이 대표 메뉴예요. 2인부터 주문 가능한 런치 세트가 있어"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6373,7 +7540,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "동선과 잘 맞아요.  - 도시정원: 성인 12,000원대 한식뷔페 스타일로 중문 점심 코스에 참고할 만해요.  ## 특별한 코스·다이닝  - 그륻: 소수 인원 중심의 한식 소셜 다이닝 코스로, 예약과 주류 주문 조건이 있어 미리 확인하는 게 좋아요.  방문 전 브레이크 타임, 휴무일, 재료 소진 마감 여부는 매장 사정에 따라 바뀔 수 있으니 한 번 더 체크해 보세요.  동선에 딱 맞는 곳으로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6413,7 +7587,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "갈치세트**는 인원수에 맞춰 2인부터 5인까지 고를 수 있어요. 갈치 외에 흑돼지 떡갈비나 돔베냉수육도 곁들일 수 있습니다. [6]  #### 일억조 제주공항점 - [일억조 제주공항점](https://map.naver.com/p/entry/place/2015766860?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **제주 몸국과 접짝뼈국**이 모두 11,000원이에요. 국물"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6453,7 +7634,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "마카세·초밥 | 4만~5만 원대 | 4.5/5  제주나기 | 애월읍 구엄리 | 장어덮밥(히츠마부시·아나주) | 3만~4만 원대 | 4.6/5  빗소리 | 구좌읍 김녕리 | 해산물 튀김·정식 | 1만~2만 원대 | 4.5/5  ## 스시 오마카세 & 갓포·숙성회  - 스시 호시카이: 제주 제철 해산물을 중심으로 풀어내는 스시 오마카세로, 예약이 권장/필수인 편이에요. 런치 130,000원, 디너 2"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6493,7 +7681,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "에 담은 지라시 스시를 고를 수 있어요. 흑돼지 부타동과 가츠동도 있어 해산물 대신 고기 덮밥을 원할 때도 선택지가 있습니다. [6]  ### 요리바카 제주 - [요리바카 제주](https://map.naver.com/p/entry/place/1277344199?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **고등어봉초밥**과 모둠회를 즐길 수 있는 곳이에요. 저녁에 방"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6533,7 +7728,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "- **성산바다풍경(성산일출봉점)**: 갈치조림과 해물뚝배기를 먹을 수 있어 성산일출봉 나들이 때 들르기 좋습니다.  **해산물·회** - **시골못난이투(제주시내)**: 가성비와 맛을 함께 잡은 횟집으로 소개되며, 현지인들이 숨은 맛집으로 꼽습니다. - **해담은(제주시청 근처)**: 현지인들 사이에서 가성비 좋은 횟집으로 알려져 있고, 양이 푸짐하다는 평입니다. - **서귀포 해산물 맛집**: 전복"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6573,7 +7775,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "*성심조림 (제주시 연동):** 공항 근처에서 가성비 좋게 갈치조림과 구이를 즐길 수 있어 여행 첫날이나 마지막 날 방문하기 좋습니다. * **춘심이네 (서귀포 안덕면):** 뼈를 발라낸 순살 갈치조림이나 통갈치구이를 깔끔하고 푸짐하게 즐길 수 있어 가족 단위 여행객에게 평이 좋습니다.  ### 4. 가볍고 트렌디한 한 끼 & 현지 로컬 맛집 * **광어다 (표선면):** 신선한 광어 탕수육, 광어"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6613,7 +7822,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "본점: 고기국수 위주로 빠르게 한 끼 먹기 좋은 곳이에요. 제주시 귀아랑길 24, 08:00–15:00(일요일 휴무), 평점 4.1/5.  - 정가네밥상: 제주시내에서 무난한 한식 밥상을 원할 때 참고할 수 있습니다. 제주시 아라일동 2065-1, 11:00–21:00, 평점 4.0/5.  구분 | 곳 | 위치 | 영업시간(참고) | 평점  해산물·정식 | 고집돌우럭 제주공항점 | 제주시 임항로 30"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6655,7 +7871,8 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -6695,7 +7912,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "(소고기해장국 11,000원)이나 대우정(전복 돌솥밥 14,000원) 등이 추천됩니다.[3] [7] *   서귀포/남쪽: 제주탐몽(흑돼지)이나 고결 고등어(대정마늘 고결 한상) 등 지역 특색 식당이 있습니다.[5] [9] *   조천/서쪽: 나와산(기름떡 맛집)이나 집의기록상점(에그타르트) 등이 언급되었습니다.[2]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6735,7 +7959,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "요.  **양식 전반 평가가 높은 곳 (다이닝코드 기준)** - **아카이브 제주**: 양식, 이탈리안 레스토랑으로 난산리에 있습니다. - **이에프쿠치나 협재**: 화덕피자와 양식을 파는 곳으로 협재에 있습니다. - **루딕 제주**, **페를로**(안덕면, 파스타·이탈리안) 등도 다이닝코드 양식 순위에 올라 있습니다.  **참고** - 맛집노트의 제주 맛집 목록은 2026년 10월 기준으로 정리된 자료입"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6775,7 +8006,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -6817,7 +8049,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "인기 메뉴로 언급됩니다. - **유일반점**: 제주시에서 50년 역사를 가진 중식당으로 소개되어 있습니다.  **특색 있는 중식당** - **더회전훠궈**: 훠궈 전문점으로 소개되어 있어요. 여럿이 함께 가기 좋습니다. - **반티엔야오 카오위 제주점**: 제주시 노형동에 있으며, 마라맛 생선찜 등 마라 요리로 알려져 있습니다. - **꿈에그린짜장**: 제주시 조천읍에 있고, 넓은 홀에서 제주 풍경"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6857,7 +8096,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "### 영업 시간과 휴무일 **매주 월요일은 정기휴무**로 표시돼 있지 않아요. 방문 전 영업 여부를 확인하는 편이 좋습니다. [7]  ### 추천해꼬막짬뽕 중문점 - [추천해꼬막짬뽕 중문점](https://map.naver.com/p/entry/place/1041331088?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  중문에서 **꼬막짬뽕 대신 냉짬뽕**을 먹고 싶을 때 고르"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6897,7 +8143,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "11,000원이에요. 국물 요리 중에서 고르기 좋고, 된장 짜글이 정식도 있어 밥과 함께 먹고 싶을 때 선택할 수 있습니다. [7]  #### 노형각재기 - [노형각재기](https://map.naver.com/p/entry/place/1572832353?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **제주 삼치회 세트**는 60,000원이에요. 국물 요리로는 배추를"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6937,7 +8190,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "녕 해변 근처에서 가볍게 튀김 정식이나 우동·소바를 곁들이기 좋고, 낮 시간대 위주로 운영됩니다.  ## 이자카야·한잔 곁들이기 좋은 곳  - 만텐: 칠성통·중앙로 인근에서 저녁 시간대 다양한 안주와 회·튀김을 즐기기 편합니다.  - 오렌찌: 초밥과 이자카야 안주를 함께 즐기는 분위기로 평점이 높습니다.  방문객 후기에서는 제주 로컬 식재료 활용도와 숙성·튀김의 완성도가 자주 언급되는 반면, 오"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6977,7 +8237,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "**고등어봉초밥**과 모둠회를 즐길 수 있는 곳이에요. 저녁에 방문한다면 미소니코미우동이나 메로소금구이도 곁들일 수 있습니다. [7]  ### 제주신라호텔 히노데 - [제주신라호텔 히노데](https://map.naver.com/p/entry/place/32839791?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **철판요리 코스**를 즐기고 싶다면 점심과 저녁 코스가 따로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7017,7 +8284,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "**해산물·회** - **시골못난이투(제주시내)**: 가성비와 맛을 함께 잡은 횟집으로 소개되며, 현지인들이 숨은 맛집으로 꼽습니다. - **해담은(제주시청 근처)**: 현지인들 사이에서 가성비 좋은 횟집으로 알려져 있고, 양이 푸짐하다는 평입니다. - **서귀포 해산물 맛집**: 전복 물회, 한치회 덮밥, 보말 칼국수 같은 제주 특색 메뉴를 맛볼 수 있다고 소개됩니다. 추천 목록에는 돌섬흑돼지"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7057,7 +8331,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "치구이를 깔끔하고 푸짐하게 즐길 수 있어 가족 단위 여행객에게 평이 좋습니다.  ### 4. 가볍고 트렌디한 한 끼 & 현지 로컬 맛집 * **광어다 (표선면):** 신선한 광어 탕수육, 광어 미역국 등 이색적인 광어 요리를 가성비 있게 즐길 수 있는 곳입니다.  * **도렐 (성산읍):** 커피를 좋아하신다면 추천하는 곳으로, 진한 땅콩크림이 올라간 시그니처 메뉴 '너티 클라우드'가 유명합니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7097,7 +8378,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 맛집 추천해 줘",
+              "text": "0,000원이고, 곁들일 메뉴로는 돔베고기와 흑돼지 육전이 있어요. 국수 대신 밥이 당긴다면 뼈대 있는 한방국밥도 있습니다. [8]  #### 만년호횟집 제주공항본점 - [만년호횟집 제주공항본점](https://map.naver.com/p/entry/place/2007977681?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  공항 근처에서 **고등어회와 딱새우회 세트**를 함께 먹"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7137,7 +8425,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "*   서귀포/남쪽: 제주탐몽(흑돼지)이나 고결 고등어(대정마늘 고결 한상) 등 지역 특색 식당이 있습니다.[5] [9] *   조천/서쪽: 나와산(기름떡 맛집)이나 집의기록상점(에그타르트) 등이 언급되었습니다.[2]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7177,7 +8472,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "주**: 양식, 이탈리안 레스토랑으로 난산리에 있습니다. - **이에프쿠치나 협재**: 화덕피자와 양식을 파는 곳으로 협재에 있습니다. - **루딕 제주**, **페를로**(안덕면, 파스타·이탈리안) 등도 다이닝코드 양식 순위에 올라 있습니다.  **참고** - 맛집노트의 제주 맛집 목록은 2026년 10월 기준으로 정리된 자료입니다. - 특정 분위기(데이트, 가족 식사, 바다 전망 등)를 말씀해 주"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7217,7 +8519,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "문어 알리오 올리오는 24,000원입니다. 제주 감자 뇨끼와 크림소스는 24,000원이에요. [8]  ### 성산읍 추천 양식 맛집  #### 제주 성산 난산리 식당 - [제주 성산 난산리 식당](https://map.naver.com/p/entry/place/1647776993?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  점심은 11시 30분과 오후 1시 두 차례로 나뉘며, 1"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7257,7 +8566,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -7297,7 +8607,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "로 소개되어 있습니다.  **특색 있는 중식당** - **더회전훠궈**: 훠궈 전문점으로 소개되어 있어요. 여럿이 함께 가기 좋습니다. - **반티엔야오 카오위 제주점**: 제주시 노형동에 있으며, 마라맛 생선찜 등 마라 요리로 알려져 있습니다. - **꿈에그린짜장**: 제주시 조천읍에 있고, 넓은 홀에서 제주 풍경을 보며 식사할 수 있다고 소개됩니다.  **고급 중식당·호텔 중식** - **성화정**: 제주 신화"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7337,7 +8654,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "0원입니다. 짬뽕에 곁들일 메뉴로 고르기 좋아요. [8]  #### 영업 시간과 휴무일 **마지막 주문은 오후 9시**입니다. [8]  ### 홍쉐프의중국집 - [홍쉐프의중국집](https://map.naver.com/p/entry/place/1547788285?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  서귀포 강정동에서 **제주 고사리 짜장면**을 맛보고 싶을 때 좋"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7377,7 +8701,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "별미양념과 특제간장** 중 고를 수 있어요. 꼬막무침은 한 접시 27,000원이고, 돼지곱창전골은 기본 30,000원입니다. [3]  #### 중문통갈치조림구이 기원은갈치 - [중문통갈치조림구이 기원은갈치](https://map.naver.com/p/entry/place/13444882?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **순살갈치조림과 통갈치구이**를 함께 먹고 싶다면 2"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -7418,7 +8749,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "니다.  ## 이자카야·한잔 곁들이기 좋은 곳  - 만텐: 칠성통·중앙로 인근에서 저녁 시간대 다양한 안주와 회·튀김을 즐기기 편합니다.  - 오렌찌: 초밥과 이자카야 안주를 함께 즐기는 분위기로 평점이 높습니다.  방문객 후기에서는 제주 로컬 식재료 활용도와 숙성·튀김의 완성도가 자주 언급되는 반면, 오마카세나 인기 매장은 예약·대기 관리가 중요하다는 의견이 함께 보입니다.  “초밥은 말해 뭐해"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7458,7 +8796,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "코스**를 즐기고 싶다면 점심과 저녁 코스가 따로 있어요. 채식 메뉴와 어린이 정식도 있어 일행의 식성을 고려하기 좋습니다. [8]  ### 스시섬 - [스시섬](https://map.naver.com/p/entry/place/1406839454?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **초밥과 우동을 함께 먹는 점심 특선**이 있어요. 저녁에는 오마카세를"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7498,7 +8843,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "다. - **서귀포 해산물 맛집**: 전복 물회, 한치회 덮밥, 보말 칼국수 같은 제주 특색 메뉴를 맛볼 수 있다고 소개됩니다. 추천 목록에는 돌섬흑돼지, 한라 전복, 지은이네밥상, 범식당 등이 포함되어 있습니다. - **곰막식당(구좌읍)**: 바다 뷰를 보며 먹는 회국수와 회덮밥으로 유명합니다.  **고기국수·해장국·향토음식** - **자매국수(제주시)**: 고기국수로 현지인들이 자주 찾는 곳입니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7538,7 +8890,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "맛집 * **광어다 (표선면):** 신선한 광어 탕수육, 광어 미역국 등 이색적인 광어 요리를 가성비 있게 즐길 수 있는 곳입니다.  * **도렐 (성산읍):** 커피를 좋아하신다면 추천하는 곳으로, 진한 땅콩크림이 올라간 시그니처 메뉴 '너티 클라우드'가 유명합니다. * **각 지역 오션뷰 베이커리 카페 (미쁜제과, 하이리조트 인근 등):** 제주 바다를 보며 맛있는 빵과 커피를 즐길 수 있"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7578,7 +8937,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 맛집 추천해 줘",
+              "text": "와 딱새우회 세트**를 함께 먹고 싶을 때 고르기 좋아요. 세트는 78,000원이고, 딱새우회만 따로 주문할 수도 있습니다. [9]  #### 모루쿠다 서귀포올레시장점 - [모루쿠다 서귀포올레시장점](https://map.naver.com/p/entry/place/1660357714?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **고등어회와 딱새우회**를 각각 43,000원과 35"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7618,7 +8984,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "제주 맛집 추천해 줘",
+              "text": "주탐몽(흑돼지)이나 고결 고등어(대정마늘 고결 한상) 등 지역 특색 식당이 있습니다.[5] [9] *   조천/서쪽: 나와산(기름떡 맛집)이나 집의기록상점(에그타르트) 등이 언급되었습니다.[2]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7658,7 +9031,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 양식 맛집 추천해 줘",
+              "text": "뉘며, 1인 38,000원입니다. 저녁은 오후 6시 30분에 시작하고, 당일 전화 예약이 필요하며 1인 68,000원이에요. [9]  #### 게티 브런치하우스 - [게티 브런치하우스](https://map.naver.com/p/entry/place/1990750273?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  가지 라자냐는 21,000원, 투움바 머쉬룸 피자는 18,00"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7698,7 +9078,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "이 함께 가기 좋습니다. - **반티엔야오 카오위 제주점**: 제주시 노형동에 있으며, 마라맛 생선찜 등 마라 요리로 알려져 있습니다. - **꿈에그린짜장**: 제주시 조천읍에 있고, 넓은 홀에서 제주 풍경을 보며 식사할 수 있다고 소개됩니다.  **고급 중식당·호텔 중식** - **성화정**: 제주 신화월드 서머셋 클럽하우스에 있는 고급 중식당으로, 제철 재료와 로컬 식재료를 활용한 요리를 낸다고 합"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7738,7 +9125,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "[9]  #### 영업 시간과 휴무일 **매주 화요일은 정기휴무**입니다. 오후 2시 40분부터 5시까지는 쉬는 시간이에요. [9]  ### 구락 - [구락](https://map.naver.com/p/entry/place/1671437377?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  대정읍 상모리에서 **사태탕면이나 마파두부면**을 먹고 싶을 때 좋아요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7778,7 +9172,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "가능한 런치 세트가 있어요. - **성산바다풍경 (성산일출봉점)**: 갈치조림과 해물뚝배기를 파는 곳이에요. 수요일은 정기 휴무예요. - **바굥식당 (위미리)**: 정갈한 1인 한식 정식을 하루 30인분 한정으로 운영하는 인기 맛집이에요. 메뉴 공지는 SNS로 올라와요. - **제주세호해장국 표선점**: 한우 소머리해장국이 대표 메뉴예요. - **함덕회춘 (함덕)**, **상춘재**: 다이닝코드"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7818,7 +9219,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "**를 함께 먹고 싶다면 2인 메뉴가 58,000원이에요. 조림만 먹고 싶다면 순살갈치조림 2인 메뉴가 38,000원입니다. [9]  #### 양가네 신화월드 본점 - [양가네 신화월드 본점](https://map.naver.com/p/entry/place/1112040485?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **내장탕과 쇠고기국밥**이 모두 11,000원이에요. 국"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7860,7 +9268,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "제주 일식 맛집 추천해 줘",
+              "text": "me%3Fentry%3Dpai)  **초밥과 우동을 함께 먹는 점심 특선**이 있어요. 저녁에는 오마카세를 즐길 수 있습니다. [9]  ### 제주마루 섭지코지점 - [제주마루 섭지코지점](https://map.naver.com/p/entry/place/16953100?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **고등어회와 딱새우회**를 각각 주문할 수 있고, 해산물 모둠"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7900,7 +9315,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -7940,7 +9356,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "를 좋아하신다면 추천하는 곳으로, 진한 땅콩크림이 올라간 시그니처 메뉴 '너티 클라우드'가 유명합니다. * **각 지역 오션뷰 베이커리 카페 (미쁜제과, 하이리조트 인근 등):** 제주 바다를 보며 맛있는 빵과 커피를 즐길 수 있는 대형 베이커리 카페들도 여행 중 쉬어가기 좋습니다.  ---  💡 **여행 Tip:** 제주도는 지역(제주시/애월·한림(서쪽)/서귀포·중문(남쪽)/성산·구좌(동쪽))이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -7980,7 +9403,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 중식 맛집 추천해 줘",
+              "text": "*꿈에그린짜장**: 제주시 조천읍에 있고, 넓은 홀에서 제주 풍경을 보며 식사할 수 있다고 소개됩니다.  **고급 중식당·호텔 중식** - **성화정**: 제주 신화월드 서머셋 클럽하우스에 있는 고급 중식당으로, 제철 재료와 로컬 식재료를 활용한 요리를 낸다고 합니다. - **제주신라호텔 더파크뷰**: 중식 뷔페로 다이닝코드 평점이 높습니다. 중식만 원하면 단품보다 뷔페가 부담될 수 있으니 참고하"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -8023,7 +9453,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "**바굥식당 (위미리)**: 정갈한 1인 한식 정식을 하루 30인분 한정으로 운영하는 인기 맛집이에요. 메뉴 공지는 SNS로 올라와요. - **제주세호해장국 표선점**: 한우 소머리해장국이 대표 메뉴예요. - **함덕회춘 (함덕)**, **상춘재**: 다이닝코드에서 한식 평점이 높게 나온 곳이에요. 상춘재는 솥밥이 유명해요.  **음식별로 찾는다면** - **전복죽·전복솥밥**: 이춘옥원조고등어쌈밥 애월본점(전"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8063,7 +9500,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "맛집**: 전복 물회, 한치회 덮밥, 보말 칼국수 같은 제주 특색 메뉴를 맛볼 수 있다고 소개됩니다. 추천 목록에는 돌섬흑돼지, 한라 전복, 지은이네밥상, 범식당 등이 포함되어 있습니다. - **곰막식당(구좌읍)**: 바다 뷰를 보며 먹는 회국수와 회덮밥으로 유명합니다.  **고기국수·해장국·향토음식** - **자매국수(제주시)**: 고기국수로 현지인들이 자주 찾는 곳입니다. - **우진해장국(구제주"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8103,7 +9547,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "제주 맛집 추천해 줘",
+              "text": "다면 추천하는 곳으로, 진한 땅콩크림이 올라간 시그니처 메뉴 '너티 클라우드'가 유명합니다. * **각 지역 오션뷰 베이커리 카페 (미쁜제과, 하이리조트 인근 등):** 제주 바다를 보며 맛있는 빵과 커피를 즐길 수 있는 대형 베이커리 카페들도 여행 중 쉬어가기 좋습니다.  ---  💡 **여행 Tip:** 제주도는 지역(제주시/애월·한림(서쪽)/서귀포·중문(남쪽)/성산·구좌(동쪽))이 넓기 때문에,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8143,7 +9594,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "복 물회, 한치회 덮밥, 보말 칼국수 같은 제주 특색 메뉴를 맛볼 수 있다고 소개됩니다. 추천 목록에는 돌섬흑돼지, 한라 전복, 지은이네밥상, 범식당 등이 포함되어 있습니다. - **곰막식당(구좌읍)**: 바다 뷰를 보며 먹는 회국수와 회덮밥으로 유명합니다.  **고기국수·해장국·향토음식** - **자매국수(제주시)**: 고기국수로 현지인들이 자주 찾는 곳입니다. - **우진해장국(구제주 삼도이동"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8183,7 +9641,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "은 제주 특색 메뉴를 맛볼 수 있다고 소개됩니다. 추천 목록에는 돌섬흑돼지, 한라 전복, 지은이네밥상, 범식당 등이 포함되어 있습니다. - **곰막식당(구좌읍)**: 바다 뷰를 보며 먹는 회국수와 회덮밥으로 유명합니다.  **고기국수·해장국·향토음식** - **자매국수(제주시)**: 고기국수로 현지인들이 자주 찾는 곳입니다. - **우진해장국(구제주 삼도이동)**: 고사리육개장과 몸국을 아침 해장으"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8223,7 +9688,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -8263,7 +9729,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "함되어 있습니다. - **곰막식당(구좌읍)**: 바다 뷰를 보며 먹는 회국수와 회덮밥으로 유명합니다.  **고기국수·해장국·향토음식** - **자매국수(제주시)**: 고기국수로 현지인들이 자주 찾는 곳입니다. - **우진해장국(구제주 삼도이동)**: 고사리육개장과 몸국을 아침 해장으로 먹기 좋습니다. 고사리육개장 11,000원이고, 매일 06:00에 문을 엽니다. - **고국수 공항본점(제주공항 근"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -8306,7 +9779,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "주 삼도이동)**: 고사리육개장과 몸국을 아침 해장으로 먹기 좋습니다. 고사리육개장 11,000원이고, 매일 06:00에 문을 엽니다. - **고국수 공항본점(제주공항 근처)**: 생면 고기국수를 10,000원에 먹을 수 있어 출발 전 식사로 좋습니다. - **한성오메기떡(제주)**: 제주 전통 간식으로 많이 찾는 곳입니다.  **애월·협재 쪽** - **이춘옥원조고등어쌈밥(애월)**: 고등어묵은지찜과 고"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8346,7 +9826,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -8386,7 +9867,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "에 문을 엽니다. - **고국수 공항본점(제주공항 근처)**: 생면 고기국수를 10,000원에 먹을 수 있어 출발 전 식사로 좋습니다. - **한성오메기떡(제주)**: 제주 전통 간식으로 많이 찾는 곳입니다.  **애월·협재 쪽** - **이춘옥원조고등어쌈밥(애월)**: 고등어묵은지찜과 고등어쌈밥이 대표 메뉴입니다. - **수선화식당 협재본점(협재)**: 흑돼지 경양식 돈까스를 먹을 수 있습니다.  *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8426,7 +9914,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "사리육개장(이도이동, 평일 오전 위주 영업) - **흑돼지 구이(저녁 식사용)**: 금돈가 애월해안도로 본점, 고도칸 애월점 - **한우**: 한라축산정육식당 노형점(한우곰탕), 자연샤브(서귀포)  **참고** - 처음 가신다면 아침 해장이나 점심 한정식이 부담 없고, 저녁엔 흑돼지나 해물 요리가 제주다운 선택이에요. - 인기 식당은 웨이팅이 길거나 재료 소진으로 일찍 닫을 수 있어요. 특히 바굥식당처럼 수량을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8466,7 +9961,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 한식 맛집 추천해 줘",
+              "text": "영업) - **흑돼지 구이(저녁 식사용)**: 금돈가 애월해안도로 본점, 고도칸 애월점 - **한우**: 한라축산정육식당 노형점(한우곰탕), 자연샤브(서귀포)  **참고** - 처음 가신다면 아침 해장이나 점심 한정식이 부담 없고, 저녁엔 흑돼지나 해물 요리가 제주다운 선택이에요. - 인기 식당은 웨이팅이 길거나 재료 소진으로 일찍 닫을 수 있어요. 특히 바굥식당처럼 수량을 한정하는 곳은 SNS"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -8506,7 +10008,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "제주 맛집 추천해 줘",
+              "text": "은지찜과 고등어쌈밥이 대표 메뉴입니다. - **수선화식당 협재본점(협재)**: 흑돼지 경양식 돈까스를 먹을 수 있습니다.  **카페** - **소색채본(대정 방면)**: 1월부터 유채꽃을 볼 수 있고, 음료와 디저트 평이 좋습니다.  **여행 스타일별 추천** - 처음 제주에 간다면: 흑돼지 + 고기국수 + 갈치조림 조합을 먹어 보세요. - 혼자 여행한다면: 성심조림, 우진해장국처럼 1인분 메뉴가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",

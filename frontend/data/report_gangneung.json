@@ -1,7 +1,7 @@
 {
   "region_slug": "gangneung",
   "region_name_ko": "강릉시",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 166,
@@ -47,7 +47,8 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -96,7 +97,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "강릉에서는 초당순두부 장칼국수를 맛볼 수 있는 **초당장칼국수 강릉초당본점**, 얼큰한 짬뽕순두부가 있는 **강릉짬뽕순두부 동화가든 본점**, 꼬막무침비빔밥을 즐길 수 있는 **엄지네포장마차 본점**을 추천해요. [1, 2, 3]  ### 초당 순두부 및 칼국수 맛집  #### 초당장칼국수 강릉초당본점 - [초당장칼국수 강릉초당본점](https://map.naver.com/p/entr"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "*차현희 순두부청국장**: 아침 식사로 좋습니다. 생선구이를 비롯해 10여 가지 반찬이 곁들여지는 맑고 깔끔한 순두부찌개 전문점입니다. - **동화가든 본점(강릉짬뽕순두부)**: 불맛이 나는 매콤한 순두부찌개로 알려져 있습니다.  **생선·해산물** - **고선생 생선구이 강릉본점**: 좌석이 많고 간격이 넓어 편하게 먹을 수 있으며, 영양솥밥과 곤드레솥밥이 핵심 메뉴입니다. - **해성횟집**: 삼숙이"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "장칼국수 외에 **온정짬뽕칼국수**나 치즈짬뽕칼국수도 있어요. 면 요리에 곁들일 수육과 감자전도 있습니다. [6]  #### 강릉짬뽕순두부 동화가든 본점 - [강릉짬뽕순두부 동화가든 본점](https://map.naver.com/p/entry/place/11859878?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **원조짬순**은 국산 고춧가루와 직접 만든 두부를 사"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -148,7 +166,24 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "집 목록) - **초당비스트로**: 같은 목록에서 파스타 평점 4.5를 기록하고 있습니다. (출처: 다이닝코드)  **스테이크·고기** - **미트컬쳐**: 스테이크와 립이 주력 메뉴이며, 좋게 본 리뷰가 84%로 신뢰할 수 있는 맛집으로 분류되어 있습니다. 다이닝코드에서는 파스타 평점 4.6으로도 높습니다. (출처: JMTguri 데이터 검증 목록, 다이닝코드)  **피자** - **피앤비코**:"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "리조또, 비프 고르곤졸라 뇨끼 * **팁:** 규모가 아담하고 인기가 많아 **캐치테이블 등을 통한 사전 예약**을 권장합니다.  ### 2. 미트컬쳐 (Meat Culture) — 안목해변 인근 스칸디나비아식 양식당 * **특징:** 바다가 보이는 로맨틱한 분위기 속에서 수준 높은 북유럽 스타일의 양식을 즐길 수 있는 곳입니다. 미식가들 사이에서 평점이 높고 요리의 완성도가 뛰어나기로 유명합니다."
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "강릉에서 분위기나 메뉴 색깔이 뚜렷한 양식당을 찾는다면 미트컬쳐 를 우선 추천해요. 안목 쪽에서 해산물·고기 중심의 유럽식 펍 메뉴를 선보이고, 예약이나 주차 편의 측면에서도 무난한 편입니다.  ## 지역·스타일별 추천  ## 해산물·스테이크 & 와인/펍 무드  - 미트컬쳐: 강원특별자치도 강릉시 경강로 2629"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -197,7 +232,24 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "물 덮밥)으로 평점 4.5점을 받은 곳입니다 (메시56 (카이센동 ★4.5)). 해산물 덮밥을 좋아하신다면 먼저 고려해볼 만합니다.  **3. 후토** 다이닝코드 일식 부문에서 평점 3.9점으로 소개됩니다 (후토 (일식 ★3.9)). 평점은 루이식당이나 메시56보다 낮지만 일식집 목록에 이름이 올라 있습니다.  **4. 해루참치** 강릉시 하슬라로206번길 4-6 1층에 있는 일식집으로, 참치"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "강릉에서 평점과 반응이 좋은 일식당은 우동·덴푸라(초당/교동), 덮밥·후토마키·초밥(강문/교동/포남), 숙성회·오마카세·갓포(입암/홍제/송정) 라인업으로 고르면 실패 확률이 낮습니다.  ## 우동·소바·덴푸라 (식사 만족도 높음)  - 강릉 하루키친: 평점 4.9/5(242명), 10,000~20,000원대. 일본인 셰프가"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "강릉 일식집으로는 **후토**, **메시지56**, **스미야키센**을 추천해요. 후토는 후토마끼와 덮밥을, 메시지56은 해산물 덮밥을 즐길 수 있고, 스미야키센은 닭꼬치 덮밥을 선보입니다. [1, 2, 3]  ### 후토 - [후토](https://map.naver.com/"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -245,7 +297,24 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "와 두부전골, 보쌈 등을 든든하게 즐길 수 있습니다.  ### 2. 얼큰한 국물 요리 (장칼국수 & 감자옹심이) *   **강릉현대장칼국수 / 벌집:** 강릉의 명물인 장칼국수 대표 맛집들입니다. 고추장·된장 베이스의 걸쭉하고 얼큰한 국물에 쫄깃한 면발이 더해져 해장용으로 아주 좋습니다. *   **감자옹심이 맛집들:** 쫄깃쫄깃한 감자옹심이가 가득 들어간 진한 국물의 칼국수와 감자전도 강릉 여"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=Op90Ft0Nh1gf&utm_source=openai)) - **벌집 — 장칼국수**     고추장 베이스의 얼큰하고 걸쭉한 국물 생각날 때 좋아요. 시내 쪽에 있어 중앙시장과 묶어 가기 편합니다. ([eatrank.co.kr](https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EB%B2%8C"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "당순두부·짬뽕순두부, 장칼국수, 감자옹심이, 꼬막비빔밥, 물회가 대표 메뉴로 꼽히며, 강릉 맛집 7곳 비교 가이드에서 동화가든·초당할머니순두부·벌집·엄지네포장마차·해미가 등을 정리하고 있습니다.  ## 순두부 · 면 요리  - 동화가든: 매운 짬뽕순두부 중심  - 초당할머니순두부: 담백한 아침 한식  - 벌집: 매콤한 장칼국수  - 현대장칼국수: 묵직한 국물 칼국수  ## 해산물 · 밥상  -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -294,7 +363,24 @@
             "serpapi/google-ai-overview": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "감자옹심이를 맛볼 수 있는 곳입니다. 사골 육수를 사용하여 국물이 슴슴하면서도 진국입니다.  ### 4. 대접받는 느낌의 정갈한 한정식 * **솔담한정식**   * **특징:** 한식 조리기능장이 직접 조리하는 품격 있는 한정식 전문점입니다. 자극적이지 않고 정갈한 반찬들과 코스 요리가 잘 나와 부모님을 모시고 가거나 조용한 분위기에서 식사하기 좋습니다.  ---  **💡 여행 팁:**  * 초당순두"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "강릉에서 **한식다운 한 상**을 찾으시면 이 세 곳을 추천해요.  - **솔담한정식** — 연잎밥에 소불고기전골, 생선요리, 나물 반찬 등이 나오는 정갈한 한정식. 경포호·경포대 쪽 일정과 묶기 좋아요. 주소는 **저동골길 10**이고, 안내된 영업시간은 화~일 10:30~20:30, 브레이크타임 15:00~17:00, 월요일 휴무"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "심의 한정식 집으로, 서부시장 인근이라 시장 동선과 묶기 좋습니다. 주차 공간이 협소해 공용주차장 이용 여부를 확인하는 편이 안전합니다.  - 솔담한정식 (강릉): 연잎밥·불고기·생선구이 구성의 정식류가 알려져 있으며, 룸과 주차 공간을 갖춰 부모님·가족 모임에 맞습니다.  - 나온 (사천면): 두부·전골·솥밥 계열의 한정식으로, 룸과 주차 공간을 갖추고 있어 북부권 이동 시 후보로 좋습니다.  ##"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -342,7 +428,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "r](https://www.yna.co.kr/amp/view/AKR20260529072100062?utm_source=openai))  - **동화가든 — 짬뽕순두부**     얼큰하고 불향 나는 국물 좋아하면 추천. 초당순두부마을에 있어요. 인기 많은 곳이라 식사 피크 시간엔 대기가 생길 수 있습니다. ([ceptall.co.kr](https://ceptall.co.kr/donghwa-garden"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "강릉에서는 초당순두부·짬뽕순두부, 장칼국수, 감자옹심이, 꼬막비빔밥, 물회가 대표 메뉴로 꼽히며, 강릉 맛집 7곳 비교 가이드에서 동화가든·초당할머니순두부·벌집·엄지네포장마차·해미가 등을 정리하고 있습니다.  ## 순두부 · 면 요리  - 동화가든: 매운 짬뽕순두부 중심  - 초당할머니순두부: 담백한 아침 한식  - 벌집: 매콤한 장칼국수  - 현대장칼국수: 묵직한 국물 칼국수  ##"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "|---| | 옹심이/감자전 | 흑임자 옹심이, 들깨메밀옹심이, 치즈말이감자전 | 감자적본부 | | 순두부 | 짬뽕순두부, 초당순두부 정식 | 동화가든, 최일순 짬뽕순두부 | | 해산물 | 꼬막비빔밥, 참치 요리 | 엄지네 포장마차, 해루참치 | | 수제버거 | 강원도 재료를 활용한 수제버거 | 버거바 |  ### 주요 맛집 특징 요약  *   감자적본부에서는 흑임자 옹심이와 들깨메밀옹심이, 치즈말"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -390,7 +493,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "다만 일부 자료는 1~3년 전 것이라, 방문 전에 영업 여부와 최신 평점을 지도 앱에서 한 번 확인하시는 게 좋습니다.  **파스타** - **아스따**: 매일 아침 직접 뽑은 생면으로 파스타를 만든다고 알려져 있습니다. 꽃게 파스타가 대표 메뉴로 소개됩니다. (출처: jungnang-travel.com 강릉 맛집 추천 Best 5) - **동녘댁**: 다이닝코드 기준 파스타 평점이 4.7로 높게"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "강릉에서 분위기와 맛을 모두 잡은 인기 양식 맛집들을 추천해 드립니다. 여행 목적이나 취향에 맞춰 선택해 보세요!  ---  ### 1. 아스따 (HASTA) — 강릉역 근처 생면 파스타 전문점 * **특징:** 매일 아침 직접 뽑은 쫄깃한 생면으로 파스타를 만드는 현지인 및 여행객 추천 맛집입니다. 오픈 주방(바 자리)에서 요리하는 모습을 구경하는 재미가 있으며, 소스 퀄리티가 훌륭해 평이"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "abling.co.kr](https://www.tabling.co.kr/restaurant/5889?utm_source=openai)) - **아스따 — 생면 파스타가 당길 때**     포남동에 있는 생면 파스타 전문점이에요. 메뉴에 따라 면을 골라 먹는 재미가 있고, **매콤오일 파스타**가 시그니처로 소개돼 있어요. 목요일은 쉰다고 안내되어 있습니다. ([daangn.com](https://"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -436,7 +556,24 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "est 5) - **동녘댁**: 다이닝코드 기준 파스타 평점이 4.7로 높게 나와 있습니다. (출처: 다이닝코드 강릉 양식 맛집 목록) - **초당비스트로**: 같은 목록에서 파스타 평점 4.5를 기록하고 있습니다. (출처: 다이닝코드)  **스테이크·고기** - **미트컬쳐**: 스테이크와 립이 주력 메뉴이며, 좋게 본 리뷰가 84%로 신뢰할 수 있는 맛집으로 분류되어 있습니다. 다이닝코드에서는 파스"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "강릉에서 양식 드실 거면 취향 따라 이렇게 추천해요 🍝  - **초당비스트로 — 강릉다운 메뉴가 궁금할 때**     한옥 분위기에서 파스타·스테이크를 먹을 수 있고, **초당순두부크림파스타**가 눈에 띄어요. 초당동 코스와 묶기 좋아요. ([tabling.co.kr](https://www.tabling.co.kr/resta"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "000원), 피쉬 앤 칩스(27,000원), 스웨디쉬 미트볼(27,000원), 스테이크류 등을 다룹니다.  ## 초당·한옥/비스트로 감성  - 초당비스트로: 강원특별자치도 강릉시 초당순두부길 19 (평점 4.4, 약 20,000~30,000원대). 초당 일대에서 파스타·피자 등 코스형·비스트로 스타일 양식을 즐기기 좋습니다.  - 동녘댁: 강원특별자치도 강릉시 난설헌로 229-11 (평점 4.2, 약"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -482,7 +619,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "고 알려져 있습니다. 꽃게 파스타가 대표 메뉴로 소개됩니다. (출처: jungnang-travel.com 강릉 맛집 추천 Best 5) - **동녘댁**: 다이닝코드 기준 파스타 평점이 4.7로 높게 나와 있습니다. (출처: 다이닝코드 강릉 양식 맛집 목록) - **초당비스트로**: 같은 목록에서 파스타 평점 4.5를 기록하고 있습니다. (출처: 다이닝코드)  **스테이크·고기** - **미트컬쳐"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "19 (평점 4.4, 약 20,000~30,000원대). 초당 일대에서 파스타·피자 등 코스형·비스트로 스타일 양식을 즐기기 좋습니다.  - 동녘댁: 강원특별자치도 강릉시 난설헌로 229-11 (평점 4.2, 약 10,000~20,000원대). 한옥 분위기에 돈가스, 파스타, 피자, 리조또 등 폭넓은 양식 메뉴를 갖췄습니다.  ## 시내·이탈리안 중심  - 카페 두에시스: 강원특별자치도 강릉시"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "강릉 양식 맛집으로는 **너울주막**, **동녘댁**, **블루키친레스토랑**을 추천해요. 너울주막은 파스타와 스테이크를, 동녘댁은 초당순두부피자와 파스타를, 블루키친레스토랑은 돈가스와 파스타를 즐길 수 있습니다. [1, 2, 3]  ### 너울주막 - [너울주막](https://map.naver."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -530,7 +684,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "강릉 한식으로는 지변동의 **사임당부엌**, 정동진의 **썬한식 정동진 본점**, 성남동의 **감자바우 장칼국수**를 추천해요. 사임당부엌은 한상 메뉴를, 썬한식은 순두부전골과 불고기전골을, 감자바우는 장칼국수와 감자옹심이를 즐길 수 있습니다. [1, 2, 3]  ### 추천 한식 맛집  #### 사임당부엌 - [사임당부엌](https://map.naver.c"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -576,7 +737,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "/포남), 숙성회·오마카세·갓포(입암/홍제/송정) 라인업으로 고르면 실패 확률이 낮습니다.  ## 우동·소바·덴푸라 (식사 만족도 높음)  - 강릉 하루키친: 평점 4.9/5(242명), 10,000~20,000원대. 일본인 셰프가 운영하는 곳으로 대관령한우 우동, 에비텐 카레우동, 모듬·장어 덴푸라가 강점입니다. (월·수~일 11:00~20:00, 주차 가능)  - 교동당: 평점 4.4/5(70명),"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "요. [3]  #### 영업 시간과 휴무일 **매주 화요일**은 정기휴무입니다. 12월 29일 화요일도 휴무로 안내돼 있어요. [3]  ### 강릉 하루키친 - [강릉 하루키친](https://map.naver.com/p/entry/place/1079336782?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  #### 주요 메뉴와 특징 **대관령 한우 니꾸 우동**은 19,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -619,7 +792,24 @@
             "serpapi/naver-ai-mode": 2,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "**주문진 오징어 버거**는 강릉의 해산물을 버거로 즐길 수 있는 메뉴예요. 랍스터 버거와 대관령 송고버섯 버거도 있습니다. [9]  #### 사임당부엌 - [사임당부엌](https://map.naver.com/p/entry/place/2082129171?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **오죽헌 한상**은 15,000원, **사임당 한상**은 19,00"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "강릉 한식으로는 지변동의 **사임당부엌**, 정동진의 **썬한식 정동진 본점**, 성남동의 **감자바우 장칼국수**를 추천해요. 사임당부엌은 한상 메뉴를, 썬한식은 순두부전골과 불고기전골을, 감자바우는 장칼국수와 감자옹심이를 즐길 수 있습니다. [1, 2, 3]  ### 추천 한식 맛집"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "이 별미입니다. | | 쌈밥/정식 | 토담쌈밥, 늘푸른쌈집 | 푸짐한 쌈채소와 제육/수육 등 든든한 밥상을 제공합니다. | | 한정식/밥집 | 사임당부엌, 강보리밥 | 정갈한 반찬 구성의 한정식이나, 보리밥과 나물 위주의 식사를 즐길 수 있습니다. |  ### 주요 식당 정보 요약  *   강릉불고기 초당점은 한우불고기를 중심으로 생선구이, 모두부, 배추국 등이 푸짐하게 제공되며, 관광지 접근성이 좋"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -665,7 +855,8 @@
             "serpapi/naver-ai-overview": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -708,7 +899,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "강릉에서 중식을 찾는다면 노포·정통 중식당(원성식당), 짬뽕·특색 메뉴 위주(하월당, 강릉교동반점 본점), 요리·모임에 좋은 곳(쯩라이) 중 취향에 맞춰 고르는 게 가장 만족도가 높습니다.  ## 한눈에 비교하기  매장명 | 위치 | 평점 | 대표 메뉴 및 가격대 | 특징  원성식당 | 명주동 | 4"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "문점 | 다양한 중식 요리를 코스나 단품으로 즐기기 좋음 | 크림새우, 팔보채, 마늘소스가리비찜 등 |  ### 주요 추천 맛집 정보  *   원성식당은 가성비 좋은 노포 중식당으로, 탕수육 소짜나 잡채밥, 짜장면 등이 있으며 2인 기준 식사가 가능합니다.[1] [5] *   하오샹 중식뷔페는 1인 13,000원에 중식잡채, 깐풍기, 볶음밥 등 다양한 메뉴를 즐길 수 있는 가성비 맛집입니다.[3]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -751,7 +954,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "있습니다.  **짬뽕을 찾는다면** - **룽성**: 다이닝코드에서 짬뽕 평점이 가장 높게 나와 있어요(★4.7). 룽성 (짬뽕 ★4.7), 교동반점 (짬뽕 ★4.1), 고려반점 (짜장면 ★4.5) 등 317곳이 올라온 검색 결과에서 확인했습니다. - **원조 교동반점**: 교동사거리 인근 거리에 자리 잡은 중식당이고, 짬뽕 전문점을 표방하고 있는 곳인 만큼 메뉴는 단출하게 짬뽕면, 짬뽕밥과 군만"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "맛집들이 많습니다. 관광객들이 줄 서서 찾는 대표 명소부터 현지인들이 사랑하는 로컬 맛집까지 몇 군데 추천해 드립니다.  ---  ### 1. 교동반점 (본점) * **특징:** 전국 5대 짬뽕 중 한 곳으로 꼽히는 매우 유명한 원조 교동짬뽕 집입니다.  * **추천 메뉴:** 짬뽕면, 짬뽕밥 * **설명:** 진하고 칼칼하며 후추 가득한 자극적이면서도 중독성 있는 국물이 특징입니다. 언제나 웨이팅"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -794,7 +1009,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "짬뽕순두부의 원조격인 곳으로, 진한 불향과 칼칼한 국물이 특징입니다. 언제나 웨이팅이 길지만 그만큼 강렬한 인상을 주는 맛입니다. *   **초당할머니순두부:** 자극적이지 않고 담백하며 고소한 전통 순두부 백반을 맛볼 수 있는 곳입니다. 아이들과 함께 가거나 속 편한 아침 식사를 원할 때 좋습니다. *   **9남매두부집:** 현지인들도 즐겨 찾는 곳으로 직접 만든 두부와 두부전골, 보쌈 등을 든든하게"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "강릉에서는 초당순두부·짬뽕순두부, 장칼국수, 감자옹심이, 꼬막비빔밥, 물회가 대표 메뉴로 꼽히며, 강릉 맛집 7곳 비교 가이드에서 동화가든·초당할머니순두부·벌집·엄지네포장마차·해미가 등을 정리하고 있습니다.  ## 순두부 · 면 요리  - 동화가든: 매운 짬뽕순두부 중심  - 초당할머니순두부: 담백한 아침 한식  - 벌집: 매콤한 장칼국수  - 현대장칼국수: 묵직한 국물 칼국수  ## 해산물 · 밥상"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -834,7 +1061,19 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "지 않고 담백하며 고소한 전통 순두부 백반을 맛볼 수 있는 곳입니다. 아이들과 함께 가거나 속 편한 아침 식사를 원할 때 좋습니다. *   **9남매두부집:** 현지인들도 즐겨 찾는 곳으로 직접 만든 두부와 두부전골, 보쌈 등을 든든하게 즐길 수 있습니다.  ### 2. 얼큰한 국물 요리 (장칼국수 & 감자옹심이) *   **강릉현대장칼국수 / 벌집:** 강릉의 명물인 장칼국수 대표 맛집들입니다. 고추"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "행객 사이에서 평이 좋은 대표적인 강릉 한식 맛집들을 카테고리별로 소개해 드립니다.  ---  ### 1. 속 편하고 고소한 두부 요리 * **9남매두부집**   * **특징:** 직접 만든 두부와 순두부, 두부전골을 선보이는 곳으로 자극적이지 않고 두부 본연의 고소함과 담백함을 느낄 수 있습니다.    * **추천 메뉴:** 순두부전골, 두부보쌈, 청국장 * **소나무집초당순두부 / 차현희순두부본가*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -877,7 +1116,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "형별 안내[1] [3]  | 구분 | 추천 식당 (예시) | 주요 메뉴 및 특징 | |---|---|---| | 두부 요리 | 동화가든 본점, 차현희순두부청국장 본점 | 순두부 요리 전문점이며, 얼큰순두부 등이 언급됩니다. | | 불고기 | 강릉불고기 초당점 | 한우불고기가 대표적이며, 수제 까막장으로 만든 배추국이 별미입니다. | | 쌈밥/정식 | 토담쌈밥, 늘푸른쌈집 | 푸짐한 쌈채소와 제육/수육 등 든"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -920,7 +1166,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "스웨디시 생선요리, 각종 고기 및 파스타 메뉴 * **팁:** 세련된 분위기 덕분에 데이트 코스나 특별한 날 방문하기 좋습니다.  ### 3. 썸머키친 — 교동 / 주현길 유럽 감성 브런치·양식당 * **특징:** 프랑스 남부의 소도시를 연상시키는 아기자기하고 예쁜 인테리어와 야외 테라스가 매력적인 곳입니다. 인스타 감성의 예쁜 사진을 남기기 좋고 음식 맛도 훌륭합니다. * **대표 메뉴:** 해산"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "강릉에서 분위기 좋고 맛있는 양식 맛집을 찾으신다면, 썸머키친, 아날로그소사이어티, 미트컬쳐, 테이블101, 진주양식당 등 다양한 곳을 고려해 보실 수 있습니다.  ### 추천 맛집 비교[1] [2]  | 맛집 이름 | 주요 특징 | 추천 메뉴 예시 | |---|---|---| | 썸머키친 | 프랑스 가정식,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -963,7 +1221,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "드실 만한 곳을 검색 결과 기준으로 정리했습니다. 영업시간과 메뉴는 바뀔 수 있으니 방문 전에 최신 정보를 확인하시는 게 좋습니다.  **1. 루이식당** 다이닝코드에서 연어 메뉴 평점 4.5점으로 언급되는 곳입니다. 루이식당 (연어 ★4.5)으로 소개되며, Tripadvisor 일식 맛집 목록에서도 상위에 올라 있습니다 (루이식당).  **2. 메시56** 카이센동(해산물 덮밥)으로 평점 4.5점"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "10,000~20,000원대. 담백한 소바 위주로 고즈넉한 분위기에서 식사하기 좋습니다.  ## 덮밥·후토마키·스시 (여행 동선·가성비)  - 루이식당: 평점 4.5/5(222명), 10,000~20,000원대. 생연어덮밥, 대게장 비빔밥, 초당두부 카츠전골 등 지역 색깔을 섞은 메뉴가 특징이며 경포·강문 동선과 잘 맞습니다.  - 평점 4.6/5(30명), 20,000~30,000원대. 후토마키,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1006,7 +1276,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "곳입니다. 루이식당 (연어 ★4.5)으로 소개되며, Tripadvisor 일식 맛집 목록에서도 상위에 올라 있습니다 (루이식당).  **2. 메시56** 카이센동(해산물 덮밥)으로 평점 4.5점을 받은 곳입니다 (메시56 (카이센동 ★4.5)). 해산물 덮밥을 좋아하신다면 먼저 고려해볼 만합니다.  **3. 후토** 다이닝코드 일식 부문에서 평점 3.9점으로 소개됩니다 (후토 (일식 ★3.9))."
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "분하고 고급스러운 분위기 속에서 정성스레 준비되는 스시 오마카세를 즐길 수 있어 특별한 날 방문하기 좋습니다. (※ 예약 권장)  ### 3. 메시56 (초당동) * **특징:** 깔끔하고 일본 현지 느낌이 물씬 나는 일본식 회덮밥(카이센동) 및덮밥 전문점입니다. * **추천 메뉴:** 카이센동, 사케동 등 * **포인트:** 신선한 해산물이 듬뿍 올라간 비주얼과 깔끔한 맛으로 점심 식사나 가벼운"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1051,7 +1333,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "스시 코스 * **포인트:** 강릉에서 대중적이면서도 수준 높은 숙성 스시와 스키야키 등을 코스로 즐기고 싶을 때 추천합니다.  ### 2. 스시카이토 (초당동) * **특징:** 강원도 지역 특산물과 제철 식재료를 활용해 다채로운 구성을 보여주는 스시 오마카세 전문점입니다.  * **추천 메뉴:** 런치 오마카세, 디너 오마카세 * **포인트:** 차분하고 고급스러운 분위기 속에서 정성스레 준비되"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "강릉에서 일식 맛집을 찾으신다면, 후토, 스시심, 스시카이토 등 다양한 스타일의 식당들이 추천됩니다.  ### 강릉 일식 맛집 추천 비교[1] [2]  | 식당 이름 | 주요 메뉴 및 특징 | 추천 대상 | |---|---|---| | 후토 | 후토마끼, 우동, 사케동 등 | 포장 및 캐주얼한 식사 선호자 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1093,7 +1387,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "식 종류별로 골라 보실 수 있게 정리했습니다. 영업시간과 휴무일은 자주 바뀌니 방문 전에 확인하시는 게 좋아요.  **🦀 해산물·회** - **경포동해횟집**: 대게와 모듬회 코스가 대표 메뉴이고 주차가 가능한 편입니다. 대게+모듬회 코스 (소) 200,000원, 스페셜 회 코스(소) 130,000원으로 확인됩니다. - **경포대송포횟집**: 회덮밥과 물회로 알려져 있고 카카오맵 기준 주차 가능으로 표"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "수 있으며, 영양솥밥과 곤드레솥밥이 핵심 메뉴입니다. - **해성횟집**: 삼숙이탕과 알탕이 대표 메뉴인 얼큰한 매운탕 전문점입니다. - **경포동해횟집**: 대게와 모듬회 코스가 있으며 화요일을 제외한 요일에 11시부터 23시까지 영업합니다. - **연곡꾹저구탕**: 꾹저구탕과 감자송편이 대표 메뉴입니다.  **막국수·칼국수·옹심이** - **황정숙막국수**: 백김치를 반포기 통째로 내주는 것이 특"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1136,7 +1442,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "diningcode.com/profile.php?rid=RUuyl26nCHn5&utm_source=openai)) - **일본 가정식:** **나나** — 치킨남방, 오야코동 같은 든든한 한 끼 메뉴가 있어요. 점심 영업 위주라 방문 전에 확인해 보세요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=KZwDWNdGeJQJ&utm_s"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "모임이나 부모님을 모시고 가는 경우 | | 스시카이토 | 오마카세 (런치 90,000원\\~) | 기념일이나 특별한 날을 보내고 싶은 분 | | 나나 | 정식 메뉴 (12,000원), 일본 가정식 | 가성비 좋고 일본 가정식을 선호하는 분 |  ### 기타 추천 식당 정보  *   스미야키센은 숯불에 구운 닭고기인 야끼토리동 전문점으로, 분위기 좋은 데이트 코스로 적합합니다.[8] *   멘야죽헌"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1181,7 +1499,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "다면** - **룽성**: 다이닝코드에서 짬뽕 평점이 가장 높게 나와 있어요(★4.7). 룽성 (짬뽕 ★4.7), 교동반점 (짬뽕 ★4.1), 고려반점 (짜장면 ★4.5) 등 317곳이 올라온 검색 결과에서 확인했습니다. - **원조 교동반점**: 교동사거리 인근 거리에 자리 잡은 중식당이고, 짬뽕 전문점을 표방하고 있는 곳인 만큼 메뉴는 단출하게 짬뽕면, 짬뽕밥과 군만두뿐입니다. 리뷰 기준으로도"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "이만구 교동짬뽕 본점은 1970년대 교동에서 짬뽕을 개발한 원조 격으로 알려져 있으며, 넓은 전용 주차장이 장점입니다.[2] [10] *   고려반점은 두툼한 탕수육이 대표적인 메뉴이며, 현지인들이 찾는 중식 맛집으로 알려져 있습니다.[7] [8]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1224,7 +1554,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=hNFSOAXDi6Hf&utm_source=openai)) - **쯩라이 (유천동)** — 짜장·짬뽕부터 탕수육, 멘보샤 같은 요리까지 다양하게 먹고 싶을 때. 여러 명이 가서 나눠 먹기 좋아 보여요. ([tel-co.net](https://www.tel-co.net/food/spot/4331?utm_source=open"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "강릉에서 중식을 찾는다면 노포·정통 중식당(원성식당), 짬뽕·특색 메뉴 위주(하월당, 강릉교동반점 본점), 요리·모임에 좋은 곳(쯩라이) 중 취향에 맞춰 고르는 게 가장 만족도가 높습니다.  ## 한눈에 비교하기  매장명 | 위치 | 평점 | 대표 메뉴 및 가격대 | 특징  원성식당 | 명주동 | 4.3/5 | 짜장 6,500원, 간짜장·짬뽕 8,500원, 탕수육(소) 25,000원"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1267,7 +1609,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "으로 직접 만든 두부와 두부전골, 보쌈 등을 든든하게 즐길 수 있습니다.  ### 2. 얼큰한 국물 요리 (장칼국수 & 감자옹심이) *   **강릉현대장칼국수 / 벌집:** 강릉의 명물인 장칼국수 대표 맛집들입니다. 고추장·된장 베이스의 걸쭉하고 얼큰한 국물에 쫄깃한 면발이 더해져 해장용으로 아주 좋습니다. *   **감자옹심이 맛집들:** 쫄깃쫄깃한 감자옹심이가 가득 들어간 진한 국물의 칼국수와 감자전도"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1310,7 +1659,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "강릉 일식집으로는 **후토**, **메시지56**, **스미야키센**을 추천해요. 후토는 후토마끼와 덮밥을, 메시지56은 해산물 덮밥을 즐길 수 있고, 스미야키센은 닭꼬치 덮밥을 선보입니다. [1, 2, 3]  ### 후토 - [후토](https://map.naver.com/p/entry/place/11315023"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "| 나나 | 정식 메뉴 (12,000원), 일본 가정식 | 가성비 좋고 일본 가정식을 선호하는 분 |  ### 기타 추천 식당 정보  *   스미야키센은 숯불에 구운 닭고기인 야끼토리동 전문점으로, 분위기 좋은 데이트 코스로 적합합니다.[8] *   멘야죽헌은 한옥 분위기에서 온소바나 냉소바를 즐길 수 있으며, 조리 기능장인 셰프가 운영합니다.[5] *   이자카야 히코는 고등어 봉초밥이나 참치 내"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1350,7 +1711,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "을 기준으로 → 강릉짬뽕순두부 동화가든이 후보입니다. - **최일순 짬뽕순두부**: 얼큰한 맛은 살리고 매운맛은 덜한 편이라고 합니다. - **김우정초당짬뽕순두부**: 해물짬뽕순두부와 모두부가 있습니다.  **🥔 감자옹심이·칼국수** - **동부감자옹심이**: 순옹심이와 들깨순옹심이가 대표 메뉴이고 주차가 가능합니다. - **가람집옹심이**: 감자옹심이를 맛보러 가는 곳으로 소개됩니다. - **형제칼국수**:"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "강릉에서 먹기 좋은 한식집을 종류별로 정리했습니다. 영업시간과 메뉴 가격은 자주 바뀌니 방문 전에 확인하세요.  **순두부·찌개** - **김우정초당짬뽕순두부**: 얼큰한 짬뽕순두부와 모두부가 대표 메뉴입니다. 초당순두부길 102에 있습니다. - **차현희 순두부청국장**: 아침 식사로 좋습니다. 생선구이를 비롯해 10여 가지 반찬이 곁들여지는 맑고 깔끔한 순두부찌개 전문점입니다. - **동화가든 본점(강"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1395,7 +1768,19 @@
             "serpapi/naver-ai-overview": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "| | 순두부 | 짬뽕순두부, 초당순두부 정식 | 동화가든, 최일순 짬뽕순두부 | | 해산물 | 꼬막비빔밥, 참치 요리 | 엄지네 포장마차, 해루참치 | | 수제버거 | 강원도 재료를 활용한 수제버거 | 버거바 |  ### 주요 맛집 특징 요약  *   감자적본부에서는 흑임자 옹심이와 들깨메밀옹심이, 치즈말이감자전 등을 맛볼 수 있으며 가성비가 좋다는 후기가 있습니다.[1] *   교동 지역에서는"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "점 3.9점으로 소개됩니다 (후토 (일식 ★3.9)). 평점은 루이식당이나 메시56보다 낮지만 일식집 목록에 이름이 올라 있습니다.  **4. 해루참치** 강릉시 하슬라로206번길 4-6 1층에 있는 일식집으로, 참치 초밥 세트 메뉴(배꼽도로, 가마도로 등)를 판매합니다 (해루참치 강원특별자치도 강릉시 하슬라로206번길 4-6 1층).  **5. 건도리횟집&이자카야** Tripadvisor에서 별점"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1438,7 +1823,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "~20,000원대. 자가제면 우동과 돈카츠 전문점으로 아마에비 붓가케 우동(14,000원), 특상로스정식(15,000원) 등이 있습니다.  - 멘야죽헌: 평점 4.5/5, 10,000~20,000원대. 담백한 소바 위주로 고즈넉한 분위기에서 식사하기 좋습니다.  ## 덮밥·후토마키·스시 (여행 동선·가성비)  - 루이식당: 평점 4.5/5(222명), 10,000~20,000원대. 생연어덮밥, 대게"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "# 기타 추천 식당 정보  *   스미야키센은 숯불에 구운 닭고기인 야끼토리동 전문점으로, 분위기 좋은 데이트 코스로 적합합니다.[8] *   멘야죽헌은 한옥 분위기에서 온소바나 냉소바를 즐길 수 있으며, 조리 기능장인 셰프가 운영합니다.[5] *   이자카야 히코는 고등어 봉초밥이나 참치 내장 젓갈을 활용한 슈토아에 등 다양한 일식 안주와 사케를 즐기기 좋습니다.[10]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1481,7 +1878,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "성 있는 국물이 특징입니다. 언제나 웨이팅이 있을 정도로 사람이 많지만, 강릉 방문 시 한 번쯤 들러볼 만한 상징적인 곳입니다.  ### 2. 강릉짬뽕1번지 * **특징:** 관광객들뿐만 아니라 현지인들도 해장하러 즐겨 찾는 짬뽕 맛집입니다. * **추천 메뉴:** 해물짬뽕, 짬뽕순두부 * **설명:** 깔끔하면서도 진한 국물 맛이 일품이며, 강릉의 특색을 살려 초당순두부가 들어간 짬뽕순두부 메뉴도 인기"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "00원이고, **차돌 연두부짬뽕밥**은 16,000원입니다. 해산물이나 차돌처럼 짬뽕에 넣는 재료를 기준으로 고를 수 있어요. [6]  ### 강릉짬뽕1번지 - [강릉짬뽕1번지](https://map.naver.com/p/entry/place/12809358?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **홍합과 꽃게로 우려낸 해물짬뽕**은 11,000원입니다. 해산물"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1524,7 +1933,8 @@
             "serpapi/naver-ai-overview": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1569,7 +1979,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "팬케이크 버거, 치즈 칠리 파스타 * **팁:** 진한 체다치즈와 수제 칠리 소스를 좋아하신다면 후회 없는 선택이 될 것입니다.  ### 5. 샌마르 — 강릉 교동 피자 맛집 * **특징:** 맛있는 맥주와 함께 독창적이고 퀄리티 높은 피자를 즐길 수 있는 캐주얼한 양식 펍입니다. 방송에도 소개된 적이 있는 검증된 피자 맛집입니다. * **대표 메뉴:** 시그니처 피자 및 다양한 페어링 메뉴  -"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "자를 중심으로 한 메뉴예요. 스테이크를 원한다면 **뉴욕 스트립 스테이크**와 **안심 스테이크** 중에서 고를 수 있습니다. [5]  ### 샌마르 - [샌마르](https://map.naver.com/p/entry/place/1615572971?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **강릉꼬막피자**는 강릉의 꼬막을 피자에 올린 메뉴예요. 고구마를 좋아"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1612,7 +2034,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "프가 운영하는 곳으로 대관령한우 우동, 에비텐 카레우동, 모듬·장어 덴푸라가 강점입니다. (월·수~일 11:00~20:00, 주차 가능)  - 교동당: 평점 4.4/5(70명), 10,000~20,000원대. 자가제면 우동과 돈카츠 전문점으로 아마에비 붓가케 우동(14,000원), 특상로스정식(15,000원) 등이 있습니다.  - 멘야죽헌: 평점 4.5/5, 10,000~20,000원대. 담백한"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": ". [8]  #### 영업 시간과 휴무일 **오전 10시부터 밤 10시까지** 운영하며, 마지막 주문은 밤 9시 30분입니다. [8]  ### 교동당 - [교동당](https://map.naver.com/p/entry/place/1078888683?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  #### 주요 메뉴와 특징 **붓가케 우동**은 7,500원이고, 덴푸라"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1652,7 +2086,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "*은 국산 고춧가루와 직접 만든 두부를 사용해요. 얼큰한 맛이 당기지 않는다면 새벽에 가마솥으로 만든 초두부백반도 있습니다. [2]  #### 기와옥초당순두부 강릉본점 - [기와옥초당순두부 강릉본점](https://map.naver.com/p/entry/place/2081347135?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **하얀초당순두부**는 자극적이지 않은 맛을 원할 때"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "루와 직접 만든 두부를 사용해요. 얼큰한 맛이 부담스럽다면 아침 한정 메뉴인 얼큰순두부 대신 초두부백반을 고를 수 있습니다. [7]  #### 기와옥초당순두부 강릉본점 - [기와옥초당순두부 강릉본점](https://map.naver.com/p/entry/place/2081347135?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  하얀 초당순두부부터 **곱창순두부, 굴순두부**까지 선"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1697,7 +2143,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "공기밥이 무한으로 제공되어 국물에 밥을 말아 먹기 좋고, 보통 오후 일찍 영업을 마감하므로 방문 전 시간을 꼭 확인해야 합니다.  ### 4. 107짬뽕 * **특징:** 최근 SNS와 현지에서 이색적인 메뉴로 인기를 끌고 있는 중식당입니다. * **추천 메뉴:** 돌짬뽕, 돌짜장, 숙성안심탕수육 * **설명:** 지글지글 뜨거운 돌판 위에 나오는 돌짬뽕과 돌짜장이 시그니처입니다. 다 먹은 후 남은"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "*홍합과 꽃게로 우려낸 해물짬뽕**은 11,000원입니다. 해산물 짬뽕에 곁들일 메뉴로는 3,000원짜리 왕교자만두가 있어요. [7]  ### 107짬뽕 - [107짬뽕](https://map.naver.com/p/entry/place/1088937335?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **신 간짬뽕**은 매운맛과 화끈하게 매운맛으로 나뉘며, 둘 다 11"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1740,7 +2198,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "로 표시돼 있습니다. - **강릉꼬막집 독도네본점**: 꼬막 중심의 강릉다운 메뉴를 맛볼 수 있습니다. 강릉다운 꼬막 중심 → 엄지네포장마차, 독도네꼬막으로 소개되기도 합니다.  **🥘 짬뽕순두부** - **강릉짬뽕순두부 동화가든**: 강릉 시그니처 짬순을 찾으신다면 강릉 시그니처 짬순을 기준으로 → 강릉짬뽕순두부 동화가든이 후보입니다. - **최일순 짬뽕순두부**: 얼큰한 맛은 살리고 매운맛은 덜한"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "나 정은숙 초당 순두부의 두부 정식 등 깔끔한 식사를 할 수 있는 곳들이 있습니다.[5] [6] *   꼬막비빔밥 맛집으로는 엄지네 포장마차나 독도네꼬막 등이 언급되며, 수제버거로는 사근진해변 앞 버거바가 있습니다.[4] [7]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1783,7 +2253,14 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "뽕**은 매운맛과 화끈하게 매운맛으로 나뉘며, 둘 다 11,000원입니다. 매운맛을 고를 때 원하는 강도를 선택할 수 있어요. [8]  ### 룽성 강릉짬뽕 교동점 - [룽성 강릉짬뽕 교동점](https://map.naver.com/p/entry/place/1329192019?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **탕수육**은 소·중·대 사이즈가 있고, **사천탕수육*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1823,7 +2300,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "ry%3Dpai)  **800℃에 볶은 순두부짬뽕**이 대표 메뉴예요. 면 대신 밥을 곁들이고 싶다면 순두부백반도 있습니다. [5]  #### 나상명강릉초당순두부 - [나상명강릉초당순두부](https://map.naver.com/p/entry/place/1415619635?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **짬뽕순두부 칼국수**는 면으로 즐길 수 있고, 짬뽕순두부"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "얀 초당순두부부터 **곱창순두부, 굴순두부**까지 선택지가 다양해요. 매운맛을 피하고 싶다면 하얀 초당순두부가 잘 맞습니다. [8]  #### 나상명강릉초당순두부 - [나상명강릉초당순두부](https://map.naver.com/p/entry/place/1415619635?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **짬뽕순두부 칼국수**는 면과 순두부를 함께 즐길 수 있는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1866,7 +2355,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "지 맛, 두 가지 맛, 세 가지 맛**으로 주문할 수 있어요. 여러 맛을 한 번에 맛보고 싶다면 세 가지 맛이 잘 맞습니다. [8]  #### 버거바 - [버거바](https://map.naver.com/p/entry/place/1473104765?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **주문진 오징어 버거**는 강릉의 해산물을 버거로 즐길 수 있는 메뉴예"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "최일순 짬뽕순두부 | | 해산물 | 꼬막비빔밥, 참치 요리 | 엄지네 포장마차, 해루참치 | | 수제버거 | 강원도 재료를 활용한 수제버거 | 버거바 |  ### 주요 맛집 특징 요약  *   감자적본부에서는 흑임자 옹심이와 들깨메밀옹심이, 치즈말이감자전 등을 맛볼 수 있으며 가성비가 좋다는 후기가 있습니다.[1] *   교동 지역에서는 참치 요리로 유명한 해루참치나 24시간 운영하는 품바감자탕국"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1906,7 +2407,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "리고 매운맛은 덜한 편이라고 합니다. - **김우정초당짬뽕순두부**: 해물짬뽕순두부와 모두부가 있습니다.  **🥔 감자옹심이·칼국수** - **동부감자옹심이**: 순옹심이와 들깨순옹심이가 대표 메뉴이고 주차가 가능합니다. - **가람집옹심이**: 감자옹심이를 맛보러 가는 곳으로 소개됩니다. - **형제칼국수**: 장칼국수와 옹심이장칼국수가 있고, 방문자 리뷰가 3,000건이 넘을 정도로 많습니다. - *"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "**형제칼국수**: 장칼국수와 옹심이장칼국수가 대표 메뉴입니다. - **벌집국수**: 장칼국수가 대표 메뉴이며 방문자 리뷰가 많습니다. - **동부감자옹심이**: 순옹심이와 들깨순옹심이를 판매합니다.  **한정식·고기·기타** - **다해마을**: 고기 맛이 좋고, 밑반찬도 웬만한 한정식만큼 정갈하다는 평가입니다. - **강릉풍년갈비**: 한정식 카테고리에서 인기 순위가 높게 나옵니다. - **진미식당*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1946,7 +2459,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "**: 순옹심이와 들깨순옹심이가 대표 메뉴이고 주차가 가능합니다. - **가람집옹심이**: 감자옹심이를 맛보러 가는 곳으로 소개됩니다. - **형제칼국수**: 장칼국수와 옹심이장칼국수가 있고, 방문자 리뷰가 3,000건이 넘을 정도로 많습니다. - **벌집국수**: 장칼국수가 대표 메뉴입니다.  **🍜 면 요리** - **남경막국수**: 강릉에서 꼭 들러 볼 막국수집으로 자주 언급됩니다. - **my"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "**황정숙막국수**: 백김치를 반포기 통째로 내주는 것이 특징입니다. - **회산막국수**: 모듬메밀전이 잘 나오는 곳으로 소개됩니다. - **형제칼국수**: 장칼국수와 옹심이장칼국수가 대표 메뉴입니다. - **벌집국수**: 장칼국수가 대표 메뉴이며 방문자 리뷰가 많습니다. - **동부감자옹심이**: 순옹심이와 들깨순옹심이를 판매합니다.  **한정식·고기·기타** - **다해마을**: 고기 맛이 좋고"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1988,7 +2513,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "가는 곳으로 소개됩니다. - **형제칼국수**: 장칼국수와 옹심이장칼국수가 있고, 방문자 리뷰가 3,000건이 넘을 정도로 많습니다. - **벌집국수**: 장칼국수가 대표 메뉴입니다.  **🍜 면 요리** - **남경막국수**: 강릉에서 꼭 들러 볼 막국수집으로 자주 언급됩니다. - **mymy(마이마이)**: 대만식 우육면 전문점으로, 우육면과 함께 꿔바로우를 곁들이는 걸 추천합니다. 영업시간:"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "- **회산막국수**: 모듬메밀전이 잘 나오는 곳으로 소개됩니다. - **형제칼국수**: 장칼국수와 옹심이장칼국수가 대표 메뉴입니다. - **벌집국수**: 장칼국수가 대표 메뉴이며 방문자 리뷰가 많습니다. - **동부감자옹심이**: 순옹심이와 들깨순옹심이를 판매합니다.  **한정식·고기·기타** - **다해마을**: 고기 맛이 좋고, 밑반찬도 웬만한 한정식만큼 정갈하다는 평가입니다. - **강릉풍"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2031,7 +2568,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "육면과 함께 꿔바로우를 곁들이는 걸 추천합니다. 영업시간: 11시30분 ~ 19시 휴무일: 일, 월입니다.  **🛒 중앙시장 먹거리** - **배니닭강정**: 포장 간식으로 인기가 많습니다. - **월화김치말이삼겹살**과 **삼초전**: 숯불 향이 나는 먹거리로 알려져 있어 시장 산책 코스에 넣기 좋습니다. - 중앙시장에서는 닭강정, 치즈고로케, 호떡, 떡갈비 등이 추천 메뉴로 꼽힙니다.  **🍧 디"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "벼 먹는 맛이 훌륭합니다. (포장해서 숙소나 바닷가에서 먹기에도 좋습니다.)  ### 4. 강릉 중앙시장 먹거리 (간식 & 야시장) *   **배니닭강정 / 성남시내 닭강정:** 강릉 중앙시장의 필수 코스입니다. 바삭하게 튀겨낸 닭강정을 들고 시장 구경을 하거나 바닷가로 가기 좋습니다. *   그 외에도 **오징어순대, 수제 어묵고로케, 아이스크림 호떡** 등 다양한 길거리 음식이 모여 있어 코스로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2076,7 +2625,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "로케, 아이스크림 호떡** 등 다양한 길거리 음식이 모여 있어 코스로 묶기 좋습니다.  ### 5. 디저트 및 카페 (커피의 도시) *   **순두부젤라또:** 초당마을 등지에 있으며, 순두부의 고소함이 달콤한 젤라또와 오묘하게 어우러지는 이색 디저트입니다. *   **안목해변 커피거리 / 초당동 한옥·오션뷰 카페들:** 강릉은 커피의 도시로 유명한 만큼, 멋진 바다 뷰를 보거나 고즈넉한 한옥 분위기에"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "추가 후보를 확인할 수 있습니다.  후기에서는 코스 방문과 집밥 같은 반찬 구성이 자주 언급됩니다.  “동화가든에서 짬뽕순두부 먹고 근처 있는 순두부젤라또까지 코스로 방문했어요.”  “투박하지만 손이 가는 반찬들. 나물을 넣어 비빈 보리밥에 구수한 된장찌개를 곁들이면 그만이다.”  동선에 맞춰 선호 메뉴나 방문 시간대(아침·점심·야식), 일행 규모를 알려주시면 주차 여건과 대기 부담을 고려해 코스를 좁"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2116,7 +2677,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "강릉에서는 초당순두부 장칼국수를 맛볼 수 있는 **초당장칼국수 강릉초당본점**, 얼큰한 짬뽕순두부가 있는 **강릉짬뽕순두부 동화가든 본점**, 꼬막무침비빔밥을 즐길 수 있는 **엄지네포장마차 본점**을 추천해요. [1, 2, 3]  ### 초당 순두부 및 칼국수 맛집  #### 초당장칼국수 강릉초당본점 - [초당장칼국수 강"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2156,7 +2724,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "분 | 추천 메뉴/특징 | 주요 식당 예시 | |---|---|---| | 옹심이/감자전 | 흑임자 옹심이, 들깨메밀옹심이, 치즈말이감자전 | 감자적본부 | | 순두부 | 짬뽕순두부, 초당순두부 정식 | 동화가든, 최일순 짬뽕순두부 | | 해산물 | 꼬막비빔밥, 참치 요리 | 엄지네 포장마차, 해루참치 | | 수제버거 | 강원도 재료를 활용한 수제버거 | 버거바 |  ### 주요 맛집 특징 요약  *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2196,7 +2771,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "정갈한 한정식부터 초당순두부·오징어볶음 같은 로컬 별미까지 목적에 맞춰 고르시는 게 좋습니다.  ## 1. 한정식·상차림 위주  - 강릉한정식 하서주미역 (포남동): 활 전복 가자미 미역국 정찬 등 아침·점심·가족 외식용으로 무난하며, 08:00~20:00(목요일 휴무)로 운영됩니다.  - 서당골산채 (임당동): 산채·돌솥 중심의 한정식 집으로, 서부시장 인근이라 시장 동선과 묶기 좋습니다. 주차 공"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2236,7 +2818,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "강릉 양식 맛집으로는 **너울주막**, **동녘댁**, **블루키친레스토랑**을 추천해요. 너울주막은 파스타와 스테이크를, 동녘댁은 초당순두부피자와 파스타를, 블루키친레스토랑은 돈가스와 파스타를 즐길 수 있습니다. [1, 2, 3]  ### 너울주막 - [너울주막](https://m"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2276,7 +2865,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "한 회나 초밥, 정통 일식을 즐기기 좋은 대표적인 맛집들을 소개해 드립니다. 여행 목적이나 취향에 맞춰 선택해 보세요.  ---  ### 1. 스시코우 (교동) * **특징:** 생활의 달인(초밥 달인) 및 유명 호텔 일식당(아리아께) 출신 셰프의 내공을 느낄 수 있는 곳입니다. 술지게미와 적초 등을 활용한 숙성 초밥과 정갈한 코스 요리를 선보입니다. * **추천 메뉴:** 런치/디너 정식 코스,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2316,7 +2912,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "강릉에서 **일식** 찾으시면 취향 따라 이렇게 추천해요.  - **초밥·연어덮밥:** **다다** — 사케동, 모둠초밥, 붓카케우동 등 메뉴가 다양해요. 포남동 쪽이고, 재료 소진으로 일찍 마감할 수 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=WKonnZXEECJp&u"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2356,7 +2959,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "강릉에서 중식으로 평판이 좋은 곳을 정리했어요. 평점은 다이닝코드 기준이라 시기에 따라 달라질 수 있습니다.  **짬뽕을 찾는다면** - **룽성**: 다이닝코드에서 짬뽕 평점이 가장 높게 나와 있어요(★4.7). 룽성 (짬뽕 ★4.7), 교동반점 (짬뽕 ★4.1), 고려반점 (짜장면 ★4.5) 등 317곳이 올라온 검색 결과에서 확인했습니다. - **원조 교동반점**: 교동사거리 인근 거리에"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2396,7 +3006,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "강릉에서 중식 먹을 곳 찾으시면 취향 따라 이렇게 골라보세요.  - **청이 (임당동)** — 조금 색다른 짬뽕을 원하면 추천. 대표 메뉴인 **황태백짬뽕**은 하얀 국물인데 얼큰하고, 탕수육도 함께 먹기 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=6"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2438,7 +3055,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "강릉 중식당으로는 **도향**, **중식당**, **몽림**을 추천해요. 도향은 도향 짬뽕과 우삼겹짬뽕, 중식당은 간짜장과 크림짬뽕, 몽림은 유린갈비와 동파육을 즐길 수 있습니다. [1, 2, 3]  ### 도향 - [도향](https://map.naver.com/p/entr"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2478,7 +3102,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "대표 메뉴이고 주차가 가능한 편입니다. 대게+모듬회 코스 (소) 200,000원, 스페셜 회 코스(소) 130,000원으로 확인됩니다. - **경포대송포횟집**: 회덮밥과 물회로 알려져 있고 카카오맵 기준 주차 가능으로 표시돼 있습니다. - **강릉꼬막집 독도네본점**: 꼬막 중심의 강릉다운 메뉴를 맛볼 수 있습니다. 강릉다운 꼬막 중심 → 엄지네포장마차, 독도네꼬막으로 소개되기도 합니다.  **🥘 짬뽕"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2518,7 +3149,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "는 곳으로 자극적이지 않고 두부 본연의 고소함과 담백함을 느낄 수 있습니다.    * **추천 메뉴:** 순두부전골, 두부보쌈, 청국장 * **소나무집초당순두부 / 차현희순두부본가**   * **특징:** 초당마을에서 유명한 곳들로, 얼큰하고 진한 맛을 원한다면 짬뽕순두부 계열을, 깔끔하고 고소한 맛을 원한다면 하얀 순두부백반을 즐길 수 있습니다.  ### 2. 얼큰하고 진한 국물의 장칼국수 * **강릉현대"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2558,7 +3196,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2598,7 +3237,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "강릉 한식으로는 지변동의 **사임당부엌**, 정동진의 **썬한식 정동진 본점**, 성남동의 **감자바우 장칼국수**를 추천해요. 사임당부엌은 한상 메뉴를, 썬한식은 순두부전골과 불고기전골을, 감자바우는 장칼국수와 감자옹심이를 즐길 수 있습니다. [1, 2, 3]  ### 추천 한식 맛집  #### 사임당부엌 - [사임당부엌]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2640,7 +3286,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2680,7 +3327,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "www.diningcode.com/profile.php?rid=WKonnZXEECJp&utm_source=openai)) - **라멘:** **이츠모라멘** — 초당동에서 진한 돈코츠라멘이나 매콤한 카라이 돈코츠가 당길 때 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=RUuyl26nCHn5&utm_source=openai)) -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2720,7 +3374,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "강릉 일식집으로는 **후토**, **메시지56**, **스미야키센**을 추천해요. 후토는 후토마끼와 덮밥을, 메시지56은 해산물 덮밥을 즐길 수 있고, 스미야키센은 닭꼬치 덮밥을 선보입니다. [1, 2, 3]  ### 후토 - [후토](https://map.naver.com/p/entry/pla"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2762,7 +3423,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "강릉에서 일식 맛집을 찾으신다면, 후토, 스시심, 스시카이토 등 다양한 스타일의 식당들이 추천됩니다.  ### 강릉 일식 맛집 추천 비교[1] [2]  | 식당 이름 | 주요 메뉴 및 특징 | 추천 대상 | |---|---|---| | 후토 | 후토마끼, 우동, 사케동 등 | 포장 및 캐주얼한 식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2802,7 +3470,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=6nyVFTM4swEs&utm_source=openai)) - **홍가홍 (노암동)** — **불향 나는 얼큰한 짬뽕**이 당길 때. 해물짬뽕·차돌짬뽕이 있고, 미니 탕수육도 있어 식사에 곁들이기 괜찮아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=hNF"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2842,7 +3517,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "강릉에서 중식을 찾는다면 노포·정통 중식당(원성식당), 짬뽕·특색 메뉴 위주(하월당, 강릉교동반점 본점), 요리·모임에 좋은 곳(쯩라이) 중 취향에 맞춰 고르는 게 가장 만족도가 높습니다.  ## 한눈에 비교하기  매장명 | 위치 | 평점 | 대표 메뉴 및 가격대 | 특징  원성식당 | 명주동 | 4.3/5 | 짜장 6,500원,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2882,7 +3564,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "*   원성식당은 가성비 좋은 노포 중식당으로, 탕수육 소짜나 잡채밥, 짜장면 등이 있으며 2인 기준 식사가 가능합니다.[1] [5] *   하오샹 중식뷔페는 1인 13,000원에 중식잡채, 깐풍기, 볶음밥 등 다양한 메뉴를 즐길 수 있는 가성비 맛집입니다.[3] *   이만구 교동짬뽕 본점은 1970년대 교동에서 짬뽕을 개발한 원조 격으로 알려져 있으며, 넓은 전용 주차장이 장점입니다.[2] [10]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2922,7 +3611,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "130,000원으로 확인됩니다. - **경포대송포횟집**: 회덮밥과 물회로 알려져 있고 카카오맵 기준 주차 가능으로 표시돼 있습니다. - **강릉꼬막집 독도네본점**: 꼬막 중심의 강릉다운 메뉴를 맛볼 수 있습니다. 강릉다운 꼬막 중심 → 엄지네포장마차, 독도네꼬막으로 소개되기도 합니다.  **🥘 짬뽕순두부** - **강릉짬뽕순두부 동화가든**: 강릉 시그니처 짬순을 찾으신다면 강릉 시그니처 짬순을 기준으로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2962,7 +3658,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "않고 두부 본연의 고소함과 담백함을 느낄 수 있습니다.    * **추천 메뉴:** 순두부전골, 두부보쌈, 청국장 * **소나무집초당순두부 / 차현희순두부본가**   * **특징:** 초당마을에서 유명한 곳들로, 얼큰하고 진한 맛을 원한다면 짬뽕순두부 계열을, 깔끔하고 고소한 맛을 원한다면 하얀 순두부백반을 즐길 수 있습니다.  ### 2. 얼큰하고 진한 국물의 장칼국수 * **강릉현대장칼국수 (본점)**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3002,7 +3705,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=KD7ffAUq6knA&utm_source=openai)) - **청기와한정식** — 강릉 시내에서 돌솥밥과 여러 반찬으로 든든하게 먹고 싶을 때 후보로 좋아요. 주소는 **동부시장1길 5, 2층**이고, 주차는 인근 공영주차장 이용 후 걸어가는 편이 낫다는 안내가 있어요. ([diningcode.com](https://www"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3044,7 +3754,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "|---| | 두부 요리 | 동화가든 본점, 차현희순두부청국장 본점 | 순두부 요리 전문점이며, 얼큰순두부 등이 언급됩니다. | | 불고기 | 강릉불고기 초당점 | 한우불고기가 대표적이며, 수제 까막장으로 만든 배추국이 별미입니다. | | 쌈밥/정식 | 토담쌈밥, 늘푸른쌈집 | 푸짐한 쌈채소와 제육/수육 등 든든한 밥상을 제공합니다. | | 한정식/밥집 | 사임당부엌, 강보리밥 | 정갈한 반찬 구성의 한정식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3084,7 +3801,8 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -3124,7 +3842,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "강릉 양식 맛집으로는 **너울주막**, **동녘댁**, **블루키친레스토랑**을 추천해요. 너울주막은 파스타와 스테이크를, 동녘댁은 초당순두부피자와 파스타를, 블루키친레스토랑은 돈가스와 파스타를 즐길 수 있습니다. [1, 2, 3]  ### 너울주막 - [너울주막](https://map.naver.com/p/entry/pl"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3164,7 +3889,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "*설명:** 깔끔하면서도 진한 국물 맛이 일품이며, 강릉의 특색을 살려 초당순두부가 들어간 짬뽕순두부 메뉴도 인기가 좋습니다.   ### 3. 신짬 (강릉역 인근) * **특징:** 강릉역 KTX역 근처에 있어 뚜벅이 여행객들이 방문하기 좋은 위치입니다. * **추천 메뉴:** 짬뽕순두부, 탕수육 * **설명:** 바삭한 식감의 탕수육과 얼큰한 짬뽕순두부 조합이 좋습니다. 공기밥이 무한으로 제공"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3206,7 +3938,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -3246,7 +3979,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "강릉 중식당으로는 **도향**, **중식당**, **몽림**을 추천해요. 도향은 도향 짬뽕과 우삼겹짬뽕, 중식당은 간짜장과 크림짬뽕, 몽림은 유린갈비와 동파육을 즐길 수 있습니다. [1, 2, 3]  ### 도향 - [도향](https://map.naver.com/p/entry/place/131828965"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3286,7 +4026,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "5] *   하오샹 중식뷔페는 1인 13,000원에 중식잡채, 깐풍기, 볶음밥 등 다양한 메뉴를 즐길 수 있는 가성비 맛집입니다.[3] *   이만구 교동짬뽕 본점은 1970년대 교동에서 짬뽕을 개발한 원조 격으로 알려져 있으며, 넓은 전용 주차장이 장점입니다.[2] [10] *   고려반점은 두툼한 탕수육이 대표적인 메뉴이며, 현지인들이 찾는 중식 맛집으로 알려져 있습니다.[7] [8]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3326,7 +4073,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "부찌개 전문점입니다. - **동화가든 본점(강릉짬뽕순두부)**: 불맛이 나는 매콤한 순두부찌개로 알려져 있습니다.  **생선·해산물** - **고선생 생선구이 강릉본점**: 좌석이 많고 간격이 넓어 편하게 먹을 수 있으며, 영양솥밥과 곤드레솥밥이 핵심 메뉴입니다. - **해성횟집**: 삼숙이탕과 알탕이 대표 메뉴인 얼큰한 매운탕 전문점입니다. - **경포동해횟집**: 대게와 모듬회 코스가 있으며 화요일을 제외한 요"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3366,7 +4120,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -3406,7 +4161,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "- 솔담한정식 (강릉): 연잎밥·불고기·생선구이 구성의 정식류가 알려져 있으며, 룸과 주차 공간을 갖춰 부모님·가족 모임에 맞습니다.  - 나온 (사천면): 두부·전골·솥밥 계열의 한정식으로, 룸과 주차 공간을 갖추고 있어 북부권 이동 시 후보로 좋습니다.  ## 2. 강릉 특색·단품 한식  - 오죽헌소갈비찜: 소갈비찜 위주의 식사를 원할 때 좋으며, 시간대별 예약제 운영 안내가 있으니 방문"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3446,7 +4208,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "국물 요리**를 찾는다면 불고기전골이나 순두부전골이 잘 맞아요. 국물 없이 가볍게 먹고 싶다면 초당 하얀 순두부도 있습니다. [2]  #### 큰기와집 - [큰기와집](https://map.naver.com/p/entry/place/19375246?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  순두부전골과 **전복수제비**를 함께 고를 수 있어요. 전복수제비는 일반과"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3488,7 +4257,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "언급됩니다. | | 불고기 | 강릉불고기 초당점 | 한우불고기가 대표적이며, 수제 까막장으로 만든 배추국이 별미입니다. | | 쌈밥/정식 | 토담쌈밥, 늘푸른쌈집 | 푸짐한 쌈채소와 제육/수육 등 든든한 밥상을 제공합니다. | | 한정식/밥집 | 사임당부엌, 강보리밥 | 정갈한 반찬 구성의 한정식이나, 보리밥과 나물 위주의 식사를 즐길 수 있습니다. |  ### 주요 식당 정보 요약  *   강릉"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3528,7 +4304,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "훌륭합니다. * **대표 메뉴:** 해산물 오일 파스타 (바게트를 남은 소스에 곁들여 먹기 좋습니다), 뇨끼, 브런치 플레이트  ### 4. 리틀다이너 — 강문해변 인근 아메리칸 스타일 수제버거 & 양식 * **특징:** 1980년대 미국 고속도로 변에 있을 법한 이국적인 감성의 식당입니다. 푸짐하고 진한 미국의 맛을 느낄 수 있는 메뉴들로 인기가 많습니다. * **대표 메뉴:** 오리지널 팬케이크"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3568,7 +4351,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=3kSuYEc1unWz&utm_source=openai)) - **루웰 스테이크하우스 — 스테이크가 메인일 때**     스테이크 종류가 다양하고 파스타도 있어요. 위치는 난설헌로 쪽이라 경포·초당 일정에 넣기 편합니다. ([xn--939a48w.xn--ok0b236bp0a.com](https://xn--939a48w.xn--ok0b"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3608,7 +4398,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "0~20,000원대). 한옥 분위기에 돈가스, 파스타, 피자, 리조또 등 폭넓은 양식 메뉴를 갖췄습니다.  ## 시내·이탈리안 중심  - 카페 두에시스: 강원특별자치도 강릉시 금학동 금성로14번길 7 (평점 4.6, 약 20,000~30,000원대). 강릉 시내·월화거리 인근에서 피자·이탈리안 메뉴를 찾는 일정에 잘 맞습니다.  ## 한눈에 비교  매장명 | 위치 포인트 | 가격대(참고) | 강점"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3648,7 +4445,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "**가 있어, 돈가스에 트러플 향을 곁들이고 싶을 때 고르기 좋아요. 혼자 방문한다면 **반반 가스**도 선택할 수 있습니다. [3]  ### 그린볼 - [그린볼](https://map.naver.com/p/entry/place/1640795417?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **한우 라구 생면 파파르델레**는 넓고 납작한 생면을 라구 소스와 함께"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3688,7 +4492,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "강릉에서 분위기 좋고 맛있는 양식 맛집을 찾으신다면, 썸머키친, 아날로그소사이어티, 미트컬쳐, 테이블101, 진주양식당 등 다양한 곳을 고려해 보실 수 있습니다.  ### 추천 맛집 비교[1] [2]  | 맛집 이름 | 주요 특징 | 추천 메뉴 예시 | |---|---|---| | 썸머키친 | 프랑스 가정식, 유럽풍 분위기 | 어니언스프, 데일리 스테이크"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3728,7 +4539,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "diningcode.com/profile.php?rid=KZwDWNdGeJQJ&utm_source=openai)) - **회·코스요리:** **코코나무** — 숙성회와 복어요리 등 코스 메뉴를 찾을 때 추천해요. 예약하고 가는 편이 좋습니다. ([diningcode.com](https://www.diningcode.com/profile.php?rid=jihY5baAWTwS&utm_source=ope"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3768,7 +4586,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "여요. ([tel-co.net](https://www.tel-co.net/food/spot/4331?utm_source=openai)) - **목화반점 (교동)** — **유니짜장과 찹쌀탕수육** 조합을 찾는다면 후보로 추천해요. 경포 쪽 일정과 묶기도 편한 위치예요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=cd7MyVnZwRCr"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3808,7 +4633,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "기**는 24,000원이고, **어향 가지새우**는 36,000원입니다. 면보다 요리를 중심으로 식사하고 싶을 때 잘 맞아요. [3]  ### 차이나무 - [차이나무](https://map.naver.com/p/entry/place/1495794650?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **마요크림새우**와 **꿔바로우**가 각각 10,000원이라, 짜장면"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3848,7 +4680,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "초당순두부**는 자극적이지 않은 맛을 원할 때 고르기 좋아요. 해물순두부와 곱창순두부도 있어 취향에 따라 고를 수 있습니다. [4]  #### 초당훈이순두부짬뽕 - [초당훈이순두부짬뽕](https://map.naver.com/p/entry/place/1009432770?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **800℃에 볶은 순두부짬뽕**이 대표 메뉴예요. 면 대신"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3888,7 +4727,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "물** - **고선생 생선구이 강릉본점**: 좌석이 많고 간격이 넓어 편하게 먹을 수 있으며, 영양솥밥과 곤드레솥밥이 핵심 메뉴입니다. - **해성횟집**: 삼숙이탕과 알탕이 대표 메뉴인 얼큰한 매운탕 전문점입니다. - **경포동해횟집**: 대게와 모듬회 코스가 있으며 화요일을 제외한 요일에 11시부터 23시까지 영업합니다. - **연곡꾹저구탕**: 꾹저구탕과 감자송편이 대표 메뉴입니다.  **막국"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3928,7 +4774,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": ": 두부·전골·솥밥 계열의 한정식으로, 룸과 주차 공간을 갖추고 있어 북부권 이동 시 후보로 좋습니다.  ## 2. 강릉 특색·단품 한식  - 오죽헌소갈비찜: 소갈비찜 위주의 식사를 원할 때 좋으며, 시간대별 예약제 운영 안내가 있으니 방문 전 확인이 필요합니다.  - 강릉전복영양솥밥 (초당동): 전복영양솥밥·생선구이·모두부 등 1인 주문이 가능한 메뉴 구성이 있어 초당 일대 식사에 편합니다.  - 정화"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3968,7 +4821,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "릉식 장칼국수뿐 아니라 **감자옹심이**도 맛볼 수 있어요. 해물감자옹심이나 해물짬뽕옹심이처럼 해물을 넣은 메뉴도 있습니다. [3]  #### 감자적본부 강릉본점 - [감자적본부 강릉본점](https://map.naver.com/p/entry/place/15349260?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **감자적**에 들깨메밀칼국수를 곁들이기 좋아요. 치즈말이감자전"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4008,7 +4868,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": ". | | 불고기 | 강릉불고기 초당점 | 한우불고기가 대표적이며, 수제 까막장으로 만든 배추국이 별미입니다. | | 쌈밥/정식 | 토담쌈밥, 늘푸른쌈집 | 푸짐한 쌈채소와 제육/수육 등 든든한 밥상을 제공합니다. | | 한정식/밥집 | 사임당부엌, 강보리밥 | 정갈한 반찬 구성의 한정식이나, 보리밥과 나물 위주의 식사를 즐길 수 있습니다. |  ### 주요 식당 정보 요약  *   강릉불고기 초당점"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4048,7 +4915,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "어 있습니다. 다이닝코드에서는 파스타 평점 4.6으로도 높습니다. (출처: JMTguri 데이터 검증 목록, 다이닝코드)  **피자** - **피앤비코**: 포테이토피자, 로제피자, 트리플치즈피자가 대표 메뉴입니다. 카카오 별점은 4.4이고, 야외 테라스가 있으며 포장도 가능합니다. (출처: JMTguri 피앤비코 항목)  **버거** - **행벅수제버거**: 카카오 별점 4.6이며 행벅버거와 칠리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4088,7 +4962,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "강릉에서 분위기 좋고 맛있는 양식 맛집을 찾으신다면, 썸머키친, 아날로그소사이어티, 미트컬쳐, 테이블101, 진주양식당 등 다양한 곳을 고려해 보실 수 있습니다.  ### 추천 맛집 비교[1] [2]  | 맛집 이름 | 주요 특징 | 추천 메뉴 예시 | |---|---|---| | 썸머키친 | 프랑스 가정식, 유럽풍 분위기 | 어니언스프, 데일리 스테이크, 프렌치 램"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4128,7 +5009,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "으로, 참치 초밥 세트 메뉴(배꼽도로, 가마도로 등)를 판매합니다 (해루참치 강원특별자치도 강릉시 하슬라로206번길 4-6 1층).  **5. 건도리횟집&이자카야** Tripadvisor에서 별점 5점 만점에 5점을 받았고, 일본 요리와 퓨전 메뉴를 함께 내는 곳으로 소개됩니다 (건도리횟집&이자카야). 이자카야 분위기를 원하시면 좋습니다.  **6. 경포대횟집 만야수산 / 해송횟집** 생선회를 원하신다면 경포"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4168,7 +5056,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "추천합니다.  ### 2. 스시카이토 (초당동) * **특징:** 강원도 지역 특산물과 제철 식재료를 활용해 다채로운 구성을 보여주는 스시 오마카세 전문점입니다.  * **추천 메뉴:** 런치 오마카세, 디너 오마카세 * **포인트:** 차분하고 고급스러운 분위기 속에서 정성스레 준비되는 스시 오마카세를 즐길 수 있어 특별한 날 방문하기 좋습니다. (※ 예약 권장)  ### 3. 메시56 (초"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4210,7 +5105,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "습니다.  - 평점 4.6/5(30명), 20,000~30,000원대. 후토마키, 사케동, 우나기동, 생면 모밀 소바 구성이 탄탄합니다.  - 스시요이: 평점 4.5/5(24명), 10,000~20,000원대. 모듬초밥과 식사류 조합이 무난하고 부담 없이 들르기 편합니다.  ## 숙성회·오마카세·갓포 (저녁·기념일)  - 케모노: 평점 4.8/5, 50,000~60,000원대. 숙성회와 일식 요리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4250,7 +5152,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "요. [4]  #### 영업 시간과 휴무일 **매주 화요일**은 정기휴무입니다. 12월 29일 화요일도 휴무로 안내돼 있어요. [4]  ### 스시 츠키요와 신라모노그램 강릉 - [스시 츠키요와 신라모노그램 강릉](https://map.naver.com/p/entry/place/2061525786?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  #### 주요 메뉴와 특징 **스시 도시락**은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4290,7 +5199,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "표방하고 있는 곳인 만큼 메뉴는 단출하게 짬뽕면, 짬뽕밥과 군만두뿐입니다. 리뷰 기준으로도 끝없이 긴줄이 서는 곳으로 소개돼 있어요. - **짬뽕1번지**와 **궁짬뽕전골**: 트립어드바이저 강릉 중식 목록에 함께 올라 있습니다(짬뽕1번지, 궁짬뽕전골). - **중화짬뽕빵**: 중앙시장에 있는 간식형 짬뽕빵으로, 목록에 중화짬뽕빵이 있습니다.  **짜장면이나 탕수육을 찾는다면** - **고려반점**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4330,7 +5246,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "과 돌짜장이 시그니처입니다. 다 먹은 후 남은 소스나 국물에 밥을 볶아 먹는 재미가 있어 든든하게 한 끼를 해결할 수 있습니다.  ### 5. 강릉반점 (로컬 가성비 맛집) * **특징:** 오랜 기간 자리를 지켜온 2대째 전통의 동네 중국집입니다. * **추천 메뉴:** 짜장면, 짬뽕, 탕수육 * **설명:** 최근 물가 대비 착한 가격을 유지하고 있으며, 자극적이지 않고 기본에 충실한 옛날식 짜"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4370,7 +5293,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "3Dpai)  **마요크림새우**와 **꿔바로우**가 각각 10,000원이라, 짜장면이나 짬뽕에 곁들일 요리를 고르기 좋아요. [4]  ### 행복반점 - [행복반점](https://map.naver.com/p/entry/place/1644384610?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **감자크림탕수육**은 20,000원이고, **중화비빔면**은 9,00"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4410,7 +5340,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "의 강릉다운 메뉴를 맛볼 수 있습니다. 강릉다운 꼬막 중심 → 엄지네포장마차, 독도네꼬막으로 소개되기도 합니다.  **🥘 짬뽕순두부** - **강릉짬뽕순두부 동화가든**: 강릉 시그니처 짬순을 찾으신다면 강릉 시그니처 짬순을 기준으로 → 강릉짬뽕순두부 동화가든이 후보입니다. - **최일순 짬뽕순두부**: 얼큰한 맛은 살리고 매운맛은 덜한 편이라고 합니다. - **김우정초당짬뽕순두부**: 해물짬뽕순두부와 모두부가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4450,7 +5387,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "들어간 진한 국물의 칼국수와 감자전도 강릉 여행에서 빼놓을 수 없는 향토 음식입니다.  ### 3. 든든한 찜·조림 및 로컬 식사 *   **이모네생선찜:** 생선모둠찜과 부드러운 식감이 일품인 가오리찜으로 유명한 곳입니다. 매콤달콤하면서 감자가 듬뿍 들어간 양념이 밥도둑입니다. *   **엄지네포장마차:** 꼬막비빔밥 열풍을 일으킨 곳으로, 짭조름하고 고소한 꼬막무침과 남은 양념에 밥을 비벼 먹는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4490,7 +5434,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "장칼국수, 감자옹심이, 꼬막비빔밥, 물회가 대표 메뉴로 꼽히며, 강릉 맛집 7곳 비교 가이드에서 동화가든·초당할머니순두부·벌집·엄지네포장마차·해미가 등을 정리하고 있습니다.  ## 순두부 · 면 요리  - 동화가든: 매운 짬뽕순두부 중심  - 초당할머니순두부: 담백한 아침 한식  - 벌집: 매콤한 장칼국수  - 현대장칼국수: 묵직한 국물 칼국수  ## 해산물 · 밥상  - 엄지네포장마차: 양념"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4530,7 +5481,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "단품 한식  - 오죽헌소갈비찜: 소갈비찜 위주의 식사를 원할 때 좋으며, 시간대별 예약제 운영 안내가 있으니 방문 전 확인이 필요합니다.  - 강릉전복영양솥밥 (초당동): 전복영양솥밥·생선구이·모두부 등 1인 주문이 가능한 메뉴 구성이 있어 초당 일대 식사에 편합니다.  - 정화식당: 오징어볶음·갈치조림 등 밥도둑 계열의 집밥 느낌 한식을 찾는 분들께 자주 꼽힙니다. 전용 주차장이 없을 수 있어 주변 주차"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4570,7 +5528,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "*감자적**에 들깨메밀칼국수를 곁들이기 좋아요. 치즈말이감자전도 있어 감자 요리를 여러 가지로 즐기고 싶을 때 잘 맞습니다. [5]  #### 온정당 - [온정당](https://map.naver.com/p/entry/place/2022153598?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  장칼국수 외에 **온정짬뽕칼국수**나 치즈짬뽕칼국수도 있어요. 면 요리에"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4612,7 +5577,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "메뉴입니다. 카카오 별점은 4.4이고, 야외 테라스가 있으며 포장도 가능합니다. (출처: JMTguri 피앤비코 항목)  **버거** - **행벅수제버거**: 카카오 별점 4.6이며 행벅버거와 칠리치즈버거가 대표 메뉴입니다. 다만 분석 리뷰 수가 적은 편입니다. (출처: JMTguri 행벅수제버거 항목) - **피셔맨웍스**: 카카오 별점 4.9로 매우 높지만, 데이터 신뢰도는 낮은 편으로 표시되어"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4652,7 +5624,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "5점을 받았고, 일본 요리와 퓨전 메뉴를 함께 내는 곳으로 소개됩니다 (건도리횟집&이자카야). 이자카야 분위기를 원하시면 좋습니다.  **6. 경포대횟집 만야수산 / 해송횟집** 생선회를 원하신다면 경포 해변 근처의 횟집도 선택지입니다. Tripadvisor 목록에 함께 올라 있으며, 한 리뷰는 신선하고 맛있는 생선회를 특징으로 꼽았습니다.  **선택 팁** - 강릉 일식집은 다이닝코드에 약 277곳이 등록되"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4692,7 +5671,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "10,000~20,000원대. 모듬초밥과 식사류 조합이 무난하고 부담 없이 들르기 편합니다.  ## 숙성회·오마카세·갓포 (저녁·기념일)  - 케모노: 평점 4.8/5, 50,000~60,000원대. 숙성회와 일식 요리 중심으로 저녁 식사용 예약이 권장됩니다.  - 사라: 평점 4.7/5(64명), 20,000~60,000원대. 깔끔한 분위기에서 손질에 공들인 해산물·일식 안주를 즐기기 좋습니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4732,7 +5718,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "업 시간과 휴무일 **매주 화요일과 수요일**은 정기휴무입니다. 12월 29일 화요일과 30일 수요일도 휴무로 안내돼 있어요. [5]  ### 파도이자카야 강릉본점 - [파도이자카야 강릉본점](https://map.naver.com/p/entry/place/1254564734?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  #### 주요 메뉴와 특징 **모둠사시미**는 62,000"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4772,7 +5765,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "만큼 메뉴는 단출하게 짬뽕면, 짬뽕밥과 군만두뿐입니다. 리뷰 기준으로도 끝없이 긴줄이 서는 곳으로 소개돼 있어요. - **짬뽕1번지**와 **궁짬뽕전골**: 트립어드바이저 강릉 중식 목록에 함께 올라 있습니다(짬뽕1번지, 궁짬뽕전골). - **중화짬뽕빵**: 중앙시장에 있는 간식형 짬뽕빵으로, 목록에 중화짬뽕빵이 있습니다.  **짜장면이나 탕수육을 찾는다면** - **고려반점**: 다이닝코드에서 짜"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4812,7 +5812,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "수육**은 20,000원이고, **중화비빔면**은 9,000원입니다. 탕수육에 크림 소스를 곁들이고 싶을 때 눈여겨볼 만해요. [5]  ### 강릉궁짬뽕 - [강릉궁짬뽕](https://map.naver.com/p/entry/place/36475511?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **통갑오징어짬뽕**은 16,000원이고, **차돌 연두부짬뽕밥**은 1"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4852,7 +5859,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "한 장칼국수  - 현대장칼국수: 묵직한 국물 칼국수  ## 해산물 · 밥상  - 엄지네포장마차: 양념 꼬막비빔밥  - 해미가: 광어 물회  - 불개미식당: 13,000원 보리밥정식  - 고성생선찜: 가오리찜 중심  ## 현지 리스트 · 카페  - 민속옹심이막국수: 옹심이·막국수  - 테라로사 커피공장: 대형 로스터리 카페  - 강릉여행 현지인 맛집목록 및 강릉 맛집 베스트 13 블로그에서 추가 후보를"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4892,7 +5906,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "i)  **꼬막무침비빔밥**은 꼬막무침과 함께 먹을 수 있어요. 꼬막 대신 다른 해산물이 당긴다면 전복무침비빔밥도 있습니다. [3]  #### 유성상회 강릉중앙시장 본점 - [유성상회 강릉중앙시장 본점](https://map.naver.com/p/entry/place/15297075?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **광어와 우럭을 함께 먹는 실속모둠회**는 소·중·대"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4932,7 +5953,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "말이감자전 등을 맛볼 수 있으며 가성비가 좋다는 후기가 있습니다.[1] *   교동 지역에서는 참치 요리로 유명한 해루참치나 24시간 운영하는 품바감자탕국밥 본점 등이 현지인들에게 추천되고 있습니다.[2] *   초당 지역에서는 동화가든의 짬뽕순두부나 정은숙 초당 순두부의 두부 정식 등 깔끔한 식사를 할 수 있는 곳들이 있습니다.[5] [6] *   꼬막비빔밥 맛집으로는 엄지네 포장마차나 독도네꼬막 등이 언급"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4972,7 +6000,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "한 매운탕 전문점입니다. - **경포동해횟집**: 대게와 모듬회 코스가 있으며 화요일을 제외한 요일에 11시부터 23시까지 영업합니다. - **연곡꾹저구탕**: 꾹저구탕과 감자송편이 대표 메뉴입니다.  **막국수·칼국수·옹심이** - **황정숙막국수**: 백김치를 반포기 통째로 내주는 것이 특징입니다. - **회산막국수**: 모듬메밀전이 잘 나오는 곳으로 소개됩니다. - **형제칼국수**: 장칼국수와"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5012,7 +6047,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "로 유명하며, 진하고 걸쭉한 국물의 장칼국수와 함께 감자전, 감자옹심이 등을 곁들이기 좋습니다.  ### 3. 쫀득한 식감의 감자옹심이 * **포남사골옹심이 / 병산감자옹심이**   * **특징:** 기계로 뽑지 않고 직접 감자를 갈아 빚어낸 쫄깃하고 진득한 감자옹심이를 맛볼 수 있는 곳입니다. 사골 육수를 사용하여 국물이 슴슴하면서도 진국입니다.  ### 4. 대접받는 느낌의 정갈한 한정식 * **솔담"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5052,7 +6094,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "다.  - 강릉전복영양솥밥 (초당동): 전복영양솥밥·생선구이·모두부 등 1인 주문이 가능한 메뉴 구성이 있어 초당 일대 식사에 편합니다.  - 정화식당: 오징어볶음·갈치조림 등 밥도둑 계열의 집밥 느낌 한식을 찾는 분들께 자주 꼽힙니다. 전용 주차장이 없을 수 있어 주변 주차와 대기 여부를 고려하세요.  - 최일순 짬뽕 순두부: 얼큰한 짬뽕 국물에 순두부를 더한 메뉴로 유명하며, 피크 타임 대기를"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5094,7 +6143,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": ". | | 쌈밥/정식 | 토담쌈밥, 늘푸른쌈집 | 푸짐한 쌈채소와 제육/수육 등 든든한 밥상을 제공합니다. | | 한정식/밥집 | 사임당부엌, 강보리밥 | 정갈한 반찬 구성의 한정식이나, 보리밥과 나물 위주의 식사를 즐길 수 있습니다. |  ### 주요 식당 정보 요약  *   강릉불고기 초당점은 한우불고기를 중심으로 생선구이, 모두부, 배추국 등이 푸짐하게 제공되며, 관광지 접근성이 좋습니다.[3"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5134,7 +6190,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "4.6이며 행벅버거와 칠리치즈버거가 대표 메뉴입니다. 다만 분석 리뷰 수가 적은 편입니다. (출처: JMTguri 행벅수제버거 항목) - **피셔맨웍스**: 카카오 별점 4.9로 매우 높지만, 데이터 신뢰도는 낮은 편으로 표시되어 있습니다. (출처: JMTguri 피셔맨웍스 항목)  **무난한 선택** - **톰스비스트로 강릉점**: 좋게 본 리뷰가 53% 수준이라 평가가 갈리는 편입니다. 기대치를"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5174,7 +6237,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "*강릉꼬막피자**는 강릉의 꼬막을 피자에 올린 메뉴예요. 고구마를 좋아한다면 **해바라기 고구마피자**도 선택할 수 있습니다. [6]  ### 언더더씨 - [언더더씨](https://map.naver.com/p/entry/place/1362085615?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **보일링 씨푸드**는 해산물을 한 접시에 담아 먹는 메뉴예요. 2인,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5214,7 +6284,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "리와 퓨전 메뉴를 함께 내는 곳으로 소개됩니다 (건도리횟집&이자카야). 이자카야 분위기를 원하시면 좋습니다.  **6. 경포대횟집 만야수산 / 해송횟집** 생선회를 원하신다면 경포 해변 근처의 횟집도 선택지입니다. Tripadvisor 목록에 함께 올라 있으며, 한 리뷰는 신선하고 맛있는 생선회를 특징으로 꼽았습니다.  **선택 팁** - 강릉 일식집은 다이닝코드에 약 277곳이 등록되어 있어 전체"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5254,7 +6331,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "저녁·기념일)  - 케모노: 평점 4.8/5, 50,000~60,000원대. 숙성회와 일식 요리 중심으로 저녁 식사용 예약이 권장됩니다.  - 사라: 평점 4.7/5(64명), 20,000~60,000원대. 깔끔한 분위기에서 손질에 공들인 해산물·일식 안주를 즐기기 좋습니다.  - 갓포 츠키요와: 평점 4.0/5, 100,000원대 이상. 격식 있는 자리나 호텔 동선으로 맞출 때 고려할 만합니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5294,7 +6378,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "*저녁 6시에 문을 열어 다음 날 새벽 1시까지** 운영합니다. 12월 31일과 1월 1일에는 새벽 3시 30분까지 운영해요. [6]  ### 강릉어가 - [강릉어가](https://map.naver.com/p/entry/place/2042260576?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  #### 주요 메뉴와 특징 **모둠회**는 1 ~ 2인용이 50,000"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5334,7 +6425,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "코스로 적합합니다.[8] *   멘야죽헌은 한옥 분위기에서 온소바나 냉소바를 즐길 수 있으며, 조리 기능장인 셰프가 운영합니다.[5] *   이자카야 히코는 고등어 봉초밥이나 참치 내장 젓갈을 활용한 슈토아에 등 다양한 일식 안주와 사케를 즐기기 좋습니다.[10]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5374,7 +6472,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "개돼 있어요. - **짬뽕1번지**와 **궁짬뽕전골**: 트립어드바이저 강릉 중식 목록에 함께 올라 있습니다(짬뽕1번지, 궁짬뽕전골). - **중화짬뽕빵**: 중앙시장에 있는 간식형 짬뽕빵으로, 목록에 중화짬뽕빵이 있습니다.  **짜장면이나 탕수육을 찾는다면** - **고려반점**: 다이닝코드에서 짜장면 평점이 높습니다(★4.5~4.6). 소개 글에서는 지역 주민들에게 인기 있는 중화요리 집으로, 특"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5414,7 +6519,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "칼국수  ## 해산물 · 밥상  - 엄지네포장마차: 양념 꼬막비빔밥  - 해미가: 광어 물회  - 불개미식당: 13,000원 보리밥정식  - 고성생선찜: 가오리찜 중심  ## 현지 리스트 · 카페  - 민속옹심이막국수: 옹심이·막국수  - 테라로사 커피공장: 대형 로스터리 카페  - 강릉여행 현지인 맛집목록 및 강릉 맛집 베스트 13 블로그에서 추가 후보를 확인할 수 있습니다.  후기에서는 코스 방"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5454,7 +6566,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "회**는 소·중·대 사이즈로 고를 수 있어요. 회 대신 국물이 당긴다면 매운탕도 있습니다. [7]  ### 중식 및 양식·버거 맛집  #### 육영탕수육 강릉점 - [육영탕수육 강릉점](https://map.naver.com/p/entry/place/15333275?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **탕수육을 한 가지 맛, 두 가지 맛, 세 가지 맛**으로 주문"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5494,7 +6613,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "요일에 11시부터 23시까지 영업합니다. - **연곡꾹저구탕**: 꾹저구탕과 감자송편이 대표 메뉴입니다.  **막국수·칼국수·옹심이** - **황정숙막국수**: 백김치를 반포기 통째로 내주는 것이 특징입니다. - **회산막국수**: 모듬메밀전이 잘 나오는 곳으로 소개됩니다. - **형제칼국수**: 장칼국수와 옹심이장칼국수가 대표 메뉴입니다. - **벌집국수**: 장칼국수가 대표 메뉴이며 방문자 리뷰가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5536,7 +6662,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "고 걸쭉한 국물의 장칼국수와 함께 감자전, 감자옹심이 등을 곁들이기 좋습니다.  ### 3. 쫀득한 식감의 감자옹심이 * **포남사골옹심이 / 병산감자옹심이**   * **특징:** 기계로 뽑지 않고 직접 감자를 갈아 빚어낸 쫄깃하고 진득한 감자옹심이를 맛볼 수 있는 곳입니다. 사골 육수를 사용하여 국물이 슴슴하면서도 진국입니다.  ### 4. 대접받는 느낌의 정갈한 한정식 * **솔담한정식**   *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5576,7 +6709,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "이 특징입니다.[5] *   토담쌈밥은 제육쌈밥과 수육쌈밥을 중심으로 푸짐한 쌈채소와 함께 든든한 한식을 즐길 수 있는 곳입니다.[6] *   오복다이닝은 1인 7,000원이라는 가성비로 영양사가 구성하는 요일별 집밥 식단을 제공하는 곳입니다.[7]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5616,7 +6756,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "4.9로 매우 높지만, 데이터 신뢰도는 낮은 편으로 표시되어 있습니다. (출처: JMTguri 피셔맨웍스 항목)  **무난한 선택** - **톰스비스트로 강릉점**: 좋게 본 리뷰가 53% 수준이라 평가가 갈리는 편입니다. 기대치를 낮추고 가시면 무난합니다. (출처: JMTguri 톰스비스트로 항목)  **참고** - 양식과 한식을 함께 즐기고 싶다면 한식 조리기능장이 운영하는 솔담한정식과 생면 파스타집 아"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5656,7 +6803,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 양식 맛집 추천해 줘",
+              "text": "는 해산물을 한 접시에 담아 먹는 메뉴예요. 2인, 3인, 4인, 5인 메뉴가 있어 함께 가는 인원에 맞춰 고를 수 있습니다. [7]  ### OODD - [OODD](https://map.naver.com/p/entry/place/1379178451?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **소금집 잠봉과 피스타치오 피자**는 짭짤한 잠봉에 고소한 피스타치오"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5696,7 +6850,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "- 사라: 평점 4.7/5(64명), 20,000~60,000원대. 깔끔한 분위기에서 손질에 공들인 해산물·일식 안주를 즐기기 좋습니다.  - 갓포 츠키요와: 평점 4.0/5, 100,000원대 이상. 격식 있는 자리나 호텔 동선으로 맞출 때 고려할 만합니다.  ## 한눈에 비교  구분 | 대표 매장 | 가격대 | 강점  면·튀김 | 강릉 하루키친 | 1~2만원대 | 쫄깃한 우동·바삭한 덴푸라, 주차 편"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5736,7 +6897,8 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -5776,7 +6938,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "이 높습니다(★4.5~4.6). 소개 글에서는 지역 주민들에게 인기 있는 중화요리 집으로, 특히 탕수육이 일품으로 평가받는다고 합니다. - **사계절탕수육**: 강릉 내곡동에 자리한 탕수육 전문 중식당이에요. 감자크림탕수육, 김치피자탕수육(김피탕) 같은 색다른 변주로도 알려져 있습니다.  **다른 지역 중식당도 보고 싶다면** - **송정용짬뽕**(강릉 해안로), **안목반점**(창해로), **주문진신"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5816,7 +6985,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "훌륭합니다. (포장해서 숙소나 바닷가에서 먹기에도 좋습니다.)  ### 4. 강릉 중앙시장 먹거리 (간식 & 야시장) *   **배니닭강정 / 성남시내 닭강정:** 강릉 중앙시장의 필수 코스입니다. 바삭하게 튀겨낸 닭강정을 들고 시장 구경을 하거나 바닷가로 가기 좋습니다. *   그 외에도 **오징어순대, 수제 어묵고로케, 아이스크림 호떡** 등 다양한 길거리 음식이 모여 있어 코스로 묶기 좋습니다.  #"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5858,7 +7034,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "막비빔밥  - 해미가: 광어 물회  - 불개미식당: 13,000원 보리밥정식  - 고성생선찜: 가오리찜 중심  ## 현지 리스트 · 카페  - 민속옹심이막국수: 옹심이·막국수  - 테라로사 커피공장: 대형 로스터리 카페  - 강릉여행 현지인 맛집목록 및 강릉 맛집 베스트 13 블로그에서 추가 후보를 확인할 수 있습니다.  후기에서는 코스 방문과 집밥 같은 반찬 구성이 자주 언급됩니다.  “동화가든에서 짬뽕"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5898,7 +7081,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "과 감자송편이 대표 메뉴입니다.  **막국수·칼국수·옹심이** - **황정숙막국수**: 백김치를 반포기 통째로 내주는 것이 특징입니다. - **회산막국수**: 모듬메밀전이 잘 나오는 곳으로 소개됩니다. - **형제칼국수**: 장칼국수와 옹심이장칼국수가 대표 메뉴입니다. - **벌집국수**: 장칼국수가 대표 메뉴이며 방문자 리뷰가 많습니다. - **동부감자옹심이**: 순옹심이와 들깨순옹심이를 판매합니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5938,7 +7128,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "중식당이에요. 감자크림탕수육, 김치피자탕수육(김피탕) 같은 색다른 변주로도 알려져 있습니다.  **다른 지역 중식당도 보고 싶다면** - **송정용짬뽕**(강릉 해안로), **안목반점**(창해로), **주문진신짬뽕**(주문진읍) 등이 중화요리 추천 목록에 있습니다(출처: autoreserve).  **방문 전 확인할 점** - 교동반점처럼 대기가 긴 곳은 이른 시간에 가는 편이 좋습니다. - 영업시"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5980,7 +7177,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "모두부가 있습니다.  **🥔 감자옹심이·칼국수** - **동부감자옹심이**: 순옹심이와 들깨순옹심이가 대표 메뉴이고 주차가 가능합니다. - **가람집옹심이**: 감자옹심이를 맛보러 가는 곳으로 소개됩니다. - **형제칼국수**: 장칼국수와 옹심이장칼국수가 있고, 방문자 리뷰가 3,000건이 넘을 정도로 많습니다. - **벌집국수**: 장칼국수가 대표 메뉴입니다.  **🍜 면 요리** - **남경막국수*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6020,7 +7224,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "불개미식당: 13,000원 보리밥정식  - 고성생선찜: 가오리찜 중심  ## 현지 리스트 · 카페  - 민속옹심이막국수: 옹심이·막국수  - 테라로사 커피공장: 대형 로스터리 카페  - 강릉여행 현지인 맛집목록 및 강릉 맛집 베스트 13 블로그에서 추가 후보를 확인할 수 있습니다.  후기에서는 코스 방문과 집밥 같은 반찬 구성이 자주 언급됩니다.  “동화가든에서 짬뽕순두부 먹고 근처 있는 순두부젤라또까지"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6060,7 +7271,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "*짬뽕순두부 칼국수**는 면과 순두부를 함께 즐길 수 있는 메뉴예요. 곁들일 음식으로는 고기만두나 모두부 반 모가 있습니다. [9]  #### 고씨네동해막국수&순두부 강릉본점 - [고씨네동해막국수&순두부 강릉본점](https://map.naver.com/p/entry/place/1888306393?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **들기름막국수**에 초당잣순두부를 곁들이면 막"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6100,7 +7318,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "마키 | 후토 | 2~3만원대 | 후토마키·우나기동·소바 조합  저녁·주류 | 케모노 | 5~6만원대 | 숙성회 중심 저녁 코스/요리  참고로 오무라안 강릉점 은 소바·스끼야끼 정식으로 유명하지만 리뷰 편차가 큰 편이라 최신 후기를 확인해 보는 게 좋습니다. 더 넓은 순위 비교는 다이닝코드 강릉 일식집에서 확인할 수 있습니다.  동선과 입맛에 맞춰 더 좁혀 보려면 아래를 알려주세요:  - 방문 시간대 (점"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6140,7 +7365,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 일식 맛집 추천해 줘",
+              "text": "요. [9]  #### 영업 시간과 휴무일 **매주 목요일**은 정기휴무입니다. 12월 31일 목요일도 휴무로 안내돼 있어요. [9]  ### 이자카야토라 강릉교동점 - [이자카야토라 강릉교동점](https://map.naver.com/p/entry/place/1501760233?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  #### 주요 메뉴와 특징 **샤브전골나베**는 19,9"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6180,7 +7412,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "치피자탕수육(김피탕) 같은 색다른 변주로도 알려져 있습니다.  **다른 지역 중식당도 보고 싶다면** - **송정용짬뽕**(강릉 해안로), **안목반점**(창해로), **주문진신짬뽕**(주문진읍) 등이 중화요리 추천 목록에 있습니다(출처: autoreserve).  **방문 전 확인할 점** - 교동반점처럼 대기가 긴 곳은 이른 시간에 가는 편이 좋습니다. - 영업시간과 정기 휴무일은 가기 전에 지"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6220,7 +7459,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "·중·대 사이즈가 있고, **사천탕수육**도 같은 크기로 고를 수 있습니다. 일반 탕수육과 매콤한 사천식 중 고를 수 있어요. [9]  ### 강릉홍짬뽕 - [강릉홍짬뽕](https://map.naver.com/p/entry/place/2059741110?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **순두부짬뽕**은 면 없이 12,000원이고, **치즈순두부짬뽕**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6260,7 +7506,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "많습니다.  ---  💡 **여행 팁:** 유명 맛집(동화가든, 엄지네포장마차 등)은 주말이나 식사 시간에 웨이팅이 매우 길 수 있으므로, **테이블링이나 원격 줄서기 앱**을 미리 확인하시거나 오픈 시간 직전/브레이크타임 직후 등 피크 시간을 살짝 피해 방문하시는 것을 추천합니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6300,7 +7553,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 중식 맛집 추천해 줘",
+              "text": "색다른 변주로도 알려져 있습니다.  **다른 지역 중식당도 보고 싶다면** - **송정용짬뽕**(강릉 해안로), **안목반점**(창해로), **주문진신짬뽕**(주문진읍) 등이 중화요리 추천 목록에 있습니다(출처: autoreserve).  **방문 전 확인할 점** - 교동반점처럼 대기가 긴 곳은 이른 시간에 가는 편이 좋습니다. - 영업시간과 정기 휴무일은 가기 전에 지도 앱이나 매장에 직접 확인해"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6342,7 +7602,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "수가 있고, 방문자 리뷰가 3,000건이 넘을 정도로 많습니다. - **벌집국수**: 장칼국수가 대표 메뉴입니다.  **🍜 면 요리** - **남경막국수**: 강릉에서 꼭 들러 볼 막국수집으로 자주 언급됩니다. - **mymy(마이마이)**: 대만식 우육면 전문점으로, 우육면과 함께 꿔바로우를 곁들이는 걸 추천합니다. 영업시간: 11시30분 ~ 19시 휴무일: 일, 월입니다.  **🛒 중앙시장 먹거리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6382,7 +7649,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "수가 대표 메뉴이며 방문자 리뷰가 많습니다. - **동부감자옹심이**: 순옹심이와 들깨순옹심이를 판매합니다.  **한정식·고기·기타** - **다해마을**: 고기 맛이 좋고, 밑반찬도 웬만한 한정식만큼 정갈하다는 평가입니다. - **강릉풍년갈비**: 한정식 카테고리에서 인기 순위가 높게 나옵니다. - **진미식당**: 강릉 한식의 간판 메뉴로 꽃게장이 꼽힙니다. - **필경재**: 전통 한옥을 개조"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6422,7 +7696,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "국수**: 장칼국수가 대표 메뉴입니다.  **🍜 면 요리** - **남경막국수**: 강릉에서 꼭 들러 볼 막국수집으로 자주 언급됩니다. - **mymy(마이마이)**: 대만식 우육면 전문점으로, 우육면과 함께 꿔바로우를 곁들이는 걸 추천합니다. 영업시간: 11시30분 ~ 19시 휴무일: 일, 월입니다.  **🛒 중앙시장 먹거리** - **배니닭강정**: 포장 간식으로 인기가 많습니다. - **월화김치말이삼겹살"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6462,7 +7743,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "심이를 판매합니다.  **한정식·고기·기타** - **다해마을**: 고기 맛이 좋고, 밑반찬도 웬만한 한정식만큼 정갈하다는 평가입니다. - **강릉풍년갈비**: 한정식 카테고리에서 인기 순위가 높게 나옵니다. - **진미식당**: 강릉 한식의 간판 메뉴로 꽃게장이 꼽힙니다. - **필경재**: 전통 한옥을 개조한 궁중 한식당입니다. - **산마을**: 생선구이와 곤드레밥 정식이 추천 메뉴입니다.  **"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6502,7 +7790,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "맛이 좋고, 밑반찬도 웬만한 한정식만큼 정갈하다는 평가입니다. - **강릉풍년갈비**: 한정식 카테고리에서 인기 순위가 높게 나옵니다. - **진미식당**: 강릉 한식의 간판 메뉴로 꽃게장이 꼽힙니다. - **필경재**: 전통 한옥을 개조한 궁중 한식당입니다. - **산마을**: 생선구이와 곤드레밥 정식이 추천 메뉴입니다.  **목적별 추천** - 처음 강릉에 간다면 순두부와 생선구이 집을 먼저 가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6544,7 +7839,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": ": 11시30분 ~ 19시 휴무일: 일, 월입니다.  **🛒 중앙시장 먹거리** - **배니닭강정**: 포장 간식으로 인기가 많습니다. - **월화김치말이삼겹살**과 **삼초전**: 숯불 향이 나는 먹거리로 알려져 있어 시장 산책 코스에 넣기 좋습니다. - 중앙시장에서는 닭강정, 치즈고로케, 호떡, 떡갈비 등이 추천 메뉴로 꼽힙니다.  **🍧 디저트·카페** - **시만차 & 시만향**: 초당옥수수빙수가 가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6586,7 +7888,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "**강릉풍년갈비**: 한정식 카테고리에서 인기 순위가 높게 나옵니다. - **진미식당**: 강릉 한식의 간판 메뉴로 꽃게장이 꼽힙니다. - **필경재**: 전통 한옥을 개조한 궁중 한식당입니다. - **산마을**: 생선구이와 곤드레밥 정식이 추천 메뉴입니다.  **목적별 추천** - 처음 강릉에 간다면 순두부와 생선구이 집을 먼저 가 보시는 것을 권합니다. - 해산물을 좋아하면 경포 쪽 횟집이나"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6628,7 +7937,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "휴무일: 일, 월입니다.  **🛒 중앙시장 먹거리** - **배니닭강정**: 포장 간식으로 인기가 많습니다. - **월화김치말이삼겹살**과 **삼초전**: 숯불 향이 나는 먹거리로 알려져 있어 시장 산책 코스에 넣기 좋습니다. - 중앙시장에서는 닭강정, 치즈고로케, 호떡, 떡갈비 등이 추천 메뉴로 꼽힙니다.  **🍧 디저트·카페** - **시만차 & 시만향**: 초당옥수수빙수가 가장 인기 메뉴입니"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6668,7 +7984,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 한식 맛집 추천해 줘",
+              "text": "나옵니다. - **진미식당**: 강릉 한식의 간판 메뉴로 꽃게장이 꼽힙니다. - **필경재**: 전통 한옥을 개조한 궁중 한식당입니다. - **산마을**: 생선구이와 곤드레밥 정식이 추천 메뉴입니다.  **목적별 추천** - 처음 강릉에 간다면 순두부와 생선구이 집을 먼저 가 보시는 것을 권합니다. - 해산물을 좋아하면 경포 쪽 횟집이나 매운탕집이 좋습니다. - 가성비를 원하면 칼국수나 막국수 집"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6708,7 +8031,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "산책 코스에 넣기 좋습니다. - 중앙시장에서는 닭강정, 치즈고로케, 호떡, 떡갈비 등이 추천 메뉴로 꼽힙니다.  **🍧 디저트·카페** - **시만차 & 시만향**: 초당옥수수빙수가 가장 인기 메뉴입니다. 우유 얼음과 옥수수, 인디안밥 토핑, 옥수수샤베트가 어우러진 맛이라고 소개됩니다. - **순두부젤라또 2호점**: 안목해변 산책 중에 들르기 좋습니다.  **🍲 기타** - **원조초당순두부**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6748,7 +8078,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "넣기 좋습니다. - 중앙시장에서는 닭강정, 치즈고로케, 호떡, 떡갈비 등이 추천 메뉴로 꼽힙니다.  **🍧 디저트·카페** - **시만차 & 시만향**: 초당옥수수빙수가 가장 인기 메뉴입니다. 우유 얼음과 옥수수, 인디안밥 토핑, 옥수수샤베트가 어우러진 맛이라고 소개됩니다. - **순두부젤라또 2호점**: 안목해변 산책 중에 들르기 좋습니다.  **🍲 기타** - **원조초당순두부**: 초당마을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6788,7 +8125,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": "시만향**: 초당옥수수빙수가 가장 인기 메뉴입니다. 우유 얼음과 옥수수, 인디안밥 토핑, 옥수수샤베트가 어우러진 맛이라고 소개됩니다. - **순두부젤라또 2호점**: 안목해변 산책 중에 들르기 좋습니다.  **🍲 기타** - **원조초당순두부**: 초당마을에서 진한 두부와 비지를 맛볼 수 있습니다. - **원인숙 고성생선찜**: 가오리찜으로 유명하며, 예약이 어렵다면 대안으로 좋습니다.  **참고 사항**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6828,7 +8172,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "강릉 맛집 추천해 줘",
+              "text": ", 옥수수샤베트가 어우러진 맛이라고 소개됩니다. - **순두부젤라또 2호점**: 안목해변 산책 중에 들르기 좋습니다.  **🍲 기타** - **원조초당순두부**: 초당마을에서 진한 두부와 비지를 맛볼 수 있습니다. - **원인숙 고성생선찜**: 가오리찜으로 유명하며, 예약이 어렵다면 대안으로 좋습니다.  **참고 사항** - 여행 일정이 정해져 있다면 인기 식당(특히 시만차, 중앙시장 간식, 생선찜집)은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -6868,7 +8219,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",

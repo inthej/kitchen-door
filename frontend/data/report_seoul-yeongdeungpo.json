@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-yeongdeungpo",
   "region_name_ko": "영등포구",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 96,
@@ -44,7 +44,24 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "열어가는 냉면집으로 알려져 있습니다. - **영일분식 (문래)**: 비빔칼국수로 유명한 문래 동네분식입니다.  **타임스퀘어 근처** - **송죽장**: 얼큰한 고추짬뽕과 매운 중식으로 알려져 있습니다. 타임스퀘어 동선 최적으로 더플레이스, 하이디라오, 송죽장이 꼽힙니다. - **하이웨이 기사식당 영등포 타임스퀘어점**: 한국의 기사식당과 미국식 다이너의 매력을 결합한 독특한 맛집입니다.  **"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "육 위에 산처럼 쌓아주는 부추와 특제 간장 소스의 조화가 훌륭하며, 고기를 다 먹은 뒤 국수에 사리를 비벼 먹는 것이 필수 코스입니다. * **송죽장**   * **대표 메뉴:** 고추짬뽕, 쟁반짜장   * **특징:** 오랜 전통을 자랑하는 영등포의 대표 중식 노포입니다. 화끈하게 매콤하면서도 진한 국물의 고추짬뽕이 특히 유명해 매운 음식을 좋아하신다면 추천합니다. * **부일숯불갈비**   *"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "입니다.  ## 문래동·식사 & 면 요리  - 칼국수·비빔칼국수·만두로 유명한 분식집으로, 회전이 빠르고 양이 넉넉하다는 평이 많습니다.  - 송죽장: 오래된 중화요리집으로 고추짬뽕, 탕수육(소 23,000원대) 등을 즐기기 좋습니다.  - 문래돼지불백: 10,000원대 불백 중심의 가성비 식사 공간으로 혼밥이나 빠른 점심에 적합합니다.  ## 타임스퀘어·모임 & 외식  - 차알 영등포타임스퀘어점"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -94,7 +111,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "방문 전에 다시 확인하시는 게 좋습니다.  **한정식·백반** - **한일관 영등포점**: 다이닝코드에서 평점 4.5로 올라 있는 곳입니다. 예가원 (생선구이, ★4.4), 한일관 영등포점(한식, ★4.5), 다솥 (솥밥, ★4.1) 등이 같은 목록에 있습니다. - **무월식탁 타임스퀘어점**: 타임스퀘어 4층에 있고, 퓨전 성격의 한식을 깔끔하게 내는 곳으로 소개되어 있습니다. 타임스퀘어에서"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "영등포구 기준으로 **메뉴별로 골라보면** 이곳들이 괜찮아요.  - **예가원** — 생선구이와 솥밥으로 든든하게 먹고 싶을 때. 영등포역 쪽이고, 집밥 같은 한 상 찾을 때 추천해요. ([place.hongsi.io](https://place.hongsi.io/p/545d6fd7-370a-42d7-b02e-fd677491ef"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": ".  - 한티옥 영등포점: 영등포본동·경인로 일대에서 국밥·보쌈 정식 위주로 찾는 한식당입니다.  식당명 | 위치 | 운영시간·참고 | 특징  예가원 | 영등포구 영신로32길 32 1층 | 11:00~22:00(평일 15:00~16:00 BT) | 화덕 생선구이, 솥밥·밑반찬 구성  무월식탁 타임스퀘어점 | 영등포구 영중로 15 타임스퀘어 4층 | 쇼핑몰 기준(주차 할인) | 쌈밥·보쌈 반상, 깔"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -140,7 +174,8 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": []
         },
         "hygiene": {
           "status": "ok_low",
@@ -192,7 +227,24 @@
             "serpapi/google-ai-overview": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "0분 거리, 다소 외진 골목에 위치한 대한옥은 꼬리수육 맛집으로 이미 미디어에서도 다수 소개된 곳이다. 주소는 영등포로51길 6입니다. - **호박집**: 순대국집입니다. 1966년에 문을 연 오래된 노포인데 꽉 찬 순대와 진한 국물의 환상 조합이 일품인 곳으로 소개됩니다. - **안동실비 (당산역)**: 24시간 영업으로 2차 술집 겸 고깃집으로 추천이 잇따른다고 합니다. 늦은 시간에 가기 좋습"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "영등포구 기준으로 **영등포역·문래동** 나눠서 추천할게요.  - **호박집** — 순대국·모둠수육. 영등포시장 순대골목의 오래된 집이라 든든한 한 끼나 해장할 때 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=T8W1ykVqiNhv&utm_source="
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "- 부일갈비: 돼지갈비(국내산 300g 기준 약 20,000원대)와 껍데기 구성으로 술자리·식사 모두 무난한 영등포 대표 고깃집입니다.  - 호박집: 1966년 개업한 순댓국·내장국밥 노포로, 시장 특유의 진한 국물과 든든한 한 끼를 찾는 분들에게 맞습니다.  - 대한옥설렁탕: 꼬리수육과 설렁탕으로 이름난 곳이며, 웨이팅이 잦고 가격대가 있는 편입니다.  ## 문래동·식사 & 면 요리  - 칼국"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -240,7 +292,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "없는 곳으로 소개됩니다. 주소는 가마산로71길 8입니다. - **서도냉면**: 평냉의 새로운 길을 열어가는 냉면집으로 알려져 있습니다. - **영일분식 (문래)**: 비빔칼국수로 유명한 문래 동네분식입니다.  **타임스퀘어 근처** - **송죽장**: 얼큰한 고추짬뽕과 매운 중식으로 알려져 있습니다. 타임스퀘어 동선 최적으로 더플레이스, 하이디라오, 송죽장이 꼽힙니다. - **하이웨이 기사식당 영등"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "올라간 일본식 덮밥(텐동)을 깔끔하게 즐길 수 있는 곳으로, 실패 없는 한 끼 식사로 무난합니다.  ### 4. 특별한 안주 & 분식 * **영일분식**   * **대표 메뉴:** 칼비빔국수   * **특징:** 영등포 시장 골목쪽에 위치한 숨은 명소로, 새콤달콤 매콤한 양념에 비벼 먹는 칼비빔국수가 별미입니다. 방송에도 여러 번 소개된 로컬 맛집입니다.  ---  방문하시는 목적(친구와의 약속,"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "영등포에서는 부일갈비의 숯불돼지갈비, 영일분식의 비빔칼국수, 차알 영등포타임스퀘어점의 퓨전 중식 처럼 노포부터 쇼핑몰 외식까지 선택지가 넓습니다.  ## 영등포역·전통시장 노포  - 부일갈비: 돼지갈비(국내산 300g 기준 약 20,000원대)와 껍데기 구성으로 술자리·식사 모두 무난한 영등포"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -285,7 +354,24 @@
             "google/gemini-3.5-flash-lite": 2,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "분야별로 정리했습니다. 출처가 블로그와 리뷰 모음이라 영업시간과 메뉴는 방문 전에 한 번 확인하시는 게 좋습니다.  **노포·해장** - **대한옥**: 꼬리수육으로 알려진 곳입니다. 영등포역에서 10분 거리, 다소 외진 골목에 위치한 대한옥은 꼬리수육 맛집으로 이미 미디어에서도 다수 소개된 곳이다. 주소는 영등포로51길 6입니다. - **호박집**: 순대국집입니다. 1966년에 문을 연 오래된"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "에 따라 가볼 만한 대표 영등포 맛집들을 카테고리별로 소개해 드릴게요.  ---  ### 1. 오랜 역사와 내공이 있는 노포·한식 맛집 * **대한옥**   * **대표 메뉴:** 꼬리수육   * **특징:** 영등포를 대표하는 전설적인 노포 중 한 곳입니다. 삶은 소꼬리 수육 위에 산처럼 쌓아주는 부추와 특제 간장 소스의 조화가 훌륭하며, 고기를 다 먹은 뒤 국수에 사리를 비벼 먹는 것이 필수"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "통을 자랑하는 우족탕, 꼬곰탕, 설렁탕 전문점입니다. 진하고 깊은 국물 맛으로 오랜 시간 사랑받아 온 대표적인 보양식·노포 맛집입니다. * **대한옥 (영등포역 인근)**   * **특징:** 꼬리수육으로 유명한 전설적인 노포입니다. 부드러운 꼬리찜 위에 듬뿍 올라간 부추와 특제 간장소스의 조화가 훌륭하며, 마지막에 국수 사리를 비벼 먹는 것이 필수 코스입니다. * **호박집 (영등포시장 순대골목"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -333,7 +419,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "뽕과 고추 쟁반짜장이 가장 유명합니다. 중독성 있는 매콤함 덕분에 매운 중식을 좋아하시는 분들께 항상 첫손으로 꼽히는 곳입니다.  ### 2. 대관원 (영등포구청역) * **특징:** 화교 출신 셰프가 운영하는 깔끔하고 깊은 내공의 중식당입니다. 맛있는 녀석들 등 방송에도 여러 차례 소개된 명소입니다. * **대표 메뉴:** **간짜장(삼선간짜장), 탕수육, 삼선짬뽕** * **추천 이유:** 물"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "00 운영.  - 짬뽕지존 문래점: 차돌짬뽕·쌀국수짬뽕·찹쌀탕수육 등이 인기이며, 매장이 깔끔하고 주차가 편해 단체 식사에도 무난합니다.  - 대관원: 당산역 인근의 동네 중식당으로 삼선간짜장, 볶음밥, 동파육·유린기 등을 즐길 수 있습니다. 월~토 11:30~15:00, 17:00~21:30.  - 동순각: 영등포시장역 인근에서 양배추 비중이 높은 간짜장과 탕수육 등 레트로한 분위기를 찾는 분들"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "독특한 숙주탕수육, 단체 모임 적합 | 숙주탕수육, 크림새우 | 10:30 \\~ 21:30 (브레이크타임 15:00 \\~ 16:30) | | 대관원 | 꾸덕한 간짜장과 탕수육이 강점 | 간짜장, 탕수육 | 11:30 \\~ 21:30 (일요일 휴무) | | 하오츠시바 | 코스 요리 및 고량주와 함께 즐기기 좋음 | 동파육, 우삼겹볶음짬뽕 | 월\\~금 11:15 \\~ 24:00 (주말 17:00 \\"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -378,7 +481,24 @@
             "serpapi/naver-ai-mode": 2,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "%3Dpai)  **소고기 마라탕면**과 차알 소고기 짬뽕이 있어요. 짜장면이나 간짜장도 있어 중식 메뉴를 고르기 좋습니다. [7]  #### 무탄 여의도점 - [무탄 여의도점](https://map.naver.com/p/entry/place/1971705948?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **문경약돌돼지 간짜장**과 한우마파두부덮밥이 있어요. 여러 메뉴"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "등 코스·요리 중심의 깔끔한 식사와 모임에 적합합니다. (서여의도 쪽을 원하면 락희안서여의도점 네이버 플레이스도 참고할 수 있습니다.)  - 무탄 여의도점: 가지탕수, 유린기, 멘보샤 등 캐주얼하면서도 정돈된 중화요리를 찾는 방문객에게 인기가 높습니다.  ## 양꼬치 · 마라 · 술안주 중식  - 당산 용용선생: 화산마라전골, 버터깐풍기 등 안주류와 주점 분위기를 함께 즐기기 좋으며, 새벽 2시까지 운"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "영등포에서는 **이가주루**에서 우육탕면과 마늘 짜장을, **송정반점**에서 숙주탕수육과 해물누룽지탕을 즐겨보세요. 여의도 쪽이라면 **무탄 여의도점**의 문경약돌돼지 간짜장도 추천해요. [1, 2, 3]  ### 이가주루 - [이가주루](https://map.naver.com/p/entry/place/1887405108?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -426,7 +546,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "- 차알 영등포타임스퀘어점: 쇼핑 동선과 연계하기 좋은 아메리칸 차이니즈 레스토랑으로 짜장면, 볶음밥, 크림새우 등을 곁들이기 좋습니다.  - 하이디라오 영등포점: 늦은 시간까지 영업하는 훠궈 전문점으로 단체 모임이나 서비스 경험을 중시할 때 어울립니다.  - 청기와타운 영등포점: 구워주는 갈비 메뉴와 룸·좌석 구성이 있어 가족 외식이나 접대용으로 선택하기 좋습니다.  ## 한눈에 비교  구분 | 상호 | 대"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -470,7 +597,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "영등포에서 많이 언급되는 중식당을 정리했습니다. 영업시간과 가격은 후기 기준이라 방문 전에 확인하시는 게 좋아요.  1. **동순각 (영등포시장)**: 레트로한 노포 분위기입니다. 짜장·짬뽕·탕수육이 추억의 맛으로 추천된다는 평이 많고, 다이닝코드에서도 짜장면 평점이 4.4로 높습니다(대관원, 동순각, 송죽장 등 123곳 중 상위권).  2. **송죽장 (문래로 203)**: 짬"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "인근의 동네 중식당으로 삼선간짜장, 볶음밥, 동파육·유린기 등을 즐길 수 있습니다. 월~토 11:30~15:00, 17:00~21:30.  - 동순각: 영등포시장역 인근에서 양배추 비중이 높은 간짜장과 탕수육 등 레트로한 분위기를 찾는 분들에게 맞습니다.  ## 모임 · 다이닝 중식  - 락희안 더 다이닝 동여의도점: 대파꿔바로우, 전복돌판누룽지탕, 양지차돌짬뽕 등 코스·요리 중심의 깔끔한 식사와"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -513,7 +652,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "영등포에서는 **이가주루**에서 우육탕면과 마늘 짜장을, **송정반점**에서 숙주탕수육과 해물누룽지탕을 즐겨보세요. 여의도 쪽이라면 **무탄 여의도점**의 문경약돌돼지 간짜장도 추천해요. [1, 2, 3]  ### 이가주루 - [이가주루](https://map.naver.com/p/entry/place/18874051"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "21:30 (주말/공휴일 브레이크타임 없음) | | 북만장 | 24시간 영업, 가성비 우수 | 생등심 탕수육, 간짜장 | 24시간 영업 | | 송정반점 | 독특한 숙주탕수육, 단체 모임 적합 | 숙주탕수육, 크림새우 | 10:30 \\~ 21:30 (브레이크타임 15:00 \\~ 16:30) | | 대관원 | 꾸덕한 간짜장과 탕수육이 강점 | 간짜장, 탕수육 | 11:30 \\~ 21:30 (일요일 휴무"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -559,7 +710,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "다.  **회·고기** - **중앙참치**: 영등포시장 내에 위치한 중앙참치는 한 곳에서만 30년을 넘게 운영해온 노포 참치 맛집이다. - **부일갈비**: 돼지갈비집입니다. 늘 식당 앞에 웨이팅 하고 있는 사람들이 많은 곳이라고 합니다. - **양화냉삼 문래본점**: 냉동삼겹살 전문점으로 품질 좋은 냉동삼겹살의 진수로 소개됩니다. 회식용으로는 부일숯불갈비, 승남집도 언급됩니다.  **면·국수**"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "영등포에서는 부일갈비의 숯불돼지갈비, 영일분식의 비빔칼국수, 차알 영등포타임스퀘어점의 퓨전 중식 처럼 노포부터 쇼핑몰 외식까지 선택지가 넓습니다.  ## 영등포역·전통시장 노포  - 부일갈비: 돼지갈비(국내산 300g 기준 약 20,000원대)와 껍데기 구성으로 술자리·"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -604,7 +767,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "라가는 옛날식 탕수육을 맛볼 수 있습니다. 짜장면 역시 면과 소스가 잘 어우러져 로컬 주민들과 미식가들 사이에서 평이 좋습니다.  ### 4. 북만장 (영등포시장역) * **특징:** 매일 아침 직접 시장에서 신선한 식재료를 공수해 요리하는 중화요리 전문점입니다. * **대표 메뉴:** **낙지짬뽕, 해물쟁반짜장, 생등심 탕수육** * **추천 이유:** 통통한 낙지가 통째로 들어가 시원하고 얼큰"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "죽장 | 70년 이상 전통의 노포, 백년가게 | 고추짬뽕, 고추쟁반짜장 | 11:00 \\~ 21:30 (주말/공휴일 브레이크타임 없음) | | 북만장 | 24시간 영업, 가성비 우수 | 생등심 탕수육, 간짜장 | 24시간 영업 | | 송정반점 | 독특한 숙주탕수육, 단체 모임 적합 | 숙주탕수육, 크림새우 | 10:30 \\~ 21:30 (브레이크타임 15:00 \\~ 16:30) | | 대관원 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -649,7 +824,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "자랑하는 영등포의 대표 중식 노포입니다. 화끈하게 매콤하면서도 진한 국물의 고추짬뽕이 특히 유명해 매운 음식을 좋아하신다면 추천합니다. * **부일숯불갈비**   * **대표 메뉴:** 돼지갈비   * **특징:** 달달하고 부드러운 양념갈비로 유명한 노포 고깃집입니다. 고기 맛도 좋지만, 서비스로 나오는 시래기국과 껍데기 등이 훌륭해 술 한잔 하기에도 좋습니다.  ### 2. 고기·구이류 맛집 * *"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "주얼 한식  한일관 타임스퀘어점 | 영등포구 영중로 15 타임스퀘어 4층 | 매일 11:00~22:00 | 갈비탕·비빔밥·상차림, 가족 외식  부일숯불갈비 | 영등포구 영중로6길 23-8 | 식사 시간대 혼잡 유의 | 숯불 돼지갈비, 차돌된장  참고로 다이닝코드 영등포역 한식 맛집 순위나 예가원 방문 후기에서 메뉴·대기 상황을 미리 확인해 두면 헛걸음을 줄일 수 있습니다.  원하시는 조건을 알려주시면"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -692,7 +879,14 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "등심과 안심**을 각각 120g씩 주문할 수 있어요. 코스 요리도 있어 한우 구이를 중심으로 식사하고 싶을 때 잘 맞습니다. [6]  #### 차알 영등포 타임스퀘어점 - [차알 영등포 타임스퀘어점](https://map.naver.com/p/entry/place/1706570216?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **소고기 마라탕면**과 차알 소고기 짬뽕이 있어요."
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -736,7 +930,14 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "외식에 무난합니다.  - : 영등포구 영중로6길 23-8에 있는 숯불 돼지갈비·차돌된장 구성의 식당으로 회식이나 모임에 자주 꼽힙니다.  - 한티옥 영등포점: 영등포본동·경인로 일대에서 국밥·보쌈 정식 위주로 찾는 한식당입니다.  식당명 | 위치 | 운영시간·참고 | 특징  예가원 | 영등포구 영신로32길 32 1층 | 11:00~22:00(평일 15:00~16:00 BT) | 화덕 생선구이, 솥밥·밑반"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -780,7 +981,14 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "각: 영등포시장역 인근에서 양배추 비중이 높은 간짜장과 탕수육 등 레트로한 분위기를 찾는 분들에게 맞습니다.  ## 모임 · 다이닝 중식  - 락희안 더 다이닝 동여의도점: 대파꿔바로우, 전복돌판누룽지탕, 양지차돌짬뽕 등 코스·요리 중심의 깔끔한 식사와 모임에 적합합니다. (서여의도 쪽을 원하면 락희안서여의도점 네이버 플레이스도 참고할 수 있습니다.)  - 무탄 여의도점: 가지탕수, 유린기, 멘보샤 등 캐주얼하면서도"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -820,7 +1028,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "*영등포아바이순대**: 영등포시장 안에 있으며, 뜨끈한 순대국밥이 해장·점심에 든든해 로컬 한식 코스로 묶기 좋다.  **고기·구이** - **안동실비 당산역점**: 영등포구 당산동 일대에서 소고기 특수부위와 한우를 전문으로 하는 서울 영등포구 한식 맛집입니다. - **월화갈비 문래본점**: 문래동 예술촌 인근에 있으며, 참숯으로 구운 돼지갈비로 알려져 있습니다(출처 기준). - **곱 문래본점**: 문래동"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -865,7 +1080,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "은 곳이라고 합니다. - **양화냉삼 문래본점**: 냉동삼겹살 전문점으로 품질 좋은 냉동삼겹살의 진수로 소개됩니다. 회식용으로는 부일숯불갈비, 승남집도 언급됩니다.  **면·국수** - **천수냉면 본점**: 영등포구에서 시원하고 깔끔한 냉면 한 그릇이 생각난다면 천수냉면 본점은 빼놓을 수 없는 곳으로 소개됩니다. 주소는 가마산로71길 8입니다. - **서도냉면**: 평냉의 새로운 길을 열어가는"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "듬뿍 들어가 된장찌개**로 전국적인 명성을 얻은 곳입니다. 뚝배기를 불판 위에 올려 끓여 먹는 된장찌개의 깊고 칼칼한 맛이 일품입니다. * **승남집 (영등포역 먹자골목)**   * **특징:** 얇게 썰어 부드러운 우삼겹을 파절이와 함께 특제 소스에 곁들여 먹기 좋은 가성비 좋은 고깃집입니다. 회식이나 모임 장소로 항상 인기가 많습니다.  ### 3. 독특한 별미와 분식·칼국수 한식 맛집 * *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -908,7 +1135,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "([diningcode.com](https://www.diningcode.com/profile.php?rid=POk3bZtap0ms)) - **문래주주객반 — 중식에 술 한잔**     식사보다는 분위기 있는 중식주점 쪽이에요. 후기에서 **마라상궈와 레몬크림새우** 조합이 언급됩니다. ([diningcode.com](https://www.diningcode.com/profile.php?rid=Q7yq"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "*굴짬뽕**은 38,000원, **랍스터짬뽕**은 55,000원입니다. 짬뽕을 고를 때 해산물 종류에 따라 선택할 수 있어요. [7]  ### 문래주주객반 - [문래주주객반](https://map.naver.com/p/entry/place/1394241359?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **돌짜장**은 22,900원이고, **양장피통닭**은 24,900"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -951,7 +1190,8 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -991,7 +1231,19 @@
           "models_count": {
             "serpapi/naver-ai-overview": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "등포시장에서 해산물을 원한다면 '영등포 해물촌'을 추천하며, 신선한 재료와 푸짐한 양이 장점입니다.[1] *   늦은 저녁이나 2차 장소로는 '손에손잡고 영등포점'과 같이 저녁부터 새벽까지 영업하는 한식 주점이 있습니다.[2] *   타임스퀘어 내에서는 돈까스 전문점인 '호호식당'이 있으며, 3인 세트 메뉴가 있습니다.[7] *   영등포역 근처에는 '카페 다락'과 같은 카페 겸 맛집도 젊은 층에게 알려져 있"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "등 | 영등포시장역 근처, 노포 분위기 | | 목포식당 | 낙지양푼비빔밥, 청국장, 콩비지찌개 등 | 영등포시장역 근처, 집밥 스타일 | | 손에손잡고 영등포점 | 닭도리탕, 연탄구이 등 한식 주점 | 늦은 시간까지 영업, 레트로 분위기 |  ### 식당별 주요 특징 요약  *   무월식탁 타임스퀘어점은 타임스퀘어에서 한식 반상을 즐기기 좋으며, 2인 및 3인 세트 메뉴가 있습니다.[1] [8] *   예가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1033,7 +1285,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "*: 냉동삼겹살 전문점으로 품질 좋은 냉동삼겹살의 진수로 소개됩니다. 회식용으로는 부일숯불갈비, 승남집도 언급됩니다.  **면·국수** - **천수냉면 본점**: 영등포구에서 시원하고 깔끔한 냉면 한 그릇이 생각난다면 천수냉면 본점은 빼놓을 수 없는 곳으로 소개됩니다. 주소는 가마산로71길 8입니다. - **서도냉면**: 평냉의 새로운 길을 열어가는 냉면집으로 알려져 있습니다. - **영일분식 (문래)*"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "을 전문으로 합니다.  **국수·냉면·기타** - **진주집**: 여의도 IFC몰 인근에 있으며, 진한 맛의 콩국수로 알려져 있습니다. - **천수냉면 본점**: 오래 고은 육수의 감칠맛이 좋아 단골이 많은 냉면집으로 소개되어 있습니다. - **선비쌈밥 롯데백화점영등포점**: 쌈밥을 찾으신다면 후보로 볼 만합니다(다이닝코드 목록에 등장).  **상황별 추천** - 격식 있는 식사나 접대: 한일관 영등포점"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1078,7 +1342,8 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "ok_low",
@@ -1119,7 +1384,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "영등포에서는 꼬들살과 오돌갈비를 즐길 수 있는 **당산오돌 영등포본점**, 마늘곱창과 곱창전골을 내는 **원조마늘곱창 문래본점**, 파스타와 스테이크를 선보이는 **베르데 문래**를 추천해요. [1, 2, 3]  ### 추천 맛집  #### 당산오돌 영등포본점 - [당산오돌 영등포본점](https://map.naver"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1161,7 +1433,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "습니다. 다만 아래 정보는 맛집 목록 사이트의 자료라서 영업시간과 평점은 방문 전에 다시 확인하시는 게 좋습니다.  **한정식·백반** - **한일관 영등포점**: 다이닝코드에서 평점 4.5로 올라 있는 곳입니다. 예가원 (생선구이, ★4.4), 한일관 영등포점(한식, ★4.5), 다솥 (솥밥, ★4.1) 등이 같은 목록에 있습니다. - **무월식탁 타임스퀘어점**: 타임스퀘어 4층에 있고, 퓨전 성격의"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1202,7 +1481,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "게 평이 좋은 **대표 한식 맛집들**을 목적에 따라 정리해 드립니다.  ---  ### 1. 깊은 역사와 내공의 노포·해장·한식 맛집 * **부여집 (당산동 / 영등포역 인근)**   * **특징:** 오랜 전통을 자랑하는 우족탕, 꼬곰탕, 설렁탕 전문점입니다. 진하고 깊은 국물 맛으로 오랜 시간 사랑받아 온 대표적인 보양식·노포 맛집입니다. * **대한옥 (영등포역 인근)**   * **특징:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1244,7 +1530,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "영등포에서 한식을 찾는다면 **강문 타임스퀘어점**의 우렁강된장과 가브리살 수육 한상, **이도 여의도**의 숯불 경상도식 한우국밥, **진진만두 국회점**의 손만두떡국을 추천해요. 강문은 된장과 수육을 함께 즐기기 좋고, 이도는 국밥과 육회덮밥 등 점심 메뉴가 다양하며, 진진만두는 만둣국과 수육"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1285,7 +1578,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "부터 여의도 모임용 다이닝, 양꼬치·마라 계열까지 선택지가 넓습니다. 목적에 맞게 골라보세요.  ## 한국식 중식 · 노포 & 짬뽕 맛집  - 보련각: 옛날식 간짜장과 삼선고추짬뽕, 볶짬면·탕짜면 등 메뉴 구성이 탄탄한 노포 스타일입니다. 월~토 11:30~익일 03:00 운영.  - 짬뽕지존 문래점: 차돌짬뽕·쌀국수짬뽕·찹쌀탕수육 등이 인기이며, 매장이 깔끔하고 주차가 편해 단체 식사에도 무난합"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1327,7 +1627,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "영등포에서는 **이가주루**에서 우육탕면과 마늘 짜장을, **송정반점**에서 숙주탕수육과 해물누룽지탕을 즐겨보세요. 여의도 쪽이라면 **무탄 여의도점**의 문경약돌돼지 간짜장도 추천해요. [1, 2, 3]  ### 이가주루 - [이가주루](https://map.naver.c"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1369,7 +1676,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "s://www.diningcode.com/profile.php?rid=T8W1ykVqiNhv&utm_source=openai)) - **영등포 함흥냉면** — 회냉면과 만두. 영등포역 가까운 노포 냉면집 찾을 때 추천해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=kkIUDZnHBIpt&utm_source=openai)) - **모"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1412,7 +1726,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "영등포에서는 꼬들살과 오돌갈비를 즐길 수 있는 **당산오돌 영등포본점**, 마늘곱창과 곱창전골을 내는 **원조마늘곱창 문래본점**, 파스타와 스테이크를 선보이는 **베르데 문래**를 추천해요. [1, 2, 3]  ### 추천 맛집  #### 당산오돌 영등포본점 - [당산오돌 영등포본점](https://map.naver.com/p/entry/place/33525490?entr"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1452,7 +1773,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "메뉴 및 특징 | |---|---|---| | 한식/정식 | 무월식탁 영등포 타임스퀘어점 | 한식 반상, 세트 메뉴 제공 | | 한식/고기 | 영등포 골목집 | 정갈하고 푸짐한 한상 차림 | | 고기 | 핫램양고기 | 양갈비, 양등심 등 양고기 전문점 | | 고기 | 솥돈 영등포점 | 직원분이 구워주는 삼겹살 및 김치구이 | | 중식 | 보향각 | 불향 가득한 정통 중식, 간짜장 추천 | | 양식 | 하"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1492,7 +1820,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "/place.hongsi.io/p/545d6fd7-370a-42d7-b02e-fd677491ef27?utm_source=openai)) - **홍이식당** — 영등포구청역 근처의 소박한 백반집. 제육볶음이나 오삼불고기처럼 매콤한 메뉴가 당길 때 좋아요. 일요일은 쉰다고 안내돼 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=Tea"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1534,7 +1869,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "영등포에서 한식을 찾는다면 **강문 타임스퀘어점**의 우렁강된장과 가브리살 수육 한상, **이도 여의도**의 숯불 경상도식 한우국밥, **진진만두 국회점**의 손만두떡국을 추천해요. 강문은 된장과 수육을 함께 즐기기 좋고, 이도는 국밥과 육회덮밥 등 점심 메뉴가 다양하며, 진진만두는 만둣국과 수육 전골을 고를 수 있습니다. [1, 2, 3]  ###"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1576,7 +1918,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "EA%B0%80%EA%B2%8C-%EC%86%A1%EC%A3%BD%EC%9E%A5/KOP042268?utm_source=openai)) - **문아관 — 편하게 한 끼, 가성비 노포 스타일**     영등포역 근처의 소박한 중국집 분위기예요. **간짜장과 옛날식 탕수육**을 찾을 때 후보로 좋아요. ([diningcode.com](https://www.diningcode.com/profile.ph"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1618,7 +1967,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "보련각: 옛날식 간짜장과 삼선고추짬뽕, 볶짬면·탕짜면 등 메뉴 구성이 탄탄한 노포 스타일입니다. 월~토 11:30~익일 03:00 운영.  - 짬뽕지존 문래점: 차돌짬뽕·쌀국수짬뽕·찹쌀탕수육 등이 인기이며, 매장이 깔끔하고 주차가 편해 단체 식사에도 무난합니다.  - 대관원: 당산역 인근의 동네 중식당으로 삼선간짜장, 볶음밥, 동파육·유린기 등을 즐길 수 있습니다. 월~토 11:30~15:00, 17:00"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1660,7 +2016,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=kkIUDZnHBIpt&utm_source=openai)) - **모래내식당** — 백반·김치찌개. 영등포역 근처에서 반찬 곁들인 집밥 스타일로 먹고 싶을 때요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=E3GJorsq7K3w&utm_source=openai"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1700,7 +2063,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "오돌갈비를 즐길 수 있는 **당산오돌 영등포본점**, 마늘곱창과 곱창전골을 내는 **원조마늘곱창 문래본점**, 파스타와 스테이크를 선보이는 **베르데 문래**를 추천해요. [1, 2, 3]  ### 추천 맛집  #### 당산오돌 영등포본점 - [당산오돌 영등포본점](https://map.naver.com/p/entry/place/33525490?entry=pai&placePath=%2Fhome%3Fen"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1742,7 +2112,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "무월식탁 영등포 타임스퀘어점 | 한식 반상, 세트 메뉴 제공 | | 한식/고기 | 영등포 골목집 | 정갈하고 푸짐한 한상 차림 | | 고기 | 핫램양고기 | 양갈비, 양등심 등 양고기 전문점 | | 고기 | 솥돈 영등포점 | 직원분이 구워주는 삼겹살 및 김치구이 | | 중식 | 보향각 | 불향 가득한 정통 중식, 간짜장 추천 | | 양식 | 하이웨이서울 영등포 타임스퀘어점 | 돈까스, 파스타 등 경양"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1782,7 +2159,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "**한일관 영등포점**: 다이닝코드에서 평점 4.5로 올라 있는 곳입니다. 예가원 (생선구이, ★4.4), 한일관 영등포점(한식, ★4.5), 다솥 (솥밥, ★4.1) 등이 같은 목록에 있습니다. - **무월식탁 타임스퀘어점**: 타임스퀘어 4층에 있고, 퓨전 성격의 한식을 깔끔하게 내는 곳으로 소개되어 있습니다. 타임스퀘어에서 깔끔하고 정갈한 한식을 맛보고 싶다면 무월식탁 타임스퀘어점을 방문해"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1825,7 +2209,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=TeaNOSfNY5ss&utm_source=openai)) - **일출옥** — 영등포시장역 가까운 국밥집. 명란국밥이나 아욱국처럼 속 편한 한식을 원할 때 추천해요. 점심시간엔 붐빌 수 있고, 일요일은 휴무예요. ([diningcode.com](https://www.diningcode.com/profile.php?rid"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1867,7 +2258,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "15 타임스퀘어 4층에 자리한 캐주얼 반상 한식당으로, 한방 바베큐 보쌈·제육·불고기 쌈밥 반상과 건물 주차 할인을 이용할 수 있습니다.  - 강촌마을 영등포: 영등포구 영등포로35길 22에 위치한 돌솥밥 한정식 위주의 로컬 식당입니다.  ## 갈비·국밥 & 모임  - : 영등포구 영중로 15 타임스퀘어 4층에 있으며 매일 11:00~22:00 운영하고, 단품(약 20,000원대)부터 반상·상차림까지 갖춰"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1907,7 +2305,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "영등포에서 한식을 찾는다면 **강문 타임스퀘어점**의 우렁강된장과 가브리살 수육 한상, **이도 여의도**의 숯불 경상도식 한우국밥, **진진만두 국회점**의 손만두떡국을 추천해요. 강문은 된장과 수육을 함께 즐기기 좋고, 이도는 국밥과 육회덮밥 등 점심 메뉴가 다양하며, 진진만두는 만둣국과 수육 전골을 고를 수 있습니다. [1, 2, 3]  ### 강문 타임스퀘어점 - [강문 타임스퀘어점](http"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1947,7 +2352,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": ") | 타임스퀘어 4층, 세트 메뉴 운영 | | 예가원 | 제육볶음, 생선구이, 솥밥 등 푸짐한 한 상 | 2인 세트 구성, 솥밥 제공 | | 47년 전통 영광회관 | 고등어구이, 제육볶음, 쌈밥정식 등 | 영등포시장역 근처, 노포 분위기 | | 목포식당 | 낙지양푼비빔밥, 청국장, 콩비지찌개 등 | 영등포시장역 근처, 집밥 스타일 | | 손에손잡고 영등포점 | 닭도리탕, 연탄구이 등 한식 주점 | 늦은 시간까"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1987,7 +2399,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "유명한 곳입니다. 한 매체는 20가지 이상의 채소와 해산물로 국물을 내는 집이라고 소개했습니다. 간짜장과 탕수육도 인기 메뉴입니다.  3. **동해반점 (시흥대로 639)**: 반세기 넘게 영업한 노포입니다. 탕수육, 삼선짬뽕, 삼선간짜장이 대표 메뉴로 소개되어 있고, 영업시간은 화~일 11:00~21:30이며 월요일은 휴무입니다(출처: 유튜브 영상 설명).  4. **일품불짬뽕 (영등포구청역)**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2029,7 +2448,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "**간짜장**이 특히 극찬을 받습니다. 바삭하면서도 옛 스타일의 소스가 어우러지는 탕수육과 요리류의 퀄리티도 매우 뛰어납니다.  ### 3. 문화관 (영등포시장역 / 영등포역 인근) * **특징:** 추억을 불러일으키는 레트로한 감성과 옛날 방식의 조리법을 고수하는 중식당입니다. * **대표 메뉴:** **케첩 탕수육, 유니짜장(백반짜장), 난자완스** * **추천 이유:** 요즘 스타일의 찹쌀"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2069,7 +2495,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "([diningcode.com](https://www.diningcode.com/profile.php?rid=PRIMZ2aobwc3)) - **현래장 — 여럿이 요리 나눠 먹기**     영등포시장역 쪽이고, 양장피·팔보채·고추잡채 같은 요리 메뉴가 다양해요. 룸이 있다는 후기도 있어 모임용으로 추천합니다. ([diningcode.com](https://www.diningcode.com/profi"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2111,7 +2544,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "비 (당산역)**: 24시간 영업으로 2차 술집 겸 고깃집으로 추천이 잇따른다고 합니다. 늦은 시간에 가기 좋습니다.  **회·고기** - **중앙참치**: 영등포시장 내에 위치한 중앙참치는 한 곳에서만 30년을 넘게 운영해온 노포 참치 맛집이다. - **부일갈비**: 돼지갈비집입니다. 늘 식당 앞에 웨이팅 하고 있는 사람들이 많은 곳이라고 합니다. - **양화냉삼 문래본점**: 냉동삼겹살 전문점으"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2153,7 +2593,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=E3GJorsq7K3w&utm_source=openai)) - **양키통닭 문래점** — 시금치통닭이 대표 메뉴. 문래 골목 구경하면서 저녁 먹기 좋고, 주말엔 대기가 생길 수 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=5jd7lDjE5yZ5&utm"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2195,7 +2642,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "ai)  구이뿐 아니라 **곱창전골**도 있어 여럿이 나눠 먹기 좋아요. 한우마늘곱창과 한우대파대창은 한정 판매 메뉴입니다. [2]  #### 여의정 여의도 본점 - [여의정 여의도 본점](https://map.naver.com/p/entry/place/2021054265?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **차돌관자삼합**과 살치관자삼합이 있어 고기와 해산물을 함"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2235,7 +2689,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "| 한식/고기 | 영등포 골목집 | 정갈하고 푸짐한 한상 차림 | | 고기 | 핫램양고기 | 양갈비, 양등심 등 양고기 전문점 | | 고기 | 솥돈 영등포점 | 직원분이 구워주는 삼겹살 및 김치구이 | | 중식 | 보향각 | 불향 가득한 정통 중식, 간짜장 추천 | | 양식 | 하이웨이서울 영등포 타임스퀘어점 | 돈까스, 파스타 등 경양식 |  ### 기타 추천 맛집 정보  *   영등포시장에서 해산물을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2277,7 +2738,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "육, 찹쌀순대를 맛볼 수 있어 술 한잔하거나 든든하게 국밥 한 그릇 하기 좋습니다.  ### 2. 활기찬 분위기의 고기·안주 한식 맛집 * **또순이네 (양평동 / 선유도역·영등포 인근)**   * **특징:** 숯불에 구워 먹는 맛있는 토시살도 유명하지만, 무엇보다 **냉이가 듬뿍 들어가 된장찌개**로 전국적인 명성을 얻은 곳입니다. 뚝배기를 불판 위에 올려 끓여 먹는 된장찌개의 깊고 칼칼한 맛이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2319,7 +2787,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "구성  무월식탁 타임스퀘어점 | 영등포구 영중로 15 타임스퀘어 4층 | 쇼핑몰 기준(주차 할인) | 쌈밥·보쌈 반상, 깔끔한 캐주얼 한식  한일관 타임스퀘어점 | 영등포구 영중로 15 타임스퀘어 4층 | 매일 11:00~22:00 | 갈비탕·비빔밥·상차림, 가족 외식  부일숯불갈비 | 영등포구 영중로6길 23-8 | 식사 시간대 혼잡 유의 | 숯불 돼지갈비, 차돌된장  참고로 다이닝코드 영등포역 한식 맛집"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2360,7 +2835,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": ")  **손만두떡국**은 18,000원이고, **손만두술국**은 19,000원입니다. 떡국보다 술국이 당길 때 고르기 좋아요. [3]  ### 무안회관 여의도점 - [무안회관 여의도점](https://map.naver.com/p/entry/place/2082856508?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **얼큰 낙지한마리 칼국수**는 20,000원입니다. 낙지가"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2401,7 +2883,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "| 2인 세트 구성, 솥밥 제공 | | 47년 전통 영광회관 | 고등어구이, 제육볶음, 쌈밥정식 등 | 영등포시장역 근처, 노포 분위기 | | 목포식당 | 낙지양푼비빔밥, 청국장, 콩비지찌개 등 | 영등포시장역 근처, 집밥 스타일 | | 손에손잡고 영등포점 | 닭도리탕, 연탄구이 등 한식 주점 | 늦은 시간까지 영업, 레트로 분위기 |  ### 식당별 주요 특징 요약  *   무월식탁 타임스퀘어점은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2441,7 +2930,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "삼선간짜장이 대표 메뉴로 소개되어 있고, 영업시간은 화~일 11:00~21:30이며 월요일은 휴무입니다(출처: 유튜브 영상 설명).  4. **일품불짬뽕 (영등포구청역)**: 가성비가 좋은 동네 맛집입니다. 후기에서는 탕수육이 바삭하고 짬뽕을 잘하는 집이라는 평가가 많고, 점심시간에는 자리가 금방 찬다고 합니다. 일요일 휴무입니다.  5. **최고야 전국5대짬뽕 영등포점**: 해물이 많은 얼큰한 짬뽕"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2483,7 +2979,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "경약돌돼지 간짜장**은 19,000원입니다. 면 요리 외에 요리를 곁들이고 싶다면 대파크림치즈새우 8개는 58,000원이에요. [3]  ### 차이윤 서여의도점 - [차이윤 서여의도점](https://map.naver.com/p/entry/place/1301313289?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **구운오리와 바오번**은 55,000원입니다. 면보다 빵과"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2523,7 +3026,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "수원식 갈비를 세련된 인테리어와 함께 즐길 수 있는 곳입니다. 깔끔하고 독특한 분위기 덕분에 모임이나 데이트 장소로 인기가 많습니다. * **마굿간생고기**   * **대표 메뉴:** 삼겹살, 목살   * **특징:** 영등포역 인근에서 두툼하고 질 좋은 생고기를 맛볼 수 있는 곳입니다. 직원이 직접 구워주어 편하게 즐길 수 있고, 혼밥이나 소규모 방문도 비교적 수월합니다.  ### 3. 쇼핑몰 &"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2565,7 +3075,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=5jd7lDjE5yZ5&utm_source=openai)) - **그리고 문래** — 육회 등 안주 메뉴가 있어 문래에서 분위기 있게 술 한잔하고 싶을 때 후보로 괜찮아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=bZ8KOx96SUgY&utm_source=o"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2607,7 +3124,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "고깃집입니다.  - 호박집: 1966년 개업한 순댓국·내장국밥 노포로, 시장 특유의 진한 국물과 든든한 한 끼를 찾는 분들에게 맞습니다.  - 대한옥설렁탕: 꼬리수육과 설렁탕으로 이름난 곳이며, 웨이팅이 잦고 가격대가 있는 편입니다.  ## 문래동·식사 & 면 요리  - 칼국수·비빔칼국수·만두로 유명한 분식집으로, 회전이 빠르고 양이 넉넉하다는 평이 많습니다.  - 송죽장: 오래된 중화요리집으로 고추짬"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2649,7 +3173,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "수제 뇨끼**와 네로 관찰레 생면 카르보나라가 있어요. 파스타 외에 스테이크도 있어 브런치나 저녁 식사 모두에 어울립니다. [3]  #### 문래 주연 - [문래 주연](https://map.naver.com/p/entry/place/2037600751?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **수비드 가브리 수육**과 수비드 통삼겹 김치찜이 있어요. 제철 한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2689,7 +3220,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "기 | 핫램양고기 | 양갈비, 양등심 등 양고기 전문점 | | 고기 | 솥돈 영등포점 | 직원분이 구워주는 삼겹살 및 김치구이 | | 중식 | 보향각 | 불향 가득한 정통 중식, 간짜장 추천 | | 양식 | 하이웨이서울 영등포 타임스퀘어점 | 돈까스, 파스타 등 경양식 |  ### 기타 추천 맛집 정보  *   영등포시장에서 해산물을 원한다면 '영등포 해물촌'을 추천하며, 신선한 재료와 푸짐한 양"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2731,7 +3269,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "해주는 곳입니다. - **다솥**: 솥밥 전문점으로 4.1점이 매겨져 있습니다(위 다이닝코드 목록 참고).  **해장국·국밥·곰탕** - **일심해장국** (도신로 55): 식신에서 한정식 카테고리로 분류되어 있으며, 방문자 수가 많은 편입니다. 일심해장국 , 서울특별시 영등포구 도신로 55 - **덕원** (버드나루로길 6): 설렁탕·곰탕·갈비탕 카테고리에서 4.1점, 리뷰가 많은 곳입니다(식신"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2773,7 +3318,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "ry%3Dpai)  **얼큰 낙지한마리 칼국수**는 20,000원입니다. 낙지가 들어간 칼국수를 먹고 싶을 때 고르기 좋아요. [4]  ### 전라도맛집 - [전라도맛집](https://map.naver.com/p/entry/place/2057038377?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **한식뷔페 1인**은 9,000원입니다. 여러 반찬을 조금씩 맛보고"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2815,7 +3367,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "다. 후기에서는 탕수육이 바삭하고 짬뽕을 잘하는 집이라는 평가가 많고, 점심시간에는 자리가 금방 찬다고 합니다. 일요일 휴무입니다.  5. **최고야 전국5대짬뽕 영등포점**: 해물이 많은 얼큰한 짬뽕이 특징이고, 찹쌀 탕수육과 미니 탕수육도 인기가 있습니다.  6. **팔선생 신세계백화점 영등포점**: 신세계 지하 푸드코트에 있어 가볍게 들르기 좋습니다. 짬뽕, 탕수육, 볶음밥 평이 괜찮은 편입니다.  **참고:**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2855,7 +3414,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "0 \\~ 16:30) | | 대관원 | 꾸덕한 간짜장과 탕수육이 강점 | 간짜장, 탕수육 | 11:30 \\~ 21:30 (일요일 휴무) | | 하오츠시바 | 코스 요리 및 고량주와 함께 즐기기 좋음 | 동파육, 우삼겹볶음짬뽕 | 월\\~금 11:15 \\~ 24:00 (주말 17:00 \\~ 24:00) |  ### 각 식당별 주요 정보  *   송죽장은 영등포역 근처에 위치하며, 직접 뽑아낸 면과 고추기"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2897,7 +3463,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "운영해온 노포 참치 맛집이다. - **부일갈비**: 돼지갈비집입니다. 늘 식당 앞에 웨이팅 하고 있는 사람들이 많은 곳이라고 합니다. - **양화냉삼 문래본점**: 냉동삼겹살 전문점으로 품질 좋은 냉동삼겹살의 진수로 소개됩니다. 회식용으로는 부일숯불갈비, 승남집도 언급됩니다.  **면·국수** - **천수냉면 본점**: 영등포구에서 시원하고 깔끔한 냉면 한 그릇이 생각난다면 천수냉면 본점은 빼놓을 수 없는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2937,7 +3510,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "육**과 수비드 통삼겹 김치찜이 있어요. 제철 한정 메뉴인 산더미 굴찜도 있어 계절 메뉴를 맛보고 싶을 때 고르기 좋습니다. [5]  #### 우아라 여의도점 - [우아라 여의도점](https://map.naver.com/p/entry/place/2016599803?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **백탄에 숙성한 한우 등심과 안심**을 각각 120g씩 주문할"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2977,7 +3557,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "도신로 55): 식신에서 한정식 카테고리로 분류되어 있으며, 방문자 수가 많은 편입니다. 일심해장국 , 서울특별시 영등포구 도신로 55 - **덕원** (버드나루로길 6): 설렁탕·곰탕·갈비탕 카테고리에서 4.1점, 리뷰가 많은 곳입니다(식신 기준). - **영등포아바이순대**: 영등포시장 안에 있으며, 뜨끈한 순대국밥이 해장·점심에 든든해 로컬 한식 코스로 묶기 좋다.  **고기·구이** -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3019,7 +3606,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "식당 이름 | 주요 메뉴 및 특징 | 위치/특징 | |---|---|---| | 무월식탁 영등포 타임스퀘어점 | 한식 반상 (한방보쌈 BBQ, 순두부강된장비빔밥 등) | 타임스퀘어 4층, 세트 메뉴 운영 | | 예가원 | 제육볶음, 생선구이, 솥밥 등 푸짐한 한 상 | 2인 세트 구성, 솥밥 제공 | | 47년 전통 영광회관 | 고등어구이, 제육볶음, 쌈밥정식 등 | 영등포시장역 근처, 노포"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3061,7 +3655,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": ".  5. **최고야 전국5대짬뽕 영등포점**: 해물이 많은 얼큰한 짬뽕이 특징이고, 찹쌀 탕수육과 미니 탕수육도 인기가 있습니다.  6. **팔선생 신세계백화점 영등포점**: 신세계 지하 푸드코트에 있어 가볍게 들르기 좋습니다. 짬뽕, 탕수육, 볶음밥 평이 괜찮은 편입니다.  **참고:** 곽면은 메뉴가 5가지뿐인 소규모 가게이고, 탕수육은 시간에 따라 품절될 수 있다는 후기가 있습니다.  **추천 조합** - 노포"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3102,7 +3703,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "다이닝 동여의도점: 대파꿔바로우, 전복돌판누룽지탕, 양지차돌짬뽕 등 코스·요리 중심의 깔끔한 식사와 모임에 적합합니다. (서여의도 쪽을 원하면 락희안서여의도점 네이버 플레이스도 참고할 수 있습니다.)  - 무탄 여의도점: 가지탕수, 유린기, 멘보샤 등 캐주얼하면서도 정돈된 중화요리를 찾는 방문객에게 인기가 높습니다.  ## 양꼬치 · 마라 · 술안주 중식  - 당산 용용선생: 화산마라전골, 버터깐풍기 등"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3142,7 +3750,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "*는 소자가 35,000원입니다. 꿔바로우 외에 **어향가지새우**도 42,000원으로, 채소와 새우를 함께 즐길 수 있어요. [5]  ### 신홍러우 여의도점 - [신홍러우 여의도점](https://map.naver.com/p/entry/place/1332012839?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **베이징덕**은 120,000원이고, **블랙 트러플 베이징"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3182,7 +3797,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 맛집 추천해 줘",
+              "text": ":** 타임스퀘어 인근에 위치해 있어 쇼핑 전후로 방문하기 좋습니다. 깔끔한 서비스와 다양한 훠궈 소스 조합을 즐기는 재미가 있습니다. * **온기정 (타임스퀘어점)**   * **대표 메뉴:** 텐동, 스테키동   * **특징:** 바삭한 튀김이 올라간 일본식 덮밥(텐동)을 깔끔하게 즐길 수 있는 곳으로, 실패 없는 한 끼 식사로 무난합니다.  ### 4. 특별한 안주 & 분식 * **영일분식**   * **대"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3223,7 +3845,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "빠르고 양이 넉넉하다는 평이 많습니다.  - 송죽장: 오래된 중화요리집으로 고추짬뽕, 탕수육(소 23,000원대) 등을 즐기기 좋습니다.  - 문래돼지불백: 10,000원대 불백 중심의 가성비 식사 공간으로 혼밥이나 빠른 점심에 적합합니다.  ## 타임스퀘어·모임 & 외식  - 차알 영등포타임스퀘어점: 쇼핑 동선과 연계하기 좋은 아메리칸 차이니즈 레스토랑으로 짜장면, 볶음밥, 크림새우 등을 곁들이기 좋"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3265,7 +3894,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "| 하이웨이서울 영등포 타임스퀘어점 | 돈까스, 파스타 등 경양식 |  ### 기타 추천 맛집 정보  *   영등포시장에서 해산물을 원한다면 '영등포 해물촌'을 추천하며, 신선한 재료와 푸짐한 양이 장점입니다.[1] *   늦은 저녁이나 2차 장소로는 '손에손잡고 영등포점'과 같이 저녁부터 새벽까지 영업하는 한식 주점이 있습니다.[2] *   타임스퀘어 내에서는 돈까스 전문점인 '호호식당'이 있으며, 3"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3305,7 +3941,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "등포구 도신로 55 - **덕원** (버드나루로길 6): 설렁탕·곰탕·갈비탕 카테고리에서 4.1점, 리뷰가 많은 곳입니다(식신 기준). - **영등포아바이순대**: 영등포시장 안에 있으며, 뜨끈한 순대국밥이 해장·점심에 든든해 로컬 한식 코스로 묶기 좋다.  **고기·구이** - **안동실비 당산역점**: 영등포구 당산동 일대에서 소고기 특수부위와 한우를 전문으로 하는 서울 영등포구 한식 맛집입니다. -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3347,7 +3990,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "중독성 있는 맛을 자랑합니다. 만두국이나 일반 칼국수도 함께 인기가 높습니다.  ### 4. 깔끔하고 쾌적한 쇼핑몰·복합시설 내 한식 * **무월식탁 (영등포 타임스퀘어)**   * **특징:** 타임스퀘어 내부에서 깔끔하고 정갈한 한상차림을 먹고 싶을 때 가기 좋은 곳입니다. 보쌈정식, 낙삼덮밥 등 호불호 없는 메뉴들을 정돈된 반찬 세트로 깔끔하게 즐길 수 있어 데이트 코스로도 좋습니다.  --"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3390,7 +4040,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "20,000원이고, **블랙 트러플 베이징덕**은 190,000원입니다. 베이징덕을 중심으로 식사하고 싶을 때 고르기 좋아요. [6]  ### 백리향 - [백리향](https://map.naver.com/p/entry/place/11678625?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **굴짬뽕**은 38,000원, **랍스터짬뽕**은 55,000원입니다. 짬"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3433,7 +4090,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "가지탕수, 유린기, 멘보샤 등 캐주얼하면서도 정돈된 중화요리를 찾는 방문객에게 인기가 높습니다.  ## 양꼬치 · 마라 · 술안주 중식  - 당산 용용선생: 화산마라전골, 버터깐풍기 등 안주류와 주점 분위기를 함께 즐기기 좋으며, 새벽 2시까지 운영합니다.  - 산하신승부(대림본점): 카오위·훠궈·마파두부 등 현지색이 짙은 요리를 맛보기 좋습니다.  - 신길양꼬치구이: 양꼬치·양갈비와 마라 계열 요리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3473,7 +4137,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "포구에서 시원하고 깔끔한 냉면 한 그릇이 생각난다면 천수냉면 본점은 빼놓을 수 없는 곳으로 소개됩니다. 주소는 가마산로71길 8입니다. - **서도냉면**: 평냉의 새로운 길을 열어가는 냉면집으로 알려져 있습니다. - **영일분식 (문래)**: 비빔칼국수로 유명한 문래 동네분식입니다.  **타임스퀘어 근처** - **송죽장**: 얼큰한 고추짬뽕과 매운 중식으로 알려져 있습니다. 타임스퀘어 동선 최적"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3513,7 +4184,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "**문경약돌돼지 간짜장**과 한우마파두부덮밥이 있어요. 여러 메뉴를 나눠 먹고 싶다면 인기 요리 3종 선택 세트도 있습니다. [8]  #### 수울 문래 - [수울 문래](https://map.naver.com/p/entry/place/2085909498?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **매콤 모츠나베**와 우삼겹 전골이 있어요. 국물 요리에 곁들일 안"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3553,7 +4231,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "차 장소로는 '손에손잡고 영등포점'과 같이 저녁부터 새벽까지 영업하는 한식 주점이 있습니다.[2] *   타임스퀘어 내에서는 돈까스 전문점인 '호호식당'이 있으며, 3인 세트 메뉴가 있습니다.[7] *   영등포역 근처에는 '카페 다락'과 같은 카페 겸 맛집도 젊은 층에게 알려져 있습니다.[1]"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3596,7 +4281,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "구이** - **안동실비 당산역점**: 영등포구 당산동 일대에서 소고기 특수부위와 한우를 전문으로 하는 서울 영등포구 한식 맛집입니다. - **월화갈비 문래본점**: 문래동 예술촌 인근에 있으며, 참숯으로 구운 돼지갈비로 알려져 있습니다(출처 기준). - **곱 문래본점**: 문래동에서 한우 곱창·막창·대창을 전문으로 합니다.  **국수·냉면·기타** - **진주집**: 여의도 IFC몰 인근에 있으며, 진한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3636,7 +4328,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "· 술안주 중식  - 당산 용용선생: 화산마라전골, 버터깐풍기 등 안주류와 주점 분위기를 함께 즐기기 좋으며, 새벽 2시까지 운영합니다.  - 산하신승부(대림본점): 카오위·훠궈·마파두부 등 현지색이 짙은 요리를 맛보기 좋습니다.  - 신길양꼬치구이: 양꼬치·양갈비와 마라 계열 요리 위주로 늦은 시간까지 찾는 곳입니다.  ## 한눈에 비교  매장명 | 주요 강점 | 가격대 감각 | 운영 시간  보련각 | 노포"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3676,7 +4375,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "*은 22,900원이고, **양장피통닭**은 24,900원입니다. 저녁에 짜장면과 함께 나눠 먹을 요리를 찾을 때 잘 맞아요. [8]  ### 람하 - [람하](https://map.naver.com/p/entry/place/2084351943?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **람하 훠궈전골**은 28,000원, **마라샹궈**는 23,000원입니"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3718,7 +4424,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "**와 우삼겹 전골이 있어요. 국물 요리에 곁들일 안주로는 레드크림 오돌뼈나 봉골레 크림탕도 있습니다. [9]  ### 그 외 추천 맛집 - [아크 여의도점](https://map.naver.com/p/entry/place/1505049569?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **아크 여의도점**은 대방어와 모둠사시미를 내는 이자카야예요. 점심에는 스시 우동정"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3760,7 +4473,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "있습니다.[2] *   타임스퀘어 내에서는 돈까스 전문점인 '호호식당'이 있으며, 3인 세트 메뉴가 있습니다.[7] *   영등포역 근처에는 '카페 다락'과 같은 카페 겸 맛집도 젊은 층에게 알려져 있습니다.[1]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3800,7 +4520,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "한식 맛집입니다. - **월화갈비 문래본점**: 문래동 예술촌 인근에 있으며, 참숯으로 구운 돼지갈비로 알려져 있습니다(출처 기준). - **곱 문래본점**: 문래동에서 한우 곱창·막창·대창을 전문으로 합니다.  **국수·냉면·기타** - **진주집**: 여의도 IFC몰 인근에 있으며, 진한 맛의 콩국수로 알려져 있습니다. - **천수냉면 본점**: 오래 고은 육수의 감칠맛이 좋아 단골이 많은 냉면집"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3842,7 +4569,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "즐기기 좋으며, 새벽 2시까지 운영합니다.  - 산하신승부(대림본점): 카오위·훠궈·마파두부 등 현지색이 짙은 요리를 맛보기 좋습니다.  - 신길양꼬치구이: 양꼬치·양갈비와 마라 계열 요리 위주로 늦은 시간까지 찾는 곳입니다.  ## 한눈에 비교  매장명 | 주요 강점 | 가격대 감각 | 운영 시간  보련각 | 노포 간짜장·고추짬뽕, 늦은 영업 | 1~2만원대 | 월~토 11:30~03:00  짬뽕지존"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3884,7 +4618,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "영등포 중식 맛집 추천해 줘",
+              "text": "*은 28,000원, **마라샹궈**는 23,000원입니다. 저녁에 전골이나 볶음 요리를 곁들여 먹고 싶을 때 고르기 좋아요. [9]  ### 청년꼬치 - [청년꼬치](https://map.naver.com/p/entry/place/2058447158?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **반반 훠궈**는 2인 ~ 3인분이 38,000원입니다. 꼬치도 먹고"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3926,7 +4667,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "로 알려져 있습니다(출처 기준). - **곱 문래본점**: 문래동에서 한우 곱창·막창·대창을 전문으로 합니다.  **국수·냉면·기타** - **진주집**: 여의도 IFC몰 인근에 있으며, 진한 맛의 콩국수로 알려져 있습니다. - **천수냉면 본점**: 오래 고은 육수의 감칠맛이 좋아 단골이 많은 냉면집으로 소개되어 있습니다. - **선비쌈밥 롯데백화점영등포점**: 쌈밥을 찾으신다면 후보로 볼 만합"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3966,7 +4714,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "문래 동네분식입니다.  **타임스퀘어 근처** - **송죽장**: 얼큰한 고추짬뽕과 매운 중식으로 알려져 있습니다. 타임스퀘어 동선 최적으로 더플레이스, 하이디라오, 송죽장이 꼽힙니다. - **하이웨이 기사식당 영등포 타임스퀘어점**: 한국의 기사식당과 미국식 다이너의 매력을 결합한 독특한 맛집입니다.  **디저트·데이트** - **쉐프조 (당산역)**: 대표 메뉴: 딸기 돔 케이크 (우유 생크림과"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4009,7 +4764,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 한식 맛집 추천해 줘",
+              "text": "맛의 콩국수로 알려져 있습니다. - **천수냉면 본점**: 오래 고은 육수의 감칠맛이 좋아 단골이 많은 냉면집으로 소개되어 있습니다. - **선비쌈밥 롯데백화점영등포점**: 쌈밥을 찾으신다면 후보로 볼 만합니다(다이닝코드 목록에 등장).  **상황별 추천** - 격식 있는 식사나 접대: 한일관 영등포점, 무월식탁 타임스퀘어점 - 해장이나 간단한 한 끼: 일심해장국, 덕원 - 고기 회식: 안동실비 당산역점, 월화갈비"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4050,7 +4812,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "영등포 맛집 추천해 줘",
+              "text": "*하이웨이 기사식당 영등포 타임스퀘어점**: 한국의 기사식당과 미국식 다이너의 매력을 결합한 독특한 맛집입니다.  **디저트·데이트** - **쉐프조 (당산역)**: 대표 메뉴: 딸기 돔 케이크 (우유 생크림과 생딸기의 조화가 일품)로 알려져 있고, 기념일에는 미리 예약하는 것이 좋다고 합니다. - 강변 야경과 함께 즐기는 데이트 코스로는 바비큐와 라면을 곁들이는 힐링 무드가 언급됩니다.  특정 분위기나 음"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",

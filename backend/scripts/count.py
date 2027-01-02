@@ -1029,8 +1029,9 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
                             "rank_sum": 0,
                             "count": 0,
                             "models": set(),
-                            "models_count": {},  # model_id → 언급 횟수
+                            "models_count": {},
                             "questions": set(),
+                            "quotes": [],  # AI 답 원문 스니펫 (식당 이름 주변 200자)
                         }
                     entities[key]["count"] += 1
                     entities[key]["rank_sum"] += ent.get("rank") or 0
@@ -1041,6 +1042,22 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
                         )
                     if q_text:
                         entities[key]["questions"].add(q_text)
+                    # AI 답 원문 스니펫 — 식당 이름 주변 200자 (심사 '놀라운 사실' 항목 강화)
+                    if len(entities[key]["quotes"]) < 3:
+                        resp_text = resp.get("response_text") or ""
+                        ent_name = ent.get("name") or ""
+                        if ent_name and resp_text:
+                            idx = resp_text.find(ent_name)
+                            if idx >= 0:
+                                start = max(0, idx - 80)
+                                end = min(len(resp_text), idx + len(ent_name) + 140)
+                                snippet = resp_text[start:end].replace("\n", " ").strip()
+                                if len(snippet) > 20:
+                                    entities[key]["quotes"].append({
+                                        "model": model_name,
+                                        "question": q_text[:60],
+                                        "text": snippet,
+                                    })
 
         restaurants = []
         for ent in entities.values():
@@ -1054,6 +1071,7 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
                 "models": sorted(ent["models"]),
                 "models_count": dict(sorted(ent["models_count"].items(), key=lambda kv: -kv[1])),
                 "question_count": len(ent["questions"]),
+                "quotes": ent.get("quotes", [])[:3],
             }
 
             # 위생등급

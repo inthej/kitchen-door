@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-seodaemun",
   "region_name_ko": "서대문구",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 77,
@@ -47,7 +47,24 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "곳을 골라봤어요. 출처는 블로그와 맛집 큐레이션 글이라, 영업시간과 가격은 방문 전에 한 번 더 확인하시는 게 좋아요.  **데이트** - **이석덕생면파스타 신촌점**: 생면 식감과 합리적인 가격의 파스타로 알려져 있고, 데이트 장소로도 자주 꼽혀요. - **댄싱홍콩**: 홍콩 음식 전문점이고 샤오롱바오가 맛있다는 후기가 있어요.  **고기** - **뜯갈비 신촌점**: 숯불 초벌 쪽갈비에 취향별 양념이나 매콤"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "- 신촌영양센터: 전기구이 통닭과 영양삼계탕으로 알려진 보양식 노포예요 (서울 서대문구 연세로4길 34).  ## 가성비·아시안·양식  - 이석덕생면파스타 신촌점: 생면 파스타를 합리적인 가격대로 선보이는 곳이에요 (서울 서대문구 창천동 13-28 2층).  - 맘맘테이블: 쌀국수, 분짜, 짜조 등을 곁들이기 좋은 베트남 음식점이에요 (서울 서대문구 창천동 13-13 1층).  - 완차이: 매콤한 홍콩식 홍합"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "보시는 게 좋습니다. 아래는 검색 결과에 나온 곳들이고, 영업 상태나 메뉴는 방문 전에 한 번 더 확인하세요.  **파스타·이탈리안** - **이석덕생면파스타 신촌점**: 신촌역에서 걸어갈 수 있고, 생면 파스타를 중심으로 일부 메뉴가 비교적 합리적인 가격대로 알려져 학생층에게 인기가 있습니다. 데이트 장소로도 자주 언급됩니다(데이트 분위기가 중요하다면). - **라구식당**: 식신에서 라구파스타, 라자냐, 바게"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -96,7 +113,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "부드러운 등갈비찜에 향긋한 곤드레밥을 곁들여 먹기 좋은 곳입니다. 웨이팅이 있을 정도로 인기가 많지만 회전율이 비교적 빠른 편입니다. * **고삼이**   * **대표 메뉴:** 고등어구이, 삼치구이, 제육볶음   * **특징:** 신촌의 대표적인 백반·생선구이 전문점으로, 든든하고 깔끔한 집밥 스타일의 한 끼를 합리적인 가격에 즐길 수 있어 직장인과 대학생 모두에게 인기가 높습니다. * **소"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "- 신촌수제비: 사골 베이스 국물에 손으로 뜬 수제비를 내는 곳으로, 김밥을 국물에 적셔 먹기 좋아요 (서울 서대문구 신촌로 87-8).  - 고삼이 신촌점: 오징어볶음과 고등어구이 등 밥도둑 메뉴로 자주 언급되는 로컬 식당이에요.  - 형제갈비: 생갈비·양념갈비·불고기를 다루는 오랜 갈빗집으로 가족이나 단체 식사에 무난해요 (서울 서대문구 명물1길 2).  - 신촌영양센터: 전기구이 통닭과 영양"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "으로 유명합니다. - **유닭스토리 신촌점**: 블루리본에 선정된 닭한마리 맛집입니다.  **백반·찌개·생선구이 (가성비 좋은 집)** - **고삼이**: 오징어볶음과 고등어 요리로 알려져 있고, '한식'의 기본적이면서도 맛있는 맛을 잘 살렸다는 후기가 많습니다. - **김삼보**: 김치찌개로 다이닝코드 평점 4.6을 받고 있습니다 (김삼보 (김치찌개 ★4.6)). - **나주어반**: 생선구이로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -147,7 +181,24 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "일부 메뉴가 비교적 합리적인 가격대로 알려져 학생층에게 인기가 있습니다. 데이트 장소로도 자주 언급됩니다(데이트 분위기가 중요하다면). - **라구식당**: 식신에서 라구파스타, 라자냐, 바게트빵, 볼샐러드 등이 소개되어 있고, 평점은 3.6입니다(이탈리안). - **박쉡**: 협찬 후기라는 점은 감안해야 합니다. 후기에서는 아담한 규모지만 유럽의 감수성을 느낄 수 있으며, 찐으로 맛있는 파스타와"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": ", 라자냐 * **추천 이유:** 가성비가 훌륭하면서도 인테리어와 플레이팅이 깔끔해 부담 없이 이탈리안 양식을 즐기기 좋습니다.  ### 2. 라구식당 * **특징:** 신촌에서 오랫동안 사랑받아 온 **라구 파스타와 라자냐 전문점**입니다. 깊고 진하게 끓여낸 미트소스(라구소스) 기반의 메뉴들에 집중하는 곳이에요. * **대표 메뉴:** 라구 파스타, 라자냐 * **추천 이유:** 메뉴가 복잡하지"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "신촌에서 양식 찾으면 취향별로 여기 추천해요!  - **라구식당** — 진한 고기 라구 좋아하면 여기. 라구파스타와 라자냐가 대표 메뉴고, 아늑한 분위기라 데이트에도 잘 어울려요. 1인 메뉴는 대략 **1만 6천~1만 7천 원대**예요. ([gajaseoul.com](https://gajaseoul.com/ko/"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -198,7 +249,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "·생선구이 전문점으로, 든든하고 깔끔한 집밥 스타일의 한 끼를 합리적인 가격에 즐길 수 있어 직장인과 대학생 모두에게 인기가 높습니다. * **소신이쏘**   * **대표 메뉴:** 매운 소갈비찜   * **특징:** 부드러운 소갈비찜을 매운맛 단계별로 선택해서 즐길 수 있습니다. 남은 국물에 치즈볶음밥을 추가해 먹는 것이 필수 코스입니다.  ### 2. 면 요리 / 이색 아시안 푸드 * **미분당"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "00원), 깔끔한 가정식 덮밥 | | 한식/분식 | 신촌수제비 | 수제비 한 그릇 4천 원대, 1988년부터 운영된 노포 | | 한식/고기 | 소신이쏘 | 매운 소갈비찜(1인분 17,000원), 안주 및 술자리 추천 |  ### 기타 추천 맛집 정보  *   닭한마리 전문점으로는 유닭스토리가 있으며, 맑은 국물과 특제 양념 조합이 특징입니다[5] [7]。 *   신촌역 근처에는 완탕국밥이나 중국요리"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "서산 꽃게로 담근 간장게장 전문점으로 알려져 있습니다. - **새벽집**: 부드러운 육회비빔밥이 유명한 곳이며, 한우구이도 언급됩니다. - **소신이쏘**: 맵기를 골라 먹는 소갈비찜으로 유명합니다. - **유닭스토리 신촌점**: 블루리본에 선정된 닭한마리 맛집입니다.  **백반·찌개·생선구이 (가성비 좋은 집)** - **고삼이**: 오징어볶음과 고등어 요리로 알려져 있고, '한식'의 기본적이면서"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -246,7 +314,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "리필** - **로운 샤브샤브 신촌점**: 소고기 샤브와 샐러드바를 함께 즐길 수 있어요. 단체 모임에도 무난해요.  **야식·해장** - **평안도식당 신촌점**: 24시간 영업이라 새벽 해장이나 야식으로 들르기 좋아요.  **기타** - **미분당 신촌본점**: 조용한 실내 분위기의 베트남 쌀국수집이에요. - **머노까머나 신촌점**: 향신료가 살아 있는 인도 커리를 파는 곳이에요. - **야바이**:"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "신촌에서는 스테이크 덮밥을 즐길 수 있는 **미도인 신촌**, 훠궈를 먹을 수 있는 **훠궈먹고 신촌점**, 순댓국을 파는 **평안도식당 신촌점**을 추천해요. [1, 2, 3]  ### 취향에 맞춰 고르는 신촌 맛집  **혼자 간단히 먹고 싶다면** 미도인의 큐브 스테이크 덮밥 한상이나 평안도식당의 평안도 순댓국 정식이 좋아요. 둘 다 1만 원대에 주문할 수 있습니다. [1, 3]  **여"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=SzER2zI0jZ38&utm_source=openai)) - **평안도식당 신촌점** — **순대국·뼈해장국** 같은 뜨끈한 국밥 메뉴가 중심이고, 혼밥하기도 괜찮은 편이에요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=adBTDDJWJsgb&utm_source=o"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -291,7 +376,19 @@
             "openai/gpt-6-luna": 2,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "취향을 안 알려주셔서 **신촌역 근처에서 메뉴별로 골라봤어요.**  - **매콤한 한식:** 담산 신촌본점 — 등갈비찜에 곤드레밥 조합. 매운맛을 고를 수 있지만, 덜 매운 단계도 꽤 맵다는 후기가 있어요. 신촌역 1번 출구 쪽입니다. ([diningcode.com](https://www.diningcode.com/profile.php?rid=ZJqQVl"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "신촌에서 한식이면 취향별로 이 4곳 추천해요.  - **담산 신촌본점** — 매콤한 **양푼등갈비찜에 곤드레밥** 조합. 여럿이 같이 먹기 좋아요. 신촌역 1번 출구에서 가깝고, 월요일은 쉰다고 안내돼 있어요. ([eatrank.co.kr](https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%E"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -339,7 +436,24 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "신촌(서대문구 창천동·연세로 일대)에서 분위기나 가성비, 메뉴 다양성으로 골라 갈 만한 양식 맛집은 뽁식당 신촌점, 라구식당, 이석덕생면파스타 신촌점, 비아37 등이 꼽힙니다. 신촌 양식 맛집 Top100 - 다이닝코드에서 전체 순위와 후기를 함께 비교해 볼 수 있습니다.  ## 상황별 추천 리스트  - 뽁식당 신촌점: 파스타, 피자, 리조또, 라자냐 등 선택지"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "신촌에서 양식을 먹고 싶다면 **리틀쿠바**에서 쿠바샌드위치나 파스타를, **뽁식당 신촌점**에서 다양한 파스타를 즐겨보세요. 스테이크를 원한다면 **이빠네마그릴**도 추천해요. [1, 2, 3]  ### 추천 양식 맛집  #### 리틀쿠바 - [리틀쿠바](https://map.naver.com/p/entry/place/1015876125"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "신촌에서 가성비 좋고 분위기 좋은 양식 맛집을 찾으신다면, 뽁식당 신촌점이나 이석덕생면파스타 신촌점 등을 고려해 보실 수 있습니다.  ### 추천 양식 맛집 비교[1] [2]  | 맛집 이름 | 주요 특징 | 추천 메뉴 예시 | |---|---|---| | 뽁식당 신촌점 | 가성비가 좋고 메뉴를 다양하게 나눠 먹기 좋음"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -387,7 +501,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "이유:** 호불호 없이 누구나 좋아하는 대중적인 백반 집밥 스타일이라 실패 없는 한 끼를 원할 때 가장 먼저 추천하는 곳입니다.  ### 2. 남도가는길 김형순 (남도 한정식 & 솥밥) * **특징:** 신촌·서강대역 인근에 위치한 품격 있는 남도 음식 전문점입니다. 치유음식 명인이 완도, 통영 등에서 공수한 신선한 재료로 상을 차려냅니다. * **추천 이유:** 1인 1솥밥과 함께 두툼한 고등어구이, 간장"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "신촌에서 한식을 찾는다면 **남도가는길 김형순**의 보리굴비 정식, **먼동**의 소갈비찜, **평안도식당 신촌점**의 순댓국을 추천해요. 남도가는길 김형순은 노고산동에 있고, 먼동은 일요일에 쉬며, 평안도식당은 창천동에 있습니다. [1, 2, 3]  ### 남도가는길 김형순 - [남도가는길 김"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -433,7 +559,24 @@
             "serpapi/naver-ai-overview": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "고르기 좋아요. 더 많은 큐레이션은 신촌 맛집 베스트 10 이나 연대생의 신촌 또간집에서도 확인할 수 있어요.  ## 든든한 한식·노포  - 신촌수제비: 사골 베이스 국물에 손으로 뜬 수제비를 내는 곳으로, 김밥을 국물에 적셔 먹기 좋아요 (서울 서대문구 신촌로 87-8).  - 고삼이 신촌점: 오징어볶음과 고등어구이 등 밥도둑 메뉴로 자주 언급되는 로컬 식당이에요.  - 형제갈비: 생갈비·양념갈비"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "| | 일본식 덮밥 | 치히로 신촌직영점 | 스테키동(19,500원), 아나고텐동(16,500원), 깔끔한 가정식 덮밥 | | 한식/분식 | 신촌수제비 | 수제비 한 그릇 4천 원대, 1988년부터 운영된 노포 | | 한식/고기 | 소신이쏘 | 매운 소갈비찜(1인분 17,000원), 안주 및 술자리 추천 |  ### 기타 추천 맛집 정보  *   닭한마리 전문점으로는 유닭스토리가 있으며, 맑은 국물"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "남도 반찬이 푸짐하게 나와 부모님을 모시고 가거나 든든한 한정식을 대접하고 싶을 때 좋습니다. 후식 코너도 잘 되어 있습니다.  ### 3. 신촌수제비 (소박하고 쫄깃한 손수제비) * **특징:** 수십 년간 신촌 골목을 지켜온 노포로, 얇고 쫄깃한 수제비와 시원하고 깔끔한 국물이 일품입니다. * **추천 이유:** 요즘 물가에 보기 드문 가성비 좋은 가격으로, 따뜻한 국물과 맛있는 깍두기 조합으로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -481,7 +624,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "h, Potato Omelette, Shrimp rose pasta, Bagel dish 같은 메뉴가 있습니다. 가볍게 먹기 좋습니다. - **신촌칼**, **구씨네부엌**: 유러피안과 이탈리안 계열로 분류되며, 구씨네부엌은 고르곤졸라피자, 새우크리미커리라이스, 파스타류 메뉴가 있습니다.  **독일식·남미식** - **비너발트 학세하우스**: 정통 독일식 수제 소시지로 소개되어 있습니다. - **"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "메뉴가 복잡하지 않고 전문성이 느껴져서 진짜 맛있는 고기 토마토 파스타나 꾸덕한 라자냐가 생각날 때 실패 없는 선택지가 됩니다.  ### 3. 신촌칼 * **특징:** 아늑하고 감성적인 분위기 속에서 질 좋은 스테이크와 다양한 파스타를 맛볼 수 있는 캐주얼 이탈리안 레스토랑입니다. * **대표 메뉴:** 부채살 스테이크, 콰트로 치즈 크림 파스타, 우삼겹 아라비아따 * **추천 이유:** 조용하고"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "aseoul.com](https://gajaseoul.com/ko/store/ragu_sikdang?utm_source=openai)) - **신촌칼** — 파스타보다 **스테이크가 당길 때** 추천! 수비드 부채살 스테이크가 대표 메뉴고, 파스타와 뇨끼도 있어요. 스테이크는 검색된 메뉴 기준 **2만 9천 원**이에요. ([eatrank.co.kr](https://eatrank.co.kr/%EB"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -523,7 +683,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "신촌에서는 스테이크 덮밥을 즐길 수 있는 **미도인 신촌**, 훠궈를 먹을 수 있는 **훠궈먹고 신촌점**, 순댓국을 파는 **평안도식당 신촌점**을 추천해요. [1, 2, 3]  ### 취향에 맞춰 고르는 신촌 맛집  **혼자 간단히 먹고 싶다면** 미도인의 큐브 스테이크 덮밥 한상이나 평안도식당의 평안"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "알리오올리오부터 먹물 파스타까지 선택지가 넓어요. **수란크림 파스타**처럼 크림 소스에 수란을 곁들인 메뉴도 있습니다. [2]  #### 미도인 신촌 - [미도인 신촌](https://map.naver.com/p/entry/place/1679026287?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  파스타보다 **스테이크 덮밥**이 당길 때 좋아요. 민물장어와 스테"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -568,7 +740,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "%EB%8B%B4%EC%82%B0-%EC%8B%A0%EC%B4%8C%EB%B3%B8%EC%A0%90?utm_source=openai)) - **형제식당** — 찌개·볶음류와 반찬이 나오는 **집밥 백반** 느낌. 가성비 있게 든든한 한 끼 먹고 싶을 때 추천해요. 신촌역 8번 출구 쪽이에요. ([diningcode.com](https://www.diningcode.com/profile.php?rid"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "정식 구성이 강점인 집입니다.  - 찌개·전골·집밥    - 김삼보 신촌점: 얼큰한 김치찌개와 솥밥 조합으로 식사 모임에 무난합니다.    - 형제식당 신촌: 오래된 단골층이 있는 백반·집밥 스타일 식당입니다.  - 고기·찜류    - 한림돈가 본점: 삼겹살·알목살(각 180g 17,000원)과 된장찌개(6,000원), 마무리 볶음밥(4,000원·치즈추가 2,500원) 구성으로 여럿이 가기 좋습니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -613,7 +797,8 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -656,7 +841,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "pai)  파스타와 리소토에 **치킨 스테이크**를 곁들일 수 있어요. 샐러드도 있어 가볍게 먹고 싶을 때 고르기 좋습니다. [6]  #### 알티노 - [알티노](https://map.naver.com/p/entry/place/2064672192?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **피자와 파스타**를 함께 고를 수 있어요. 베이컨 풍기 피자와 이태리"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "면파스타 신촌점 | 직접 만든 생면 파스타 전문점, 합리적인 가격 | 시찰리아 해산물 라구 파스타, 트러플 구운 뇨끼, 고르곤졸라 피자 | | 알티노 | 화덕피자 전문점, 분위기가 좋고 가격이 착함 | 콰트로 치즈피자, 칠리새우 크림파스타 |  ### 각 맛집별 주요 정보  *   뽁식당 신촌점은 흑백요리사 출연 셰프가 운영하며, 스테이크세트(2인 추천)가 4만 원대 초반으로 구성되어 가성비가 좋"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -701,7 +898,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "당이에요.  - 형제갈비: 생갈비·양념갈비·불고기를 다루는 오랜 갈빗집으로 가족이나 단체 식사에 무난해요 (서울 서대문구 명물1길 2).  - 신촌영양센터: 전기구이 통닭과 영양삼계탕으로 알려진 보양식 노포예요 (서울 서대문구 연세로4길 34).  ## 가성비·아시안·양식  - 이석덕생면파스타 신촌점: 생면 파스타를 합리적인 가격대로 선보이는 곳이에요 (서울 서대문구 창천동 13-28 2층).  - 맘"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "칼국수**는 11,000원이고, **맑은 버섯 칼국수**도 11,000원입니다. 두 메뉴 모두 2인 이상 주문할 수 있어요. [4]  ### 신촌영양센터 - [신촌영양센터](https://map.naver.com/p/entry/place/11693636?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **영양삼계탕**은 18,000원이고, **능이버섯삼계탕**은 22,0"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -744,7 +953,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "신촌에서는 고삼이 신촌점(생선구이·오징어볶음), 주막보리밥(보리밥·쭈꾸미정식), 김삼보 신촌점(김치찌개·솥밥), 한림돈가 본점(삼겹살·치즈볶음밥) 등이 메뉴와 분위기 면에서 고르게 꼽힙니다.  ## 메뉴별 추천 한식당  - 생선구이·밥상    - 고삼이 신촌점: 고등어구이와 오징어볶음으로 알려진 곳으로, 식사 모임이나 든든한 한 끼로 자주 거"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -787,7 +1003,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "이스, 파스타류 메뉴가 있습니다.  **독일식·남미식** - **비너발트 학세하우스**: 정통 독일식 수제 소시지로 소개되어 있습니다. - **이빠네마그릴**: 남미/브라질 음식점으로 평점 4.4입니다(이빠네마그릴 4.4 신촌/이대 / 남미/브라질).  참고로 이 정보들은 식신 같은 플랫폼의 목록과 몇 달 전 후기를 바탕으로 한 것이라, 최근 평점이나 폐업 여부는 네이버 지도나 카카오맵에서 다시 확인하"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "양식을 먹고 싶다면 **리틀쿠바**에서 쿠바샌드위치나 파스타를, **뽁식당 신촌점**에서 다양한 파스타를 즐겨보세요. 스테이크를 원한다면 **이빠네마그릴**도 추천해요. [1, 2, 3]  ### 추천 양식 맛집  #### 리틀쿠바 - [리틀쿠바](https://map.naver.com/p/entry/place/1015876125?entry=pai&placePath=%2Fhome%3Fentry%3Dp"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -830,7 +1058,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "코드 평점 4.6을 받고 있습니다 (김삼보 (김치찌개 ★4.6)). - **나주어반**: 생선구이로 다이닝코드에서 같은 4.6점입니다. - **주막보리밥**: 신촌에 있는 밥집 겸 술집으로, 보리밥과 털레기 수제비가 인기 메뉴입니다. - **보통사람**: 돌솥 알밥과 계란말이밥 등 전통 메뉴가 알려져 있습니다.  **국수·국밥·찜** - **맨도롱 식당**: 고기국수와 사골고기국밥으로 알려져 있고,"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "신촌에서는 고삼이 신촌점(생선구이·오징어볶음), 주막보리밥(보리밥·쭈꾸미정식), 김삼보 신촌점(김치찌개·솥밥), 한림돈가 본점(삼겹살·치즈볶음밥) 등이 메뉴와 분위기 면에서 고르게 꼽힙니다.  ## 메뉴별 추천 한식당  - 생선구이·밥상    - 고삼이 신촌점: 고등어구이와 오징어볶음으로 알려진 곳으로, 식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -875,7 +1115,14 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "찬 가짓수보다 음식 맛에 신경 쓴 곳으로, 돼지불고기가 부드러운 것이 특징 | 1인 10,000원, 돼지불고기, 배추쌈 | | 정식/건강식 | 이로운 밥상 | 연잎밥과 곤드레밥 등 건강한 한 끼를 제공하며, 외국 손님 접대에도 좋음 | 연잎밥 정식, 곤드레정식 |  ### 세부 추천 정보  *   남도가는길김형순은 신촌역 근처에 위치하며, 완도정식이나 고금정식과 같은 한정식 코스를 통해 가족 모임이나"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -920,7 +1167,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "도 무난해요.  **야식·해장** - **평안도식당 신촌점**: 24시간 영업이라 새벽 해장이나 야식으로 들르기 좋아요.  **기타** - **미분당 신촌본점**: 조용한 실내 분위기의 베트남 쌀국수집이에요. - **머노까머나 신촌점**: 향신료가 살아 있는 인도 커리를 파는 곳이에요. - **야바이**: 철판에서 직접 굽는 오코노미야키와 몬자야키를 즐길 수 있어요. - **오사이초밥 신촌점**: 가성비"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -963,7 +1217,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "져 있습니다.  **국수·국밥·찜** - **맨도롱 식당**: 고기국수와 사골고기국밥으로 알려져 있고, 제주 향토음식을 파는 곳입니다. - **별당김치찜**: 김치찜으로 유명합니다.  **추천 순서 제안** - 데이트나 손님 접대: 필경재, 정식당 - 가성비 한끼: 김삼보, 주막보리밥, 맨도롱 식당 - 든든한 고기 식사: 소신이쏘, 새벽집  원하시는 분위기(데이트, 혼밥, 단체 회식)나 예산을 알려주"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "** 요즘 물가에 보기 드문 가성비 좋은 가격으로, 따뜻한 국물과 맛있는 깍두기 조합으로 가볍고 든든하게 속을 채우기 좋습니다.  ### 4. 별당김치찜 (가성비 김치찜) * **특징:** 부드러운 고기가 듬뿍 들어간 김치찜과 제육볶음을 저렴한 가격에 맛볼 수 있는 숨은 맛집입니다. * **추천 이유:** 김치찜의 정석 같은 칼칼하고 깊은 국물 맛 덕분에 자취생들이나 대학생들이 집밥이 그리울 때 자주"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1006,7 +1272,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "촌본점**: 조용한 실내 분위기의 베트남 쌀국수집이에요. - **머노까머나 신촌점**: 향신료가 살아 있는 인도 커리를 파는 곳이에요. - **야바이**: 철판에서 직접 굽는 오코노미야키와 몬자야키를 즐길 수 있어요. - **오사이초밥 신촌점**: 가성비 좋은 초밥 오마카세로 소개되고 있어요.  어떤 음식이 당기는지, 몇 명이서 가는지, 예산이 어느 정도인지 알려주시면 그에 맞춰 더 좁혀서 추천해"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "직접 뽑은 쫄깃한 생면 파스타를 부담 없는 가격에 맛볼 수 있는 가성비 좋은 레스토랑입니다. 분위기가 좋아 데이트 장소로도 좋습니다. * **야바이**   * **대표 메뉴:** 오코노미야키, 몬자야키   * **특징:** 테이블마다 설치된 철판에서 직접 요리를 즐기거나 구경하는 재미가 있는 일본식 철판요리 전문점입니다. 맥주나 하이볼 곁들이기 좋습니다.  ### 4. 고기 / 술 한잔하기 좋은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1048,7 +1326,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": ".  ### 신촌 맛집 종류별 추천[1] [3]  | 구분 | 추천 식당 | 주요 메뉴 및 특징 | |---|---|---| | 인도 요리 | 아마 신촌본점 | 런치 커리정식(11,900원), 난과 강황밥 무한리필, 이국적인 분위기 | | 일본식 덮밥 | 치히로 신촌직영점 | 스테키동(19,500원), 아나고텐동(16,500원), 깔끔한 가정식 덮밥 | | 한식/분식 | 신촌수제비 | 수제비 한 그릇 4"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1090,7 +1375,8 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1130,7 +1416,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "이 달라서 영업 여부, 메뉴, 가격은 방문 전에 네이버 지도나 카카오맵에서 확인하시는 것이 좋습니다.  **한정식·분위기 있는 식당** - **필경재**: 전통 한옥을 개조한 궁중 한식당이라고 소개되어 있어 특별한 날 식사하기 좋습니다. - **정식당**: 메뉴가 매달 바뀌는 퓨전 한식당이라서 단골에게도 새로운 맛을 줍니다.  **고기·해산물** - **진미식당**: 서산 꽃게로 담근 간장게장 전"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1170,7 +1463,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1210,7 +1504,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "ww.diningcode.com/profile.php?rid=ZJqQVlkw2H6m&utm_source=openai)) - **중식·딤섬:** 청화원 — 우육도삭면, 딤섬, 크림새우 등을 먹을 수 있어요. 혼밥이나 여럿이서 메뉴 나눠 먹기 모두 괜찮은 선택지예요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=4BxGZbO8eADg&u"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1252,7 +1553,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "신촌에서는 스테이크 덮밥을 즐길 수 있는 **미도인 신촌**, 훠궈를 먹을 수 있는 **훠궈먹고 신촌점**, 순댓국을 파는 **평안도식당 신촌점**을 추천해요. [1, 2, 3]  ### 취향에 맞춰 고르는 신촌 맛집  **혼자 간단히 먹고 싶다면** 미도인의 큐브 스테이크 덮밥 한상이나 평안도식당의 평안도 순댓국 정식이 좋아요. 둘 다 1만 원대에"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1292,7 +1600,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "-|---| | 인도 요리 | 아마 신촌본점 | 런치 커리정식(11,900원), 난과 강황밥 무한리필, 이국적인 분위기 | | 일본식 덮밥 | 치히로 신촌직영점 | 스테키동(19,500원), 아나고텐동(16,500원), 깔끔한 가정식 덮밥 | | 한식/분식 | 신촌수제비 | 수제비 한 그릇 4천 원대, 1988년부터 운영된 노포 | | 한식/고기 | 소신이쏘 | 매운 소갈비찜(1인분 17,000원), 안주"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1332,7 +1647,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "**한정식·분위기 있는 식당** - **필경재**: 전통 한옥을 개조한 궁중 한식당이라고 소개되어 있어 특별한 날 식사하기 좋습니다. - **정식당**: 메뉴가 매달 바뀌는 퓨전 한식당이라서 단골에게도 새로운 맛을 줍니다.  **고기·해산물** - **진미식당**: 서산 꽃게로 담근 간장게장 전문점으로 알려져 있습니다. - **새벽집**: 부드러운 육회비빔밥이 유명한 곳이며, 한우구이도 언급됩니"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1375,7 +1697,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "신촌에서 한식을 찾는다면 **남도가는길 김형순**의 보리굴비 정식, **먼동**의 소갈비찜, **평안도식당 신촌점**의 순댓국을 추천해요. 남도가는길 김형순은 노고산동에 있고, 먼동은 일요일에 쉬며, 평안도식당은 창천동에 있습니다. [1, 2, 3]  ### 남도가는길 김형순 - [남도가는길 김형순](https://map.n"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1415,7 +1744,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "져 있고, 데이트 장소로도 자주 꼽혀요. - **댄싱홍콩**: 홍콩 음식 전문점이고 샤오롱바오가 맛있다는 후기가 있어요.  **고기** - **뜯갈비 신촌점**: 숯불 초벌 쪽갈비에 취향별 양념이나 매콤한 맛을 고를 수 있어요. - **쟁반집8292**: 48시간 동안 2중으로 숙성한 고기를 쓰고, 반찬이 8가지 나온다는 후기가 있어요.  **해산물** - **죽해수산**: 대게 코스요리로 유명한 곳이에"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1457,7 +1793,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "//www.diningcode.com/profile.php?rid=4BxGZbO8eADg&utm_source=openai)) - **우동:** 우동가조쿠 신촌점 — 매일 면을 뽑는 사누키 우동집. 따뜻한 국물 우동이나 붓가케 우동이 당길 때 추천해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=CCrLhEYxX9ln&utm_source=ope"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1499,7 +1842,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "하다면). - **라구식당**: 식신에서 라구파스타, 라자냐, 바게트빵, 볼샐러드 등이 소개되어 있고, 평점은 3.6입니다(이탈리안). - **박쉡**: 협찬 후기라는 점은 감안해야 합니다. 후기에서는 아담한 규모지만 유럽의 감수성을 느낄 수 있으며, 찐으로 맛있는 파스타와 뇨끼가 좋다고 평가합니다.  **돈까스·경양식** - **사장님돈까스 본점**: 고구마치즈돈까스, 사장님돈까스(등심), 냉"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1539,7 +1889,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "날 식사하기 좋습니다. - **정식당**: 메뉴가 매달 바뀌는 퓨전 한식당이라서 단골에게도 새로운 맛을 줍니다.  **고기·해산물** - **진미식당**: 서산 꽃게로 담근 간장게장 전문점으로 알려져 있습니다. - **새벽집**: 부드러운 육회비빔밥이 유명한 곳이며, 한우구이도 언급됩니다. - **소신이쏘**: 맵기를 골라 먹는 소갈비찜으로 유명합니다. - **유닭스토리 신촌점**: 블루리본에 선"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1579,7 +1936,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "스 요리로 구성되어 있으며, 프라이빗 룸이 있어 모임에 적합 | 완도정식 27,000원, 고금정식 2인 50,000원 | | 분위기/데이트 | 도주:돗가비수블 | 이색적인 분위기의 한식 주점으로, 마라 갈비찜 등이 시그니처 메뉴 | 2인 세트 35,900원, 마라갈비찜 | | 뷔페/집밥 | 신촌 집밥뷔페 | 반찬 가짓수보다 음식 맛에 신경 쓴 곳으로, 돼지불고기가 부드러운 것이 특징 | 1인 10,000원"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1619,7 +1983,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1659,7 +2024,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "ww.diningcode.com/profile.php?rid=CCrLhEYxX9ln&utm_source=openai)) - **카레·일식:** 소코아 신촌점 — 카레뿐 아니라 냉우동, 연어덮밥도 있어 메뉴 선택 폭이 넓어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=HOKKGdTdwLDe&utm_source=openai)) - **비건:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1701,7 +2073,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "후기에서는 아담한 규모지만 유럽의 감수성을 느낄 수 있으며, 찐으로 맛있는 파스타와 뇨끼가 좋다고 평가합니다.  **돈까스·경양식** - **사장님돈까스 본점**: 고구마치즈돈까스, 사장님돈까스(등심), 냉모밀세트, 사모님돈까스(안심) 등을 판매합니다. 경양식 돈까스를 찾는다면 후보가 됩니다.  **브런치·유러피안** - **에그 앤드 스푼레이스**: 평점 3.7이고, High toast dish, Pot"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1741,7 +2120,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "문구 창천동·연세로 일대)에서 분위기나 가성비, 메뉴 다양성으로 골라 갈 만한 양식 맛집은 뽁식당 신촌점, 라구식당, 이석덕생면파스타 신촌점, 비아37 등이 꼽힙니다. 신촌 양식 맛집 Top100 - 다이닝코드에서 전체 순위와 후기를 함께 비교해 볼 수 있습니다.  ## 상황별 추천 리스트  - 뽁식당 신촌점: 파스타, 피자, 리조또, 라자냐 등 선택지가 넓고 층고가 넉넉해 단체나 밥약에 무난합니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1783,7 +2169,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "라서 단골에게도 새로운 맛을 줍니다.  **고기·해산물** - **진미식당**: 서산 꽃게로 담근 간장게장 전문점으로 알려져 있습니다. - **새벽집**: 부드러운 육회비빔밥이 유명한 곳이며, 한우구이도 언급됩니다. - **소신이쏘**: 맵기를 골라 먹는 소갈비찜으로 유명합니다. - **유닭스토리 신촌점**: 블루리본에 선정된 닭한마리 맛집입니다.  **백반·찌개·생선구이 (가성비 좋은 집)**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1825,7 +2218,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=adBTDDJWJsgb&utm_source=openai)) - **단정 현대백화점 신촌점** — 솥밥·돌솥비빔밥 계열이라 깔끔하게 먹기 좋아요. 백화점 안이라 부모님과 식사하거나 날씨 안 좋을 때도 편해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=ogKAiCIL5nX8"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1865,7 +2265,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1905,7 +2306,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "정식**은 14,000원이고, **평안도 순댓국**은 10,000원입니다. 국밥에 밥을 곁들이고 싶다면 정식을 고르면 돼요. [3]  ### 등촌샤브칼국수 신촌점 - [등촌샤브칼국수 신촌점](https://map.naver.com/p/entry/place/1969187632?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **얼큰 버섯 칼국수**는 11,000원이고, **맑은 버"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1945,7 +2353,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "돗가비수블 | 이색적인 분위기의 한식 주점으로, 마라 갈비찜 등이 시그니처 메뉴 | 2인 세트 35,900원, 마라갈비찜 | | 뷔페/집밥 | 신촌 집밥뷔페 | 반찬 가짓수보다 음식 맛에 신경 쓴 곳으로, 돼지불고기가 부드러운 것이 특징 | 1인 10,000원, 돼지불고기, 배추쌈 | | 정식/건강식 | 이로운 밥상 | 연잎밥과 곤드레밥 등 건강한 한 끼를 제공하며, 외국 손님 접대에도 좋음 | 연잎밥"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1985,7 +2400,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "있어요. - **쟁반집8292**: 48시간 동안 2중으로 숙성한 고기를 쓰고, 반찬이 8가지 나온다는 후기가 있어요.  **해산물** - **죽해수산**: 대게 코스요리로 유명한 곳이에요. 특별한 저녁 식사에 어울려요.  **혼밥·라멘·덮밥** - **멘츠루 신촌점**: 늦은 저녁이나 혼밥에 맞는 라멘과 덮밥집이에요. - **카라멘야**: 진한 육수의 라멘으로, 늦은 시간에도 찾는 곳이에요. -"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2027,7 +2449,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "국수 맛집입니다. 매장 안이 조용하고 차분한 분위기를 유지하도록 운영되어 깊고 진한 육수의 쌀국수를 온전히 집중해서 즐길 수 있습니다. * **정육면체**   * **대표 메뉴:** 홍탄, 백탄 (탄탄면 전문)   * **특징:** 미쉐린 가이드에 꾸준히 이름을 올린 탄탄면 전문점입니다. 땅콩 소스의 고소함과 특유의 매콤함이 어우러진 깊은 맛의 면 요리를 맛볼 수 있습니다.  ### 3. 양식 /"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2069,7 +2498,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "//www.diningcode.com/profile.php?rid=HOKKGdTdwLDe&utm_source=openai)) - **비건:** 베지나랑 신촌 — 완전 비건 식당을 찾는다면 후보로 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=3AgzI1FMnKZn&utm_source=openai))  **하나만 고르라면:** 매콤한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2111,7 +2547,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "좋아요 (서울 서대문구 신촌로 87-8).  - 고삼이 신촌점: 오징어볶음과 고등어구이 등 밥도둑 메뉴로 자주 언급되는 로컬 식당이에요.  - 형제갈비: 생갈비·양념갈비·불고기를 다루는 오랜 갈빗집으로 가족이나 단체 식사에 무난해요 (서울 서대문구 명물1길 2).  - 신촌영양센터: 전기구이 통닭과 영양삼계탕으로 알려진 보양식 노포예요 (서울 서대문구 연세로4길 34).  ## 가성비·아시안·양식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2153,7 +2596,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "| 소신이쏘 | 매운 소갈비찜(1인분 17,000원), 안주 및 술자리 추천 |  ### 기타 추천 맛집 정보  *   닭한마리 전문점으로는 유닭스토리가 있으며, 맑은 국물과 특제 양념 조합이 특징입니다[5] [7]。 *   신촌역 근처에는 완탕국밥이나 중국요리 전문점 등 가성비 좋은 식당들도 있습니다[8] [10]。 *   오래된 노포 식당으로는 1975년부터 운영된 가미분식 등이 있으며, 우동이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2195,7 +2645,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "장님돈까스(등심), 냉모밀세트, 사모님돈까스(안심) 등을 판매합니다. 경양식 돈까스를 찾는다면 후보가 됩니다.  **브런치·유러피안** - **에그 앤드 스푼레이스**: 평점 3.7이고, High toast dish, Potato Omelette, Shrimp rose pasta, Bagel dish 같은 메뉴가 있습니다. 가볍게 먹기 좋습니다. - **신촌칼**, **구씨네부엌**: 유러피안과 이탈리안 계열로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2235,7 +2692,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "jaseoul.com/ko/store/iseokdeok_saengmyeon_pasta_sinchon?utm_source=openai)) - **오므파탈 신촌점** — 파스타보다는 오므라이스·경양식 쪽. 양 푸짐하고 가격 부담이 덜한 편이라 간단한 한 끼에 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=fDfFkwGPhH54&utm_so"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2277,7 +2741,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "있어요.  **해산물** - **죽해수산**: 대게 코스요리로 유명한 곳이에요. 특별한 저녁 식사에 어울려요.  **혼밥·라멘·덮밥** - **멘츠루 신촌점**: 늦은 저녁이나 혼밥에 맞는 라멘과 덮밥집이에요. - **카라멘야**: 진한 육수의 라멘으로, 늦은 시간에도 찾는 곳이에요. - **샤브보트R 신촌점**: 칸막이가 있는 1인 화구로 부담 없이 샤브를 즐길 수 있어요.  **단체·샤브 무한리필**"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2318,7 +2789,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "역 근처에는 완탕국밥이나 중국요리 전문점 등 가성비 좋은 식당들도 있습니다[8] [10]。 *   오래된 노포 식당으로는 1975년부터 운영된 가미분식 등이 있으며, 우동이나 주먹밥을 맛볼 수 있습니다[6]。"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2360,7 +2838,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2402,7 +2881,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "00원이고, **능이버섯삼계탕**은 22,000원입니다. 삼계탕 외에 **묵은지닭도리탕**도 있어 닭요리를 고를 폭이 넓어요. [5]  ### 연희보리밥 - [연희보리밥](https://map.naver.com/p/entry/place/1147126296?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **고추장갈비와 보리밥 한상**은 17,000원이고, **된장청국장과"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2444,7 +2930,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "요. 특별한 저녁 식사에 어울려요.  **혼밥·라멘·덮밥** - **멘츠루 신촌점**: 늦은 저녁이나 혼밥에 맞는 라멘과 덮밥집이에요. - **카라멘야**: 진한 육수의 라멘으로, 늦은 시간에도 찾는 곳이에요. - **샤브보트R 신촌점**: 칸막이가 있는 1인 화구로 부담 없이 샤브를 즐길 수 있어요.  **단체·샤브 무한리필** - **로운 샤브샤브 신촌점**: 소고기 샤브와 샐러드바를 함께 즐길"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2486,7 +2979,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "Omelette, Shrimp rose pasta, Bagel dish 같은 메뉴가 있습니다. 가볍게 먹기 좋습니다. - **신촌칼**, **구씨네부엌**: 유러피안과 이탈리안 계열로 분류되며, 구씨네부엌은 고르곤졸라피자, 새우크리미커리라이스, 파스타류 메뉴가 있습니다.  **독일식·남미식** - **비너발트 학세하우스**: 정통 독일식 수제 소시지로 소개되어 있습니다. - **이빠네마그릴**: 남"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2526,7 +3026,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "장청국장과 보리밥 한상**은 16,000원입니다. 고기 반찬이 당기면 고추장갈비를, 구수한 국물이 당기면 청국장을 골라보세요. [6]  ### 고미정 연희본점 - [고미정 연희본점](https://map.naver.com/p/entry/place/37414478?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **이천쌀밥정식**은 20,000원이고, **고사리소불고기정식**은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2566,7 +3073,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "신촌점**: 늦은 저녁이나 혼밥에 맞는 라멘과 덮밥집이에요. - **카라멘야**: 진한 육수의 라멘으로, 늦은 시간에도 찾는 곳이에요. - **샤브보트R 신촌점**: 칸막이가 있는 1인 화구로 부담 없이 샤브를 즐길 수 있어요.  **단체·샤브 무한리필** - **로운 샤브샤브 신촌점**: 소고기 샤브와 샐러드바를 함께 즐길 수 있어요. 단체 모임에도 무난해요.  **야식·해장** - **평안도식당 신촌점*"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2609,7 +3123,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "거나 구경하는 재미가 있는 일본식 철판요리 전문점입니다. 맥주나 하이볼 곁들이기 좋습니다.  ### 4. 고기 / 술 한잔하기 좋은 곳 * **신촌황소곱창**   * **대표 메뉴:** 황소곱창, 막창, 대창   * **특징:** 수십 년 전통을 자랑하는 신촌의 전설적인 곱창 맛집입니다. 특제 마법 가루가 뿌려져 고소하고 중독성 있는 맛으로 늘 사람이 북적이는 곳입니다.  ---  방문하시는 목적(데이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2651,7 +3172,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "·아시안·양식  - 이석덕생면파스타 신촌점: 생면 파스타를 합리적인 가격대로 선보이는 곳이에요 (서울 서대문구 창천동 13-28 2층).  - 맘맘테이블: 쌀국수, 분짜, 짜조 등을 곁들이기 좋은 베트남 음식점이에요 (서울 서대문구 창천동 13-13 1층).  - 완차이: 매콤한 홍콩식 홍합볶음으로 입소문 난 중식당이에요 (서울 서대문구 명물길 50-7 1층).  ## 디저트·가벼운 한 끼  - 파이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2693,7 +3221,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "러피안과 이탈리안 계열로 분류되며, 구씨네부엌은 고르곤졸라피자, 새우크리미커리라이스, 파스타류 메뉴가 있습니다.  **독일식·남미식** - **비너발트 학세하우스**: 정통 독일식 수제 소시지로 소개되어 있습니다. - **이빠네마그릴**: 남미/브라질 음식점으로 평점 4.4입니다(이빠네마그릴 4.4 신촌/이대 / 남미/브라질).  참고로 이 정보들은 식신 같은 플랫폼의 목록과 몇 달 전 후기를 바탕으로 한 것"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2733,7 +3268,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "Dpai)  **피자와 파스타**를 함께 고를 수 있어요. 베이컨 풍기 피자와 이태리 까르보나라처럼 익숙한 조합이 있습니다. [7]  #### 소뇨 레스토랑 - [소뇨 레스토랑](https://map.naver.com/p/entry/place/1649477961?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **스테이크와 파스타**를 함께 즐기기 좋아요. 통꽃게 로제 파스"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2773,7 +3315,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "이고, **고사리소불고기정식**은 23,000원입니다. 밥 정식에 고기 반찬을 곁들이고 싶다면 고사리소불고기정식이 잘 맞아요. [7]  ### 어구생 - [어구생](https://map.naver.com/p/entry/place/2092681070?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **화덕에 구운 고등어구이 솥밥**은 16,000원이고, **화덕에 구운"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2815,7 +3364,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "는 곳이에요. - **샤브보트R 신촌점**: 칸막이가 있는 1인 화구로 부담 없이 샤브를 즐길 수 있어요.  **단체·샤브 무한리필** - **로운 샤브샤브 신촌점**: 소고기 샤브와 샐러드바를 함께 즐길 수 있어요. 단체 모임에도 무난해요.  **야식·해장** - **평안도식당 신촌점**: 24시간 영업이라 새벽 해장이나 야식으로 들르기 좋아요.  **기타** - **미분당 신촌본점**: 조용한 실내 분위기의"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2855,7 +3411,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "-28 2층).  - 맘맘테이블: 쌀국수, 분짜, 짜조 등을 곁들이기 좋은 베트남 음식점이에요 (서울 서대문구 창천동 13-13 1층).  - 완차이: 매콤한 홍콩식 홍합볶음으로 입소문 난 중식당이에요 (서울 서대문구 명물길 50-7 1층).  ## 디저트·가벼운 한 끼  - 파이홀 신촌: 다양한 수제 파이와 케이크를 즐기기 좋은 카페로 꼽혀요.  - 키친봄날 신촌: 키토 김밥 등 간단히 포장하거"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2897,7 +3460,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "테이크와 파스타**를 함께 즐기기 좋아요. 통꽃게 로제 파스타나 명란 마늘쫑 오일 파스타처럼 재료가 뚜렷한 메뉴도 있습니다. [8]  #### 이태리마담 신촌점 - [이태리마담 신촌점](https://map.naver.com/p/entry/place/1796413469?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **우삼겹 해장 파스타**처럼 색다른 메뉴가 있어요. 목살 크"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2939,7 +3509,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "잘 살렸다는 후기가 많습니다. - **김삼보**: 김치찌개로 다이닝코드 평점 4.6을 받고 있습니다 (김삼보 (김치찌개 ★4.6)). - **나주어반**: 생선구이로 다이닝코드에서 같은 4.6점입니다. - **주막보리밥**: 신촌에 있는 밥집 겸 술집으로, 보리밥과 털레기 수제비가 인기 메뉴입니다. - **보통사람**: 돌솥 알밥과 계란말이밥 등 전통 메뉴가 알려져 있습니다.  **국수·국밥·찜*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2981,7 +3558,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": ".  - 완차이: 매콤한 홍콩식 홍합볶음으로 입소문 난 중식당이에요 (서울 서대문구 명물길 50-7 1층).  ## 디저트·가벼운 한 끼  - 파이홀 신촌: 다양한 수제 파이와 케이크를 즐기기 좋은 카페로 꼽혀요.  - 키친봄날 신촌: 키토 김밥 등 간단히 포장하거나 혼밥하기 편한 곳이에요.  신촌 대학가 특성상 피크타임에는 웨이팅이 생길 수 있으니, 방문 전 영업시간과 대기 여부를 한 번 더 확"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3021,7 +3605,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 양식 맛집 추천해 줘",
+              "text": "*우삼겹 해장 파스타**처럼 색다른 메뉴가 있어요. 목살 크림 파스타와 새우 알리오 올리오는 재주문 메뉴로 소개돼 있습니다. [9]  #### 치즈웨이브 - [치즈웨이브](https://map.naver.com/p/entry/place/1954881301?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  파스타보다 **피자**가 당길 때 좋아요. 기본 치즈피자부터 베이컨"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3063,7 +3654,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "레밥 정식**은 21,000원입니다. 연잎밥을 먹고 싶다면 정식 대신 **연잎밥 한상**을 19,000원에 고를 수도 있어요. [9]  ### 양은이네 아현점 - [양은이네 아현점](https://map.naver.com/p/entry/place/2064536335?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **맑은 동태탕**은 2인 소자가 24,000원이고, **알곤이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3105,7 +3703,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "대문구 명물길 50-7 1층).  ## 디저트·가벼운 한 끼  - 파이홀 신촌: 다양한 수제 파이와 케이크를 즐기기 좋은 카페로 꼽혀요.  - 키친봄날 신촌: 키토 김밥 등 간단히 포장하거나 혼밥하기 편한 곳이에요.  신촌 대학가 특성상 피크타임에는 웨이팅이 생길 수 있으니, 방문 전 영업시간과 대기 여부를 한 번 더 확인해 보세요.  신촌 식당들은 세월이 묻어난 메뉴 구성과 재방문 이유를 중심으로 이야"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3145,7 +3750,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "다이닝코드에서 같은 4.6점입니다. - **주막보리밥**: 신촌에 있는 밥집 겸 술집으로, 보리밥과 털레기 수제비가 인기 메뉴입니다. - **보통사람**: 돌솥 알밥과 계란말이밥 등 전통 메뉴가 알려져 있습니다.  **국수·국밥·찜** - **맨도롱 식당**: 고기국수와 사골고기국밥으로 알려져 있고, 제주 향토음식을 파는 곳입니다. - **별당김치찜**: 김치찜으로 유명합니다.  **추천 순서 제"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3187,7 +3799,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "영업이라 새벽 해장이나 야식으로 들르기 좋아요.  **기타** - **미분당 신촌본점**: 조용한 실내 분위기의 베트남 쌀국수집이에요. - **머노까머나 신촌점**: 향신료가 살아 있는 인도 커리를 파는 곳이에요. - **야바이**: 철판에서 직접 굽는 오코노미야키와 몬자야키를 즐길 수 있어요. - **오사이초밥 신촌점**: 가성비 좋은 초밥 오마카세로 소개되고 있어요.  어떤 음식이 당기는지, 몇 명이서"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3227,7 +3846,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 한식 맛집 추천해 줘",
+              "text": "털레기 수제비가 인기 메뉴입니다. - **보통사람**: 돌솥 알밥과 계란말이밥 등 전통 메뉴가 알려져 있습니다.  **국수·국밥·찜** - **맨도롱 식당**: 고기국수와 사골고기국밥으로 알려져 있고, 제주 향토음식을 파는 곳입니다. - **별당김치찜**: 김치찜으로 유명합니다.  **추천 순서 제안** - 데이트나 손님 접대: 필경재, 정식당 - 가성비 한끼: 김삼보, 주막보리밥, 맨도롱 식당 - 든"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3267,7 +3893,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "신촌 맛집 추천해 줘",
+              "text": "*: 향신료가 살아 있는 인도 커리를 파는 곳이에요. - **야바이**: 철판에서 직접 굽는 오코노미야키와 몬자야키를 즐길 수 있어요. - **오사이초밥 신촌점**: 가성비 좋은 초밥 오마카세로 소개되고 있어요.  어떤 음식이 당기는지, 몇 명이서 가는지, 예산이 어느 정도인지 알려주시면 그에 맞춰 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",

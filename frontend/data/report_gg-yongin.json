@@ -1,7 +1,7 @@
 {
   "region_slug": "gg-yongin",
   "region_name_ko": "용인시",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 126,
@@ -41,7 +41,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "다고 해요.  **💑 분위기 좋은 곳·데이트** - **단운정**: 한옥 마당에서 식사할 수 있는 곳이라 데이트나 사진 찍기에 좋아요. - **엘리펀트 빌리지**: 스테이크, 화덕피자, 파스타를 2만~3만 원대에 즐길 수 있어요. - **동백식탁**: 분위기 좋은 레스토랑을 찾을 때 언급되는 곳이에요.  **🍺 술자리** - **보리다찌**: 안주 오마카세와 전통주를 판매하는 동네 술집이에요.  원하시는"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "방문 전 확인이 필요합니다.  - 탑골순대국: 수지 지역의 구수한 순대국집으로, 1만 원대 가격대와 든든한 건더기가 강점으로 꼽힙니다.  - 엘리펀트 빌리지: 기흥구 언동로의 대형 이탈리안 레스토랑으로, 스테이크·화덕피자·파스타(2만~3만 원대) 위주라 가족 단위 식사에 무난합니다.  - 예하랑: 기흥구 용구대로의 홀 위주 중식당으로, 쟁반짜장과 차돌짬뽕(1만 원대)이 자주 언급됩니다.  ## 처인구·한"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "아요.는 평가가 있습니다. - **동백식탁**: 파스타와 샐러드가 대표 메뉴이고 1만~2만 원대 가격대입니다.  **분위기 좋은 곳** - **엘리펀트 빌리지 (창덕동)**: 넓고 웅장한 대형 레스토랑이며, 베이컨과 새우살을 토마토소스로 조리한 퓨전 양식 메뉴가 대표적입니다.  데이트라면 이당비스트로나 코스모스처럼 분위기 있는 곳을, 가족 모임이나 가성비를 생각하신다면 훗스테이크나 루나리치를 추천드립니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -90,7 +107,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": ".  - 예하랑: 기흥구 용구대로의 홀 위주 중식당으로, 쟁반짜장과 차돌짬뽕(1만 원대)이 자주 언급됩니다.  ## 처인구·한식 및 모임  - 유담들밥 용인본점: 모현읍의 한식당으로, 세트 B(3인 기준 59,000원) 기준 12찬·청국장·돌솥밥·직화제육·고등어구이 구성이 확인됩니다.  - 처인성토속음식: 묵은지갈비전골 등 토속 한식 위주로, 어르신 동반이나 가족 모임용으로 거론됩니다.  - 훗스테이크 용인"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "중에는 오래된 자료도 있으니 방문 전에 영업시간과 휴무일은 네이버 지도나 카카오맵에서 확인하시는 게 좋아요.  **한정식 (처인구)** - **유담들밥 용인본점**: 다이닝코드 기준 평점이 높은 한정식집입니다. 유담들밥 (한정식 ★4.8)으로 소개되어 있고, 위치는 모현읍이며 매일 10:00 ~ 21:00 (라스트오더 20:00)에 운영합니다. - **해누리 용인점**: 정식 구성이 푸짐하고 셀프바가 있어"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "을 정도로 인기가 많은 곳이지만, 겉바속촉한 생선구이와 정갈한 밑반찬, 셀프바를 이용할 수 있어 남녀노소 누구나 만족하는 한식당입니다. * **유담들밥 용인본점 (처인구 모현읍)**   * **특징:** 푸짐한 12~15첩 반상이 나오는 한상차림 전문점입니다.   * **추천 이유:** 깔끔한 솥밥과 함께 다양한 반찬을 맛볼 수 있으며, 매장 내부가 넓고 단체석이 잘 되어 있어 가족 모임이나 드라이브 겸 들"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -142,7 +176,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "운탕 메뉴가 다양하다고 알려져 있어요. - **김순남청국장, 금성식당**: 든든한 한식 집밥을 원할 때 추천돼요.  **🍜 면 요리** - **고기리막국수**: 들기름막국수와 물막국수가 대표 메뉴이고, 가격대는 1만 원대예요. - **감치래비빔국수**: 수지 동천동에 있는 가성비 좋은 국수 맛집이에요.  **🥡 중식** - **홍춘**: 수지 죽전동 중국집으로, 목화탕수육이 시그니처 메뉴예요. 냉짬뽕도"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 맛집 추천해 줘",
+              "text": "명하고 평이 좋은 대표 맛집들을 추천해 드립니다.  ---  ### 1. 수지구 (고기동·풍덕천동 등) — 유명 맛집 & 미식 성지 *   **고기리막국수 (고기동)**     *   **대표메뉴:** 들기름막국수, 물막국수, 수육     *   **특징:** 전국적으로 유명한 막국수 명소입니다. 고소한 들기름 향이 가득한 들기름막국수가 시그니처이며, 깔끔한 평양냉면 스타일의 육수도 일품입니다. 항상"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 맛집 추천해 줘",
+              "text": "용인은 동네 간 거리가 꽤 있어서, **구별로** 골라봤어요.  - **수지·고기동 — 고기리막국수**: 들기름막국수와 수육 조합으로 많이 찾는 곳이에요. 주말엔 대기가 생길 수 있어요. ([ggtour.or.kr](https://ggtour.or.kr/travel-info/restaurant/104142?utm_source=openai)) - *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -191,7 +242,8 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -240,7 +292,24 @@
             "openai/gpt-6-luna": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "지**: 평점 4.6으로 높은 편이고, 한 방문객은 분위기도 좋고 어른들 모시고 가기 좋아요라고 남겼습니다. 부모님 모임에 적합합니다. - **산사랑**: 신봉동 근처 정원이 예쁜 한정식집입니다. 방문 후기에 따르면 가족.연인 강추합니다라는 평가가 있습니다. - **미젠한정식**: 신봉동에 있으며 아버님환갑잔치로처음으로대가족이모이는자리라식사대접으로예약했습니다처럼 가족 모임 예약 후기가 있습니다."
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "싶을 때 추천합니다. 바로 옆에 '오월다방'이 있어 후식을 즐기기도 좋습니다.  ### 3. 정겨운 로컬 맛집 & 보리밥/토속 음식  * **산사랑 (수지구 고기동)**   * **특징:** 고기동 계곡 안쪽에 위치한 전설적인 산채보리밥 정식 맛집입니다.   * **추천 이유:** 수십 가지가 넘는 나물과 찌개, 장아찌 등 시골 할머니 댁에 온 듯한 건강하고 푸짐한 토속 한상을 맛볼 수 있어 오"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "용인은 넓어서 **지역·분위기별로** 골라봤어요.  - **산나물 한상·드라이브 겸:** **산사랑** — 수지구 고기동. 산채정식 한 상을 먹고 싶을 때 좋아요. 주차장이 있고, 점심엔 붐빌 수 있어요. ([tabling.co.kr](https://www.tabling.co.kr/place/677ccb9d66de5f06987d9008?utm_so"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -286,7 +355,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "대표 메뉴이고, 가격대는 1만 원대예요. - **감치래비빔국수**: 수지 동천동에 있는 가성비 좋은 국수 맛집이에요.  **🥡 중식** - **홍춘**: 수지 죽전동 중국집으로, 목화탕수육이 시그니처 메뉴예요. 냉짬뽕도 인기가 많다고 해요.  **💑 분위기 좋은 곳·데이트** - **단운정**: 한옥 마당에서 식사할 수 있는 곳이라 데이트나 사진 찍기에 좋아요. - **엘리펀트 빌리지**: 스테"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "니다.  **수지구 / 죽전 / 광교** - **차이니스 퀴진 유 용인본점**: 다이닝코드 죽전 중식 목록에서 ★4.5로 상위권입니다. - **홍춘**: 짬뽕 ★4로 평가받으며, 죽전로168번길 7에 있습니다. - **진라이**: 광교마을로 35에 있으며, 식신 기준 4.3점입니다. - **하이보**: 식신에서 4.7점이지만 평가 수가 많지 않으니 참고만 하세요.  **처인구 / 기타** - *"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "등     *   **팁:** 웨이팅이 매우 극심한 편이므로 방문 전 **캐치테이블 앱을 통한 원격 줄서기**를 적극 추천합니다. *   **홍춘 (죽전동 / 단국대 앞)**     *   **특징:** 단국대 인근에 위치한 깔끔하고 세련된 차이니즈 레스토랑입니다.      *   **대표 메뉴:** 목화탕수육(모양이 동글동글하고 귀여움), 홍춘짬뽕, 마라팔선  ---  ### 2. 기흥구 ("
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -329,7 +415,24 @@
             "serpapi/naver-ai-overview": 2,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "감자탕, 칼국수 등 토속적인 메뉴 제공 | | 생선구이 | 구어주는집 | 보리굴비 정식, 생대구탕 정식 등 생선구이 정식 제공 | | 중식 | 갑짬뽕 | 벌교꼬막짬뽕, 물총조개짬뽕 등 해산물이 푸짐한 짬뽕 | | 한우/철판요리 | 애나의정원 | 한우 안심 스테이크와 해산물 구이, 화려한 불쇼 퍼포먼스 제공 | | 오리고기 | 타짜오리 | 오리고기 구이와 함께 제공되는 고추장아찌 및 마늘소스가 특징"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "**: 다이닝코드 용인시 중식 목록에서 메이란 (중식 ★4.4)으로 높은 순위에 있습니다. 주소는 동백죽전대로527번길 98-4입니다. - **갑짬뽕**: 다이닝코드 기준 갑짬뽕 (갑오징어짬뽕 ★4.3)으로 짬뽕을 좋아한다면 확인해 볼 만합니다. - **교동짬뽕**: 동백죽전대로 301에 있으며, 짬뽕 전문점으로 많이 찾는 곳입니다.  **수지구 / 죽전 / 광교** - **차이니스 퀴진 유 용인"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "| 주요 특징 | |---|---|---| | 가성비/24시간 | 별궁 | 24시간 영업하며 쟁반짜장 등 가격대가 착함 | | 해물/짬뽕 | 갑짬뽕 | 갑오징어가 실하게 들어간 짬뽕과 짜장면이 유명함 | | 모임/고급 | 우루루 용인시청점 | 프라이빗 룸이 있으며 분위기가 고급스러운 중식당임 | | 특색 메뉴 | 댄싱홍콩 | 짜장면 외에 차오볶음면 등 독특한 면 요리를 판매함 |  ### 식당별"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -375,7 +478,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "유담들밥 (한정식 ★4.8)으로 소개되어 있고, 위치는 모현읍이며 매일 10:00 ~ 21:00 (라스트오더 20:00)에 운영합니다. - **해누리 용인점**: 정식 구성이 푸짐하고 셀프바가 있어 부담 없이 먹기 좋습니다. 메뉴로는 참누리정식, 직화 제육, 보리굴비 등이 있습니다 (참누리정식, 직화 제육, 양념게장, 보리굴비, 시래기 된장국 등). - **자연의밥 로송**: 처인구 이동읍에 있으며 한정"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "꼽히는 곳입니다. 돌솥밥·청국장 정식(1인 15,000원 선)과 보리굴비 추가 조합이 많이 언급되며, 반찬 결이 비교적 깔끔한 편입니다.  - 해누리 용인점: 모현읍 쪽에서 제철 반찬과 솥밥·구이·게장 조합으로 찾는 한정식집입니다. 해누리 한상(22,000원), 참누리 한상(25,000원), 온누리 한상(28,000원), 달누리 한상(37,000원) 등 구성이 나뉘고 홀·룸 예약 및 무료 야외 주차를 지"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "떡갈비 한상은 26,900원**, 가자미 한상은 18,900원입니다. 아이와 함께 간다면 7,900원인 어린이 정식도 있어요. [6]  ### 해누리 용인점 - [해누리 용인점](https://map.naver.com/p/entry/place/1061829891?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **해누리 한상은 22,000원**, 참누리 한상은 25,000원"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -421,7 +541,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "용인 안에서도 지역별로 나눠 추천드릴게요.  - **분위기 내고 싶을 때 — 바소** *(기흥구 지곡동)*     스위스식 **치즈퐁듀**가 특색 있고, 스테이크·파스타도 있어 데이트나 특별한 식사에 잘 어울려요. 월·화 휴무, 브레이크타임이 있으니 방문 전에 확인해 보세요. ([diningcode.com](https://www."
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "죽전로15번길 15-14 1층(보정동 카페거리 쪽)의 프랑스 코스요리 중심 다이닝으로, 기념일이나 조용한 데이트용으로 자주 언급됩니다.  - 바소: 기흥구 지삼로98번길 47에 위치한 레스토랑으로, 원목 감성과 화목난로 분위기 속에서 스위스 퐁듀·스테이크·파스타를 곁들이기 좋습니다.  - 포멜로: 보정동 카페거리 근처의 아담한 레스토랑으로, 파스타나 라자냐·잠봉뵈르 같은 메뉴를 찾는 분들에게"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": ",000원이고, 단품으로는 **파스타와 리소토**가 24,000원입니다. 코스 요리를 원한다면 평일 점심을 고려해 볼 만해요. [4]  ### 바소 - [바소](https://map.naver.com/p/entry/place/11659654?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **스위스 치즈퐁듀**와 안심 스테이크를 함께 즐길 수 있어요. 퐁듀는 32,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -464,7 +601,24 @@
             "google/gemini-3.5-flash-lite": 2,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 맛집 추천해 줘",
+              "text": "향이 가득한 들기름막국수가 시그니처이며, 깔끔한 평양냉면 스타일의 육수도 일품입니다. 항상 대기가 길지만 회전율이 빠른 편입니다. *   **산으로간고등어 (상현동)**     *   **대표메뉴:** 화덕 생선구이 (고등어, 삼치 등)     *   **특징:** 화덕에 구워 겉바속촉한 생선구이를 맛볼 수 있는 곳입니다. 정갈한 밑반찬과 갓 지은 밥이 무한리필 혹은 셀프바로 제공되어 가족 외식 장소로"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "한식 맛집입니다. 묵은지갈비전골이 대표 메뉴입니다. - **들꽃쌈밥**: 신봉동에 있으며 쌈밥 땡길때 꼭 가는곳이라는 후기가 있습니다. - **산으로간고등어**: 생선구이 전문점으로 다이닝코드에서 생선구이 ★4.5로 소개됩니다.  **냉면·국밥·기타** - **한성옥**: 죽전 지역에서 냉면·불고기 전문 한식 맛집으로 알려져 있습니다. - **탑골순대국**: 수지구에 있으며 평점 4.8로 높게 평가받고"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "표적인 한식 맛집들을 지역별/스타일별로 소개해 드립니다.  ---  ### 1. 푸짐한 한상차림 & 솥밥 (가족 외식 및 모임 추천)  * **산으로간고등어 (수지구 동천동)**   * **특징:** 화덕에 노릇노릇하게 구워내는 고등어구이, 임연수구이 등 생선구이 전문점입니다.    * **추천 이유:** 늘 웨이팅이 있을 정도로 인기가 많은 곳이지만, 겉바속촉한 생선구이와 정갈한 밑반찬, 셀프바를 이용"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -507,7 +661,24 @@
             "google/gemini-3.5-flash-lite": 2,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 맛집 추천해 줘",
+              "text": "를 맛볼 수 있는 곳입니다. 정갈한 밑반찬과 갓 지은 밥이 무한리필 혹은 셀프바로 제공되어 가족 외식 장소로 항상 인기가 높습니다. *   **미가훠궈양고기 (풍덕천동)**     *   **대표메뉴:** 훠궈, 양갈비, 다양한 정통 중식 요리     *   **특징:** 맛있는 녀석들 등 방송에도 자주 소개된 수지의 대표 훠궈 맛집입니다. 웨이팅이 상당하지만, 깊고 진한 홍탕·백탕 육수와 훌륭한 퀄리티"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "하세요.  **처인구 / 기타** - **팔선생**: 다이닝코드 용인시 중식 목록에서 팔선생 (중식 ★4.4)으로 꾸준히 언급됩니다. - **미가훠궈양고기**: 훠궈를 드시고 싶다면 미가훠궈양고기 (훠궈 ★4.7)로 평가가 높습니다. - **에버랜드 짬뽕킹**: 처인구 포곡읍 성산로에 있으며, 에버랜드 방문 동선에 넣기 좋습니다.  **방문 전 확인 팁** - 위 정보는 검색 시점의 자료라서 영업시간,"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "분위기와 메뉴 스타일에 따라 가볼 만한 용인 중식 맛집들을 정리해 드립니다.  ---  ### 1. 수지구 (수지구청·죽전 일대) *   **미가훠궈양고기 (풍덕천동 / 수지구청역)**     *   **특징:** 용인뿐만 아니라 경기 남부에서 모르는 사람이 없을 정도로 유명한 초대형 중식당입니다. 수요미식회 등 여러 매체에도 소개된 곳이에요.     *   **대표 메뉴:** 훠궈, 양꼬치, 가지튀김"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -550,7 +721,8 @@
             "serpapi/google-ai-overview": 2,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -596,7 +768,8 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -639,7 +812,24 @@
             "anthropic/claude-haiku-5.5": 2,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "는 곳이라 데이트나 사진 찍기에 좋아요. - **엘리펀트 빌리지**: 스테이크, 화덕피자, 파스타를 2만~3만 원대에 즐길 수 있어요. - **동백식탁**: 분위기 좋은 레스토랑을 찾을 때 언급되는 곳이에요.  **🍺 술자리** - **보리다찌**: 안주 오마카세와 전통주를 판매하는 동네 술집이에요.  원하시는 조건(지역, 예산, 인원, 음식 종류)을 알려주시면 더 좁혀서 추천해 드릴게요."
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "중무휴 운영도 장점입니다. - **루나리치 명지대점**: 양도 푸짐해서 저렴하고 맛있게 이탈리안 음식 먹기 좋아요.는 평가가 있습니다. - **동백식탁**: 파스타와 샐러드가 대표 메뉴이고 1만~2만 원대 가격대입니다.  **분위기 좋은 곳** - **엘리펀트 빌리지 (창덕동)**: 넓고 웅장한 대형 레스토랑이며, 베이컨과 새우살을 토마토소스로 조리한 퓨전 양식 메뉴가 대표적입니다.  데이트라면 이"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "*수비드 부챗살 스테이크**는 38,000원, **라자냐**는 18,000원입니다. 스테이크와 라자냐를 함께 주문하기 좋아요. [9]  ### 동백식탁 - [동백식탁](https://map.naver.com/p/entry/place/1387344218?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **통삼겹 스테이크**는 19,900원이고, **시금치 크림 뇨끼**는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -682,7 +872,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "다면 아래 식당들이 검색 결과에서 자주 언급됐습니다. 영업시간과 가격은 바뀔 수 있으니 방문 전에 확인하세요.  **파스타·이탈리안** - **이태리부엌 (역북동)**: 재방문율이 높은 파스타 맛집으로 알려져 있고, 인기 매장이라 예약 없이 방문하면 자리가 없을 가능성이 높으므로 네이버 플레이스에서 예약 가능 여부를 먼저 보는 것이 좋습니다. - **뚝배기에담은이탈리아**: 파스타와 화덕피자, 깔조네"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "예시 | |---|---|---| | 용인 미식회관 | 아담하고 깔끔한 분위기, 평일 오전 할인 이벤트 | 부채갈비 크림파스타, 라자냐 | | 이태리부엌 | 이탈리안 감성, 파스타/피자/와인 등 다양한 메뉴 | 명란크림파스타, 베이컨 로제 리조또 | | 코지하우스 용인처인점 | 가성비가 좋고 분위기가 괜찮으며, 스테이크 할인 행사 | 새우토마토파스타, 관자먹물리조또 | | 뽁식당 용인에버랜드점 | 예"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -725,7 +927,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "있고, 인기 매장이라 예약 없이 방문하면 자리가 없을 가능성이 높으므로 네이버 플레이스에서 예약 가능 여부를 먼저 보는 것이 좋습니다. - **뚝배기에담은이탈리아**: 파스타와 화덕피자, 깔조네를 함께 즐길 수 있고 무료주차가 가능하고 가족 단위 방문객이 많습니다. - **파스타5.17**: 오픈 주방과 편안한 좌석이 장점인 이탈리안 식당으로 소개됩니다. 데이트·가족 모두 무난한 이탈리안으로 꼽혔습니다.  *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -765,7 +974,14 @@
           "models_count": {
             "openai/gpt-6-luna": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "2e88064b-0447-4d28-8d3f-1f2d7fffbf9c&utm_source=openai)) - **기흥에서 격식 있는 식사:** **가오리와 방패연** — 기흥구 하갈동. 정식 메뉴가 다양하고 룸·주차장이 있어 모임에 잘 맞아요. 예약할 땐 룸 가능 여부를 물어보세요. ([gaoriand.com](https://gaoriand.com/26?utm_source=openai)) - **처인구에서 편"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -808,7 +1024,19 @@
             "serpapi/google-ai-overview": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "트 빌리지: 기흥구 언동로의 대형 이탈리안 레스토랑으로, 스테이크·화덕피자·파스타(2만~3만 원대) 위주라 가족 단위 식사에 무난합니다.  - 예하랑: 기흥구 용구대로의 홀 위주 중식당으로, 쟁반짜장과 차돌짬뽕(1만 원대)이 자주 언급됩니다.  ## 처인구·한식 및 모임  - 유담들밥 용인본점: 모현읍의 한식당으로, 세트 B(3인 기준 59,000원) 기준 12찬·청국장·돌솥밥·직화제육·고등어구이"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": ". 평점은 다이닝코드, 식신 등 서로 다른 플랫폼의 수치라 단순 비교는 어렵고, 검색 시점에 따라 달라질 수 있습니다.  **기흥구** - **예하랑**: 배달 없이 홀에서만 운영하는 곳으로, 직접 찾아가야만 먹을 수 있는 정통 중식 맛집이라고 소개되어 있습니다. 해물이 가득 들어간 쟁반짜장이 인기 메뉴이고, 차돌짬뽕도 추천 메뉴입니다. 주소는 용구대로 2384-6입니다. - **메이란**: 다이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -851,7 +1079,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "함한 품격 있는 정식 메뉴가 잘 갖춰져 있습니다. 룸 형태의 공간도 있어 상견례, 환갑, 부모님 생신 등 특별한 날 방문하기 좋습니다. * **오월식당 (수지구 동천동)**   * **특징:** 고즈넉한 한옥 분위기에서 정갈한 한식 코스를 즐길 수 있는 곳입니다.   * **추천 이유:** 분위기가 매우 아늑하고 예뻐서 데이트 코스나 조용히 대접받는 느낌으로 식사하고 싶을 때 추천합니다. 바로 옆에"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "ing.co.kr/place/677ccb9d66de5f06987d9008?utm_source=openai)) - **부모님·가족 모임:** **오월식당** — 수지구 동천동. 한옥 분위기에서 단호박갈비찜, 보리굴비, 간장게장 같은 반상을 즐길 수 있고 주차도 가능해요. 평일엔 준비시간(15~17시)이 있어요. ([korean.visitkorea.or.kr](https://korean.visitkor"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -894,7 +1134,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "pai)  수지점은 **매주 일요일이 정기휴무**입니다. 평일에 방문한다면 오후 3시부터 5시까지는 쉬는 시간이니 참고하세요. [5]  ### 정담원 - [정담원](https://map.naver.com/p/entry/place/3564054345?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **떡갈비 한상은 26,900원**, 가자미 한상은 18,900원입니다."
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "선택지가 있습니다.  ### 용인 지역 한식 맛집 추천[1] [2]  | 식당명 | 주요 특징 | 추천 대상 | |---|---|---| | 정담원 | 15가지 프리미엄 한식 정찬 무제한, 짚불 떡갈비 | 가족 외식, 부모님 모시고 갈 때 | | 오늘은 보리밥 | 보리밥 정식, 고등어구이, 제육볶음 등 푸짐한 한 상 | 든든한 한 끼 식사, 건강식 선호 시 | | 문어로 | 문어버섯전골, 문어파"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -939,7 +1191,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "라고 소개되어 있습니다. 해물이 가득 들어간 쟁반짜장이 인기 메뉴이고, 차돌짬뽕도 추천 메뉴입니다. 주소는 용구대로 2384-6입니다. - **메이란**: 다이닝코드 용인시 중식 목록에서 메이란 (중식 ★4.4)으로 높은 순위에 있습니다. 주소는 동백죽전대로527번길 98-4입니다. - **갑짬뽕**: 다이닝코드 기준 갑짬뽕 (갑오징어짬뽕 ★4.3)으로 짬뽕을 좋아한다면 확인해 볼 만합니다. -"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "만 원대 | 기본 짜장·짬뽕 평점 높음  라플람 | 처인구 역북동 | 4.4 (25) | 1~2만 원대 | 쾌적한 홀, 런치·요일 세트 구성  메이란 | 기흥구 동백동 | 4.1 (727) | 1~4만 원대 | 코스·요리 중심 가족 외식, 예약 추천  ## 추천 포인트별 리스트  ## 처인구 (식사·가성비·세트 중심)  - 오백년짬뽕: 칼칼한 해물 짬뽕과 미니탕수육 조합으로 찾기 좋고, 옆쪽 주차"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -982,7 +1246,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "용인 중식당으로는 수지구 죽전동의 **홍춘**, 기흥구 보라동의 **짬뽕깡패꼬짬 본점**, 수지구 성복동의 **차이니즈퀴진유 용인본점**을 추천해요. 홍춘은 목화탕수육과 짬뽕, 짬뽕깡패꼬짬은 꼬막짬뽕, 차이니즈퀴진유는 숙주간장탕수육과 소고기짬뽕을 즐길 수 있습니다. [1, 2, 3]  ### 차이들 롯데몰수지점 - [차이들 롯데몰수지점](https://map.naver.com/p/"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1025,7 +1296,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "*: 다이닝코드 죽전 중식 목록에서 ★4.5로 상위권입니다. - **홍춘**: 짬뽕 ★4로 평가받으며, 죽전로168번길 7에 있습니다. - **진라이**: 광교마을로 35에 있으며, 식신 기준 4.3점입니다. - **하이보**: 식신에서 4.7점이지만 평가 수가 많지 않으니 참고만 하세요.  **처인구 / 기타** - **팔선생**: 다이닝코드 용인시 중식 목록에서 팔선생 (중식 ★4.4)으로 꾸"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "용인시가 넓어서 **지역별로 고르기 쉽게** 추천할게요.  - **수지·상현｜진라이** — 가족 외식이나 모임에 잘 맞는 중식당. 룸이 있고 탕수육·짬뽕 같은 기본 메뉴부터 코스까지 있어요. *탕수육과 계절 굴짬뽕*을 찾는다면 후보로 좋아요. ([diningcode.com](https://www.diningcode.com/profi"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1068,7 +1351,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "근처나 처인구 쪽에서 진하고 불맛 나는 짬뽕을 찾을 때 많이 방문합니다.     *   **대표 메뉴:** 갑오징어 짬뽕, 탕수육 *   **정감 (고림동)**     *   **특징:** 동네 주민들이 자주 찾는 탄탄한 기본기의 중식당입니다.      *   **대표 메뉴:** 너무 달지 않고 깔끔한 짜장면, 간짜장, 탕수육  ---  💡 **선택 가이드:** *   **훠궈, 양꼬치와 다채"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "구역 | 평점 | 가격대 | 강점  오백년짬뽕 | 처인구 고림동 | 4.5 (82) | 1~2만 원대 | 짬뽕·미니탕수육 세트, 넉넉한 주차  정감 | 처인구 고림동 | 4.4 (92) | 1~2만 원대 | 짜장·짬뽕·탕수육 고른 완성도, 예약 가능  화미가 | 처인구 역북동 | 4.6 (36) | 1~2만 원대 | 기본 짜장·짬뽕 평점 높음  라플람 | 처인구 역북동 | 4.4 (25) | 1"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1113,7 +1408,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "27번길 98-4입니다. - **갑짬뽕**: 다이닝코드 기준 갑짬뽕 (갑오징어짬뽕 ★4.3)으로 짬뽕을 좋아한다면 확인해 볼 만합니다. - **교동짬뽕**: 동백죽전대로 301에 있으며, 짬뽕 전문점으로 많이 찾는 곳입니다.  **수지구 / 죽전 / 광교** - **차이니스 퀴진 유 용인본점**: 다이닝코드 죽전 중식 목록에서 ★4.5로 상위권입니다. - **홍춘**: 짬뽕 ★4로 평가받으며, 죽전"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1156,7 +1458,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "0원입니다. 꽃게장을 곁들이고 싶다면 서해꽃게장 양념 메뉴를 2마리 12,000원, 4마리 22,000원에 주문할 수 있어요. [7]  ### 밥상천하 용인직영점 - [밥상천하 용인직영점](https://map.naver.com/p/entry/place/2081299949?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **15첩들밥정식은 2인 39,000원**부터 시작합니다."
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "끼 식사, 건강식 선호 시 | | 문어로 | 문어버섯전골, 문어파전, 문어덮밥 등 문어 코스 | 문어 요리 선호자, 코스 식사 희망 시 | | 밥상천하 용인직영점 | 15첩 반찬 포함 한정식, 보리굴비 들밥세트 | 정갈한 한정식, 귀한 손님 대접 시 |  ### 기타 추천 맛집 정보  *   오늘손두부: 두부 요리 전문점으로, 콩국수와 순두부가 특징이며 비지 포장이 가능합니다.[1] *   정희 용인보정점:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1196,7 +1510,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 맛집 추천해 줘",
+              "text": "찾는다면 강경돼지불고기(19,000원)나 옛날소불고기(22,000원)를 골라보세요. 평일 점심에는 제육쌈밥 정식도 있습니다. [2]  ### 문스 - [문스](https://map.naver.com/p/entry/place/1547130917?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  보정동에서 **파스타나 리조또**가 당긴다면 문스가 잘 맞아요. 새우 어란"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "%3Dpai)  **가자미 스테이크**와 **고구마 크림 뇨끼**가 있어요. 생선 요리와 뇨끼를 함께 고를 수 있는 곳입니다. [7]  ### 문스 - [문스](https://map.naver.com/p/entry/place/1547130917?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **2 ~ 3인 저녁 세트**가 49,000원이고, 단품으로는 **포르치니"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1239,7 +1565,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "기흥구 지삼로98번길 47에 위치한 레스토랑으로, 원목 감성과 화목난로 분위기 속에서 스위스 퐁듀·스테이크·파스타를 곁들이기 좋습니다.  - 포멜로: 보정동 카페거리 근처의 아담한 레스토랑으로, 파스타나 라자냐·잠봉뵈르 같은 메뉴를 찾는 분들에게 거론됩니다.  후기에서는 메뉴 구성과 공간 무드(산장 느낌, 코스 플레이팅 등)를 기준으로 취향이 갈리는 편이에요.  “바소는 산 아래 위치해 있고 원"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "터가 있어 여러 명이 나눠 먹기 좋아요. 러스틱 바비큐 플래터는 45,000원, 러스틱 스테이크 플래터는 59,000원입니다. [6]  ### 포멜로 - [포멜로](https://map.naver.com/p/entry/place/1852290395?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **가자미 스테이크**와 **고구마 크림 뇨끼**가 있어요. 생선 요리와"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1282,7 +1620,19 @@
             "serpapi/google-ai-overview": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "니다.  - 콩게미: 기흥호수 인근의 콩국수·왕만두 전문점으로, 계절·영업일 변동이나 대기가 있을 수 있으니 방문 전 확인이 필요합니다.  - 탑골순대국: 수지 지역의 구수한 순대국집으로, 1만 원대 가격대와 든든한 건더기가 강점으로 꼽힙니다.  - 엘리펀트 빌리지: 기흥구 언동로의 대형 이탈리안 레스토랑으로, 스테이크·화덕피자·파스타(2만~3만 원대) 위주라 가족 단위 식사에 무난합니다.  - 예하"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "이 ★4.5로 소개됩니다.  **냉면·국밥·기타** - **한성옥**: 죽전 지역에서 냉면·불고기 전문 한식 맛집으로 알려져 있습니다. - **탑골순대국**: 수지구에 있으며 평점 4.8로 높게 평가받고 있습니다 (탑골순대국 , 경기도 용인시 수지구 수지로342번길 42 best 탑골순대국 4.8).  **가성비·아침식사** - **뷔펙토리 한식뷔페**: 포곡읍에 있으며 06시 오픈·저렴한 이용료라서"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1325,7 +1675,19 @@
             "serpapi/google-ai-overview": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "밥 용인본점: 모현읍의 한식당으로, 세트 B(3인 기준 59,000원) 기준 12찬·청국장·돌솥밥·직화제육·고등어구이 구성이 확인됩니다.  - 처인성토속음식: 묵은지갈비전골 등 토속 한식 위주로, 어르신 동반이나 가족 모임용으로 거론됩니다.  - 훗스테이크 용인처인점: 성산로 일대의 스테이크 식당으로, 셀프바 구성과 2만~3만 원대 가격대가 특징입니다.  ## 한눈에 비교  구분 | 대표 메뉴 | 확인된"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "아버님환갑잔치로처음으로대가족이모이는자리라식사대접으로예약했습니다처럼 가족 모임 예약 후기가 있습니다.  **토속 한식 / 전통 메뉴** - **처인성토속음식**: 10년 이상 묵힌 묵은지를 사용하는 것으로 유명한 용인 처인구 대표 토속 한식 맛집입니다. 묵은지갈비전골이 대표 메뉴입니다. - **들꽃쌈밥**: 신봉동에 있으며 쌈밥 땡길때 꼭 가는곳이라는 후기가 있습니다. - **산으로간고등어**: 생선구이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1368,7 +1730,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "식신 기준 4.3점입니다. - **하이보**: 식신에서 4.7점이지만 평가 수가 많지 않으니 참고만 하세요.  **처인구 / 기타** - **팔선생**: 다이닝코드 용인시 중식 목록에서 팔선생 (중식 ★4.4)으로 꾸준히 언급됩니다. - **미가훠궈양고기**: 훠궈를 드시고 싶다면 미가훠궈양고기 (훠궈 ★4.7)로 평가가 높습니다. - **에버랜드 짬뽕킹**: 처인구 포곡읍 성산로에 있으며, 에"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "니다.[5] [6] *   우루루 용인시청점은 지하 주차장이 마련되어 있고, 프라이빗 룸이 있어 상견례나 모임 장소로 적합합니다.[4] *   팔선생은 콜키지 무료이며, 유린기나 고추잡채 등 요리와 볶음밥, 짜장면까지 가성비 있게 즐길 수 있습니다.[10]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1408,7 +1782,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "정리했어요. 출처는 블로그·여행 플랫폼 소개글이라 영업 여부와 메뉴는 방문 전에 한 번 확인하시는 게 좋아요.  **🥩 고기·한우** - **철마숙성한우 용인본점**: 레이크사이드CC 삼거리 근처에 있고, 세련되고 고급스러운 공간에서 퀄리티 높은 한우를 먹을 수 있는 곳이에요. 기념일 식사에 어울려요. - **본수원갈비**: 고기 퀄리티를 중시하는 기념일 모임이나 단체 모임에 자주 언급돼요. - **우상화로구"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1448,7 +1829,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 맛집 추천해 줘",
+              "text": "용인에서는 회와 이자카야 메뉴를 즐길 수 있는 **리버브**, 돼지불고기와 소불고기를 선보이는 **강경불고기 에버랜드점**, 돼지고기 구이를 먹을 수 있는 **뭉텅 용인동백점**을 추천해요. [1, 2, 3]  ### 리버브 - [리버브](https://map.naver.com/p/entry/place/1"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1488,7 +1876,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "기흥구 동백·상하동의 가족 외식·코스 중식당 이 특히 반응이 좋습니다.  ## 한눈에 비교하기  매장명 | 구역 | 평점 | 가격대 | 강점  오백년짬뽕 | 처인구 고림동 | 4.5 (82) | 1~2만 원대 | 짬뽕·미니탕수육 세트, 넉넉한 주차  정감 | 처인구 고림동 | 4.4 (92) | 1~2만 원대 | 짜장·짬뽕·탕수육 고른 완성도, 예약 가능  화미가 | 처인구 역북동 | 4.6 (36)"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1528,7 +1923,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "습니다.  ### 용인 중식 맛집 추천[1] [2]  | 구분 | 추천 식당 | 주요 특징 | |---|---|---| | 가성비/24시간 | 별궁 | 24시간 영업하며 쟁반짜장 등 가격대가 착함 | | 해물/짬뽕 | 갑짬뽕 | 갑오징어가 실하게 들어간 짬뽕과 짜장면이 유명함 | | 모임/고급 | 우루루 용인시청점 | 프라이빗 룸이 있으며 분위기가 고급스러운 중식당임 | | 특색 메뉴 | 댄싱홍"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1568,7 +1970,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "성격에 따라 방문하기 좋은 용인 양식 맛집들을 추천해 드립니다.  ---  ### 1. 기흥구: 피자·파스타 전문 & 대형 레스토랑  * **빠델라 디 파파 (기흥구 청덕동)**   * **특징:** TV 프로그램(생활의 달인 등)의 화덕피자 달인으로 유명한 나폴리 피자·파스타 전문점입니다.    * **추천 메뉴:** 마르게리타, 프로슈토 루꼴라 피자 등 쫄깃하고 담백한 정통 화덕피자와 진한 풍미의 파"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1608,7 +2017,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "용인에서 양식을 즐기려면 처인구의 **비바**, 양지읍의 **뚝배기에 담은 이탈리아**, 수지구 고기동의 **피그미엘**을 추천해요. 비바는 스테이크와 피자를, 뚝배기에 담은 이탈리아는 파스타와 화덕피자를, 피그미엘은 다양한 양식 메뉴를 선보입니다. [1, 2, 3]  ### 비바 - [비바"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1648,7 +2064,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "레이크사이드CC 삼거리 근처에 있고, 세련되고 고급스러운 공간에서 퀄리티 높은 한우를 먹을 수 있는 곳이에요. 기념일 식사에 어울려요. - **본수원갈비**: 고기 퀄리티를 중시하는 기념일 모임이나 단체 모임에 자주 언급돼요. - **우상화로구이 죽전보정점**: 특별한 날 고급스러운 소고기 화로구이를 원할 때 좋은 선택이에요.  **🍲 국밥·한식** - **경자국밥**: 돼지국밥과 순대국밥 전문점이고"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1688,7 +2111,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 맛집 추천해 줘",
+              "text": "https://ggtour.or.kr/travel-info/restaurant/104142?utm_source=openai)) - **기흥 — 로움 한정식**: 코스 한정식이라 가족 외식이나 모임에 잘 맞아요. 주소는 기흥구 청명산로 115이고, 브레이크타임이 안내돼 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=ovX01O03k9"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1730,7 +2160,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "리막국수: 들기름 막국수와 물·비빔막국수(11,000원대)로 알려진 대표 면집으로, 방송 노출 이력과 함께 주말 웨이팅이 잦은 편입니다.  - 콩게미: 기흥호수 인근의 콩국수·왕만두 전문점으로, 계절·영업일 변동이나 대기가 있을 수 있으니 방문 전 확인이 필요합니다.  - 탑골순대국: 수지 지역의 구수한 순대국집으로, 1만 원대 가격대와 든든한 건더기가 강점으로 꼽힙니다.  - 엘리펀트 빌리지:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1770,7 +2207,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 맛집 추천해 줘",
+              "text": "용인에서는 회와 이자카야 메뉴를 즐길 수 있는 **리버브**, 돼지불고기와 소불고기를 선보이는 **강경불고기 에버랜드점**, 돼지고기 구이를 먹을 수 있는 **뭉텅 용인동백점**을 추천해요. [1, 2, 3]  ### 리버브 - [리버브](https://map.naver.com/p/entry/place/1958560587?entry=pai&placePath=%2Fho"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1810,7 +2254,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "추천 맛집 종류 및 특징 | 맛집 종류 | 추천 식당 | 주요 메뉴 및 특징 | |---|---|---| | 한식/토속 음식 | 고기리막국수, 단대해장국 등 | 닭갈비, 닭한마리, 감자탕, 칼국수 등 토속적인 메뉴 제공 | | 생선구이 | 구어주는집 | 보리굴비 정식, 생대구탕 정식 등 생선구이 정식 제공 | | 중식 | 갑짬뽕 | 벌교꼬막짬뽕, 물총조개짬뽕 등 해산물이 푸짐한 짬뽕 | | 한우/철판"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1850,7 +2301,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "용인 한식 맛집으로는 **유담들밥 용인본점**, **오월의 곤드레 용인죽전점**, **할머니의 부뚜막 용인흥덕점**을 추천해요. 유담들밥은 수라상, 오월의 곤드레는 오월밥상, 할머니의 부뚜막은 부뚜막 정식을 대표 메뉴로 내세웁니다. [1, 2, 3]  ### 유담들밥 용인본점 - [유담들밥 용인본점](https://map.n"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1890,7 +2348,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1930,7 +2389,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "훠궈, 양꼬치, 가지튀김(가지멘보샤/가지요리), 꿔바로우, 마라요리 등     *   **팁:** 웨이팅이 매우 극심한 편이므로 방문 전 **캐치테이블 앱을 통한 원격 줄서기**를 적극 추천합니다. *   **홍춘 (죽전동 / 단국대 앞)**     *   **특징:** 단국대 인근에 위치한 깔끔하고 세련된 차이니즈 레스토랑입니다.      *   **대표 메뉴:** 목화탕수육(모양이 동글동글하고"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1970,7 +2436,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "/www.diningcode.com/profile.php?rid=0JPBzNYqWTzU&utm_source=openai)) - **수지·풍덕천｜함지박** — 오래된 중식당 분위기에서 코스요리로 식사하고 싶을 때 추천해요. 수지외식타운에 있고, 단체 룸과 점심 코스가 소개돼 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=lqEM"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2010,7 +2483,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "용인 중식당으로는 수지구 죽전동의 **홍춘**, 기흥구 보라동의 **짬뽕깡패꼬짬 본점**, 수지구 성복동의 **차이니즈퀴진유 용인본점**을 추천해요. 홍춘은 목화탕수육과 짬뽕, 짬뽕깡패꼬짬은 꼬막짬뽕, 차이니즈퀴진유는 숙주간장탕수육과 소고기짬뽕을 즐길 수 있습니다. [1, 2, 3]  ### 차이들 롯데몰수지점 - [차이들 롯데몰수지"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2050,7 +2530,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "수 있는 곳이에요. 기념일 식사에 어울려요. - **본수원갈비**: 고기 퀄리티를 중시하는 기념일 모임이나 단체 모임에 자주 언급돼요. - **우상화로구이 죽전보정점**: 특별한 날 고급스러운 소고기 화로구이를 원할 때 좋은 선택이에요.  **🍲 국밥·한식** - **경자국밥**: 돼지국밥과 순대국밥 전문점이고, 푸짐하게 제공하는 곳으로 소개돼요. - **제일식당(백암)**: 백암순대와 순대국으로 유명한 로컬 맛"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2090,7 +2577,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 맛집 추천해 줘",
+              "text": "이자카야 메뉴를 즐길 수 있는 **리버브**, 돼지불고기와 소불고기를 선보이는 **강경불고기 에버랜드점**, 돼지고기 구이를 먹을 수 있는 **뭉텅 용인동백점**을 추천해요. [1, 2, 3]  ### 리버브 - [리버브](https://map.naver.com/p/entry/place/1958560587?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  보정동에서 **회와 술"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2130,7 +2624,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "---| | 한식/토속 음식 | 고기리막국수, 단대해장국 등 | 닭갈비, 닭한마리, 감자탕, 칼국수 등 토속적인 메뉴 제공 | | 생선구이 | 구어주는집 | 보리굴비 정식, 생대구탕 정식 등 생선구이 정식 제공 | | 중식 | 갑짬뽕 | 벌교꼬막짬뽕, 물총조개짬뽕 등 해산물이 푸짐한 짬뽕 | | 한우/철판요리 | 애나의정원 | 한우 안심 스테이크와 해산물 구이, 화려한 불쇼 퍼포먼스 제공 | | 오리"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2171,7 +2672,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "습니다. 메뉴로는 참누리정식, 직화 제육, 보리굴비 등이 있습니다 (참누리정식, 직화 제육, 양념게장, 보리굴비, 시래기 된장국 등). - **자연의밥 로송**: 처인구 이동읍에 있으며 한정식 전문점으로 꼽힙니다 (자연의밥 로송 , 경기도 용인시 처인구 이동읍 한덕로 19).  **한정식 (수지구)** - **연지**: 평점 4.6으로 높은 편이고, 한 방문객은 분위기도 좋고 어른들 모시고 가기 좋아요라"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2211,7 +2719,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "단체석이 잘 되어 있어 가족 모임이나 드라이브 겸 들르기 좋습니다.  ### 2. 고급스러운 한정식 & 부모님 모시고 가기 좋은 곳  * **산뜨락 (수지구 신봉동 외식타운)**   * **특징:** 신봉동 외식타운 안쪽에 위치한 전통 있는 고급 한정식 전문점입니다.   * **추천 이유:** 보리굴비, 코다리구이, 간장게장 등을 포함한 품격 있는 정식 메뉴가 잘 갖춰져 있습니다. 룸 형태의 공"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2251,7 +2766,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": ",000원), 온누리 한상(28,000원), 달누리 한상(37,000원) 등 구성이 나뉘고 홀·룸 예약 및 무료 야외 주차를 지원합니다.  - 자연의밥 로송 본점: 이동읍 한덕로 쪽에 자리한 솥밥·청국장 중심의 한정식집으로, 제철 반찬과 셀프바 리필, 보리굴비·꼬막무침 정식 등이 소개됩니다.  ## 수지구 (드라이브 겸 방문·산나물·게장/굴비)  - 산뜨락 수지본점: 신봉동에서 보리굴비, 간장게장, 돌솥밥 정"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2291,7 +2813,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "용인 한식 맛집으로는 **유담들밥 용인본점**, **오월의 곤드레 용인죽전점**, **할머니의 부뚜막 용인흥덕점**을 추천해요. 유담들밥은 수라상, 오월의 곤드레는 오월밥상, 할머니의 부뚜막은 부뚜막 정식을 대표 메뉴로 내세웁니다. [1, 2, 3]  ### 유담들밥 용인본점 - [유담들밥 용인본점](https://map.naver.com/p/entry/pla"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2332,7 +2861,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "모시고 갈 때 | | 오늘은 보리밥 | 보리밥 정식, 고등어구이, 제육볶음 등 푸짐한 한 상 | 든든한 한 끼 식사, 건강식 선호 시 | | 문어로 | 문어버섯전골, 문어파전, 문어덮밥 등 문어 코스 | 문어 요리 선호자, 코스 식사 희망 시 | | 밥상천하 용인직영점 | 15첩 반찬 포함 한정식, 보리굴비 들밥세트 | 정갈한 한정식, 귀한 손님 대접 시 |  ### 기타 추천 맛집 정보  *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2372,7 +2908,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "/www.diningcode.com/profile.php?rid=lqEMBxFfg4VL&utm_source=openai)) - **기흥·하갈동｜도원** — 민속촌 근처에서 짜장·짬뽕이나 탕수육을 먹기 좋은 곳. 리뷰에 *간짜장, 해물짬뽕, 사천탕수육* 등이 언급돼요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=REEgj59aFS3"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2414,7 +2957,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "·미니탕수육 세트, 넉넉한 주차  정감 | 처인구 고림동 | 4.4 (92) | 1~2만 원대 | 짜장·짬뽕·탕수육 고른 완성도, 예약 가능  화미가 | 처인구 역북동 | 4.6 (36) | 1~2만 원대 | 기본 짜장·짬뽕 평점 높음  라플람 | 처인구 역북동 | 4.4 (25) | 1~2만 원대 | 쾌적한 홀, 런치·요일 세트 구성  메이란 | 기흥구 동백동 | 4.1 (727) | 1~4만"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2454,7 +3004,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "시간 영업하며 쟁반짜장 등 가격대가 착함 | | 해물/짬뽕 | 갑짬뽕 | 갑오징어가 실하게 들어간 짬뽕과 짜장면이 유명함 | | 모임/고급 | 우루루 용인시청점 | 프라이빗 룸이 있으며 분위기가 고급스러운 중식당임 | | 특색 메뉴 | 댄싱홍콩 | 짜장면 외에 차오볶음면 등 독특한 면 요리를 판매함 |  ### 식당별 주요 메뉴 및 특징  *   별궁은 짜장면 7,000원, 쟁반짜장(2인) 18,000원 등"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2494,7 +3051,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "다. - **뚝배기에담은이탈리아**: 파스타와 화덕피자, 깔조네를 함께 즐길 수 있고 무료주차가 가능하고 가족 단위 방문객이 많습니다. - **파스타5.17**: 오픈 주방과 편안한 좌석이 장점인 이탈리안 식당으로 소개됩니다. 데이트·가족 모두 무난한 이탈리안으로 꼽혔습니다.  **스테이크** - **이당비스트로 용인점**: 한옥을 개조한 공간에서 파스타와 스테이크를 먹을 수 있어 부모님 모시고 가기 좋"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2534,7 +3098,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "([oqoq.ai](https://oqoq.ai/s/171rn5/about?utm_source=openai)) - **구성역 근처 브런치 — 나폴리상회** *(기흥구 마북동)*     아늑한 분위기의 작은 가게예요. **골뱅이 오일 파스타**나 트러플 오일 리조또가 궁금할 때 추천해요. 전용 주차장이 없고 목요일은 쉰다고 안내돼 있어요. ([diningcode.com](https://www.dini"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2574,7 +3145,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "용인에서 양식을 즐기려면 처인구의 **비바**, 양지읍의 **뚝배기에 담은 이탈리아**, 수지구 고기동의 **피그미엘**을 추천해요. 비바는 스테이크와 피자를, 뚝배기에 담은 이탈리아는 파스타와 화덕피자를, 피그미엘은 다양한 양식 메뉴를 선보입니다. [1, 2, 3]  ### 비바 - [비바](https://map.naver.com/p/entry/place/2087"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2616,7 +3194,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "갈비 크림파스타, 라자냐 | | 이태리부엌 | 이탈리안 감성, 파스타/피자/와인 등 다양한 메뉴 | 명란크림파스타, 베이컨 로제 리조또 | | 코지하우스 용인처인점 | 가성비가 좋고 분위기가 괜찮으며, 스테이크 할인 행사 | 새우토마토파스타, 관자먹물리조또 | | 뽁식당 용인에버랜드점 | 예쁜 인테리어와 다양한 양식 메뉴를 가성비 있게 즐길 수 있음 | 수란 크림파스타, 트러플 비스마르크 피자 |  ### 기타"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2658,7 +3243,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "언급돼요. - **우상화로구이 죽전보정점**: 특별한 날 고급스러운 소고기 화로구이를 원할 때 좋은 선택이에요.  **🍲 국밥·한식** - **경자국밥**: 돼지국밥과 순대국밥 전문점이고, 푸짐하게 제공하는 곳으로 소개돼요. - **제일식당(백암)**: 백암순대와 순대국으로 유명한 로컬 맛집이에요. - **송전매운탕**: 쌀쌀한 날 얼큰한 국물이 생각날 때 찾기 좋고, 매운탕 메뉴가 다양하다고 알려"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2698,7 +3290,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 맛집 추천해 줘",
+              "text": "퀄리티의 양고기·중식 요리를 맛볼 수 있습니다.  ---  ### 2. 기흥구 (보정동·신갈동·하갈동 등) — 보양식 & 로컬 맛집 *   **만수정 (신갈동)**     *   **대표메뉴:** 장어구이     *   **특징:** 기흥에서 보양식으로 손꼽히는 유명한 장어 전문점입니다. 도톰하고 신선한 장어를 숯불에 노릇하게 구워내며, 함께 나오는 부추무침과 생강 채의 조화가 좋습니다. *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2740,7 +3339,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 맛집 추천해 줘",
+              "text": "iningcode.com/profile.php?rid=tFwmh4PRy1jq&utm_source=openai)) - **처인·에버랜드 근처 — 콩마당손두부**: 순두부·콩비지·청국장 같은 두부 요리가 당길 때 추천해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=Y5HlAVZ4BZuq&utm_source=openai)) - **처인·에버"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2780,7 +3386,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 맛집 추천해 줘",
+              "text": "**회와 술을 곁들이고 싶을 때** 가기 좋아요. 6종 모둠회는 28,000원이고, 건식 숙성 방어회는 43,000원입니다. [1]  ### 참다운정육식당 광교점 - [참다운정육식당 광교점](https://map.naver.com/p/entry/place/1071711527?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  상현동에서 **한우 구이**를 먹고 싶다면 이곳이 잘 맞아"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2820,7 +3433,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "이동읍에 있으며 한정식 전문점으로 꼽힙니다 (자연의밥 로송 , 경기도 용인시 처인구 이동읍 한덕로 19).  **한정식 (수지구)** - **연지**: 평점 4.6으로 높은 편이고, 한 방문객은 분위기도 좋고 어른들 모시고 가기 좋아요라고 남겼습니다. 부모님 모임에 적합합니다. - **산사랑**: 신봉동 근처 정원이 예쁜 한정식집입니다. 방문 후기에 따르면 가족.연인 강추합니다라는 평가가 있습"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2860,7 +3480,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "gaoriand.com](https://gaoriand.com/26?utm_source=openai)) - **처인구에서 편하게 백반:** **오성식당** — 처인구 김량장동. 제육볶음·김치찌개 등 익숙한 한식 메뉴로 든든하게 먹기 좋은 곳이에요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=wD1lvkxSgLz7&utm_source="
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2900,7 +3527,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "한정식집으로, 제철 반찬과 셀프바 리필, 보리굴비·꼬막무침 정식 등이 소개됩니다.  ## 수지구 (드라이브 겸 방문·산나물·게장/굴비)  - 산뜨락 수지본점: 신봉동에서 보리굴비, 간장게장, 돌솥밥 정식으로 알려진 곳으로, 가족 외식 메뉴 폭이 넓은 편입니다.  - 산사랑: 고기리 쪽에서 산채정식(20,000원 선)과 나물 반찬 위주의 상차림을 찾는 분들에게 회자되는 식당입니다.  ## 한눈에 비교  매"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2940,7 +3574,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "ry%3Dpai)  **부뚜막 정식은 14,000원**, 청국장 백반은 10,000원입니다. 청국장은 3인분 포장도 가능해요. [3]  ### 할머니의 부뚜막 보정점 - [할머니의 부뚜막 보정점](https://map.naver.com/p/entry/place/2036523342?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  보정점에서도 **부뚜막 정식과 청국장 백반**을 각각 1"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2981,7 +3622,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "대표 메뉴:** 목화탕수육(모양이 동글동글하고 귀여움), 홍춘짬뽕, 마라팔선  ---  ### 2. 기흥구 (동백·상갈·신갈 일대) *   **메이란 동백본점 (동백동 / 어정역 인근)**     *   **특징:** 대한민국 '중국요리 명장' 타이틀을 지닌 이송학 조리이사가 관장하는 고급 중식당입니다. 깔끔하고 고급스러운 인테리어와 단독 룸이 잘 되어 있어 가족 외식이나 모임 장소로 인기가 많습니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3021,7 +3669,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "//www.diningcode.com/profile.php?rid=REEgj59aFS3g&utm_source=openai)) - **처인·포곡｜석성산중국요리** — 주차 가능한 곳에서 가족끼리 넉넉하게 식사하고 싶을 때. 탕수육과 다양한 식사·요리 메뉴가 있고, 차로 가기 편한 편이에요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=cEgS"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3061,7 +3716,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "| 짜장·짬뽕·탕수육 고른 완성도, 예약 가능  화미가 | 처인구 역북동 | 4.6 (36) | 1~2만 원대 | 기본 짜장·짬뽕 평점 높음  라플람 | 처인구 역북동 | 4.4 (25) | 1~2만 원대 | 쾌적한 홀, 런치·요일 세트 구성  메이란 | 기흥구 동백동 | 4.1 (727) | 1~4만 원대 | 코스·요리 중심 가족 외식, 예약 추천  ## 추천 포인트별 리스트  ## 처인구 (식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3101,7 +3763,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "홍춘은 목화탕수육과 짬뽕, 짬뽕깡패꼬짬은 꼬막짬뽕, 차이니즈퀴진유는 숙주간장탕수육과 소고기짬뽕을 즐길 수 있습니다. [1, 2, 3]  ### 차이들 롯데몰수지점 - [차이들 롯데몰수지점](https://map.naver.com/p/entry/place/1389649742?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  롯데몰수지점에서 식사한다면 **차돌박이짜장**이나 **새우크"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3142,7 +3811,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "어간 짬뽕과 짜장면이 유명함 | | 모임/고급 | 우루루 용인시청점 | 프라이빗 룸이 있으며 분위기가 고급스러운 중식당임 | | 특색 메뉴 | 댄싱홍콩 | 짜장면 외에 차오볶음면 등 독특한 면 요리를 판매함 |  ### 식당별 주요 메뉴 및 특징  *   별궁은 짜장면 7,000원, 쟁반짜장(2인) 18,000원 등 가격대가 저렴하며 24시간 운영하는 것이 장점입니다.[1] *   갑짬뽕은 갑오징어"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3182,7 +3858,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": ": 오픈 주방과 편안한 좌석이 장점인 이탈리안 식당으로 소개됩니다. 데이트·가족 모두 무난한 이탈리안으로 꼽혔습니다.  **스테이크** - **이당비스트로 용인점**: 한옥을 개조한 공간에서 파스타와 스테이크를 먹을 수 있어 부모님 모시고 가기 좋다는 후기가 있습니다. 포터하우스나 토마호크 같은 고가 메뉴도 있습니다. - **코스모스 (마북)**: 아담하고 편안한 동네 식당이며, 수비드 부채살 스테이크와 코스"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3222,7 +3905,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "구이, 크림 파스타 등 와인이나 맥주와 곁들이기 좋은 퓨전 양식 메뉴들.  ---  ### 3. 수지구: 특별한 날 방문하기 좋은 곳  * **매드포갈릭 (수지구 일대)**   * **특징:** 마늘을 테마로 한 다양한 이탈리안 요리를 선보이는 검증된 패밀리레스토랑입니다. 깔끔하고 정돈된 분위기에서 실패 없는 스테이크와 피자, 파스타를 즐기고 싶을 때 좋습니다. * **애나의정원 수지점 (수지구 신봉"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3263,7 +3953,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "ingcode.com/profile.php?rid=aWPays2N1LDB&utm_source=openai)) - **가성비 좋은 가족 외식 — 코지하우스 용인보라점** *(기흥구 보라동)*     파스타·리조또·스테이크를 비교적 부담 덜한 가격대로 즐기기 좋은 곳으로 소개돼 있어요. 주차장과 유아의자 정보도 확인됩니다. ([diningcode.com](https://www.diningcode.com/profil"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3305,7 +4002,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "운크림 삼겹살 리조또 같은 메뉴 조합이 특징입니다. 후기 기준 영업시간은 11:30~22:00이고 주말·공휴일엔 대기가 생길 수 있어요.  - 라포티: 기흥구 죽전로15번길 15-14 1층(보정동 카페거리 쪽)의 프랑스 코스요리 중심 다이닝으로, 기념일이나 조용한 데이트용으로 자주 언급됩니다.  - 바소: 기흥구 지삼로98번길 47에 위치한 레스토랑으로, 원목 감성과 화목난로 분위기 속에서 스위스"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3345,7 +4049,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "피자**와 **토마토 구름 정원**처럼 이름이 독특한 메뉴가 있어요. **만조의 트러플 숲**은 한정 메뉴로 안내돼 있습니다. [3]  ### 다이닝 류 - [다이닝 류](https://map.naver.com/p/entry/place/1847732881?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **평일 점심 코스**가 35,000원이고, 단품으로는 **파스타와"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3385,7 +4096,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "로제 리조또 | | 코지하우스 용인처인점 | 가성비가 좋고 분위기가 괜찮으며, 스테이크 할인 행사 | 새우토마토파스타, 관자먹물리조또 | | 뽁식당 용인에버랜드점 | 예쁜 인테리어와 다양한 양식 메뉴를 가성비 있게 즐길 수 있음 | 수란 크림파스타, 트러플 비스마르크 피자 |  ### 기타 추천 장소  *   용인 원삼의 샤갈의 눈내리는마을은 경양식 돈까스나 함박 스테이크 등 정겨운 감성의 식사를 즐길 수 있"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3425,7 +4143,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 맛집 추천해 줘",
+              "text": "는 유명한 장어 전문점입니다. 도톰하고 신선한 장어를 숯불에 노릇하게 구워내며, 함께 나오는 부추무침과 생강 채의 조화가 좋습니다. *   **총각손칼국수 (구갈동)**     *   **대표메뉴:** 칼국수     *   **특징:** 기흥구청 근처의 로컬 찐맛집으로 메뉴는 오직 칼국수 하나뿐입니다. 진하고 시원한 국물과 쫄깃한 면발, 그리고 잘 익은 김치가 매력적이며 가성비가 훌륭합니다. *   *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3465,7 +4190,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "용인 맛집 추천해 줘",
+              "text": "iningcode.com/profile.php?rid=Y5HlAVZ4BZuq&utm_source=openai)) - **처인·에버랜드 근처 — 미래식당**: 삼겹살 먹고 싶을 때 가볼 만한 곳이에요. 포곡읍 전대리 쪽이라 에버랜드 방문 전후로 들르기 편해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=QoZsCkrMAUDd&utm_s"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3505,7 +4237,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "생대구탕 정식 등 생선구이 정식 제공 | | 중식 | 갑짬뽕 | 벌교꼬막짬뽕, 물총조개짬뽕 등 해산물이 푸짐한 짬뽕 | | 한우/철판요리 | 애나의정원 | 한우 안심 스테이크와 해산물 구이, 화려한 불쇼 퍼포먼스 제공 | | 오리고기 | 타짜오리 | 오리고기 구이와 함께 제공되는 고추장아찌 및 마늘소스가 특징 | | 순두부 | 기와집 | 집에서 만든 순두부로 뚝배기 순두부탕을 즐길 수 있으며 도토리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3547,7 +4286,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": ".   * **추천 이유:** 분위기가 매우 아늑하고 예뻐서 데이트 코스나 조용히 대접받는 느낌으로 식사하고 싶을 때 추천합니다. 바로 옆에 '오월다방'이 있어 후식을 즐기기도 좋습니다.  ### 3. 정겨운 로컬 맛집 & 보리밥/토속 음식  * **산사랑 (수지구 고기동)**   * **특징:** 고기동 계곡 안쪽에 위치한 전설적인 산채보리밥 정식 맛집입니다.   * **추천 이유:** 수십 가지"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3587,7 +4333,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "장 백반**을 각각 14,000원과 10,000원에 판매합니다. 육전과 파무침을 곁들이고 싶다면 18,000원 메뉴도 있어요. [4]  ### 할머니의 부뚜막 수지점 - [할머니의 부뚜막 수지점](https://map.naver.com/p/entry/place/1838619165?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  수지점은 **매주 일요일이 정기휴무**입니다. 평일에 방"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3628,7 +4381,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "용인직영점 | 15첩 반찬 포함 한정식, 보리굴비 들밥세트 | 정갈한 한정식, 귀한 손님 대접 시 |  ### 기타 추천 맛집 정보  *   오늘손두부: 두부 요리 전문점으로, 콩국수와 순두부가 특징이며 비지 포장이 가능합니다.[1] *   정희 용인보정점: 퓨전 한식 전문점으로, 고사리크림수제비나 소고기 지짐밥 등이 대표 메뉴입니다.[4] *   정담원 (기타): 키즈정식이 준비되어 있어 아이와"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3668,7 +4428,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "되어 있어 가족 외식이나 모임 장소로 인기가 많습니다.     *   **대표 메뉴:** 찹쌀탕수육, 크림/칠리 중새우, 코스요리 *   **쉐프가수 최영현의 취팔러마 (지곡동)**     *   **특징:** 가성비를 넘어선 '갓성비'로 유명한 독특한 컨셉의 중식당입니다.      *   **대표 메뉴:** 저렴한 가격의 짜장면(무한리필 서비스 운영) 및 콩나물탑 짬뽕, 공기 탕수육 등  ---  ### 3. 처"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3708,7 +4475,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "entry%3Dpai)  **꼬막짬뽕**은 면과 밥 중에서 고를 수 있어요. 면 대신 밥이 당긴다면 꼬막비빔밥도 선택지입니다. [2]  ### 동류수 - [동류수](https://map.naver.com/p/entry/place/1905053396?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  식사 메뉴뿐 아니라 **코스 요리**도 즐길 수 있는 곳이에요. 담소 코"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3748,7 +4522,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "간에서 파스타와 스테이크를 먹을 수 있어 부모님 모시고 가기 좋다는 후기가 있습니다. 포터하우스나 토마호크 같은 고가 메뉴도 있습니다. - **코스모스 (마북)**: 아담하고 편안한 동네 식당이며, 수비드 부채살 스테이크와 코스모스로제파스타의 플레이팅과 맛이 돋보인다고 소개됩니다. - **미생 뉴요커스테이크**: 가격이 비교적 저렴하다는 평이 많고, 파스타와 볶음밥 같은 메뉴도 있습니다.  **가성"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3788,7 +4569,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "요리를 선보이는 검증된 패밀리레스토랑입니다. 깔끔하고 정돈된 분위기에서 실패 없는 스테이크와 피자, 파스타를 즐기고 싶을 때 좋습니다. * **애나의정원 수지점 (수지구 신봉동)**   * **특징:** 철판 코스요리(오마카세 스타일)를 전문으로 하는 곳입니다. 눈앞에서 펼쳐지는 화려한 철판 쇼와 함께 질 좋은 스테이크와 해산물을 코스로 즐길 수 있어 기념일이나 가족 기념 모임에 추천합니다.  ---  💡"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3830,7 +4618,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "다양한 양식 메뉴를 가성비 있게 즐길 수 있음 | 수란 크림파스타, 트러플 비스마르크 피자 |  ### 기타 추천 장소  *   용인 원삼의 샤갈의 눈내리는마을은 경양식 돈까스나 함박 스테이크 등 정겨운 감성의 식사를 즐길 수 있는 곳입니다.[7] *   수지구 신봉동의 코지는 아늑한 분위기에서 레몬&amp;해산물 오일파스타나 스테이크 트러플 리조또 등을 맛볼 수 있는 양식 맛집입니다.[9] *   엘리펀트"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3870,7 +4665,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "과 순대국밥 전문점이고, 푸짐하게 제공하는 곳으로 소개돼요. - **제일식당(백암)**: 백암순대와 순대국으로 유명한 로컬 맛집이에요. - **송전매운탕**: 쌀쌀한 날 얼큰한 국물이 생각날 때 찾기 좋고, 매운탕 메뉴가 다양하다고 알려져 있어요. - **김순남청국장, 금성식당**: 든든한 한식 집밥을 원할 때 추천돼요.  **🍜 면 요리** - **고기리막국수**: 들기름막국수와 물막국수가 대표 메"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3910,7 +4712,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 맛집 추천해 줘",
+              "text": "집으로 메뉴는 오직 칼국수 하나뿐입니다. 진하고 시원한 국물과 쫄깃한 면발, 그리고 잘 익은 김치가 매력적이며 가성비가 훌륭합니다. *   **삼동소바 (상하동 본점 등)**     *   **대표메뉴:** 삼동소바, 판모밀, 우동, 돈가스     *   **특징:** 자가제면한 쫄깃한 메밀소바와 일식 돈가스를 함께 즐길 수 있는 인기 프랜차이즈의 본점 및 지점들이 용인에 있습니다. 시원하고 감칠맛"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3950,7 +4759,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 맛집 추천해 줘",
+              "text": "먹고 싶을 때 들르기 좋아요. 육즙 삼겹살은 170g에 15,000원이고, 오늘의 특수부위는 150g에 16,000원입니다. [3]  ### 더타코부스 수지구청역점 - [더타코부스 수지구청역점](https://map.naver.com/p/entry/place/3437829033?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  수지구청역 근처에서 **멕시코 음식**이 당긴다면 올 미"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3990,7 +4806,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "해산물이 푸짐한 짬뽕 | | 한우/철판요리 | 애나의정원 | 한우 안심 스테이크와 해산물 구이, 화려한 불쇼 퍼포먼스 제공 | | 오리고기 | 타짜오리 | 오리고기 구이와 함께 제공되는 고추장아찌 및 마늘소스가 특징 | | 순두부 | 기와집 | 집에서 만든 순두부로 뚝배기 순두부탕을 즐길 수 있으며 도토리 빈대떡도 있음 |  ### 기타 추천 정보 *   용인 수지 지역에서는 애나의정원과 같이 기념"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4030,7 +4853,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "적합합니다. - **산사랑**: 신봉동 근처 정원이 예쁜 한정식집입니다. 방문 후기에 따르면 가족.연인 강추합니다라는 평가가 있습니다. - **미젠한정식**: 신봉동에 있으며 아버님환갑잔치로처음으로대가족이모이는자리라식사대접으로예약했습니다처럼 가족 모임 예약 후기가 있습니다.  **토속 한식 / 전통 메뉴** - **처인성토속음식**: 10년 이상 묵힌 묵은지를 사용하는 것으로 유명한 용인 처인구 대표"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4072,7 +4902,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -4114,7 +4945,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "한 가격의 짜장면(무한리필 서비스 운영) 및 콩나물탑 짬뽕, 공기 탕수육 등  ---  ### 3. 처인구 (역북·고림·포곡 일대) *   **갑짬뽕 처인구점 (포곡읍 등)**     *   **특징:** 얼큰하고 진한 국물의 해장용 짬뽕으로 유명한 곳입니다. 에버랜드 근처나 처인구 쪽에서 진하고 불맛 나는 짬뽕을 찾을 때 많이 방문합니다.     *   **대표 메뉴:** 갑오징어 짬뽕, 탕수육 *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4154,7 +4992,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "사 메뉴뿐 아니라 **코스 요리**도 즐길 수 있는 곳이에요. 담소 코스는 38,000원, 설레임 코스는 49,000원입니다. [5]  ### 찹찹 - [찹찹](https://map.naver.com/p/entry/place/2042562237?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **오향장우육**이나 **전복 팔보채**처럼 요리 메뉴가 다양해요. 유린기"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4194,7 +5039,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "모스 (마북)**: 아담하고 편안한 동네 식당이며, 수비드 부채살 스테이크와 코스모스로제파스타의 플레이팅과 맛이 돋보인다고 소개됩니다. - **미생 뉴요커스테이크**: 가격이 비교적 저렴하다는 평이 많고, 파스타와 볶음밥 같은 메뉴도 있습니다.  **가성비·푸짐한 곳** - **훗스테이크 용인처인점**: 스테이크와 파스타를 취향대로 조합할 수 있고, 샐러드·수프·밥 무한 리필이 가능한 것으로 소개됩니다. 연중"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4234,7 +5086,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "**스위스 치즈퐁듀**와 안심 스테이크를 함께 즐길 수 있어요. 퐁듀는 32,000원, 안심 스테이크는 55,000원입니다. [5]  ### 러스틱스모크하우스 용인보정점 - [러스틱스모크하우스 용인보정점](https://map.naver.com/p/entry/place/1614406504?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **바비큐 플래터**와 스테이크 플래터가 있어 여러"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4274,7 +5133,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "명한 로컬 맛집이에요. - **송전매운탕**: 쌀쌀한 날 얼큰한 국물이 생각날 때 찾기 좋고, 매운탕 메뉴가 다양하다고 알려져 있어요. - **김순남청국장, 금성식당**: 든든한 한식 집밥을 원할 때 추천돼요.  **🍜 면 요리** - **고기리막국수**: 들기름막국수와 물막국수가 대표 메뉴이고, 가격대는 1만 원대예요. - **감치래비빔국수**: 수지 동천동에 있는 가성비 좋은 국수 맛집이에요.  *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4314,7 +5180,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 맛집 추천해 줘",
+              "text": "시원하고 감칠맛 나는 육수가 장점입니다.  ---  ### 3. 처인구 (포곡읍·백암면·역북동 등) — 토속 음식 & 드라이브 코스 *   **어량 (포곡읍)**     *   **대표메뉴:** 불향 주꾸미볶음, 보리밥     *   **특징:** 에버랜드 근처 포곡읍에 위치해 있어 놀이공원 방문 전후로 들리기 좋습니다. 매콤하고 불향이 진하게 배어 나오는 주꾸미볶음을 쌀밥이나 고소한 보리밥에"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4354,7 +5227,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "이, 화려한 불쇼 퍼포먼스 제공 | | 오리고기 | 타짜오리 | 오리고기 구이와 함께 제공되는 고추장아찌 및 마늘소스가 특징 | | 순두부 | 기와집 | 집에서 만든 순두부로 뚝배기 순두부탕을 즐길 수 있으며 도토리 빈대떡도 있음 |  ### 기타 추천 정보 *   용인 수지 지역에서는 애나의정원과 같이 기념일이나 특별한 날에 적합한 철판 요리 전문점이 추천되고 있습니다.[9] *   용인 처인구"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4396,7 +5276,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "넘는 나물과 찌개, 장아찌 등 시골 할머니 댁에 온 듯한 건강하고 푸짐한 토속 한상을 맛볼 수 있어 오랜 시간 사랑받고 있는 곳입니다. * **외할머니집 (처인구 포곡읍 등)**   * **특징:** 직접 만든 두부와 청국장, 손만두국 등을 전문으로 하는 토속 한식당입니다.   * **추천 이유:** 자극적이지 않고 구수하며 깊은 맛을 내어, 에버랜드 근처나 처인구 쪽에서 속 편하고 든든한 집밥 같은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4436,7 +5323,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "**오향장우육**이나 **전복 팔보채**처럼 요리 메뉴가 다양해요. 유린기와 탕수육도 있어 여러 요리를 나눠 먹기 좋습니다. [6]  ### 유박사차이니즈 기흥구청점 - [유박사차이니즈 기흥구청점](https://map.naver.com/p/entry/place/1599788000?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **오렌지 치킨**과 **칠리새우**처럼 소스 맛을 살"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4476,7 +5370,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "이에요. - **송전매운탕**: 쌀쌀한 날 얼큰한 국물이 생각날 때 찾기 좋고, 매운탕 메뉴가 다양하다고 알려져 있어요. - **김순남청국장, 금성식당**: 든든한 한식 집밥을 원할 때 추천돼요.  **🍜 면 요리** - **고기리막국수**: 들기름막국수와 물막국수가 대표 메뉴이고, 가격대는 1만 원대예요. - **감치래비빔국수**: 수지 동천동에 있는 가성비 좋은 국수 맛집이에요.  **🥡 중식*"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4516,7 +5417,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "음식**: 10년 이상 묵힌 묵은지를 사용하는 것으로 유명한 용인 처인구 대표 토속 한식 맛집입니다. 묵은지갈비전골이 대표 메뉴입니다. - **들꽃쌈밥**: 신봉동에 있으며 쌈밥 땡길때 꼭 가는곳이라는 후기가 있습니다. - **산으로간고등어**: 생선구이 전문점으로 다이닝코드에서 생선구이 ★4.5로 소개됩니다.  **냉면·국밥·기타** - **한성옥**: 죽전 지역에서 냉면·불고기 전문 한식 맛집으"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4556,7 +5464,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "*: 짬뽕 ★4로 평가받으며, 죽전로168번길 7에 있습니다. - **진라이**: 광교마을로 35에 있으며, 식신 기준 4.3점입니다. - **하이보**: 식신에서 4.7점이지만 평가 수가 많지 않으니 참고만 하세요.  **처인구 / 기타** - **팔선생**: 다이닝코드 용인시 중식 목록에서 팔선생 (중식 ★4.4)으로 꾸준히 언급됩니다. - **미가훠궈양고기**: 훠궈를 드시고 싶다면 미가훠궈"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4596,7 +5511,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "소스 맛을 살린 메뉴가 있어요. 두 가지 메인을 한 접시에 담는 메뉴도 있어 여러 맛을 조금씩 맛보고 싶을 때 잘 맞습니다. [7]  ### 와이앤웍 역북직영점 - [와이앤웍 역북직영점](https://map.naver.com/p/entry/place/1714824314?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **매운고추짬뽕**과 **차돌짬뽕**이 있어 매운맛을 선호한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4636,7 +5558,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "*: 스테이크와 파스타를 취향대로 조합할 수 있고, 샐러드·수프·밥 무한 리필이 가능한 것으로 소개됩니다. 연중무휴 운영도 장점입니다. - **루나리치 명지대점**: 양도 푸짐해서 저렴하고 맛있게 이탈리안 음식 먹기 좋아요.는 평가가 있습니다. - **동백식탁**: 파스타와 샐러드가 대표 메뉴이고 1만~2만 원대 가격대입니다.  **분위기 좋은 곳** - **엘리펀트 빌리지 (창덕동)**: 넓고 웅장한 대형"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4676,7 +5605,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "용인 맛집 추천해 줘",
+              "text": "암순대거리의 대표 노포입니다. 야채와 고기가 듬뿍 들어가 씹는 맛이 좋은 순대와 깊고 진한 사골 국물의 순대국을 맛볼 수 있습니다. *   **루트889 (처인구 포곡읍)**     *   **대표메뉴:** 미국식 바비큐 플래터     *   **특징:** 에버랜드 인근에서 분위기 좋은 양식이나 바비큐를 찾을 때 추천하는 곳입니다. 장시간 부드럽게 익혀낸 텍사스 스타일의 바비큐 플래터를 즐길 수 있습"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4716,7 +5652,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "용인 맛집 추천해 줘",
+              "text": "에서는 애나의정원과 같이 기념일이나 특별한 날에 적합한 철판 요리 전문점이 추천되고 있습니다.[9] *   용인 처인구 지역에서는 제일식당이나 풍성식당과 같이 순댓국 전문점들이 언급되고 있습니다.[8] *   용인 죽전 지역에서는 신세계 사우스시티에 위치한 구어주는집에서 생선구이 정식을 맛볼 수 있습니다.[2]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4758,7 +5701,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "들밥정식은 2인 39,000원**부터 시작합니다. 보리굴비를 곁들이면 46,000원, 간장게장을 곁들이면 51,000원이에요. [8]  ### 동천가 - [동천가](https://map.naver.com/p/entry/place/1172647183?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **곤드레솥밥 한상은 21,800원**, 영양솥밥 한상은 22,800원입"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4798,7 +5748,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "ntry%3Dpai)  **숙주간장탕수육**은 차이니즈퀴진유의 대표 메뉴예요. 탕수육과 함께 소고기짬뽕을 곁들일 수 있습니다. [3]  ### 칭마오 - [칭마오](https://map.naver.com/p/entry/place/1209527252?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **차돌양지짬뽕**과 **삼선해물백짬뽕**이 있어 국물 짬뽕을 고를 때"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4838,7 +5795,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 양식 맛집 추천해 줘",
+              "text": "~ 3인 저녁 세트**가 49,000원이고, 단품으로는 **포르치니 크림 리소토**와 **새우 어란 오일 파스타**가 있어요. [8]  ### 모노테이블 - [모노테이블](https://map.naver.com/p/entry/place/2033839331?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **수비드 부챗살 스테이크**는 38,000원, **라자냐**는 18"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4878,7 +5842,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "을 원할 때 추천돼요.  **🍜 면 요리** - **고기리막국수**: 들기름막국수와 물막국수가 대표 메뉴이고, 가격대는 1만 원대예요. - **감치래비빔국수**: 수지 동천동에 있는 가성비 좋은 국수 맛집이에요.  **🥡 중식** - **홍춘**: 수지 죽전동 중국집으로, 목화탕수육이 시그니처 메뉴예요. 냉짬뽕도 인기가 많다고 해요.  **💑 분위기 좋은 곳·데이트** - **단운정**: 한옥 마당에서"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4918,7 +5889,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "후기가 있습니다. - **산으로간고등어**: 생선구이 전문점으로 다이닝코드에서 생선구이 ★4.5로 소개됩니다.  **냉면·국밥·기타** - **한성옥**: 죽전 지역에서 냉면·불고기 전문 한식 맛집으로 알려져 있습니다. - **탑골순대국**: 수지구에 있으며 평점 4.8로 높게 평가받고 있습니다 (탑골순대국 , 경기도 용인시 수지구 수지로342번길 42 best 탑골순대국 4.8).  **가성비·"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4958,7 +5936,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "**곤드레솥밥 한상은 21,800원**, 영양솥밥 한상은 22,800원입니다. 솥밥 대신 갈비탕을 고르면 16,000원이에요. [9]  ### 건강담은전민숙밥상 - [건강담은전민숙밥상](https://map.naver.com/p/entry/place/1887966724?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **오색꽃밥 정찬은 25,000원**, 건강담은 정찬은 23,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4998,7 +5983,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "물백짬뽕**이 있어 국물 짬뽕을 고를 때 선택지가 있어요. 차돌양지짜장밥도 있어 면 대신 밥을 곁들이고 싶을 때 잘 맞습니다. [9]  ### 홍경관 - [홍경관](https://map.naver.com/p/entry/place/1539869431?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **미니탕수육**과 **미니크림새우**가 있어 요리를 조금만 맛보고 싶을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5038,7 +6030,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 중식 맛집 추천해 줘",
+              "text": "★4.4)으로 꾸준히 언급됩니다. - **미가훠궈양고기**: 훠궈를 드시고 싶다면 미가훠궈양고기 (훠궈 ★4.7)로 평가가 높습니다. - **에버랜드 짬뽕킹**: 처인구 포곡읍 성산로에 있으며, 에버랜드 방문 동선에 넣기 좋습니다.  **방문 전 확인 팁** - 위 정보는 검색 시점의 자료라서 영업시간, 휴무일, 메뉴 가격은 방문 전에 네이버 지도나 카카오맵에서 확인하세요. - 평점은 리뷰 수가 적으면"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5078,7 +6077,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "*홍춘**: 수지 죽전동 중국집으로, 목화탕수육이 시그니처 메뉴예요. 냉짬뽕도 인기가 많다고 해요.  **💑 분위기 좋은 곳·데이트** - **단운정**: 한옥 마당에서 식사할 수 있는 곳이라 데이트나 사진 찍기에 좋아요. - **엘리펀트 빌리지**: 스테이크, 화덕피자, 파스타를 2만~3만 원대에 즐길 수 있어요. - **동백식탁**: 분위기 좋은 레스토랑을 찾을 때 언급되는 곳이에요.  **🍺"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5120,7 +6126,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "게 평가받고 있습니다 (탑골순대국 , 경기도 용인시 수지구 수지로342번길 42 best 탑골순대국 4.8).  **가성비·아침식사** - **뷔펙토리 한식뷔페**: 포곡읍에 있으며 06시 오픈·저렴한 이용료라서 이른 아침 식사에 좋습니다.  **상황별 추천** - 어른 모시는 자리: 연지, 산사랑 - 가족 식사: 처인성토속음식, 유담들밥 - 가성비: 해누리, 뷔펙토리 - 혼밥: 쇼쿠지 역북점은 태블릿 주문"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5160,7 +6173,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 한식 맛집 추천해 줘",
+              "text": "**상황별 추천** - 어른 모시는 자리: 연지, 산사랑 - 가족 식사: 처인성토속음식, 유담들밥 - 가성비: 해누리, 뷔펙토리 - 혼밥: 쇼쿠지 역북점은 태블릿 주문·1인석을 갖추고 있습니다.  어떤 상황(가족 모임, 데이트, 혼밥 등)이나 지역(수지, 처인, 기흥)에 가실지 알려 주시면 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5200,7 +6220,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "용인 맛집 추천해 줘",
+              "text": "스타를 2만~3만 원대에 즐길 수 있어요. - **동백식탁**: 분위기 좋은 레스토랑을 찾을 때 언급되는 곳이에요.  **🍺 술자리** - **보리다찌**: 안주 오마카세와 전통주를 판매하는 동네 술집이에요.  원하시는 조건(지역, 예산, 인원, 음식 종류)을 알려주시면 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",

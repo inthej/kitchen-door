@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-dongjak",
   "region_name_ko": "동작구",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 104,
@@ -38,7 +38,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 3
+          "question_count": 3,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 맛집 추천해 줘",
+              "text": "* 사당에서 모둠전에 막걸리 생각날 때 가장 먼저 언급되는 전 전문점입니다. 두툼하고 바삭한 전을 종류별로 따뜻하게 맛볼 수 있습니다. * **윤공**   * **특징:** 감각적인 분위기에서 퓨전 한식 안주와 전통주를 즐길 수 있어 데이트 코스로 인기가 높은 곳입니다.  ### 3. 식사 및 캐주얼한 맛집 * **초와밥**   * **특징:** 밥알의 공기층을 살려 입안에서 부드럽게 풀리는 초"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "사당에서 소개팅하기 좋은 곳을 리뷰와 추천 글 기준으로 정리했어요. 영업 상태와 가격은 방문 전에 한 번 더 확인하는 게 좋아요.  **1. 윤공 (퓨전 한식)** 다이닝코드 평점은 4.3점이에요. 한식을 바탕으로 다양한 음식과 안주를 파는 코리안 비스트로이고, 사당역 11번 출구에 있어요. 유럽식 타르타르와 한국식 육회를 접목한 육회, 생수제비로 만든 크림수제비가 대표 메뉴예요. 이색 메뉴가"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "무 무겁지 않으면서도 트렌디한 분위기라 2030 세대 소개팅 장소로 평이 아주 좋습니다.   ### 2. 세련된 한식 및 퓨전 다이닝  * **윤공**   * **특징:** 캐주얼하면서도 세련된 분위기에서 퓨전 한식 안주와 요리를 즐길 수 있는 곳입니다.   * **추천 이유:** 흔한 파스타 말고 깔끔한 퓨전 한식에 와인이나 전통주를 가볍게 곁들이고 싶을 때 좋습니다. 감각적인 플레이팅으로 대"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -86,7 +103,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "리(막걸리), 사당돈(목살) 등이 언급되었습니다.[5] *   사당역 근처에는 전복 리조또나 트러플 뇨끼 등의 크림 요리를 맛볼 수 있는 '더 앙젤리제'도 있습니다.[3] *   사당역 주변에는 록핀에서 286곳의 맛집이 검색되고 있습니다.[9]"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "사당역 주변 소개팅 맛집으로는 조용하고 은은한 분위기의 앙젤리제, 수제 파스타가 무난한 바제, 퓨전 다이닝 하우연 사당본점, 그리고 숙성회·주류를 곁들이기 좋은 사당우물 이 잘 맞습니다.  ## 양식·유러피안 다이닝  - 앙젤리제: 사당역 11번 출구 도보 약 5분 거리(서울 서초구 방배천로2안길 69 2층)에"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "사당 소개팅 장소로는 스테이크와 파스타를 즐길 수 있는 **앙젤리제**, 소개팅 코스가 있는 **벨아미 레스토랑**, 보쌈과 전골을 내는 **산수 사당본점**을 추천해요. 세 곳 모두 네이버 예약을 지원하며, 앙젤리제는 매주 월요일 정기휴무입니다. [1, 2, 3]  ### 앙젤리제 - [앙젤리제](https://m"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -129,7 +163,24 @@
             "anthropic/claude-haiku-5.5": 2,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "가가 꾸준한 곳들을 상황별로 정리했습니다. 공개 후기 기반 정보라 영업시간과 메뉴는 방문 전에 확인하시는 게 좋아요.  **고기구이** - **우대옥 사당본점**: 직원이 고기를 구워 주는 방식이라 편하게 먹기 좋고, 직원이 구워주는 갈비를 원하면 우대옥 사당본점을 추천한다는 평가가 많습니다. 위치는 사당역 11번 출구에서 도보 약 5분 거리입니다. - **명돼지갈비**: 오래된 돼지갈비 노포로, 매일 1"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 맛집 추천해 줘",
+              "text": "대표 노포이자 웨이팅이 끊이지 않는 부추삼겹살 전문점입니다. 달달한 부추를 불판에 듬뿍 올려 삼겹살과 함께 구워 먹는 맛이 일품입니다. * **우대옥 사당본점**   * **특징:** 깔끔하고 세련된 분위기에서 우대갈비를 즐길 수 있는 곳입니다. 직원이 직접 그릴링 서비스를 해주어 편하게 대화하며 먹기 좋습니다. * **청송산오징어**   * **특징:** 싱싱한 산오징어 회와 통찜을 맛볼 수 있는 곳으로"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "봤습니다. 다만 검색된 자료들이 1~3년 전 글이라 영업 여부와 메뉴, 영업시간은 방문 전에 확인하시는 게 좋습니다.  **고기구이** - **우대옥 사당본점**: 직원이 고기를 구워주는 방식으로 갈비를 먹을 수 있는 곳입니다. 프리미엄 소고기를 직원이 그릴에 구워주는 곳으로 소개되어 있습니다. 직원이 구워주는 갈비를 원하면 찾기 좋습니다. - **새벽집**: 한우구이 맛집으로 꼽힙니다. - **복돈이 부"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -175,7 +226,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "있는 저녁 자리에 어울려요. (윤공, 놉스 사당점, 라시에스타 등 97곳의 순위와 방문자 리뷰를 다이닝코드에서 확인할 수 있어요.)  **3. 올리브에비뉴 (이탈리안·프렌치)** 사당역 파스텔시티 6층에 있고, 블루리본 선정 맛집으로 고급스러운 분위기를 갖췄어요. 블라인드 후기에서도 소개팅 좋음이라는 평이 있어요.  **4. 라시에스타 (파스타)** 다이닝코드 평점은 3.9점이에요. 블라인드 후기에서는"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "률을 높여줄 사당역 소개팅·데이트 맛집을 분위기별로 정리해 드립니다.  ---  ### 1. 깔끔하고 실패 없는 분위기: 양식·다이닝  * **올리브에비뉴 (파스텔시티)**   * **특징:** 사당역 소개팅 장소의 클래식인 파스텔시티 6층에 위치해 있습니다. 널찍하고 고급스러운 유러피언 레스토랑이며, 블루리본에도 선정된 곳입니다.   * **추천 이유:** 위치가 찾기 매우 쉽고(역과 바로 연결),"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -221,7 +284,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "**달여울**: 은은한 분위기의 고급 한정식 레스토랑입니다. 영업시간은 오전 11시 30분부터 오후 10시까지로 소개되어 있었습니다. - **정담은**: 한상차림과 보쌈 중심의 세미 한정식을 내는 곳입니다.  **해산물·찜** - **진미식당**: 서산 꽃게로 담근 간장게장 전문점입니다. - **김명자당진아구동태찜탕**: 아구찜, 낙지찜, 황태찜 등 찜요리를 선보입니다.  **두부·국물·기타**"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "국수 등을 함께 곁들이기 좋습니다. 단체 모임이나 회식 장소로도 항상 사람이 붐비는 곳입니다.  ### 2. 정갈한 한식 코스 및 요리 * **정담은**   * **특징:** 사당역 근처에서 정갈한 한정식과 코스 요리를 즐길 수 있는 곳입니다. 접근성이 좋고 매장이 깔끔해 대접하는 자리나 모임용으로 무난하게 찾기 좋습니다. * **녹 (NOK)**   * **특징:** 세련된 분위기에서 모던한 한"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "·지인 모임에 무난합니다.  - 경복궁 사당점: 개별 룸과 주차 편의가 있어 상견례·접대·격식 있는 모임에 어울리는 한정식·구이집입니다.  - 정담은: 사당역 14번 출구 인근에서 전골·코다리·황태구이 등 세트 구성으로 모임하기 좋은 한식당입니다.  - 윤공: 퓨전 한식 안주와 콜키지 이용이 거론되는 곳으로, 데이트나 가벼운 주류 페어링에 맞습니다.  - 도련님밥상 사당본점: 기와집 느낌의 인테리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -267,7 +347,24 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "종이 다양하고 분위기가 차분해서 진솔한 대화를 나누기 좋습니다.  ### 3. 마주 앉기 어색할 때: 이자카야 / 바 자리가 있는 곳  * **분코다이닝 사당점**   * **특징:** 깔끔한 숙성 모둠사시미와 일품요리를 선보이는 분위기 좋은 이자카야입니다.   * **추천 이유:** 마주 보고 앉는 자리가 너무 부담스럽고 어색하다면, **바(Bar) 자리에 나란히 앉아** 사시미를 나눠 먹으며 자연스럽게"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=KabvilBLDvUg&utm_source=openai)) - **분코다이닝 사당점** — 숙성회·히츠마부시 등 일식 메뉴가 중심이고, 우드톤의 차분한 분위기라 일식 좋아하는 분과 만나면 괜찮아요. 사당역 11번 출구 쪽이에요. ([diningcode.com](https://www.diningcode.com/profile.php?r"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "장 크림뇨끼**는 21,900원입니다. 홍합찜과 뇨끼처럼 서로 다른 메뉴를 고를 수 있어, 식사하면서 취향을 알아가기 좋아요. [4]  ### 분코다이닝 사당점 - [분코다이닝 사당점](https://map.naver.com/p/entry/place/1615187452?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **히츠마부시 한상**은 45,000원, **모둠 사시미**는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -310,7 +407,24 @@
             "google/gemini-3.5-flash-lite": 2,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 맛집 추천해 줘",
+              "text": "곳으로, 술 한잔 하기에 최적의 장소입니다. 오징어 통찜의 내장 고소함이 유명합니다.  ### 2. 술 한잔하기 좋은 곳 (안주 맛집) * **전주전집**   * **특징:** 사당에서 모둠전에 막걸리 생각날 때 가장 먼저 언급되는 전 전문점입니다. 두툼하고 바삭한 전을 종류별로 따뜻하게 맛볼 수 있습니다. * **윤공**   * **특징:** 감각적인 분위기에서 퓨전 한식 안주와 전통주를 즐길 수"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "알찬 점심 코스나 정갈한 한식 요리를 선보여 데이트 코스로도 인기가 높습니다.  ### 3. 활기찬 분위기의 전통 한식 (막걸리·안주) * **전주전집**   * **특징:** 사당역 골목에서 모르는 사람이 없을 정도로 유명한 전 전문점입니다. 두툼하고 바삭한 모둠전을 다양한 종류의 막걸리와 함께 즐길 수 있어 언제나 활기찬 분위기를 자랑합니다. (웨이팅이 있을 수 있음)  ---  가볍게 점심 식"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "개집 | 돼지김치찌개 등 얼큰한 찌개 전문점 | 통돼지 김치찌개 소(30,000원), 24시간 영업 |  ### 기타 추천 식당 정보  *   전주전집: 막걸리와 어울리는 전이나 홍어 같은 안주를 즐길 수 있는 곳입니다.[1] *   낯선한식븟다: 전통주와 퓨전 한식을 즐길 수 있으며, 곱창순대매콤크림스튜 등이 있습니다.[9] *   미송 I: 이수역 근처에 위치하며, 수육한판과 버섯파스타를 즐길"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -358,7 +472,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "를 함께 즐길 수 있습니다.  **데이트·분위기** - **까르니브라질그릴**: 테이블 앞에서 고기를 썰어 주는 슈하스코 전문점입니다. - **산수 사당본점**: 전통주 종류가 많고 분위기가 좋은 요리주점입니다.  **가성비·점심** - **미소네**: 해산물을 푸짐하게 차려 주는 곳으로 소개됩니다. - **김부삼 사당역점**: 세트 구성이 탄탄한 숯불고기집입니다.  **카페·기타** - **달의둥지**"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "사당 소개팅 장소로는 스테이크와 파스타를 즐길 수 있는 **앙젤리제**, 소개팅 코스가 있는 **벨아미 레스토랑**, 보쌈과 전골을 내는 **산수 사당본점**을 추천해요. 세 곳 모두 네이버 예약을 지원하며, 앙젤리제는 매주 월요일 정기휴무입니다. [1, 2, 3]  ### 앙젤리제 - [앙젤리제](https://map.naver.com/p/entry/place/1846988417?entry=pai&p"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -404,7 +530,24 @@
             "serpapi/naver-ai-mode": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=N5EzPHtA9bbK&utm_source=openai)) - **윤공 Korean Bistro** — 육회파스타, 크림수제비, 감자전처럼 나눠 먹기 좋은 퓨전 한식 메뉴가 있어요. 분위기는 캐주얼하면서도 데이트 느낌이 나고, 인기 있는 편이라 예약 추천이에요. ([diningcode.com](https://www.diningcode.com/p"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "**는 23,000원입니다. 꼬치를 나눠 먹으면서 오코노미야키를 곁들이면, 한 가지 메뉴만 고르기보다 취향을 맞춰보기 좋아요. [9]  ### 윤공 Korean Bistro - [윤공 Korean Bistro](https://map.naver.com/p/entry/place/1226807259?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **육회 파스타**는 19,000원, **크림 수"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "**두부·국물·기타** - **가마솥손두부 사당본점**: 들깨 순두부가 특히 인기입니다. 맑은 국물 순두부를 추천하는 후기도 있습니다. - **윤공 Korean Bistro**: 저녁에 가기 좋은 곳으로 소개되어 있습니다. 검색 결과에는 한식주점으로 분류되어 있습니다. - **필경재**: 전통 한옥을 개조한 궁중 한식당입니다. 분위기를 내고 싶을 때 좋습니다.  **상황별 추천** - 가성비 점심이면 가마솥손두부나 우대"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -446,7 +589,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 맛집 추천해 줘",
+              "text": "사당역 주변에서는 **유복칼국수 사당점**의 칼국수와 쭈꾸미 정식, **가우리집**의 가오리조림과 코다리조림을 추천해요. 파스타가 당긴다면 **리에또**에서 김치 오일 파스타나 치즈냄비 파스타를 즐길 수 있습니다. [1, 2, 3]  ### 유복칼국수 사당점 - [유복칼국수 사당점](ht"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "사당역 근처에서는 **유복칼국수 사당점**의 칼국수와 쭈꾸미 정식, **정담 본점**의 아롱사태 수육과 전골, **옥된장 사당역점**의 소갈비찜을 추천해요. 세 곳 모두 네이버 예약을 지원합니다. [1, 2, 3]  ### 유복칼국수 사당점 - [유복칼국수 사당점](https://map."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -491,7 +646,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 맛집 추천해 줘",
+              "text": "많습니다. 목적과 취향에 따라 선택하실 수 있도록 카테고리별로 대표 맛집을 추천해 드립니다.  ---  ### 1. 고기·삼겹살·구이류 * **복돈이부추삼겹살**   * **특징:** 사당역 대표 노포이자 웨이팅이 끊이지 않는 부추삼겹살 전문점입니다. 달달한 부추를 불판에 듬뿍 올려 삼겹살과 함께 구워 먹는 맛이 일품입니다. * **우대옥 사당본점**   * **특징:** 깔끔하고 세련된 분위기에서 우대갈"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -534,7 +696,14 @@
             "serpapi/naver-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "사당역 근처에서는 **유복칼국수 사당점**의 칼국수와 쭈꾸미 정식, **정담 본점**의 아롱사태 수육과 전골, **옥된장 사당역점**의 소갈비찜을 추천해요. 세 곳 모두 네이버 예약을 지원합니다. [1, 2, 3]  ### 유복칼국수 사당점 - [유복칼국수 사당점](https://map.naver.com/p/entry/place/"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -577,7 +746,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "사당역 근처에서는 **유복칼국수 사당점**의 칼국수와 쭈꾸미 정식, **정담 본점**의 아롱사태 수육과 전골, **옥된장 사당역점**의 소갈비찜을 추천해요. 세 곳 모두 네이버 예약을 지원합니다. [1, 2, 3]  ### 유복칼국수 사당점 - [유복칼국수 사당점](https://map.naver.com/p/entry/place/2016503966?entry=pai&placeP"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -620,7 +796,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "위치는 관악구 과천대로 쪽입니다.  **닭요리·술자리** - **계탄언니 사당본점**: 치즈 닭갈비와 막국수 조합으로 알려져 있습니다. - **두리닭발**: 국물닭발이 맛있는 곳으로 소개되며, 무뼈닭발도 인기 메뉴입니다. 주차와 포장, 배달이 가능합니다.  **회·해산물** - **올레요횟집**: 제철 회와 스끼다시가 특징이고 단체룸이 있으며, 늦게까지 영업하는 편이라 회식에 많이 추천됩니다. -"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "있습니다.  ## 고기·술자리  - 명인시골통닭 사당본점: 푸짐한 옛날통닭과 생맥주 조합으로 술모임이나 가볍게 한잔하기 좋은 곳이에요.  - 두리닭발 사당역: 국물닭발에 계란찜·주먹밥 세트를 곁들이기 좋고, 시끌벅적한 분위기라 모임에 어울립니다.  - 삼동식당: 1등급 냉삼겹살·생삼겹살을 미나리, 김치 등과 함께 구워 먹는 고기집으로 회식이나 여럿이 나누기 좋아요.  - 만경양육관: 사당역 5번"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -663,7 +851,19 @@
             "serpapi/naver-ai-mode": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 맛집 추천해 줘",
+              "text": "home%3Fentry%3Dpai)  조림은 **소·중·대**로 주문할 수 있어요. 생선구이가 당긴다면 임연수구이도 있습니다. [2]  ### 놉스 사당점 - [놉스 사당점](https://map.naver.com/p/entry/place/1231594896?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **티본·포터하우스·토마호크** 등 부위별 스테이크를 고를 수 있어"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "유럽식 타르타르와 한국식 육회를 접목한 육회, 생수제비로 만든 크림수제비가 대표 메뉴예요. 이색 메뉴가 많아 대화 소재로도 좋아요.  **2. 놉스 사당점 (스테이크)** 다이닝코드 평점 4.4점으로, 목록에 있는 곳 중 평점이 가장 높은 편이에요. 격식 있는 저녁 자리에 어울려요. (윤공, 놉스 사당점, 라시에스타 등 97곳의 순위와 방문자 리뷰를 다이닝코드에서 확인할 수 있어요.)  **3. 올리브"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -708,7 +908,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "*명돼지갈비**: 오래된 돼지갈비 노포로, 매일 11:30-22:00 영업하며 위치는 관악구 과천대로 쪽입니다.  **닭요리·술자리** - **계탄언니 사당본점**: 치즈 닭갈비와 막국수 조합으로 알려져 있습니다. - **두리닭발**: 국물닭발이 맛있는 곳으로 소개되며, 무뼈닭발도 인기 메뉴입니다. 주차와 포장, 배달이 가능합니다.  **회·해산물** - **올레요횟집**: 제철 회와 스끼다시가 특징이고 단"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": ", 화~금 15:00~다음 날 01:00(L.O 23:30), 토 12:30~다음 날 01:00, 일 12:30~23:00로 운영됩니다.  - 계탄언니 사당본점: 서울 관악구 과천대로 951 지하 1층에 자리한 색다른 분위기의 닭갈비 집으로, 와인·하이볼과 함께 즐기기 좋습니다.  ## 주류·숙성회·비스트로  - 사당우물: 서울 동작구 동작대로7길 76 1층에 있으며, 숙성회와 특선요리를 곁들이기 좋습니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -751,7 +963,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "** 다이닝코드 평점은 3.9점이에요. 블라인드 후기에서는 소개팅 괜찮고, 네이버 예약으로 미리 하면 창가 자리가 가능하다고 해요.  **5. 로코민트 (파스타)** 다이닝코드 소개팅 장소 빅데이터 추천 1위로 소개된 곳이에요. 감각적인 인테리어와 파스타가 특징이에요.  **6. 히바치하로 (야키니쿠)** 블라인드 후기에 따르면 전체가 바(bar) 형태이고, 2~4명이 쓸 수 있는 룸 같은 독립공간"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "가 찾기 매우 쉽고(역과 바로 연결), 매장이 깔끔해서 첫 만남에 무난하게 호감을 주기 좋습니다. 세트 메뉴 구성도 잘 되어 있습니다. * **로코민트**   * **특징:** 감각적인 인테리어와 아기자기한 분위기를 자랑하는 파스타·뇨코 등 이탈리안 요리 전문점입니다.   * **추천 이유:** 너무 무겁지 않으면서도 트렌디한 분위기라 2030 세대 소개팅 장소로 평이 아주 좋습니다.   ### 2"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -794,7 +1018,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "정갈한 한정식과 코스 요리를 즐길 수 있는 곳입니다. 접근성이 좋고 매장이 깔끔해 대접하는 자리나 모임용으로 무난하게 찾기 좋습니다. * **녹 (NOK)**   * **특징:** 세련된 분위기에서 모던한 한식을 즐길 수 있는 곳입니다. 구성이 알찬 점심 코스나 정갈한 한식 요리를 선보여 데이트 코스로도 인기가 높습니다.  ### 3. 활기찬 분위기의 전통 한식 (막걸리·안주) * **전주전집**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -834,7 +1065,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 맛집 추천해 줘",
+              "text": "사당역 주변에서는 **유복칼국수 사당점**의 칼국수와 쭈꾸미 정식, **가우리집**의 가오리조림과 코다리조림을 추천해요. 파스타가 당긴다면 **리에또**에서 김치 오일 파스타나 치즈냄비 파스타를 즐길 수 있습니다. [1, 2, 3]  ### 유복칼국수 사당점 - [유복칼국수 사당점](https://map.naver.com/p/e"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "장**은 11,000원이고, **제주몸국**도 11,000원입니다. 국물 요리로 든든하게 한 끼 먹고 싶을 때 고르기 좋아요. [5]  ### 가우리집 - [가우리집](https://map.naver.com/p/entry/place/1217723915?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **가오리조림**은 소 42,000원, **코다리조림**은 소 38,0"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -877,7 +1120,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "사당역 주변 소개팅 맛집으로는 조용하고 은은한 분위기의 앙젤리제, 수제 파스타가 무난한 바제, 퓨전 다이닝 하우연 사당본점, 그리고 숙성회·주류를 곁들이기 좋은 사당우물 이 잘 맞습니다.  ## 양식·유러피안 다이닝  - 앙젤리제: 사당역 11번 출구 도보 약 5분 거리(서울 서초구 방배천로2안길 69 2층)에 있는 유러피안 다이닝으로, 은은한 조명과 와인 페어링이 어울"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": ". | | 레스토랑/와인바 | 소우트 | 조용한 분위기에서 디너 코스나 와인과 함께 식사하기 좋으며, 플레이팅이 예쁩니다. | | 레스토랑 | 하우연 사당본점 | 따뜻한 크리스마스 분위기이며, 2인 세트 메뉴가 있어 식사 겸 소개팅 장소로 추천됩니다. |  ### 장소별 세부 정보  *   앙젤리제는 사당역과 이수역 사이에 위치하며, 통문어 파스타(24,000원)나 전복 리조또(25,000원)와 같은 지중"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -920,7 +1175,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "기준 평점 4.4의 돼지구이 집입니다. - **바오로흑염소농장**: 자연방목 흑염소로 만든 갈비수육이 유명합니다.  **한정식·모임** - **정담이 깃든 사랑채**: 세트메뉴로 보쌈, 문어, 낙지 등을 내고, 푸짐하고 고급스러운 음식이라 모임이나 상견례 장소로 적합하다는 평이 있습니다. - **달여울**: 은은한 분위기의 고급 한정식 레스토랑입니다. 영업시간은 오전 11시 30분부터 오후 10시까지로 소개되"
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "8B%B4%EC%96%91%EC%97%90%EC%B4%88%EB%8C%80?utm_source=openai))  - **룸 있는 한식 모임 — 정담이 깃든 사랑채**     조용히 대화하며 한상차림을 즐기고 싶을 때 후보로 좋아요. 점심 정식은 메뉴와 주문 가능 시간이 정해져 있으니 방문 전에 확인해 보세요. ([diningcode.com](https://www.diningcode.com/profile.php"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -960,7 +1227,19 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "직원이 구워주는 갈비를 원하면 우대옥 사당본점을 추천한다는 평가가 많습니다. 위치는 사당역 11번 출구에서 도보 약 5분 거리입니다. - **명돼지갈비**: 오래된 돼지갈비 노포로, 매일 11:30-22:00 영업하며 위치는 관악구 과천대로 쪽입니다.  **닭요리·술자리** - **계탄언니 사당본점**: 치즈 닭갈비와 막국수 조합으로 알려져 있습니다. - **두리닭발**: 국물닭발이 맛있는 곳으로"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "자카야)** 다이닝코드 사용자 평점이 4.7점(15명)이고, 태그에 소개팅이 포함되어 있어요. 가볍게 술 한잔하며 대화하기 좋아요.  **8. 명돼지갈비 (돼지갈비)** 가볍게 식사하고 싶다면 고려해 볼 만해요. 사당역 4번 출구에 있고 매일 11:30~22:00 영업이에요.  **선택 팁** - 분위기 중심이면 올리브에비뉴나 놉스, 편하게 대화하려면 잔잔이나 히바치하로 같은 바·룸형 식당이 좋아요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1003,7 +1282,8 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1046,7 +1326,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "꼽힙니다.  - 청와옥 사당직영점: 순대국밥 중심의 한식당으로 이른 시간대 식사나 해장 코스로 자주 거론됩니다.  ## 데이트·혼밥·카페  - 리에또: 파스타 위주로 리뷰 수가 많은 편이라 가성비 식사나 데이트 코스로 검토할 만합니다.  - 모리라멘돈카츠: 라멘·돈카츠 구성으로 혼밥하기 좋다는 반응이 많습니다.  - 페니힐스 커피스테이션 사당 / OH WOAH 사당: 커피·티라미수나 케이크 위주로"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 맛집 추천해 줘",
+              "text": "사당역 주변에서는 **유복칼국수 사당점**의 칼국수와 쭈꾸미 정식, **가우리집**의 가오리조림과 코다리조림을 추천해요. 파스타가 당긴다면 **리에또**에서 김치 오일 파스타나 치즈냄비 파스타를 즐길 수 있습니다. [1, 2, 3]  ### 유복칼국수 사당점 - [유복칼국수 사당점](https://map.naver.com/p/entry/place/2016503966?entry=pai&placePa"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1086,7 +1378,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 맛집 추천해 줘",
+              "text": "aver.com/p/entry/place/1697483730?entry=pai&placePath=%2Fhome%3Fentry%3Dpai) - [제주임당 사당직영점](https://map.naver.com/p/entry/place/2090872547?entry=pai&placePath=%2Fhome%3Fentry%3Dpai) - [샤브몰 서울사당점](https://map.naver.com/p/entry/plac"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "찜 한상**은 14,000원, **돼지갈비찜 한상**은 15,000원입니다. 찜 요리에 밥을 곁들여 먹고 싶을 때 잘 맞아요. [4]  ### 제주임당 사당직영점 - [제주임당 사당직영점](https://map.naver.com/p/entry/place/2090872547?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **제주고사리육개장**은 11,000원이고, **제주몸국**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1131,7 +1435,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "독립공간이 2개 있어서 소개팅과 반주 모두 가능한 분위기라고 해요. 다만 이 글은 오래된 글이라 지금 운영 여부를 확인해 보세요.  **7. 이자카야 잔잔 사당직영점 (이자카야)** 다이닝코드 사용자 평점이 4.7점(15명)이고, 태그에 소개팅이 포함되어 있어요. 가볍게 술 한잔하며 대화하기 좋아요.  **8. 명돼지갈비 (돼지갈비)** 가볍게 식사하고 싶다면 고려해 볼 만해요. 사당역 4번 출구에 있고 매일 1"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "원, **볼로네제 라구 파스타**는 15,000원입니다. 스테이크 세트로 식사하고, 파스타를 곁들여 메뉴를 나눠 먹기 좋아요. [8]  ### 이자카야 잔잔 사당직영점 - [이자카야 잔잔 사당직영점](https://map.naver.com/p/entry/place/1161029491?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **수제 꼬치 7종**은 25,000원, **오코노미야"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1173,7 +1489,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "사당 맛집 추천해 줘",
+              "text": "사당역 기준으로 취향별로 골라보면요:  - **든든한 고기 한 끼 — 정통집 사당점**: 돼지김치구이에 볶음밥 조합. 역 10번 출구에서 도보 약 3분이고, 북적이는 분위기라 조용한 식사보다는 친구와 편하게 먹기 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=P"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1215,7 +1538,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "당역 맛집 Top100 에서 참고할 수 있고, 최근 정리된 사당 맛집 TOP10에서도 목적별 후보를 볼 수 있습니다.  ## 고기·술자리  - 명인시골통닭 사당본점: 푸짐한 옛날통닭과 생맥주 조합으로 술모임이나 가볍게 한잔하기 좋은 곳이에요.  - 두리닭발 사당역: 국물닭발에 계란찜·주먹밥 세트를 곁들이기 좋고, 시끌벅적한 분위기라 모임에 어울립니다.  - 삼동식당: 1등급 냉삼겹살·생삼겹살을 미나리, 김치 등"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1255,7 +1585,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "### 사당역 맛집 종류별 추천[2] [4]  | 음식 종류 | 추천 식당 | 주요 메뉴 및 특징 | |---|---|---| | 오리고기 | 사당의정원 | 오리삼합 1kg, 세 가지 맛, 서비스 오리탕 제공 | | 한식/고기 | 사당 정담본점 | 한우육회, 고기폭탄통돼지김치찌개 등 다양한 메뉴 | | 고기 | 삼육가 사당직영점 | 꽃삼겹살, 직원 직접 구워줌, 푸짐한 밑반찬 제공 | | 찜닭 | 홍"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1295,7 +1632,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "사당역 근처에서 **한식** 찾으시면 취향별로 이 네 곳 추천해요.  - **푸짐한 보리밥 한상 — 사월에보리밥 청밀당**     파스텔시티 5층이라 찾기 편하고, 보리밥·청국장·반찬을 든든하게 먹고 싶을 때 좋아요. 제육이나 주꾸미 같은 곁들임 메뉴도 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?ri"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1335,7 +1679,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "한식·솥밥·한정식, 가성비 식사, 술 곁들이기 좋은 한식 주점 등 목적에 따라 선택할 수 있습니다.  ## 추천 한식당 (분위기·목적별)  - 사월에보리밥 청밀당 사당파스텔시티점: 파스텔시티 내 보리비빔밥·나물 셀프바 중심의 가성비 한식당으로, 가족·지인 모임에 무난합니다.  - 경복궁 사당점: 개별 룸과 주차 편의가 있어 상견례·접대·격식 있는 모임에 어울리는 한정식·구이집입니다.  - 정담은: 사당역 14번 출구 인근에서"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1375,7 +1726,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "## 사당역 한식 맛집 추천 목록[1] [2]  | 식당 이름 | 주요 메뉴 및 특징 | 가격대 및 참고 사항 | |---|---|---| | 청밀당 | 100% 국산콩 순두부, 청국장찌개, 건강 반찬 무한 제공 | 1인 12,000원 한상, 주말 대기 필수 | | 오늘솥밥 | 다양한 솥밥 메뉴 제공, 정갈한 한 끼 식사 | 솥밥 중심 메뉴 구성, 취향에 따라 선택 가능 | | 녹(NOK) | 제"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1415,7 +1773,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "사당 맛집 추천해 줘",
+              "text": "diningcode.com/profile.php?rid=P5x2valAH5CS&utm_source=openai)) - **고기 구워주는 곳 — 육밀도 사당직영점**: 삼겹살·목살에 사이드 메뉴도 다양하고, 단체룸이 있어 모임이나 회식에 괜찮아 보여요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=CygRFccspoIc&utm_source=ope"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1455,7 +1820,8 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1495,7 +1861,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "사당역 주변 소개팅 맛집으로는 조용하고 은은한 분위기의 앙젤리제, 수제 파스타가 무난한 바제, 퓨전 다이닝 하우연 사당본점, 그리고 숙성회·주류를 곁들이기 좋은 사당우물 이 잘 맞습니다.  ## 양식·유러피안 다이닝  - 앙젤리제: 사당역 11번 출구 도보 약 5분 거리(서울 서초구 방배천로2안길 69 2층)에 있는 유러피안 다이닝으로, 은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1535,7 +1908,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "사당 소개팅 장소로는 스테이크와 파스타를 즐길 수 있는 **앙젤리제**, 소개팅 코스가 있는 **벨아미 레스토랑**, 보쌈과 전골을 내는 **산수 사당본점**을 추천해요. 세 곳 모두 네이버 예약을 지원하며, 앙젤리제는 매주 월요일 정기휴무입니다. [1, 2, 3]  ### 앙젤리제 - [앙젤리제](https://map.naver.com/p/entry/plac"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1575,7 +1955,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "|---| | 양식/레스토랑 | 앙젤리제 | 분위기가 우아하며, 트러플크림 감자뇨끼, 통문어 파스타 등이 인기 있습니다. | | 대형 카페 | 오쎄 (osse) | 통창과 높은 층고를 가진 대형 카페로, 대화하기 좋고 플랜테리어 컨셉이 매력적입니다. | | 이자카야/술집 | 오센 | 짱구 오꼬노미야끼가 유명하며, 일본 선술집 분위기에서 안주와 술을 즐기기 좋습니다. | | 이자카야/술집 | 카와"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1615,7 +2002,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "수 있는 곳입니다. 프리미엄 소고기를 직원이 그릴에 구워주는 곳으로 소개되어 있습니다. 직원이 구워주는 갈비를 원하면 찾기 좋습니다. - **새벽집**: 한우구이 맛집으로 꼽힙니다. - **복돈이 부추삼겹살**: 부추삼겹살 메뉴로 네이버 기준 평점 4.4의 돼지구이 집입니다. - **바오로흑염소농장**: 자연방목 흑염소로 만든 갈비수육이 유명합니다.  **한정식·모임** - **정담이 깃든 사랑"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1657,7 +2051,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1697,7 +2092,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": ".diningcode.com/profile.php?rid=hCLmwOHsIbXx&utm_source=openai))  - **집밥·제육쌈밥 — 배꼽시계**     소박한 동네 밥집 분위기를 원하면 여기요. 제육쌈밥, 찌개류가 대표적이고 사당역 7번 출구에서 도보 약 5분으로 안내돼요. 저녁 늦게 갈 땐 영업 여부를 전화로 확인하는 편이 좋겠어요. ([diningcode.com](https://www"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1739,7 +2141,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1779,7 +2182,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "---|---| | 청밀당 | 100% 국산콩 순두부, 청국장찌개, 건강 반찬 무한 제공 | 1인 12,000원 한상, 주말 대기 필수 | | 오늘솥밥 | 다양한 솥밥 메뉴 제공, 정갈한 한 끼 식사 | 솥밥 중심 메뉴 구성, 취향에 따라 선택 가능 | | 녹(NOK) | 제철 식재료를 활용한 한식 코스 요리 | 점심 코스 30,000원, 저녁 코스 69,000원, 예약 필수 | | 맛고을식탁 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1819,7 +2229,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 맛집 추천해 줘",
+              "text": "** 깔끔하고 세련된 분위기에서 우대갈비를 즐길 수 있는 곳입니다. 직원이 직접 그릴링 서비스를 해주어 편하게 대화하며 먹기 좋습니다. * **청송산오징어**   * **특징:** 싱싱한 산오징어 회와 통찜을 맛볼 수 있는 곳으로, 술 한잔 하기에 최적의 장소입니다. 오징어 통찜의 내장 고소함이 유명합니다.  ### 2. 술 한잔하기 좋은 곳 (안주 맛집) * **전주전집**   * **특징:** 사당"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1859,7 +2276,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "사당 맛집 추천해 줘",
+              "text": "diningcode.com/profile.php?rid=CygRFccspoIc&utm_source=openai)) - **한식 안주에 한잔 — 워낭 사당본점**: 한식 주점 분위기라 저녁 모임이나 술자리 후보로 좋아요. 사당역 10번 출구에서 가깝고, 예약 정보도 확인돼요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=gcJKoGeLs9jB"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1899,7 +2323,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "한잔하기 좋은 곳이에요.  - 두리닭발 사당역: 국물닭발에 계란찜·주먹밥 세트를 곁들이기 좋고, 시끌벅적한 분위기라 모임에 어울립니다.  - 삼동식당: 1등급 냉삼겹살·생삼겹살을 미나리, 김치 등과 함께 구워 먹는 고기집으로 회식이나 여럿이 나누기 좋아요.  - 만경양육관: 사당역 5번 출구 근처 양꼬치 전문점(서울 관악구 남현3길 78 1층)으로 양꼬치·늑간살·가지튀김이 꼽힙니다.  ## 한식·"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1939,7 +2370,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "g, 세 가지 맛, 서비스 오리탕 제공 | | 한식/고기 | 사당 정담본점 | 한우육회, 고기폭탄통돼지김치찌개 등 다양한 메뉴 | | 고기 | 삼육가 사당직영점 | 꽃삼겹살, 직원 직접 구워줌, 푸짐한 밑반찬 제공 | | 찜닭 | 홍수계찜닭 파스텔시티점 | 찜닭, 1인 한상 메뉴, 파스텔시티 내 위치 | | 회/해산물 | 방배수산, 우리회포차 | 두툼한 대방어, 츠모토식 손질, 다양한 활어회 제공 |  ##"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1979,7 +2417,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "카페 | 오쎄 (osse) | 통창과 높은 층고를 가진 대형 카페로, 대화하기 좋고 플랜테리어 컨셉이 매력적입니다. | | 이자카야/술집 | 오센 | 짱구 오꼬노미야끼가 유명하며, 일본 선술집 분위기에서 안주와 술을 즐기기 좋습니다. | | 이자카야/술집 | 카와우소 | 우드 톤의 아늑한 분위기이며, 다찌석이 있어 소개팅에 적합하고 모찌리도후가 인기 메뉴입니다. | | 레스토랑/와인바 | 소우"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2021,7 +2466,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "iningcode.com/profile.php?rid=k9T3UxayD25x&utm_source=openai))  - **한정식·가족 모임 — 담양에초대**     정식으로 여유 있게 먹거나 어른들과 식사할 때 추천해요. 사당역 6번 출구에서 가깝고, 보리굴비 정식 등 코스·정식 메뉴가 있어요. ([eatrank.co.kr](https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2061,7 +2513,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "사당 맛집 추천해 줘",
+              "text": "ww.diningcode.com/profile.php?rid=gcJKoGeLs9jB&utm_source=openai)) - **뜨끈한 국물 — 온정관**: 곰탕·갈비탕·수육 메뉴가 있고, 룸이 있어 가족 식사나 차분한 모임에 잘 맞겠어요. 사당역과 이수역 사이에 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=mLWHzPkrS1"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2101,7 +2560,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "에 어울립니다.  - 삼동식당: 1등급 냉삼겹살·생삼겹살을 미나리, 김치 등과 함께 구워 먹는 고기집으로 회식이나 여럿이 나누기 좋아요.  - 만경양육관: 사당역 5번 출구 근처 양꼬치 전문점(서울 관악구 남현3길 78 1층)으로 양꼬치·늑간살·가지튀김이 꼽힙니다.  ## 한식·중식·샤브  - 소담촌 사당직영점: 월남쌈·버섯 샤브샤브 정식과 셀프바 구성으로 매장이 비교적 넓어 가족 외식이나 식사 모임"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2141,7 +2607,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "고기폭탄통돼지김치찌개 등 다양한 메뉴 | | 고기 | 삼육가 사당직영점 | 꽃삼겹살, 직원 직접 구워줌, 푸짐한 밑반찬 제공 | | 찜닭 | 홍수계찜닭 파스텔시티점 | 찜닭, 1인 한상 메뉴, 파스텔시티 내 위치 | | 회/해산물 | 방배수산, 우리회포차 | 두툼한 대방어, 츠모토식 손질, 다양한 활어회 제공 |  ### 기타 추천 맛집 정보  *   숨은 현지인 맛집으로는 논고을(갈비살), 여정막걸리(막걸리)"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2181,7 +2654,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": ")** 다이닝코드 평점 4.4점으로, 목록에 있는 곳 중 평점이 가장 높은 편이에요. 격식 있는 저녁 자리에 어울려요. (윤공, 놉스 사당점, 라시에스타 등 97곳의 순위와 방문자 리뷰를 다이닝코드에서 확인할 수 있어요.)  **3. 올리브에비뉴 (이탈리안·프렌치)** 사당역 파스텔시티 6층에 있고, 블루리본 선정 맛집으로 고급스러운 분위기를 갖췄어요. 블라인드 후기에서도 소개팅 좋음이라는 평이 있어"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2223,7 +2703,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": ", **남도 갓김치 명란 두부 전골**은 28,000원입니다. 양식보다 한식 안주를 선호한다면 보쌈에 전골을 곁들이기 좋아요. [3]  ### 돕한 - [돕한](https://map.naver.com/p/entry/place/2029584505?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **칠리 토마토 홍합찜**은 24,900원, **고추장 크림뇨끼**는 21"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2263,7 +2750,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "새벽집**: 한우구이 맛집으로 꼽힙니다. - **복돈이 부추삼겹살**: 부추삼겹살 메뉴로 네이버 기준 평점 4.4의 돼지구이 집입니다. - **바오로흑염소농장**: 자연방목 흑염소로 만든 갈비수육이 유명합니다.  **한정식·모임** - **정담이 깃든 사랑채**: 세트메뉴로 보쌈, 문어, 낙지 등을 내고, 푸짐하고 고급스러운 음식이라 모임이나 상견례 장소로 적합하다는 평이 있습니다. - **달여울**: 은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2303,7 +2797,8 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2343,7 +2838,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "가능 | | 녹(NOK) | 제철 식재료를 활용한 한식 코스 요리 | 점심 코스 30,000원, 저녁 코스 69,000원, 예약 필수 | | 맛고을식탁 | 1만원대 제육볶음, 돼지불백 등 다양한 볶음/구이 메뉴 | 1만원 메뉴 7가지, 된장찌개 포함, | | 그냥찌개집 | 돼지김치찌개 등 얼큰한 찌개 전문점 | 통돼지 김치찌개 소(30,000원), 24시간 영업 |  ### 기타 추천 식당 정보"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2383,7 +2885,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "**두리닭발**: 국물닭발이 맛있는 곳으로 소개되며, 무뼈닭발도 인기 메뉴입니다. 주차와 포장, 배달이 가능합니다.  **회·해산물** - **올레요횟집**: 제철 회와 스끼다시가 특징이고 단체룸이 있으며, 늦게까지 영업하는 편이라 회식에 많이 추천됩니다. - **물고기자리 사당점**: 대형 모임에 적합하다는 평가가 있습니다. - **사당 광안리**: 연어와 육회가 맛있다고 알려져 있으며, 저녁에는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2423,7 +2932,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": ": 사당역 5번 출구 근처 양꼬치 전문점(서울 관악구 남현3길 78 1층)으로 양꼬치·늑간살·가지튀김이 꼽힙니다.  ## 한식·중식·샤브  - 소담촌 사당직영점: 월남쌈·버섯 샤브샤브 정식과 셀프바 구성으로 매장이 비교적 넓어 가족 외식이나 식사 모임에 무난합니다.  - 바오로차이나 사당: 호두크림새우 등으로 언급되는 중식당으로 가족 단위 식사 후보로 꼽힙니다.  - 청와옥 사당직영점: 순대국밥 중심의 한식"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2463,7 +2979,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 맛집 추천해 줘",
+              "text": ")  **티본·포터하우스·토마호크** 등 부위별 스테이크를 고를 수 있어요. 점심에는 초이스 코스와 프리미엄 코스가 있습니다. [4]  ### 백호양대창 - [백호양대창](https://map.naver.com/p/entry/place/1573324272?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  구이 메뉴는 **모둠구이**부터 대창·곱창·막창까지 다양해요. 구이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2505,7 +3028,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "직접 구워줌, 푸짐한 밑반찬 제공 | | 찜닭 | 홍수계찜닭 파스텔시티점 | 찜닭, 1인 한상 메뉴, 파스텔시티 내 위치 | | 회/해산물 | 방배수산, 우리회포차 | 두툼한 대방어, 츠모토식 손질, 다양한 활어회 제공 |  ### 기타 추천 맛집 정보  *   숨은 현지인 맛집으로는 논고을(갈비살), 여정막걸리(막걸리), 사당돈(목살) 등이 언급되었습니다.[5] *   사당역 근처에는 전복 리조또"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2545,7 +3075,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "맛집으로는 조용하고 은은한 분위기의 앙젤리제, 수제 파스타가 무난한 바제, 퓨전 다이닝 하우연 사당본점, 그리고 숙성회·주류를 곁들이기 좋은 사당우물 이 잘 맞습니다.  ## 양식·유러피안 다이닝  - 앙젤리제: 사당역 11번 출구 도보 약 5분 거리(서울 서초구 방배천로2안길 69 2층)에 있는 유러피안 다이닝으로, 은은한 조명과 와인 페어링이 어울립니다. 샐러드 1만 7천원대·파스타/리조또 2"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2587,7 +3124,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "/술집 | 카와우소 | 우드 톤의 아늑한 분위기이며, 다찌석이 있어 소개팅에 적합하고 모찌리도후가 인기 메뉴입니다. | | 레스토랑/와인바 | 소우트 | 조용한 분위기에서 디너 코스나 와인과 함께 식사하기 좋으며, 플레이팅이 예쁩니다. | | 레스토랑 | 하우연 사당본점 | 따뜻한 크리스마스 분위기이며, 2인 세트 메뉴가 있어 식사 겸 소개팅 장소로 추천됩니다. |  ### 장소별 세부 정보  *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2627,7 +3171,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "으로 모임하기 좋은 한식당입니다.  - 윤공: 퓨전 한식 안주와 콜키지 이용이 거론되는 곳으로, 데이트나 가벼운 주류 페어링에 맞습니다.  - 도련님밥상 사당본점: 기와집 느낌의 인테리어와 한 상 차림을 찾는다면 후보로 볼 수 있습니다.  ## 참고 랭킹·후기 페이지  - 전체 순위 비교는 다이닝코드 사당역 한식 맛집 Top100에서 확인할 수 있습니다.  - 모임용 세트 구성은 정담은 사당 방문 후기가 참고"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2667,7 +3218,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "동 매운소갈비찜**은 59,000원이고, 매운맛이 부담스럽다면 **소꼬리 전골**이나 **모둠 수육전골**을 고를 수 있어요. [3]  ### 사당헌상 - [사당헌상](https://map.naver.com/p/entry/place/2068601014?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **돼지김치찜 한상**은 14,000원, **돼지갈비찜 한상**은 15"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2707,7 +3265,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2747,7 +3306,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "회·해산물** - **올레요횟집**: 제철 회와 스끼다시가 특징이고 단체룸이 있으며, 늦게까지 영업하는 편이라 회식에 많이 추천됩니다. - **물고기자리 사당점**: 대형 모임에 적합하다는 평가가 있습니다. - **사당 광안리**: 연어와 육회가 맛있다고 알려져 있으며, 저녁에는 웨이팅이 긴 편입니다.  **곱창·육회** - **맛집부추곱창**: 사당역 14번 출구 쪽 골목 끝에 있는 곱창집으로, 곱창 애호"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2787,7 +3353,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 맛집 추천해 줘",
+              "text": "감각적인 분위기에서 퓨전 한식 안주와 전통주를 즐길 수 있어 데이트 코스로 인기가 높은 곳입니다.  ### 3. 식사 및 캐주얼한 맛집 * **초와밥**   * **특징:** 밥알의 공기층을 살려 입안에서 부드럽게 풀리는 초밥 스타일로 유명한 초밥 전문점입니다. 연어와 활어 반반 메뉴 등이 인기 있습니다. * **깔리 (KALP)**   * **특징:** 인도 현지의 맛을 느낄 수 있는 정통 인도"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2829,7 +3402,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "식·샤브  - 소담촌 사당직영점: 월남쌈·버섯 샤브샤브 정식과 셀프바 구성으로 매장이 비교적 넓어 가족 외식이나 식사 모임에 무난합니다.  - 바오로차이나 사당: 호두크림새우 등으로 언급되는 중식당으로 가족 단위 식사 후보로 꼽힙니다.  - 청와옥 사당직영점: 순대국밥 중심의 한식당으로 이른 시간대 식사나 해장 코스로 자주 거론됩니다.  ## 데이트·혼밥·카페  - 리에또: 파스타 위주로 리뷰 수가 많"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2869,7 +3449,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 맛집 추천해 줘",
+              "text": "ai)  구이 메뉴는 **모둠구이**부터 대창·곱창·막창까지 다양해요. 구이 대신 따뜻한 국물이 당긴다면 곱창전골도 있습니다. [5]  ### 노란돼지 - [노란돼지](https://map.naver.com/p/entry/place/1237548287?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  삼겹살과 특목살은 같은 가격이고, **청도 한재 미나리**를 곁들일 수"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2911,7 +3498,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2951,7 +3539,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "5. 로코민트 (파스타)** 다이닝코드 소개팅 장소 빅데이터 추천 1위로 소개된 곳이에요. 감각적인 인테리어와 파스타가 특징이에요.  **6. 히바치하로 (야키니쿠)** 블라인드 후기에 따르면 전체가 바(bar) 형태이고, 2~4명이 쓸 수 있는 룸 같은 독립공간이 2개 있어서 소개팅과 반주 모두 가능한 분위기라고 해요. 다만 이 글은 오래된 글이라 지금 운영 여부를 확인해 보세요.  **7. 이자카"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2993,7 +3588,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "입니다. 덮밥 한 그릇으로 깔끔하게 먹고 싶다면 히츠마부시를, 여러 가지 해산물을 나눠 먹고 싶다면 모둠 사시미가 잘 맞아요. [5]  ### 주월 - [주월](https://map.naver.com/p/entry/place/1593737571?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **스키야키**는 28,000원, **명란치즈감자**는 14,000원입니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3033,7 +3635,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "사랑채**: 세트메뉴로 보쌈, 문어, 낙지 등을 내고, 푸짐하고 고급스러운 음식이라 모임이나 상견례 장소로 적합하다는 평이 있습니다. - **달여울**: 은은한 분위기의 고급 한정식 레스토랑입니다. 영업시간은 오전 11시 30분부터 오후 10시까지로 소개되어 있었습니다. - **정담은**: 한상차림과 보쌈 중심의 세미 한정식을 내는 곳입니다.  **해산물·찜** - **진미식당**: 서산 꽃게로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3073,7 +3682,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "룸이 있으며, 늦게까지 영업하는 편이라 회식에 많이 추천됩니다. - **물고기자리 사당점**: 대형 모임에 적합하다는 평가가 있습니다. - **사당 광안리**: 연어와 육회가 맛있다고 알려져 있으며, 저녁에는 웨이팅이 긴 편입니다.  **곱창·육회** - **맛집부추곱창**: 사당역 14번 출구 쪽 골목 끝에 있는 곱창집으로, 곱창 애호가들의 단골이 많습니다. - **함평육회 사당역점**: 당일 도축한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3113,7 +3729,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 맛집 추천해 줘",
+              "text": "* 밥알의 공기층을 살려 입안에서 부드럽게 풀리는 초밥 스타일로 유명한 초밥 전문점입니다. 연어와 활어 반반 메뉴 등이 인기 있습니다. * **깔리 (KALP)**   * **특징:** 인도 현지의 맛을 느낄 수 있는 정통 인도 커리 전문점입니다. 치킨 마카니와 난 조합이 훌륭해 커리 입문자도 맛있게 즐길 수 있습니다. * **애플하우스**   * **특징:** 즉석떡볶이와 무침만두로 너무나 유명한 분식 명"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3153,7 +3776,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -3193,7 +3817,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 맛집 추천해 줘",
+              "text": "ntry%3Dpai)  삼겹살과 특목살은 같은 가격이고, **청도 한재 미나리**를 곁들일 수 있어요. [6]  ### 그 외 추천 맛집 - [이자카야나무 사당역2호점](https://map.naver.com/p/entry/place/1302736531?entry=pai&placePath=%2Fhome%3Fentry%3Dpai) - [리에또](https://map.naver.com/p/entry/place/3722"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3233,7 +3864,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "방배수산, 우리회포차 | 두툼한 대방어, 츠모토식 손질, 다양한 활어회 제공 |  ### 기타 추천 맛집 정보  *   숨은 현지인 맛집으로는 논고을(갈비살), 여정막걸리(막걸리), 사당돈(목살) 등이 언급되었습니다.[5] *   사당역 근처에는 전복 리조또나 트러플 뇨끼 등의 크림 요리를 맛볼 수 있는 '더 앙젤리제'도 있습니다.[3] *   사당역 주변에는 록핀에서 286곳의 맛집이 검색되고"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3275,7 +3913,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 소개팅 맛집 추천해 줘",
+              "text": "원입니다. 따뜻한 국물 요리를 함께 먹고 싶다면 스키야키를 고르고, 가볍게 곁들일 안주가 필요하다면 명란치즈감자를 더해보세요. [6]  ### 수이 사당 - [수이 사당](https://map.naver.com/p/entry/place/1899462467?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **게내장 파스타**는 26,000원, **아롱사태 전골**은 32,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3315,7 +3960,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "간 영업 |  ### 기타 추천 식당 정보  *   전주전집: 막걸리와 어울리는 전이나 홍어 같은 안주를 즐길 수 있는 곳입니다.[1] *   낯선한식븟다: 전통주와 퓨전 한식을 즐길 수 있으며, 곱창순대매콤크림스튜 등이 있습니다.[9] *   미송 I: 이수역 근처에 위치하며, 수육한판과 버섯파스타를 즐길 수 있는 한식주점입니다.[7]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3357,7 +4009,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "평가가 있습니다. - **사당 광안리**: 연어와 육회가 맛있다고 알려져 있으며, 저녁에는 웨이팅이 긴 편입니다.  **곱창·육회** - **맛집부추곱창**: 사당역 14번 출구 쪽 골목 끝에 있는 곱창집으로, 곱창 애호가들의 단골이 많습니다. - **함평육회 사당역점**: 당일 도축한 고기를 쓰는 육회집으로 소개됩니다.  **양꼬치·중식** - **이가네양꼬치 사당점**: 냄새 부담이 적은 숯향 꼬"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3399,7 +4058,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "사당 맛집 추천해 줘",
+              "text": "인도 현지의 맛을 느낄 수 있는 정통 인도 커리 전문점입니다. 치킨 마카니와 난 조합이 훌륭해 커리 입문자도 맛있게 즐길 수 있습니다. * **애플하우스**   * **특징:** 즉석떡볶이와 무침만두로 너무나 유명한 분식 명소입니다. 추억의 맛을 느끼고 싶을 때 방문하기 좋습니다.  ---  혹시 **특정 음식 종류(고기, 회, 양식, 술집 등)나 방문 목적(데이트, 단체 회식 등)**을 알려주시면"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3441,7 +4107,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 맛집 추천해 줘",
+              "text": ".naver.com/p/entry/place/37221619?entry=pai&placePath=%2Fhome%3Fentry%3Dpai) - [불광옥](https://map.naver.com/p/entry/place/1697483730?entry=pai&placePath=%2Fhome%3Fentry%3Dpai) - [제주임당 사당직영점](https://map.naver.com/p/entry/pla"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3483,7 +4156,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "차 | 두툼한 대방어, 츠모토식 손질, 다양한 활어회 제공 |  ### 기타 추천 맛집 정보  *   숨은 현지인 맛집으로는 논고을(갈비살), 여정막걸리(막걸리), 사당돈(목살) 등이 언급되었습니다.[5] *   사당역 근처에는 전복 리조또나 트러플 뇨끼 등의 크림 요리를 맛볼 수 있는 '더 앙젤리제'도 있습니다.[3] *   사당역 주변에는 록핀에서 286곳의 맛집이 검색되고 있습니다.[9]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3523,7 +4203,8 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -3563,7 +4244,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "터 오후 10시까지로 소개되어 있었습니다. - **정담은**: 한상차림과 보쌈 중심의 세미 한정식을 내는 곳입니다.  **해산물·찜** - **진미식당**: 서산 꽃게로 담근 간장게장 전문점입니다. - **김명자당진아구동태찜탕**: 아구찜, 낙지찜, 황태찜 등 찜요리를 선보입니다.  **두부·국물·기타** - **가마솥손두부 사당본점**: 들깨 순두부가 특히 인기입니다. 맑은 국물 순두부를 추천하는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3605,7 +4293,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "소 42,000원, **코다리조림**은 소 38,000원입니다. 생선조림을 나눠 먹고 싶을 때 두 메뉴 중 고를 수 있어요. [6]  ### 팔도미역 서초방배점 - [팔도미역 서초방배점](https://map.naver.com/p/entry/place/1576785811?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **순살가자미 미역국**은 17,000원, **고등어구이 정"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3645,7 +4340,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "를 즐길 수 있는 곳입니다.[1] *   낯선한식븟다: 전통주와 퓨전 한식을 즐길 수 있으며, 곱창순대매콤크림스튜 등이 있습니다.[9] *   미송 I: 이수역 근처에 위치하며, 수육한판과 버섯파스타를 즐길 수 있는 한식주점입니다.[7]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3685,7 +4387,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "다.  **곱창·육회** - **맛집부추곱창**: 사당역 14번 출구 쪽 골목 끝에 있는 곱창집으로, 곱창 애호가들의 단골이 많습니다. - **함평육회 사당역점**: 당일 도축한 고기를 쓰는 육회집으로 소개됩니다.  **양꼬치·중식** - **이가네양꼬치 사당점**: 냄새 부담이 적은 숯향 꼬치로 알려져 있습니다. - **백옥미식성 사당점**: 양꼬치와 중식 요리를 함께 즐길 수 있습니다.  **데이트·분위"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3725,7 +4434,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "거론됩니다.  ## 데이트·혼밥·카페  - 리에또: 파스타 위주로 리뷰 수가 많은 편이라 가성비 식사나 데이트 코스로 검토할 만합니다.  - 모리라멘돈카츠: 라멘·돈카츠 구성으로 혼밥하기 좋다는 반응이 많습니다.  - 페니힐스 커피스테이션 사당 / OH WOAH 사당: 커피·티라미수나 케이크 위주로 식사 후 들르기 좋은 카페 라인업입니다.  구분 | 대표 매장 | 강점·특징  술자리·안주 | 명인시골통"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3765,7 +4481,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "츠모토식 손질, 다양한 활어회 제공 |  ### 기타 추천 맛집 정보  *   숨은 현지인 맛집으로는 논고을(갈비살), 여정막걸리(막걸리), 사당돈(목살) 등이 언급되었습니다.[5] *   사당역 근처에는 전복 리조또나 트러플 뇨끼 등의 크림 요리를 맛볼 수 있는 '더 앙젤리제'도 있습니다.[3] *   사당역 주변에는 록핀에서 286곳의 맛집이 검색되고 있습니다.[9]"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3807,7 +4530,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "한상차림과 보쌈 중심의 세미 한정식을 내는 곳입니다.  **해산물·찜** - **진미식당**: 서산 꽃게로 담근 간장게장 전문점입니다. - **김명자당진아구동태찜탕**: 아구찜, 낙지찜, 황태찜 등 찜요리를 선보입니다.  **두부·국물·기타** - **가마솥손두부 사당본점**: 들깨 순두부가 특히 인기입니다. 맑은 국물 순두부를 추천하는 후기도 있습니다. - **윤공 Korean Bistro**: 저녁에 가기"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3847,7 +4577,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "곱창 애호가들의 단골이 많습니다. - **함평육회 사당역점**: 당일 도축한 고기를 쓰는 육회집으로 소개됩니다.  **양꼬치·중식** - **이가네양꼬치 사당점**: 냄새 부담이 적은 숯향 꼬치로 알려져 있습니다. - **백옥미식성 사당점**: 양꼬치와 중식 요리를 함께 즐길 수 있습니다.  **데이트·분위기** - **까르니브라질그릴**: 테이블 앞에서 고기를 썰어 주는 슈하스코 전문점입니다. - **산수"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3887,7 +4624,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "많은 편이라 가성비 식사나 데이트 코스로 검토할 만합니다.  - 모리라멘돈카츠: 라멘·돈카츠 구성으로 혼밥하기 좋다는 반응이 많습니다.  - 페니힐스 커피스테이션 사당 / OH WOAH 사당: 커피·티라미수나 케이크 위주로 식사 후 들르기 좋은 카페 라인업입니다.  구분 | 대표 매장 | 강점·특징  술자리·안주 | 명인시골통닭 사당본점, 두리닭발 사당역 | 통닭·국물닭발, 모임 분위기  고기 | 삼동식당,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3927,7 +4671,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "사당 맛집 추천해 줘",
+              "text": "aver.com/p/entry/place/2090872547?entry=pai&placePath=%2Fhome%3Fentry%3Dpai) - [샤브몰 서울사당점](https://map.naver.com/p/entry/place/1801982465?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **이자카야나무 사당역2호점**은 방어와 연어 사시미를 함께 즐길 수 있고, **불광"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3967,7 +4718,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "근 간장게장 전문점입니다. - **김명자당진아구동태찜탕**: 아구찜, 낙지찜, 황태찜 등 찜요리를 선보입니다.  **두부·국물·기타** - **가마솥손두부 사당본점**: 들깨 순두부가 특히 인기입니다. 맑은 국물 순두부를 추천하는 후기도 있습니다. - **윤공 Korean Bistro**: 저녁에 가기 좋은 곳으로 소개되어 있습니다. 검색 결과에는 한식주점으로 분류되어 있습니다. - **필경재**: 전통 한옥을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4007,7 +4765,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "기를 쓰는 육회집으로 소개됩니다.  **양꼬치·중식** - **이가네양꼬치 사당점**: 냄새 부담이 적은 숯향 꼬치로 알려져 있습니다. - **백옥미식성 사당점**: 양꼬치와 중식 요리를 함께 즐길 수 있습니다.  **데이트·분위기** - **까르니브라질그릴**: 테이블 앞에서 고기를 썰어 주는 슈하스코 전문점입니다. - **산수 사당본점**: 전통주 종류가 많고 분위기가 좋은 요리주점입니다.  **가성비·"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4047,7 +4812,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "사당 맛집 추천해 줘",
+              "text": "이트 코스로 검토할 만합니다.  - 모리라멘돈카츠: 라멘·돈카츠 구성으로 혼밥하기 좋다는 반응이 많습니다.  - 페니힐스 커피스테이션 사당 / OH WOAH 사당: 커피·티라미수나 케이크 위주로 식사 후 들르기 좋은 카페 라인업입니다.  구분 | 대표 매장 | 강점·특징  술자리·안주 | 명인시골통닭 사당본점, 두리닭발 사당역 | 통닭·국물닭발, 모임 분위기  고기 | 삼동식당, 만경양육관 | 냉삼·미나"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4087,7 +4859,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "적은 숯향 꼬치로 알려져 있습니다. - **백옥미식성 사당점**: 양꼬치와 중식 요리를 함께 즐길 수 있습니다.  **데이트·분위기** - **까르니브라질그릴**: 테이블 앞에서 고기를 썰어 주는 슈하스코 전문점입니다. - **산수 사당본점**: 전통주 종류가 많고 분위기가 좋은 요리주점입니다.  **가성비·점심** - **미소네**: 해산물을 푸짐하게 차려 주는 곳으로 소개됩니다. - **김부삼 사당역점"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4127,7 +4906,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 한식 맛집 추천해 줘",
+              "text": "- **윤공 Korean Bistro**: 저녁에 가기 좋은 곳으로 소개되어 있습니다. 검색 결과에는 한식주점으로 분류되어 있습니다. - **필경재**: 전통 한옥을 개조한 궁중 한식당입니다. 분위기를 내고 싶을 때 좋습니다.  **상황별 추천** - 가성비 점심이면 가마솥손두부나 우대옥 쪽이 무난합니다. - 격식 있는 자리면 정담이 깃든 사랑채나 달여울이 맞습니다. - 고기가 당기면 우대옥이나"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4167,7 +4953,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "를 썰어 주는 슈하스코 전문점입니다. - **산수 사당본점**: 전통주 종류가 많고 분위기가 좋은 요리주점입니다.  **가성비·점심** - **미소네**: 해산물을 푸짐하게 차려 주는 곳으로 소개됩니다. - **김부삼 사당역점**: 세트 구성이 탄탄한 숯불고기집입니다.  **카페·기타** - **달의둥지**: 쫀득한 거품의 커피로 유명한 카페입니다. - **MISFITS**: 훈연향을 더한 수제"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4209,7 +5002,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "주 종류가 많고 분위기가 좋은 요리주점입니다.  **가성비·점심** - **미소네**: 해산물을 푸짐하게 차려 주는 곳으로 소개됩니다. - **김부삼 사당역점**: 세트 구성이 탄탄한 숯불고기집입니다.  **카페·기타** - **달의둥지**: 쫀득한 거품의 커피로 유명한 카페입니다. - **MISFITS**: 훈연향을 더한 수제 버거집입니다.  원하시는 상황(데이트, 회식, 혼밥, 가성비 등)을 알려 주시"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4249,7 +5049,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "해산물을 푸짐하게 차려 주는 곳으로 소개됩니다. - **김부삼 사당역점**: 세트 구성이 탄탄한 숯불고기집입니다.  **카페·기타** - **달의둥지**: 쫀득한 거품의 커피로 유명한 카페입니다. - **MISFITS**: 훈연향을 더한 수제 버거집입니다.  원하시는 상황(데이트, 회식, 혼밥, 가성비 등)을 알려 주시면 거기에 맞춰 더 좁혀 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4291,7 +5098,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "사당 맛집 추천해 줘",
+              "text": "사당역점**: 세트 구성이 탄탄한 숯불고기집입니다.  **카페·기타** - **달의둥지**: 쫀득한 거품의 커피로 유명한 카페입니다. - **MISFITS**: 훈연향을 더한 수제 버거집입니다.  원하시는 상황(데이트, 회식, 혼밥, 가성비 등)을 알려 주시면 거기에 맞춰 더 좁혀 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",

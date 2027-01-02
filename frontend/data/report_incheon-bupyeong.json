@@ -1,7 +1,7 @@
 {
   "region_slug": "incheon-bupyeong",
   "region_name_ko": "부평구",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 121,
@@ -41,7 +41,8 @@
             "serpapi/google-ai-overview": 1,
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -90,7 +91,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "밥** - **오구당당 부평본점**: 다이닝코드에서 쌈밥 ★4.5로 평가가 좋고, 1996년에 오픈한 유명한 우렁쌈밥집으로 소개됩니다. - **콩뜨는집**: 쌈밥 ★4.1입니다.  **냉면·국밥·순대** - **해민면옥**: 평양냉면과 수육, 녹두전 등이 있고 냉면 관련 리뷰가 많은 편입니다(냉면곱배기, 냉면사리, 녹두전, 수육 (소고기), 접시만두, 편육 (돼지), 평양냉면 등). - **금강산추"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "**대표 메뉴:** 연잎밥 정식, 철판주꾸미볶음 등 부모님을 모시고 가거나 조용히 모임 하기 좋은 아늑하고 깔끔한 분위기를 자랑합니다. * **콩뜨는집**   * **특징:** 직접 만든 두부와 솥밥을 기반으로 건강한 한식을 차려내는 곳입니다.   * **대표 메뉴:** 두부수육 정식, 각종 찌개류. 자극적이지 않고 담백한 집밥 스타일을 선호하시는 분들께 좋습니다.  ### 3. 편안한 식사와 반주"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "인천 부평구에서 분위기·가성비·메뉴 결에 따라 고르기 좋은 한식 맛집은 정밀, 거궁 부평점, 콩뜨는집, 은수저, 고향순대국 등이에요. 다이닝코드 부평 한식 맛집 순위에서도 상위권으로 꼽히는 곳들이 많아요.  ## 목적별 추천 한식당  - 부모님 생신·상견례·룸 모임용 한정식. 솥밥과 소갈비찜, 쭈꾸미볶음, 청국장 등 상차림 구성이 탄탄하고 개별 룸을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -136,7 +154,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "부평 양식 목록 상단에 있고 파스타 평점이 4.9로 가장 높게 나왔습니다. 세븐스플로어 (파스타 ★4.9), 인브스키친 (파스타 ★4.6), 베이지가든 (파스타 ★4.2) 순으로 보입니다. 인브스키친과 베이지가든도 같이 살펴보시면 좋아요. - **로니로티 부평점**: 파스타, 피자, 스테이크를 편하게 즐길 수 있는 이탈리안으로 소개됩니다. 시장로 19 2층에 있습니다. - **힐록**: 식신 기준"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "독특하게도 살짝 매콤하면서도 감칠맛 나는 소스의 파스타와 큐브 스테이크의 조합이 훌륭해 평리단길에서 꾸준히 사랑받는 맛집입니다.  ### 2. 베이지가든 * **특징:** 아늑하고 조용한 분위기 속에서 맛있는 파스타와 뇨끼를 즐길 수 있는 곳입니다. * **추천 메뉴:** 뇨끼, 로제 파스타 * **포인트:** 감성적인 인테리어 덕분에 데이트 코스로 인기가 많으며, 쫄깃한 식감의 뇨끼가 맛있기로 평이"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "부평에서 양식을 즐기려면 **베이지가든**, **화양식 부평점**, **인브스키친 본점**을 추천해요. 베이지가든은 파스타와 뇨끼, 화양식은 감바스와 파스타, 인브스키친은 파스타와 스테이크를 즐길 수 있습니다. [1, 2, 3]  ### 베이지가든 - [베이지가든](https://map."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -182,7 +217,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "), 인브스키친 (파스타 ★4.6), 베이지가든 (파스타 ★4.2) 순으로 보입니다. 인브스키친과 베이지가든도 같이 살펴보시면 좋아요. - **로니로티 부평점**: 파스타, 피자, 스테이크를 편하게 즐길 수 있는 이탈리안으로 소개됩니다. 시장로 19 2층에 있습니다. - **힐록**: 식신 기준 이탈리안 식당으로 청중로29번길 34에 있습니다. 리뷰 수가 많은 편입니다.  **스테이크·패밀리 레스토랑을 원"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "매장에서 직접 반죽하고 화덕에 구워내는 피자와 진한 풍미의 파스타를 맛볼 수 있어 클래식한 양식을 좋아하시는 분들께 추천합니다.  ### 4. 로니로티 부평점 * **특징:** 넓고 쾌적한 매장으로 친구 모임이나 가족 외식으로 방문하기 좋은 곳입니다. * **추천 메뉴:** 목살 스테이크, 각종 파스타 및 필라프 * **포인트:** 기존의 2인 기준 원플레이트 메뉴뿐만 아니라 1~1.5인 양의 '하프 메뉴"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "0원) 등 비교적 부담 낮은 가격대 메뉴가 후기에 기록되어 있습니다. 콜키지 가능 여부나 주차 제휴 조건은 변동될 수 있으니 확인하세요.  - 로니로티 부평점: 인천 부평구 부평동 193-18 로터스프라자 2층에 자리한 가족·연인 단위 무난한 양식당으로 자주 언급됩니다.  ## 비교 요약  매장명 | 강점·특징 | 참고 포인트  세븐스플로어 부평점 | 스테이크·화덕피자·파스타 구성, 순위 상위권 | 브레이"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -229,7 +281,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "길 2에 있습니다. - **에픽**: 경원대로1363번길 8에 있는 패밀리 레스토랑으로 목록에 올라 있습니다.  **피자 취향이라면** - **피플즈**: 시장로30번길 11에 있는 피자집입니다. 식신 기준 리뷰가 많은 편입니다.  정확한 최신 평점과 영업시간은 네이버 지도나 다이닝코드에서 한 번 더 확인해 보세요. 데이트나 가족 외식처럼 목적을 알려주시면 더 맞춰서 골라 드릴 수 있어요."
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "크림과 토마토 소스를 나눠 고를 수 있어요. 부채살 스테이크도 있고, 놀이방이 있어 아이와 함께 방문할 때 고려할 만합니다. [6]  ### 피플즈 - [피플즈](https://map.naver.com/p/entry/place/36184363?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **시카고피자**를 중심으로 고르기 좋은 곳이에요. 오리지널 외에 체다치즈,"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 맛집 추천해 줘",
+              "text": "돌판 위에 고기를 구워 먹는 노포 감성의 고깃집으로 가족 외식이나 모임 장소로 좋습니다.  ### 5. 양식 · 평리단길 데이트 코스 * **피플즈**   * **특징:** 평리단길 부근에 위치한 정통 **시카고 피자** 전문점입니다.   * **대표 메뉴:** 시카고 피자 (치즈가 아낌없이 들어가 풍부한 맛을 냅니다) * **로니로티 (부평점)**   * **특징:** 분위기 좋은 곳에서 푸짐"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -275,7 +344,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 맛집 추천해 줘",
+              "text": "diningcode.com/profile.php?rid=f3CG7mmdRZxP&utm_source=openai)) - **노포 중국집:** **복화루** — 간짜장이나 탕수육이 당길 때 추천. 오래 이어온 중식당이고, 부평 평리단길 쪽에 있어요. 일요일 휴무·브레이크타임이 안내돼 있으니 방문 전에 확인해 보세요. ([itour.incheon.go.kr](https://itour.incheon.go"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "동파육과 다양한 중식 요리로 알려진 중식 전문점이고, 고급스러운 분위기라 특별한 식사에 어울립니다.  **간짜장·탕수육이 목적이라면** - **복화루**: 문화의거리 골목에 있는 오래된 중식당으로, 간짜장으로 유명합니다. 짜장면, 짬뽕, 탕수육 같은 기본 메뉴가 탄탄하다는 평가입니다. - **산곡동 덕화원**: 바삭한 튀김에 맑은 소스를 얹은 탕수육과 계란후라이가 올라간 간짜장이 호평받고 있습니다"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "부평에서 오랜 역사와 내공을 자랑하는 전통 노포부터 특색 있는 요리를 선보이는 중식 맛집까지 몇 곳을 추천해 드립니다.  ---  ### 1. 복화루 * **특징:** 광복 직후인 1945년부터 무려 3대째 이어져 오고 있는 부평의 대표적인 노포 중식당입니다. 중소벤처기업부 '백년가게'로도 선정된 곳입니다. * **추천 메뉴:** **간짜장**, 고기튀김, 짬뽕 * **포인트:** 오랜 역사만큼이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -321,7 +407,24 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "은 검색 시점과 플랫폼에 따라 다르고, 일부 목록은 오래된 자료라 방문 전에 영업 여부를 확인하시는 게 좋아요.  **한정식·연잎밥** - **은수저**: 다이닝코드에서 한정식 ★4.4로 높은 평가를 받고 있습니다. 한 후기에 따르면 올해 부평 5대 맛집으로 선정된 연요리 전문점이고, 연잎밥 한상차림이 대표 메뉴입니다. 가족 모임에 어울립니다. - **보릿골 정찬**: 다이닝코드 기준 한정식 ★4"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "인기가 많습니다. 구수한 된장찌개와 푸짐한 쌈 채소를 곁들여 든든하게 한 끼 먹기 좋습니다.  ### 2. 정갈한 한상차림 및 한정식 * **은수저**   * **특징:** 부평에서 깔끔하고 정갈한 한정식을 즐기고 싶을 때 추천하는 연요리 전문점입니다.    * **대표 메뉴:** 연잎밥 정식, 철판주꾸미볶음 등 부모님을 모시고 가거나 조용히 모임 하기 좋은 아늑하고 깔끔한 분위기를 자랑합니다."
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "인천 부평구에서 분위기·가성비·메뉴 결에 따라 고르기 좋은 한식 맛집은 정밀, 거궁 부평점, 콩뜨는집, 은수저, 고향순대국 등이에요. 다이닝코드 부평 한식 맛집 순위에서도 상위권으로 꼽히는 곳들이 많아요.  ## 목적별 추천 한식당  - 부모님 생신·상견례·룸 모임용 한정식. 솥밥과 소갈비찜, 쭈꾸미볶음, 청국장 등 상차림 구성이 탄탄하고 개별 룸을 갖추고"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -367,7 +470,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "**세븐스플로어**: 다이닝코드 부평 양식 목록 상단에 있고 파스타 평점이 4.9로 가장 높게 나왔습니다. 세븐스플로어 (파스타 ★4.9), 인브스키친 (파스타 ★4.6), 베이지가든 (파스타 ★4.2) 순으로 보입니다. 인브스키친과 베이지가든도 같이 살펴보시면 좋아요. - **로니로티 부평점**: 파스타, 피자, 스테이크를 편하게 즐길 수 있는 이탈리안으로 소개됩니다. 시장로 19 2층에 있습니다"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "인천 부평에서 양식 맛집을 찾는다면 세븐스플로어 부평점, 인브스키친 부평, 에픽, 뽁식당 부평점 처럼 분위기·가성비·예약제 특색이 뚜렷한 곳들부터 살펴보면 좋습니다. 다이닝코드 부평 양식 맛집 순위에서도 상위권에 오른 곳들이 다수 포함되어 있습니다.  ## 데이트·모임용 이탈리안 & 스테이크  - 세븐스플로어 부평점"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "부평에서 양식을 즐기려면 **베이지가든**, **화양식 부평점**, **인브스키친 본점**을 추천해요. 베이지가든은 파스타와 뇨끼, 화양식은 감바스와 파스타, 인브스키친은 파스타와 스테이크를 즐길 수 있습니다. [1, 2, 3]  ### 베이지가든 - [베이지가든](https://map.naver.com/p/entry/place/"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -414,7 +534,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "리 외에 곁들일 음식이 있어요. **불도장**은 7일 전 예약이 필요하니, 이 메뉴를 먹고 싶다면 미리 예약하는 편이 좋아요. [6]  ### 미담 맛을 논하다 - [미담 맛을 논하다](https://map.naver.com/p/entry/place/13536071?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **동파육**과 **전가복**이 있어 코스 요리 외에도 요리 메뉴"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "있습니다.  ### 부평 중식 맛집 추천 목록[1] [2]  | 식당 이름 | 주요 특징 | 추천 메뉴 예시 | |---|---|---| | 미담 맛을 논하다 | 가족 모임에 적합한 룸 보유, 코스 요리 제공 | 동파육, 해삼 전복 보신익정, 우육어향가지철판 | | 짜장나라돌판공주 | 돌판에 나오는 짜장면, 계란후라이 무제한 서비스 | 스페셜 야끼짬뽕, 목화솜 탕수육, 돌판 산더미 고기짜장 | | 고궁 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -460,7 +592,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "시티 에스가든**: 호텔 출신 쉐프가 선보이는 다양한 중식을 맛볼 수 있고, 룸이 있어 회식이나 가족 모임에 적합하다는 평이 많습니다. - **뉴욕반점**: 깔끔하고 차분한 분위기에서 식사할 수 있고, 찹쌀탕수육 후기가 좋습니다. - **대성각**: 간짜장이 강점이면서 주차가 편해 가족 동반에 무난합니다. 유아의자도 비치되어 있습니다.  **짬뽕을 찾는다면** - **중화각**: 다이닝코드에서 짬뽕"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "식, 만두·노포 스타일 로 나눠 정리해 드릴게요.  ## 한눈에 보는 비교  매장명 | 위치(동) | 평점(리뷰) | 가격대 | 대표 포인트  뉴욕반점 | 부평1동 | 4.0 (561) | 1~2만 원대 | 찹쌀탕수육·유니짜장, 트렌디한 분위기  미담 맛을논하다 | 청천동 | 4.2 (471) | 1~2만 원대 | 꼬기짬뽕·요리류, 주차장 보유  취선 | 갈산동 | 4.1 (419) | 1~2만 원"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "솜 탕수육, 돌판 산더미 고기짜장 | | 고궁 | 해물짬뽕과 등심탕수육이 인기, 룸 좌석 보유 | 해물짬뽕, 등심탕수육, 짜장면 곱배기 | | 뉴욕반점 | 찹쌀탕수육과 쟁반짜장이 유명, 후식 아이스크림 제공 | 찹쌀탕수육, 쟁반짜장, 삼선짬뽕 | | 도원반점 | 코스 요리가 가성비 좋고, 탕수육과 짬뽕 맛이 좋음 | 함 코스 (짬뽕+짜장), 탕수육, 깐풍기 | | 미몽 갈산점 | 된장 짜장면 등 개"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -506,7 +655,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=hBUB8eK543l5&utm_source=openai)) - **뽁식당 부평점** — 파스타, 피자, 스테이크까지 메뉴가 다양해서 여럿이 가기 무난해요. 부평문화의거리 쪽이에요. ([eatrank.co.kr](https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EB%BD%81%EC%8B%9D%EB%8B%"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "인천 부평에서 양식 맛집을 찾는다면 세븐스플로어 부평점, 인브스키친 부평, 에픽, 뽁식당 부평점 처럼 분위기·가성비·예약제 특색이 뚜렷한 곳들부터 살펴보면 좋습니다. 다이닝코드 부평 양식 맛집 순위에서도 상위권에 오른 곳들이 다수 포함되어 있습니다.  ## 데이트·모임용 이탈리안 & 스테이크  - 세븐스플로어 부평점: 파스타, 스테이크, 화덕"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -552,7 +713,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "ode.com/profile.php?rid=Ntpuy0ziZTiS&utm_source=openai))  - **제대로 된 한정식·가족 모임 — 정밀**     십정동에 있고, 소갈비찜·보리굴비·간장게장 정식 등을 내요. 개별 룸과 예약 안내가 있어 부모님 모시거나 모임할 때 좋아요. 정식은 메뉴에 따라 3만 원대부터예요. ([diningcode.com](https://www.diningcode."
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "인천 부평구에서 분위기·가성비·메뉴 결에 따라 고르기 좋은 한식 맛집은 정밀, 거궁 부평점, 콩뜨는집, 은수저, 고향순대국 등이에요. 다이닝코드 부평 한식 맛집 순위에서도 상위권으로 꼽히는 곳들이 많아요.  ## 목적별 추천 한식당  - 부모님 생신·상견례·룸 모임용 한정식. 솥밥과 소갈비찜, 쭈꾸미볶음, 청국장 등 상차림"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "탕과 해물찜**은 각각 53,000원이고, 아귀찜은 50,000원입니다. 겨울에는 새조개 샤부샤부가 95,000원으로 나와요. [6]  ### 정밀 - [정밀](https://map.naver.com/p/entry/place/1620699551?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **곤드레 쭈꾸미**는 평일 점심과 저녁 특선으로 18,000원입니다. 곤"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -600,7 +778,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "홍소스즈토우와 동파육이 꼽힙니다(약 36,000원, 43,000원대). 사장님이 매년 본토에 다녀와 메뉴를 연구한다는 후기도 있습니다. - **공을기**: 동파육과 다양한 중식 요리로 알려진 중식 전문점이고, 고급스러운 분위기라 특별한 식사에 어울립니다.  **간짜장·탕수육이 목적이라면** - **복화루**: 문화의거리 골목에 있는 오래된 중식당으로, 간짜장으로 유명합니다. 짜장면, 짬뽕, 탕수육"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "찹쌀탕수육  복화루 중화요리 부평점 | 부평구 부평대로 | 4.0 (309) | 1~2만 원대 | 짬뽕(8,000원)·탕수육(22,000원)  공을기 | 부평구 부평대로 | 4.4 (82) | 2~5만 원대 | 홍콩 느낌의 특색 있는 중식 요리  ## 추천 리스트  ## 짬뽕·탕수육 & 데일리 중식  - 뉴욕반점: 부평1동 중심가 쪽에서 찹쌀탕수육, 삼선짬뽕, 유니짜장을 즐기기 무난한 곳이에요."
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "**돌판 산더미 고기짜장**은 돌판에 나오는 짜장 메뉴예요. 짜장과 짬뽕을 함께 먹고 싶다면 돌판 스페셜 짬짜장도 있습니다. [5]  ### 공을기 - [공을기](https://map.naver.com/p/entry/place/1952297391?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **해파리냉채**나 **오향장육**처럼 면 요리 외에 곁들일 음식이 있어"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -647,7 +842,14 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "부평에서는 **도원반점 부평직영점**의 해물짬뽕과 코스 요리, **진향중화요리**의 전복해물짬뽕과 찹쌀탕수육을 추천해요. **홍원각 부평굴다리직영점**은 차돌짬뽕과 해물볶음짜장을 즐길 수 있습니다. [1, 2, 3]  ### 도원반점 부평직영점 - [도원반점 부평직영점](https://map.naver.com/p/entry/p"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -691,7 +893,24 @@
             "serpapi/naver-ai-mode": 2,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=FzYyNwlFano1&utm_source=openai)) - **화양식 부평점** — 굴포천역 쪽까지 괜찮다면 가볼 만해요. 파스타·피자·뇨끼·스테이크를 즐길 수 있고, 주차 정보도 안내돼 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=nNpvVNcWvKb"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "부평에서 양식을 즐기려면 **베이지가든**, **화양식 부평점**, **인브스키친 본점**을 추천해요. 베이지가든은 파스타와 뇨끼, 화양식은 감바스와 파스타, 인브스키친은 파스타와 스테이크를 즐길 수 있습니다. [1, 2, 3]  ### 베이지가든 - [베이지가든](https://map.naver.com/p/e"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 맛집 추천해 줘",
+              "text": "*매콤해물덮밥**과 우삼겹김치볶음밥은 각각 11,500원이에요. 식사 후에는 허니브래드를 6,000원에 곁들일 수 있습니다. [9]  #### 화양식 부평점 - [화양식 부평점](https://map.naver.com/p/entry/place/1127332591?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **레드랍스타 감바스**는 9,800원이고, 두부면 샐러드는 12"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -738,7 +957,24 @@
             "anthropic/claude-haiku-5.5": 1,
             "openai/gpt-6-luna": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "솥뚜껑 미나리 삼겹살 | 항정살, 목살, 삼겹살을 600g에 33,000원에 즐길 수 있으며 온누리상품권 사용이 가능합니다. | | 중식 | 중화각 | 부평시장 내에 위치하며, 탕수육 세트와 고추짬뽕이 저렴하고 칼칼한 맛이 특징입니다. | | 일식 | 쿄우와 | 부평구청역 근처에 위치하며, 카라이라멘, 마제소바 등 다양한 일본식 라멘을 맛볼 수 있습니다. | | 양식 | 에피소드 | 부평구청역"
+            },
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": ". - **대성각**: 간짜장이 강점이면서 주차가 편해 가족 동반에 무난합니다. 유아의자도 비치되어 있습니다.  **짬뽕을 찾는다면** - **중화각**: 다이닝코드에서 짬뽕 평점 5.0으로 나오지만, 리뷰 수가 적을 수 있어 참고용으로만 보시면 좋겠습니다.  원하시는 분위기(혼밥, 데이트, 회식 등)나 메뉴(짜장, 짬뽕, 탕수육 등)를 알려주시면 더 좁혀서 추천해 드릴게요."
+            },
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "https://www.diningcode.com/profile.php?rid=eOZClVgXjuCE&utm_source=openai)) - **중화각 — 부평시장 쪽, 짬뽕**     얼큰하고 묵직한 **고추짬뽕**이 당길 때 후보로 좋아요. 짜장면과 탕수육도 함께 찾는 사람이 많다고 소개돼 있습니다. ([eatrank.co.kr](https://eatrank.co.kr/%EB%A7%A4%EC%9"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -781,7 +1017,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "이 좋은 대표적인 한식 맛집들을 몇 가지 카테고리별로 추천해 드립니다.  ---  ### 1. 든든한 찌개 및 볶음 요리 (로컬 맛집) * **오구당당**   * **특징:** 부평에서 워낙 유명한 우렁쌈밥 전문점입니다.    * **대표 메뉴:** 우렁이와 함께 나오는 제육볶음, 쌈밥 정식류가 인기가 많습니다. 구수한 된장찌개와 푸짐한 쌈 채소를 곁들여 든든하게 한 끼 먹기 좋습니다.  ### 2"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "| 다나와식당 | 한식 뷔페 (제육볶음, 치킨 등 다양) | 카드 8,800원 / 현금 8,000원 | 가성비 좋은 든든한 한 끼 식사 | | 오구당당 | 제육 쌈밥, 우렁강된장 | 훈제육+우렁쌈밥 13,000원부터 | 푸짐하고 맛있는 쌈밥을 선호하는 분 | | 해목정 부평점 | 해물찜, 가족 외식 | 가격대가 있는 편 | 부모님이나 특별한 날 가족 외식 | | 우리 집 식당 | 가정식, 비빔밥,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -824,7 +1072,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "다. 한 후기에 따르면 올해 부평 5대 맛집으로 선정된 연요리 전문점이고, 연잎밥 한상차림이 대표 메뉴입니다. 가족 모임에 어울립니다. - **보릿골 정찬**: 다이닝코드 기준 한정식 ★4.1입니다.  **쌈밥** - **오구당당 부평본점**: 다이닝코드에서 쌈밥 ★4.5로 평가가 좋고, 1996년에 오픈한 유명한 우렁쌈밥집으로 소개됩니다. - **콩뜨는집**: 쌈밥 ★4.1입니다.  **냉면·국밥·순"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "부평에서 한식을 찾는다면 **보릿골 정찬**의 보리밥 청국장정식, **들밥차반 삼산점**의 생선구이정식 한상차반, **물오른삼천포 부평본점**의 생선구이 정식을 추천해요. 보릿골 정찬은 솥밥과 보쌈도 즐길 수 있고, 들밥차반은 꽃게장 한상차반도 있습니다. [1, 2, 3]  ### 보릿골"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -869,7 +1129,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "처 대부분이 1년 안팎 지난 자료라서, 방문 전에 영업 여부와 영업시간을 확인하시는 게 좋습니다.  **요리 중심으로 즐기고 싶다면** - **산동포자 (백운역 인근)**: 짜장·짬뽕 중심이 아니라 요리로 승부하는 소규모 중식당입니다. 동북 3성 쪽 요리를 선보이는 곳이고, 대표 메뉴로 홍소스즈토우와 동파육이 꼽힙니다(약 36,000원, 43,000원대). 사장님이 매년 본토에 다녀와 메뉴를 연구한"
+            },
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "합리적이며, 짜장·짬뽕 뿐만 아니라 고기튀김이나 난자완스 같은 요리류에 고량주 한잔 기울이기 좋은 찐 노포 감성의 맛집입니다.  ### 3. 산동포자 (백운역 인근) * **특징:** 백운역 근처에 위치한 소규모 중식당으로, 독특하게도 짜장면이나 일반 짬뽕을 팔지 않고 **오직 중식 요리 위주**로 승부하는 곳입니다. (방문 전 예약이나 영업 확인 추천) * **추천 메뉴:** 홍소스즈토우 (난자"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -911,7 +1183,19 @@
           "models_count": {
             "serpapi/naver-ai-overview": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": ".  ### 부평 지역 맛집 종류 및 특징 | 음식 종류 | 추천 식당 | 주요 메뉴 및 특징 | |---|---|---| | 한식/가정식 | 우리 집 식당 | 반찬이 다양하고 푸짐하며, 비빔밥, 제육볶음, 순두부찌개 등이 있습니다. | | 해장국 | 양평신내서울해장국 부평직영점 | 건더기가 많고 주차 공간이 넉넉하며, 해장국과 해내탕을 추천합니다. | | 대방어 | 어곳간 부평점 | 비린 맛 없이 서걱"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "짐하고 맛있는 쌈밥을 선호하는 분 | | 해목정 부평점 | 해물찜, 가족 외식 | 가격대가 있는 편 | 부모님이나 특별한 날 가족 외식 | | 우리 집 식당 | 가정식, 비빔밥, 제육볶음 | 비빔밥 8,000원, 제육볶음 10,000원 | 엄마 집밥 같은 푸짐한 한정식 | | 서뉼고깐 | 퓨전 한식주점, 전통주 페어링 | 2만 원대 중심 | 분위기 좋고 술과 함께 즐기고 싶은 분 | | 콩뜨는집 | 보리"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -954,7 +1238,19 @@
             "openai/gpt-6-luna": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "부평에서 **파스타·스테이크 같은 양식** 찾는다면 여기부터 추천해요.  - **투파인드피터 부평점** — 부평역 근처에서 분위기 있는 식사나 데이트에 좋아요. 파스타·리조또·스테이크를 두루 고를 수 있고 세트 메뉴도 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=hBUB8eK"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "를 수 있어 해산물 파스타가 당길 때 좋아요. 성게알을 곁들인 메뉴도 있어 해산물 요리를 중심으로 고르고 싶을 때 어울립니다. [4]  ### 투파인드피터 부평점 - [투파인드피터 부평점](https://map.naver.com/p/entry/place/2008717768?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **뇨끼**와 **스테이크**를 함께 고를 수 있고, 피자도"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -997,7 +1293,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "족발 본점**: 부평시장역 인근에서 오랜 시간 사랑받은 족발집으로, 앞다리살을 담백한 오리지널과 마늘 맛으로 반반 주문할 수 있습니다. - **우시대숯불구이 부평점**: 숯불 고기와 단체 모임에 어울리는 곳으로 소개되어 있습니다. - **부일안창살**: 식객 허영만의 백반기행에 나온 노포입니다. 소주와 음료, 밑반찬이 셀프 방식이라고 합니다. - **청기와타운**: 수원왕갈비와 LA갈비가 맛있는 곳으로, 무생채"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "어곳간 부평점은 대방어 가격대가 있으며, 중 사이즈는 2인분보다 많아 3인 이상 방문 시 다른 안주를 곁들이는 것이 좋습니다.[3] *   우시대숯불구이 부평점은 월요일부터 금요일은 16:00부터 영업하며, 단체석과 대관이 가능합니다.[4] *   최가네 솥뚜껑 미나리 삼겹살은 고기 한 근(600g)에 33,000원이며, 직원들이 직접 구워주는 서비스가 있습니다.[9] *   중화각은 부평시장 안에 있으며,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1040,7 +1348,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 맛집 추천해 줘",
+              "text": "인천 부평에서는 우대갈비를 즐길 수 있는 **미차오름 본점**, 수원왕갈비와 돼지갈비를 파는 **청기와타운 부평점**, 스테이크 덮밥과 파스타를 선보이는 **미도인 부평**을 추천해요. [1, 2, 3]  ### 추천 맛집  #### 미차오름 본점 - [미차오름 본점](https://map.naver.com/p/entry/place/1165697752?entry"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1086,7 +1401,14 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "한 끼에 무난해요.  - 세밀 부평구청: 순살감자탕과 돈카츠 조합, 얼큰육면 등으로 캐주얼하게 즐기기 좋고 혼밥·주차 수요도 언급됩니다.  - 무교동 낙지전문점: 부평구청역 인근 낙지 철판 요리 집으로, 매콤한 낙지볶음과 마무리 볶음밥이 유명하지만 주말 웨이팅이 긴 편입니다.  - 장수곰탕: 부평동(부흥로)의 소머리곰탕(대표 13,000원) 중심 한식당으로 부평구청 맛집 목록에 올라 있습니다.  - 부"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1126,7 +1448,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 맛집 추천해 줘",
+              "text": "00원이고, 새우 로제 생면 파스타는 15,000원이에요. 한정 메뉴인 민물장어와 스테이크 덮밥 한상은 17,800원입니다. [3]  #### 몽순이해물탕 본점 - [몽순이해물탕 본점](https://map.naver.com/p/entry/place/11883606?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **해물탕과 해물찜**은 각각 53,000원, 아귀찜은 50,00"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "점심**에는 가자미정식과 제육정식이 각각 11,000원입니다. 저녁에는 코다리조림 정찬이나 박대구이 정찬을 고를 수 있어요. [5]  ### 몽순이해물탕 본점 - [몽순이해물탕 본점](https://map.naver.com/p/entry/place/11883606?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **해물탕과 해물찜**은 각각 53,000원이고, 아귀찜은 50,"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1170,7 +1504,19 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "인천 부평구에서 분위기·가성비·메뉴 결에 따라 고르기 좋은 한식 맛집은 정밀, 거궁 부평점, 콩뜨는집, 은수저, 고향순대국 등이에요. 다이닝코드 부평 한식 맛집 순위에서도 상위권으로 꼽히는 곳들이 많아요.  ## 목적별 추천 한식당  - 부모님 생신·상견례·룸 모임용 한정식. 솥밥과 소갈비찜, 쭈꾸미볶음, 청국장 등 상차림 구성이 탄탄하고"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "*곤드레 쭈꾸미**는 평일 점심과 저녁 특선으로 18,000원입니다. 곤드레 불고기와 곤드레 꼬막은 각각 16,000원이에요. [7]  ### 거궁 부평점 - [거궁 부평점](https://map.naver.com/p/entry/place/573082633?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **거한상**은 20,000원이고, 고등어구이 거한상은 25,000원"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1213,7 +1559,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "은 문화의거리 일대의 경양식집으로 함께 검색됐습니다. 부평문화로106번길 6에 있습니다.  **파스타·피자 등 이탈리안을 찾으신다면** - **세븐스플로어**: 다이닝코드 부평 양식 목록 상단에 있고 파스타 평점이 4.9로 가장 높게 나왔습니다. 세븐스플로어 (파스타 ★4.9), 인브스키친 (파스타 ★4.6), 베이지가든 (파스타 ★4.2) 순으로 보입니다. 인브스키친과 베이지가든도 같이 살펴보시면 좋"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "— 규카츠·연어덮밥 메뉴로 깔끔한 데이트 식사에 자주 꼽힙니다.  - 칸다소바 — 부평대로 일대의 마제소바·아부라소바·라멘 전문점입니다.  - 세븐스플로어 부평 — 파스타·피자 위주의 양식당으로 블루리본 이력과 주차 안내가 함께 언급됩니다.  - 진향 중화요리 — 부평동 신트리로 쪽 중식당으로 유니짜장(8,000원)·유술짬뽕(9,000원) 등 기본기가 탄탄한 편입니다.  ## 분식·포차  - 모녀떡볶이"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1254,7 +1612,19 @@
           "models_count": {
             "serpapi/naver-ai-overview": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "인 분위기, 김치 오믈렛이 인기 메뉴 | | 구오(GUOH) | 뇨끼, 봉골레 파스타 | 겉바속촉 뇨끼가 유명하며, 열무 피클이 독특함 | | 에피소드 | 참나물페스토 파스타, 붉은 대게 크림리조또 | 분위기가 좋고 메뉴가 다양하며, 단체석 이용이 가능함 | | 파스타 바 빌라 | 차콜 오일 굴 파스타, 감자 뇨끼 | 빈티지한 분위기, 바삭한 감자 뇨끼와 굴 파스타가 인기 |  ### 각 식당별 주"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "다. | | 일식 | 쿄우와 | 부평구청역 근처에 위치하며, 카라이라멘, 마제소바 등 다양한 일본식 라멘을 맛볼 수 있습니다. | | 양식 | 에피소드 | 부평구청역 근처에 있으며, 파스타와 리조또 등 다양한 메뉴와 유럽풍의 분위기가 특징입니다. |  ### 식당별 주요 정보 요약 *   우리 집 식당은 부평역 근처에 위치하며, 비빔밥(8,000원)이나 제육볶음(10,000원) 등을 주문할 수 있습"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1297,7 +1667,14 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 맛집 추천해 줘",
+              "text": "9,000원부터 있고, 도다리 회국수 세트는 1인 59,000원이에요. 놀이방과 유아의자가 있어 아이와 함께 가기 좋습니다. [5]  #### 서뉼고깐 부평점 - [서뉼고깐 부평점](https://map.naver.com/p/entry/place/1621478418?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **꼬막무침 파스타**와 꼬막비빔밥을 함께 내는 요리주점이에요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1340,7 +1717,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "*스테이크·패밀리 레스토랑을 원하신다면** - **웨스턴스테이크**: 문화의거리 일대의 스테이크집으로, 부평대로32번길 2에 있습니다. - **에픽**: 경원대로1363번길 8에 있는 패밀리 레스토랑으로 목록에 올라 있습니다.  **피자 취향이라면** - **피플즈**: 시장로30번길 11에 있는 피자집입니다. 식신 기준 리뷰가 많은 편입니다.  정확한 최신 평점과 영업시간은 네이버 지도나 다이"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "인천 부평에서 양식 맛집을 찾는다면 세븐스플로어 부평점, 인브스키친 부평, 에픽, 뽁식당 부평점 처럼 분위기·가성비·예약제 특색이 뚜렷한 곳들부터 살펴보면 좋습니다. 다이닝코드 부평 양식 맛집 순위에서도 상위권에 오른 곳들이 다수 포함되어 있습니다.  ## 데이트·모임용 이탈리안 & 스테이크  - 세븐스플로어 부평점: 파스타,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1383,7 +1772,19 @@
             "serpapi/naver-ai-mode": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "A코스는 19,000원**으로, 혼자 코스 요리를 즐기고 싶을 때 고르기 좋아요. 곁들일 메뉴로는 멘보샤와 물만두가 있습니다. [8]  ### 고궁 - [고궁](https://map.naver.com/p/entry/place/1376979424?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **해물쟁반짜장**은 해물짬뽕과 해물우동을 한 접시에 담은 메뉴예요. 면"
+            },
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "| | 짜장나라돌판공주 | 돌판에 나오는 짜장면, 계란후라이 무제한 서비스 | 스페셜 야끼짬뽕, 목화솜 탕수육, 돌판 산더미 고기짜장 | | 고궁 | 해물짬뽕과 등심탕수육이 인기, 룸 좌석 보유 | 해물짬뽕, 등심탕수육, 짜장면 곱배기 | | 뉴욕반점 | 찹쌀탕수육과 쟁반짜장이 유명, 후식 아이스크림 제공 | 찹쌀탕수육, 쟁반짜장, 삼선짬뽕 | | 도원반점 | 코스 요리가 가성비 좋고, 탕수육"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1423,7 +1824,19 @@
           "models_count": {
             "serpapi/naver-ai-mode": 2
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "토 파스타**를 함께 고를 수 있어요. 피자 외에 부채살 스테이크도 있어 피자와 고기 요리를 같이 즐기고 싶을 때 어울립니다. [9]  ### 미도인 부평 - [미도인 부평](https://map.naver.com/p/entry/place/1415040473?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **새우 로제 생면 파스타**와 **명란 크림 파스타**가 있어요."
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 맛집 추천해 줘",
+              "text": "우대갈비를 즐길 수 있는 **미차오름 본점**, 수원왕갈비와 돼지갈비를 파는 **청기와타운 부평점**, 스테이크 덮밥과 파스타를 선보이는 **미도인 부평**을 추천해요. [1, 2, 3]  ### 추천 맛집  #### 미차오름 본점 - [미차오름 본점](https://map.naver.com/p/entry/place/1165697752?entry=pai&placePath=%2Fhome%3Fentry%"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1466,7 +1879,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 2
+          "question_count": 2,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "사에 적합하다고 나옵니다. - **베이지가든**: 모던 캐주얼 다이닝 분위기의 파스타집으로, 코아타운 공영주차장을 이용할 수 있습니다. - **물오른삼천포 부평본점**: 조용한 한정식집으로, 기념일이나 가족 외식에 어울립니다.  **모임·룸** - **어다리 본점**: 전 좌석이 프라이빗 룸이라 가족 모임이나 친구 모임에 좋다는 평이 있습니다.  **늦은 시간** - **호앙비엣 부평점**: 베트남 쌀국수와 반"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "부평에서 한식을 찾는다면 **보릿골 정찬**의 보리밥 청국장정식, **들밥차반 삼산점**의 생선구이정식 한상차반, **물오른삼천포 부평본점**의 생선구이 정식을 추천해요. 보릿골 정찬은 솥밥과 보쌈도 즐길 수 있고, 들밥차반은 꽃게장 한상차반도 있습니다. [1, 2, 3]  ### 보릿골 정찬 - [보릿골 정찬](https://map.naver.com/p/entry/place/19986"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1507,7 +1932,8 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1547,7 +1973,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "기 좋고 맛까지 좋은 양식·파스타 맛집들을 몇 곳 추천해 드립니다. 데이트 코스나 모임 장소로 인기가 많은 곳들이에요!  ---  ### 1. 첫번째부엌 (평리단길) * **특징:** 평리단길 골목에 위치한 소박하고 따뜻한 분위기의 양식당입니다.  * **추천 메뉴:** 큐브 스테이크 파스타, 각종 파스타 및 리조토 * **포인트:** 독특하게도 살짝 매콤하면서도 감칠맛 나는 소스의 파스타와 큐브 스"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1588,7 +2021,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "인천 부평에서 양식 맛집을 찾는다면 세븐스플로어 부평점, 인브스키친 부평, 에픽, 뽁식당 부평점 처럼 분위기·가성비·예약제 특색이 뚜렷한 곳들부터 살펴보면 좋습니다. 다이닝코드 부평 양식 맛집 순위에서도 상위권에 오른 곳들이 다수 포함되어 있습니다.  ## 데이트·모임용 이탈리안 & 스테이크  - 세븐스"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1629,7 +2069,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "곳들이 있습니다.  ### 부평 양식 맛집 추천 목록[1] [2]  | 식당 이름 | 주요 추천 메뉴 | 특징 | |---|---|---| | 키치키치다이닝 | 김치 오믈렛, 청양 베이컨 크림 파스타 | 힙하고 감성적인 분위기, 김치 오믈렛이 인기 메뉴 | | 구오(GUOH) | 뇨끼, 봉골레 파스타 | 겉바속촉 뇨끼가 유명하며, 열무 피클이 독특함 | | 에피소드 | 참나물페스토 파스타, 붉은 대게 크"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1669,7 +2116,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": ". 다만 검색된 자료 중 일부는 오래된 글이라, 방문 전에 영업 여부와 시간을 지도 앱에서 확인하시는 게 좋습니다.  **족발·고기** - **장모족발 본점**: 부평시장역 인근에서 오랜 시간 사랑받은 족발집으로, 앞다리살을 담백한 오리지널과 마늘 맛으로 반반 주문할 수 있습니다. - **우시대숯불구이 부평점**: 숯불 고기와 단체 모임에 어울리는 곳으로 소개되어 있습니다. - **부일안창살**: 식객"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1709,7 +2163,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 맛집 추천해 줘",
+              "text": "인천 부평에서는 우대갈비를 즐길 수 있는 **미차오름 본점**, 수원왕갈비와 돼지갈비를 파는 **청기와타운 부평점**, 스테이크 덮밥과 파스타를 선보이는 **미도인 부평**을 추천해요. [1, 2, 3]  ### 추천 맛집  #### 미차오름 본점 - [미차오름 본점](https://map.naver.com"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1749,7 +2210,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "부평에서 한식 찾으시면, **분위기와 예산에 따라** 이렇게 추천드려요.  - **가성비 백반·혼밥 — 할매맛집**     부평역 근처라 들르기 편하고, 백반·김치찌개·제육볶음 같은 집밥 메뉴가 있어요. 온라인에 안내된 가격은 백반 8천 원, 제육볶음 1만 원 정도예요. ([diningcode.com](https://www.diningcode.com/profi"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1789,7 +2257,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "한식 맛집 추천 목록[1] [2]  | 식당 이름 | 주요 메뉴/특징 | 가격대 (참고) | 추천 대상 | |---|---|---|---| | 다나와식당 | 한식 뷔페 (제육볶음, 치킨 등 다양) | 카드 8,800원 / 현금 8,000원 | 가성비 좋은 든든한 한 끼 식사 | | 오구당당 | 제육 쌈밥, 우렁강된장 | 훈제육+우렁쌈밥 13,000원부터 | 푸짐하고 맛있는 쌈밥을 선호하는 분 | |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1829,7 +2304,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "부평에서 중식 찾으시면 취향 따라 이렇게 골라보세요.  - **복춘원 — 부평역 근처, 간짜장·탕수육**     오래된 동네 중국집 분위기를 찾을 때 추천해요. 간짜장이나 고추짬뽕, 탕수육을 곁들여 먹기 좋고 부평역에서도 가까운 편입니다. **월요일 휴무**로 안내돼 있어요. ([diningcode.com](https"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1869,7 +2351,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "부평에서는 **도원반점 부평직영점**의 해물짬뽕과 코스 요리, **진향중화요리**의 전복해물짬뽕과 찹쌀탕수육을 추천해요. **홍원각 부평굴다리직영점**은 차돌짬뽕과 해물볶음짜장을 즐길 수 있습니다. [1, 2, 3]  ### 도원반점 부평직영점 - [도원반점 부평직영점](https:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1911,7 +2400,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "번길 8입니다. 은화수식당 , 인천광역시 부평구 부평문화로80번길 8 은화수식당 4.8 부평-문화의거리 / 경양식로 소개되어 있습니다. - **인천뚝배기**: 같은 문화의거리 일대의 경양식집으로 함께 검색됐습니다. 부평문화로106번길 6에 있습니다.  **파스타·피자 등 이탈리안을 찾으신다면** - **세븐스플로어**: 다이닝코드 부평 양식 목록 상단에 있고 파스타 평점이 4.9로 가장 높게 나왔습니"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1951,7 +2447,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "--|---|---| | 키치키치다이닝 | 김치 오믈렛, 청양 베이컨 크림 파스타 | 힙하고 감성적인 분위기, 김치 오믈렛이 인기 메뉴 | | 구오(GUOH) | 뇨끼, 봉골레 파스타 | 겉바속촉 뇨끼가 유명하며, 열무 피클이 독특함 | | 에피소드 | 참나물페스토 파스타, 붉은 대게 크림리조또 | 분위기가 좋고 메뉴가 다양하며, 단체석 이용이 가능함 | | 파스타 바 빌라 | 차콜 오일 굴 파스타, 감자"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1991,7 +2494,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 맛집 추천해 줘",
+              "text": "전문점**입니다.    * **대표 메뉴:** 제육볶음과 우렁무침, 고소한 우렁쌈장이 어우러져 푸짐하고 든든한 한 끼를 먹기 좋습니다. * **뼈반집 부평본점**   * **특징:** 진하고 부드러운 목뼈 감자탕과 매콤한 오돌뼈찜 등으로 평점이 매우 높은 한식·해장국 맛집입니다.   * **대표 메뉴:** 상황모자반 뼈국, 뼈해장국  ### 2. 매콤한 요리 & 술 한잔하기 좋은 곳 * **무교동낙지**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2031,7 +2541,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "요.  ## 한식·해산물  - 오구당당 부평본점: 쌈채소가 다양하게 나오는 우렁쌈밥·제육 계열로 식사 모임이나 든든한 한 끼에 무난해요.  - 세밀 부평구청: 순살감자탕과 돈카츠 조합, 얼큰육면 등으로 캐주얼하게 즐기기 좋고 혼밥·주차 수요도 언급됩니다.  - 무교동 낙지전문점: 부평구청역 인근 낙지 철판 요리 집으로, 매콤한 낙지볶음과 마무리 볶음밥이 유명하지만 주말 웨이팅이 긴 편입니다.  - 장수곰"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2073,7 +2590,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "--|---| | 한식/가정식 | 우리 집 식당 | 반찬이 다양하고 푸짐하며, 비빔밥, 제육볶음, 순두부찌개 등이 있습니다. | | 해장국 | 양평신내서울해장국 부평직영점 | 건더기가 많고 주차 공간이 넉넉하며, 해장국과 해내탕을 추천합니다. | | 대방어 | 어곳간 부평점 | 비린 맛 없이 서걱서걱하고 기름진 대방어를 맛볼 수 있으며, 캐치테이블을 이용한 웨이팅이 필요합니다. | | 고기/구이 | 우시대숯불구이 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2113,7 +2637,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "부평에서 한식을 찾는다면 **보릿골 정찬**의 보리밥 청국장정식, **들밥차반 삼산점**의 생선구이정식 한상차반, **물오른삼천포 부평본점**의 생선구이 정식을 추천해요. 보릿골 정찬은 솥밥과 보쌈도 즐길 수 있고, 들밥차반은 꽃게장 한상차반도 있습니다. [1, 2, 3]  ### 보릿골 정찬 - [보릿골 정찬](https://map"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -2154,7 +2685,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "*포인트:** 오랜 역사만큼이나 클래식하고 깊은 내공이 담긴 짜장·짬뽕을 맛볼 수 있어 단골 손님이 아주 많은 지역 명물입니다.  ### 2. 복성루 (굴포천역 인근) * **특징:** 7호선 굴포천역 근처에 위치한 아담하고 정겨운 화교 운영 중식당입니다.  * **추천 메뉴:** **유니짜장**, 볶음밥, 난자완스, 유산슬 * **포인트:** 가격이 매우 합리적이며, 짜장·짬뽕 뿐만 아니라 고기"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2196,7 +2734,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "--|---| | 미담 맛을 논하다 | 가족 모임에 적합한 룸 보유, 코스 요리 제공 | 동파육, 해삼 전복 보신익정, 우육어향가지철판 | | 짜장나라돌판공주 | 돌판에 나오는 짜장면, 계란후라이 무제한 서비스 | 스페셜 야끼짬뽕, 목화솜 탕수육, 돌판 산더미 고기짜장 | | 고궁 | 해물짬뽕과 등심탕수육이 인기, 룸 좌석 보유 | 해물짬뽕, 등심탕수육, 짜장면 곱배기 | | 뉴욕반점 | 찹쌀탕수육과 쟁반"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2236,7 +2781,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "파스타 * **포인트:** 감성적인 인테리어 덕분에 데이트 코스로 인기가 많으며, 쫄깃한 식감의 뇨끼가 맛있기로 평이 좋습니다.  ### 3. 라리에또 * **특징:** 부평에서 오랫동안 사랑받아 온 전통 있는 이탈리안 레스토랑입니다. * **추천 메뉴:** 화덕피자, 해산물 파스타 * **포인트:** 매장에서 직접 반죽하고 화덕에 구워내는 피자와 진한 풍미의 파스타를 맛볼 수 있어 클래식한 양식을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2276,7 +2828,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "%EB%BD%81%EC%8B%9D%EB%8B%B9-%EB%B6%80%ED%8F%89%EC%A0%90?utm_source=openai)) - **베네치보 쉬림프하우스** — 새우 요리나 해산물 파스타가 당길 때 추천! 부평역 근처고 예약도 가능하다고 안내돼 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=FzYyNwlFano1&utm_sourc"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2316,7 +2875,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "마늘 맛으로 반반 주문할 수 있습니다. - **우시대숯불구이 부평점**: 숯불 고기와 단체 모임에 어울리는 곳으로 소개되어 있습니다. - **부일안창살**: 식객 허영만의 백반기행에 나온 노포입니다. 소주와 음료, 밑반찬이 셀프 방식이라고 합니다. - **청기와타운**: 수원왕갈비와 LA갈비가 맛있는 곳으로, 무생채 볶음밥과 토장찌개를 곁들이라고 추천합니다.  **중식·면요리** - **미담**:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2356,7 +2922,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 맛집 추천해 줘",
+              "text": "mdtour/detail.do?cotId=ITA21121017420736376&utm_source=openai)) - **베트남 음식:** **꾸아 부평점** — 숯불 분짜나 쌀국수 생각날 때 좋아요. 부평문화의거리 쪽입니다. ([tabling.co.kr](https://www.tabling.co.kr/place/677cd49566de5f06988da99c?utm_source=openai)) - **따"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2396,7 +2969,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "니다. | | 해장국 | 양평신내서울해장국 부평직영점 | 건더기가 많고 주차 공간이 넉넉하며, 해장국과 해내탕을 추천합니다. | | 대방어 | 어곳간 부평점 | 비린 맛 없이 서걱서걱하고 기름진 대방어를 맛볼 수 있으며, 캐치테이블을 이용한 웨이팅이 필요합니다. | | 고기/구이 | 우시대숯불구이 | 소고기와 돼지고기를 함께 즐길 수 있으며, 넓고 깔끔하여 모임 장소로 적합합니다. | | 고기/가성비 |"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2436,7 +3016,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "ingcode.com/profile.php?rid=gYuUplS7VjT0&utm_source=openai))  - **쌈밥 한상·가족 식사 — 부평직화구이쌈밥**     부평시장역 근처예요. 직화구이와 쌈채소를 곁들인 한상차림이 대표 메뉴고, 평일 점심특선은 1만 4,900원으로 안내돼 있어요. 단체 식사에도 무난한 편입니다. ([diningcode.com](https://www.diningcode.com"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2476,7 +3063,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "한 한 끼 식사 | | 오구당당 | 제육 쌈밥, 우렁강된장 | 훈제육+우렁쌈밥 13,000원부터 | 푸짐하고 맛있는 쌈밥을 선호하는 분 | | 해목정 부평점 | 해물찜, 가족 외식 | 가격대가 있는 편 | 부모님이나 특별한 날 가족 외식 | | 우리 집 식당 | 가정식, 비빔밥, 제육볶음 | 비빔밥 8,000원, 제육볶음 10,000원 | 엄마 집밥 같은 푸짐한 한정식 | | 서뉼고깐 | 퓨전 한식주점,"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2518,7 +3112,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "찹쌀탕수육·유니짜장, 트렌디한 분위기  미담 맛을논하다 | 청천동 | 4.2 (471) | 1~2만 원대 | 꼬기짬뽕·요리류, 주차장 보유  취선 | 갈산동 | 4.1 (419) | 1~2만 원대 | 굴짬뽕·삼선짜장·찹쌀탕수육  복화루 중화요리 부평점 | 부평구 부평대로 | 4.0 (309) | 1~2만 원대 | 짬뽕(8,000원)·탕수육(22,000원)  공을기 | 부평구 부평대로 | 4.4"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2558,7 +3159,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "부평에서는 **도원반점 부평직영점**의 해물짬뽕과 코스 요리, **진향중화요리**의 전복해물짬뽕과 찹쌀탕수육을 추천해요. **홍원각 부평굴다리직영점**은 차돌짬뽕과 해물볶음짜장을 즐길 수 있습니다. [1, 2, 3]  ### 도원반점 부평직영점 - [도원반점 부평직영점](https://map.naver.com/p/entry/place/2006863459?entry=pai&placePath=%2F"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2600,7 +3208,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "스테이크**가 있어 파스타에 스테이크를 곁들이기 좋아요. 루꼴라감베리 피자도 있어 여러 메뉴를 나눠 먹고 싶을 때 어울립니다. [3]  ### 구오 - [구오](https://map.naver.com/p/entry/place/1106352861?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **구운문어**와 **봉골레**를 고를 수 있어 해산물 파스타가 당길 때"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2640,7 +3255,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -2680,7 +3296,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 맛집 추천해 줘",
+              "text": "유명한 노포 맛집입니다. 웨이팅이 있을 정도로 인기가 많습니다.   * **대표 메뉴:** 낙지철판볶음 (마무리 볶음밥은 필수입니다) * **레드락 (부평점)**   * **특징:** 두툼하고 바삭한 후라이드 치킨과 시원한 생맥주 조합으로 오랜 시간 사랑받아 온 부평의 명물입니다.   * **대표 메뉴:** 레드락 후라이드 치킨, 골뱅이무침  ### 3. 분식 · 시장 먹거리 * **모녀떡볶이**   *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2720,7 +3343,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 맛집 추천해 줘",
+              "text": "ng.co.kr/place/677cd49566de5f06988da99c?utm_source=openai)) - **따뜻한 국물 한 끼:** **김정문설렁탕** — 설렁탕·갈비탕 같은 국물 메뉴가 먹고 싶을 때 무난한 선택이에요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=COeHkyvQDVSz&utm_source=openai))  **한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2762,7 +3392,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "- 무교동 낙지전문점: 부평구청역 인근 낙지 철판 요리 집으로, 매콤한 낙지볶음과 마무리 볶음밥이 유명하지만 주말 웨이팅이 긴 편입니다.  - 장수곰탕: 부평동(부흥로)의 소머리곰탕(대표 13,000원) 중심 한식당으로 부평구청 맛집 목록에 올라 있습니다.  - 부평조개창고: 부평문화로 인근에서 조개구이와 고기·셀프 조개탕을 무한리필로 즐기는 곳입니다.  ## 일식·중식·양식  - 소연옥 인천부평점"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2802,7 +3439,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "** 두부수육 정식, 각종 찌개류. 자극적이지 않고 담백한 집밥 스타일을 선호하시는 분들께 좋습니다.  ### 3. 편안한 식사와 반주 * **돌담**   * **특징:** 부평역 근처에서 늦은 시간에도 편하게 방문해 한식 식사나 고기 메뉴를 즐길 수 있는 곳입니다.    * **대표 메뉴:** 다양한 한식 식사 메뉴. 일행과 취향이 조금 달라도 무난하게 메뉴를 골라 먹기 좋습니다.  ---"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2842,7 +3486,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "을 곁들인 메뉴는 **27,000원**입니다. 생선구이와 직화불고기를 함께 먹고 싶다면 **25,000원**인 조합도 있어요. [3]  ### 대복호식당 - [대복호식당](https://map.naver.com/p/entry/place/2088111542?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **짱뚱어탕과 돌게장**을 함께 먹고 싶다면 14,000원인 메뉴가"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2882,7 +3533,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "*: 문화의거리 골목에 있는 오래된 중식당으로, 간짜장으로 유명합니다. 짜장면, 짬뽕, 탕수육 같은 기본 메뉴가 탄탄하다는 평가입니다. - **산곡동 덕화원**: 바삭한 튀김에 맑은 소스를 얹은 탕수육과 계란후라이가 올라간 간짜장이 호평받고 있습니다. 다이닝코드에서 짜장면 평점이 4.6으로 확인됩니다.  **모임·가족 식사라면** - **부평테크시티 에스가든**: 호텔 출신 쉐프가 선보이는 다양한 중식을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2924,7 +3582,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "70~90년대 락 음악과 함께, 어디서도 흔히 맛보기 힘든 개성 있는 중식 요리들을 안주 삼아 즐기기 좋은 매니아 성지입니다.  ### 4. 뽕나루 (부평구청역 인근) * **특징:** 부평구청역 및 부평경찰서 인근 골목에 위치한 깔끔하고 인기 있는 중식당입니다. * **추천 메뉴:** **짬뽕**, 탕수육, 볶음밥 * **포인트:** 해산물과 고기가 어우러져 진하고 시원한 국물을 내는 짬뽕이"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2964,7 +3629,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "yword=%EB%A7%9B+%EC%9E%90%EB%9E%91&msg_seq=21851&pgno=1&utm_source=openai)) - **송림각 — 부평시장역 쪽, 가족·여럿이 식사**     짜장·짬뽕뿐 아니라 요리와 세트 메뉴가 있고, 단체석도 있다고 소개돼 있어 여럿이 가기 무난해 보여요. ([diningcode.com](https://www.diningcode.com/profile.p"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3006,7 +3678,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "| 1~2만 원대 | 꼬기짬뽕·요리류, 주차장 보유  취선 | 갈산동 | 4.1 (419) | 1~2만 원대 | 굴짬뽕·삼선짜장·찹쌀탕수육  복화루 중화요리 부평점 | 부평구 부평대로 | 4.0 (309) | 1~2만 원대 | 짬뽕(8,000원)·탕수육(22,000원)  공을기 | 부평구 부평대로 | 4.4 (82) | 2~5만 원대 | 홍콩 느낌의 특색 있는 중식 요리  ## 추천 리스트  ## 짬뽕·탕수육"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3046,7 +3725,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "물, **크림짬뽕**은 부드러운 국물이 당길 때 고르기 좋아요. 두 가지 맛을 한 번에 맛보고 싶다면 해물볶음짜장도 있습니다. [3]  ### 바른중식 - [바른중식](https://map.naver.com/p/entry/place/1281904961?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **마라짬뽕**과 **들깨순두부짬뽕**처럼 기본 짬뽕에서 벗어난 메뉴가"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -3087,7 +3773,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "스키친 부평: 파스타, 피자, 리조또, 채끝스테이크 등으로 언급되는 블루리본 표기 매장으로, 캐주얼하면서도 모임·데이트용으로 거론됩니다.  - 534라비아: 1인 셰프 예약제로 운영되는 프라이빗 콘셉트의 레스토랑으로 소개되며, 스테이크나 시금치 메뉴 등이 언급됩니다. 주차가 불가하므로 방문 전 예약과 동선을 확인하는 편이 좋습니다.  ## 오래된 터줏대감 & 가성비 식사  - 에픽: 인천 부평구 경원대"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3127,7 +3820,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "- **청기와타운**: 수원왕갈비와 LA갈비가 맛있는 곳으로, 무생채 볶음밥과 토장찌개를 곁들이라고 추천합니다.  **중식·면요리** - **미담**: 간짜장이 맛있는 중화요리 전문점이며, 전용 주차장이 있어 주차가 편하다는 후기가 많습니다. - **쇼쿠미**: 청리단길의 숨은 맛집으로 우동이 메인 메뉴이고, 우동 2개에 돈까스 1개 조합을 추천합니다. - **리키우육면 부평직영점**: 홍콩"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3169,7 +3869,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 맛집 추천해 줘",
+              "text": "시간 사랑받아 온 부평의 명물입니다.   * **대표 메뉴:** 레드락 후라이드 치킨, 골뱅이무침  ### 3. 분식 · 시장 먹거리 * **모녀떡볶이**   * **특징:** 부평역 근처에서 카리스마 있는 오랜 전통을 자랑하는 떡볶이 맛집입니다.    * **대표 메뉴:** 쌀떡볶이, 바삭한 야채튀김·만두 (쫄깃한 떡 식감과 진한 양념이 매력적입니다.) * **김판조 닭강정 (부평시장)**   *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3209,7 +3916,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "이 긴 편입니다.  - 장수곰탕: 부평동(부흥로)의 소머리곰탕(대표 13,000원) 중심 한식당으로 부평구청 맛집 목록에 올라 있습니다.  - 부평조개창고: 부평문화로 인근에서 조개구이와 고기·셀프 조개탕을 무한리필로 즐기는 곳입니다.  ## 일식·중식·양식  - 소연옥 인천부평점 — 규카츠·연어덮밥 메뉴로 깔끔한 데이트 식사에 자주 꼽힙니다.  - 칸다소바 — 부평대로 일대의 마제소바·아부라소바·라멘"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3249,7 +3963,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 맛집 추천해 줘",
+              "text": "해물탕과 해물찜**은 각각 53,000원, 아귀찜은 50,000원이에요. 겨울 메뉴인 새조개 샤부샤부는 95,000원입니다. [4]  #### 어다리횟집 부평점 - [어다리횟집 부평점](https://map.naver.com/p/entry/place/37569193?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **겨울 대방어**는 79,000원부터 있고, 도다리 회국수 세트"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3289,7 +4010,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "| 고기/구이 | 우시대숯불구이 | 소고기와 돼지고기를 함께 즐길 수 있으며, 넓고 깔끔하여 모임 장소로 적합합니다. | | 고기/가성비 | 최가네 솥뚜껑 미나리 삼겹살 | 항정살, 목살, 삼겹살을 600g에 33,000원에 즐길 수 있으며 온누리상품권 사용이 가능합니다. | | 중식 | 중화각 | 부평시장 내에 위치하며, 탕수육 세트와 고추짬뽕이 저렴하고 칼칼한 맛이 특징입니다. | | 일식 | 쿄우와 | 부평구청"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3329,7 +4057,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "인천 부평구에서 분위기·가성비·메뉴 결에 따라 고르기 좋은 한식 맛집은 정밀, 거궁 부평점, 콩뜨는집, 은수저, 고향순대국 등이에요. 다이닝코드 부평 한식 맛집 순위에서도 상위권으로 꼽히는 곳들이 많아요.  ## 목적별 추천 한식당  - 부모님 생신·상견례·룸 모임용 한정식. 솥밥과 소갈비찜, 쭈꾸미볶음, 청국장 등 상차림 구성이 탄탄하고 개별 룸을 갖추고 있어요. (영"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3369,7 +4104,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "게장**을 함께 먹고 싶다면 14,000원인 메뉴가 있어요. 꽃게살비빔밥은 15,000원이고, 홍어애탕도 14,000원입니다. [4]  ### 봉란옥 - [봉란옥](https://map.naver.com/p/entry/place/37240450?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **평일 점심**에는 가자미정식과 제육정식이 각각 11,000원입니다. 저녁"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3409,7 +4151,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "수육과 계란후라이가 올라간 간짜장이 호평받고 있습니다. 다이닝코드에서 짜장면 평점이 4.6으로 확인됩니다.  **모임·가족 식사라면** - **부평테크시티 에스가든**: 호텔 출신 쉐프가 선보이는 다양한 중식을 맛볼 수 있고, 룸이 있어 회식이나 가족 모임에 적합하다는 평이 많습니다. - **뉴욕반점**: 깔끔하고 차분한 분위기에서 식사할 수 있고, 찹쌀탕수육 후기가 좋습니다. - **대성각**: 간짜장이 강점"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3449,7 +4198,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "**마라짬뽕**과 **들깨순두부짬뽕**처럼 기본 짬뽕에서 벗어난 메뉴가 있어요. 짜장면도 기본 메뉴와 고기짜장으로 나뉩니다. [4]  ### 짜장나라돌판공주 부평직영점 - [짜장나라돌판공주 부평직영점](https://map.naver.com/p/entry/place/2019724732?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **돌판 유슬짜장**과 **돌판 산더미 고기짜장**은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3489,7 +4245,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "등심탕수육, 짜장면 곱배기 | | 뉴욕반점 | 찹쌀탕수육과 쟁반짜장이 유명, 후식 아이스크림 제공 | 찹쌀탕수육, 쟁반짜장, 삼선짬뽕 | | 도원반점 | 코스 요리가 가성비 좋고, 탕수육과 짬뽕 맛이 좋음 | 함 코스 (짬뽕+짜장), 탕수육, 깐풍기 | | 미몽 갈산점 | 된장 짜장면 등 개성 있는 시그니처 메뉴, 깔끔한 분위기 | 삼색 짜장면, 인절미 탕수육, 해물 백짬뽕 |  ### 식당별 주"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3531,7 +4294,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "*뇨끼**와 **스테이크**를 함께 고를 수 있고, 피자도 있어요. 유아의자가 있어 아이와 함께 방문할 때도 고려할 만합니다. [5]  ### 파스타1번지 삼산점 - [파스타1번지 삼산점](https://map.naver.com/p/entry/place/1069597451?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **매콤 홍게살크림 파스타**와 **베이컨 토마토 파스타**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3571,7 +4341,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "다.  **중식·면요리** - **미담**: 간짜장이 맛있는 중화요리 전문점이며, 전용 주차장이 있어 주차가 편하다는 후기가 많습니다. - **쇼쿠미**: 청리단길의 숨은 맛집으로 우동이 메인 메뉴이고, 우동 2개에 돈까스 1개 조합을 추천합니다. - **리키우육면 부평직영점**: 홍콩 감성의 우육면 전문점입니다.  **초밥·해산물** - **스시애 부평 본점**: 초밥 무한리필이 되고 역세권에"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3611,7 +4388,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 맛집 추천해 줘",
+              "text": "랑하는 떡볶이 맛집입니다.    * **대표 메뉴:** 쌀떡볶이, 바삭한 야채튀김·만두 (쫄깃한 떡 식감과 진한 양념이 매력적입니다.) * **김판조 닭강정 (부평시장)**   * **특징:** 부평종합시장 안에 위치해 있으며, 위생적이고 깔끔한 조리 환경과 가성비 넘치는 양으로 유명합니다.   * **대표 메뉴:** 닭강정 (중간맛이 매콤달콤해서 가장 인기가 많습니다)  ### 4. 고기 및 구이 요리 * **고깃"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3653,7 +4437,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "올라 있습니다.  - 부평조개창고: 부평문화로 인근에서 조개구이와 고기·셀프 조개탕을 무한리필로 즐기는 곳입니다.  ## 일식·중식·양식  - 소연옥 인천부평점 — 규카츠·연어덮밥 메뉴로 깔끔한 데이트 식사에 자주 꼽힙니다.  - 칸다소바 — 부평대로 일대의 마제소바·아부라소바·라멘 전문점입니다.  - 세븐스플로어 부평 — 파스타·피자 위주의 양식당으로 블루리본 이력과 주차 안내가 함께 언급됩니다.  - 진"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3693,7 +4484,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "평가가 좋고, 1996년에 오픈한 유명한 우렁쌈밥집으로 소개됩니다. - **콩뜨는집**: 쌈밥 ★4.1입니다.  **냉면·국밥·순대** - **해민면옥**: 평양냉면과 수육, 녹두전 등이 있고 냉면 관련 리뷰가 많은 편입니다(냉면곱배기, 냉면사리, 녹두전, 수육 (소고기), 접시만두, 편육 (돼지), 평양냉면 등). - **금강산추어탕**: 식신 기준 해장국/감자탕/국밥 카테고리에서 4.8점입니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3733,7 +4531,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "11:30~20:00 운영)  - 취선: 갈산동 쪽에서 굴짬뽕, 삼선짜장, 유린기·찹쌀탕수육 등 메뉴 폭이 넓어 여럿이 가기 편합니다.  - 짜장천국: 4.6점대 리뷰가 눈에 띄는 곳으로, 넉넉한 양의 탕수육과 불맛 나는 볶음밥·짬뽕 조합이 자주 언급돼요.  ## 요리·모임·특색 중식  - 미담 맛을논하다: 청천동에 있으며 꼬기짬뽕(10,000원), XO게살볶음밥(11,000원) 같은 식사부터 요"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3773,7 +4578,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "쟁반짜장, 삼선짬뽕 | | 도원반점 | 코스 요리가 가성비 좋고, 탕수육과 짬뽕 맛이 좋음 | 함 코스 (짬뽕+짜장), 탕수육, 깐풍기 | | 미몽 갈산점 | 된장 짜장면 등 개성 있는 시그니처 메뉴, 깔끔한 분위기 | 삼색 짜장면, 인절미 탕수육, 해물 백짬뽕 |  ### 식당별 주요 정보 요약  *   미담 맛을 논하다는 부평구 마장로384번길 12에 위치하며, 점심 및 저녁 코스 요리를 제공합니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3813,7 +4625,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": ". - **로니로티 부평점**: 파스타, 피자, 스테이크를 편하게 즐길 수 있는 이탈리안으로 소개됩니다. 시장로 19 2층에 있습니다. - **힐록**: 식신 기준 이탈리안 식당으로 청중로29번길 34에 있습니다. 리뷰 수가 많은 편입니다.  **스테이크·패밀리 레스토랑을 원하신다면** - **웨스턴스테이크**: 문화의거리 일대의 스테이크집으로, 부평대로32번길 2에 있습니다. - **에픽**:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3853,7 +4672,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "다는 후기가 많습니다. - **쇼쿠미**: 청리단길의 숨은 맛집으로 우동이 메인 메뉴이고, 우동 2개에 돈까스 1개 조합을 추천합니다. - **리키우육면 부평직영점**: 홍콩 감성의 우육면 전문점입니다.  **초밥·해산물** - **스시애 부평 본점**: 초밥 무한리필이 되고 역세권에 있는 곳입니다. - **대한참치본점**: 코스형 해산물 식당으로 소개되어 있습니다.  **데이트·분위기** - **스테이크하우스"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3893,7 +4719,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 맛집 추천해 줘",
+              "text": "양으로 유명합니다.   * **대표 메뉴:** 닭강정 (중간맛이 매콤달콤해서 가장 인기가 많습니다)  ### 4. 고기 및 구이 요리 * **고깃느루**   * **특징:** 부평역 인근에서 고급스러운 분위기로 손님 직접 구워주는 그릴링 서비스를 제공하는 숙성 돼지고기 전문점입니다.   * **대표 메뉴:** 모둠 돼지고기 구이, 다양한 사이드 메뉴 * **석암생소금구이 (부평역점)**   * *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3933,7 +4766,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "한리필로 즐기는 곳입니다.  ## 일식·중식·양식  - 소연옥 인천부평점 — 규카츠·연어덮밥 메뉴로 깔끔한 데이트 식사에 자주 꼽힙니다.  - 칸다소바 — 부평대로 일대의 마제소바·아부라소바·라멘 전문점입니다.  - 세븐스플로어 부평 — 파스타·피자 위주의 양식당으로 블루리본 이력과 주차 안내가 함께 언급됩니다.  - 진향 중화요리 — 부평동 신트리로 쪽 중식당으로 유니짜장(8,000원)·유술짬뽕("
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -3973,7 +4813,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "이 가능합니다. | | 중식 | 중화각 | 부평시장 내에 위치하며, 탕수육 세트와 고추짬뽕이 저렴하고 칼칼한 맛이 특징입니다. | | 일식 | 쿄우와 | 부평구청역 근처에 위치하며, 카라이라멘, 마제소바 등 다양한 일본식 라멘을 맛볼 수 있습니다. | | 양식 | 에피소드 | 부평구청역 근처에 있으며, 파스타와 리조또 등 다양한 메뉴와 유럽풍의 분위기가 특징입니다. |  ### 식당별 주요 정보"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4013,7 +4860,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "등이 있고 냉면 관련 리뷰가 많은 편입니다(냉면곱배기, 냉면사리, 녹두전, 수육 (소고기), 접시만두, 편육 (돼지), 평양냉면 등). - **금강산추어탕**: 식신 기준 해장국/감자탕/국밥 카테고리에서 4.8점입니다. - **행복한 순대리아**: 순댓국과 순대를 파는 곳입니다.  **고기·닭요리** - **정정아식당 산곡본점**: 식신 기준 4.2점이고, 닭구이/찜/탕/갈비 메뉴로 리뷰 수가 많습니다"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4053,7 +4907,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "가족 모임에 적합하다는 평이 많습니다. - **뉴욕반점**: 깔끔하고 차분한 분위기에서 식사할 수 있고, 찹쌀탕수육 후기가 좋습니다. - **대성각**: 간짜장이 강점이면서 주차가 편해 가족 동반에 무난합니다. 유아의자도 비치되어 있습니다.  **짬뽕을 찾는다면** - **중화각**: 다이닝코드에서 짬뽕 평점 5.0으로 나오지만, 리뷰 수가 적을 수 있어 참고용으로만 보시면 좋겠습니다.  원하시"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4093,7 +4954,8 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -4133,7 +4995,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "식신 기준 이탈리안 식당으로 청중로29번길 34에 있습니다. 리뷰 수가 많은 편입니다.  **스테이크·패밀리 레스토랑을 원하신다면** - **웨스턴스테이크**: 문화의거리 일대의 스테이크집으로, 부평대로32번길 2에 있습니다. - **에픽**: 경원대로1363번길 8에 있는 패밀리 레스토랑으로 목록에 올라 있습니다.  **피자 취향이라면** - **피플즈**: 시장로30번길 11에 있는 피자집입니다."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4173,7 +5042,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "으로 고르기 좋은 곳이에요. 오리지널 외에 체다치즈, 페퍼로니, 불고기 피자가 있고, 유아의자와 대기 공간도 마련돼 있습니다. [7]  ### 세븐스플로어 인브스키친 - [세븐스플로어 인브스키친](https://map.naver.com/p/entry/place/1368647134?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **베이크 뇨끼**와 **청양·갈릭 화덕피자**를 함께"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4214,7 +5090,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "우동 2개에 돈까스 1개 조합을 추천합니다. - **리키우육면 부평직영점**: 홍콩 감성의 우육면 전문점입니다.  **초밥·해산물** - **스시애 부평 본점**: 초밥 무한리필이 되고 역세권에 있는 곳입니다. - **대한참치본점**: 코스형 해산물 식당으로 소개되어 있습니다.  **데이트·분위기** - **스테이크하우스 이크**: 데이트나 분위기 있는 식사에 적합하다고 나옵니다. - **베이지가든**:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4254,7 +5137,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "부평 맛집 추천해 줘",
+              "text": "직접 구워주는 그릴링 서비스를 제공하는 숙성 돼지고기 전문점입니다.   * **대표 메뉴:** 모둠 돼지고기 구이, 다양한 사이드 메뉴 * **석암생소금구이 (부평역점)**   * **특징:** 열 보존력이 좋은 돌판 위에 고기를 구워 먹는 노포 감성의 고깃집으로 가족 외식이나 모임 장소로 좋습니다.  ### 5. 양식 · 평리단길 데이트 코스 * **피플즈**   * **특징:** 평리단길 부근에 위치한 정통 **"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4296,7 +5186,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 맛집 추천해 줘",
+              "text": "25,000원, 체다치즈가 28,000원이에요. 피자와 샐러드, 맥주를 함께 즐길 수 있는 세트 A는 45,000원입니다. [7]  #### 팥티오 부평점 - [팥티오 부평점](https://map.naver.com/p/entry/place/2027841823?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  식사 후 디저트를 찾는다면 **단팥빵**이나 수제 단팥죽을 고를"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4336,7 +5233,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "**전가복**이 있어 코스 요리 외에도 요리 메뉴를 고를 수 있어요. 점심과 저녁 코스가 따로 있고, 단체 이용도 가능합니다. [7]  ### 북경 - [북경](https://map.naver.com/p/entry/place/36933449?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **A코스는 19,000원**으로, 혼자 코스 요리를 즐기고 싶을 때 고르기"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4376,7 +5280,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 양식 맛집 추천해 줘",
+              "text": "**베이크 뇨끼**와 **청양·갈릭 화덕피자**를 함께 고를 수 있어요. 반려동물 동반이 가능하고 유아의자도 마련돼 있습니다. [8]  ### 핏제리아디토티 - [핏제리아디토티](https://map.naver.com/p/entry/place/2059406563?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **마르게리따 부팔라 피자**와 **클래식 토마토 파스타**를 함"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4417,7 +5328,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": ": 홍콩 감성의 우육면 전문점입니다.  **초밥·해산물** - **스시애 부평 본점**: 초밥 무한리필이 되고 역세권에 있는 곳입니다. - **대한참치본점**: 코스형 해산물 식당으로 소개되어 있습니다.  **데이트·분위기** - **스테이크하우스 이크**: 데이트나 분위기 있는 식사에 적합하다고 나옵니다. - **베이지가든**: 모던 캐주얼 다이닝 분위기의 파스타집으로, 코아타운 공영주차장을 이용할"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4457,7 +5375,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 맛집 추천해 줘",
+              "text": "Dpai)  식사 후 디저트를 찾는다면 **단팥빵**이나 수제 단팥죽을 고를 수 있어요. 첫눈 팥빙수는 14,000원입니다. [8]  #### 메이드빈 - [메이드빈](https://map.naver.com/p/entry/place/2012214781?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **매콤해물덮밥**과 우삼겹김치볶음밥은 각각 11,500원이에요. 식사"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4497,7 +5422,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "고기), 접시만두, 편육 (돼지), 평양냉면 등). - **금강산추어탕**: 식신 기준 해장국/감자탕/국밥 카테고리에서 4.8점입니다. - **행복한 순대리아**: 순댓국과 순대를 파는 곳입니다.  **고기·닭요리** - **정정아식당 산곡본점**: 식신 기준 4.2점이고, 닭구이/찜/탕/갈비 메뉴로 리뷰 수가 많습니다.  **김밥·분식** - **메가김밥**: 식신에서 4.8점으로 높은 편입니다. - *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4539,7 +5471,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "밥 무한리필이 되고 역세권에 있는 곳입니다. - **대한참치본점**: 코스형 해산물 식당으로 소개되어 있습니다.  **데이트·분위기** - **스테이크하우스 이크**: 데이트나 분위기 있는 식사에 적합하다고 나옵니다. - **베이지가든**: 모던 캐주얼 다이닝 분위기의 파스타집으로, 코아타운 공영주차장을 이용할 수 있습니다. - **물오른삼천포 부평본점**: 조용한 한정식집으로, 기념일이나 가족 외식에 어울립"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4579,7 +5518,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "중화요리 — 부평동 신트리로 쪽 중식당으로 유니짜장(8,000원)·유술짬뽕(9,000원) 등 기본기가 탄탄한 편입니다.  ## 분식·포차  - 모녀떡볶이 부평남부역점: 옛날식 떡볶이와 만두를 찾는 사람들이 많은 분식집입니다.  - 부평포차: 생새우구이·회(대, 38,000원) 등 안주 메뉴로 저녁 술자리에 어울립니다.  추가 순위나 메뉴 후기는 부평 맛집 Top100과 부평 로컬 맛집 가이드에서 비교해 볼 수 있"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4619,7 +5565,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "기준 해장국/감자탕/국밥 카테고리에서 4.8점입니다. - **행복한 순대리아**: 순댓국과 순대를 파는 곳입니다.  **고기·닭요리** - **정정아식당 산곡본점**: 식신 기준 4.2점이고, 닭구이/찜/탕/갈비 메뉴로 리뷰 수가 많습니다.  **김밥·분식** - **메가김밥**: 식신에서 4.8점으로 높은 편입니다. - **대왕김밥**: 4.5점입니다.  **한식뷔페** - **삼산한식뷔페**: 다이닝코드"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4661,7 +5614,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "부평 중식 맛집 추천해 줘",
+              "text": "**해물쟁반짜장**은 해물짬뽕과 해물우동을 한 접시에 담은 메뉴예요. 면 요리 중에서 고른다면 간짜장과 삼선간짜장도 있습니다. [9]  ### 경화루 - [경화루](https://map.naver.com/p/entry/place/1361040594?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **송이덮밥**과 **잡채밥**이 있어 면 대신 밥을 고를 수 있어요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4701,7 +5661,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "부평 맛집 추천해 줘",
+              "text": "등 기본기가 탄탄한 편입니다.  ## 분식·포차  - 모녀떡볶이 부평남부역점: 옛날식 떡볶이와 만두를 찾는 사람들이 많은 분식집입니다.  - 부평포차: 생새우구이·회(대, 38,000원) 등 안주 메뉴로 저녁 술자리에 어울립니다.  추가 순위나 메뉴 후기는 부평 맛집 Top100과 부평 로컬 맛집 가이드에서 비교해 볼 수 있어요.  웨이팅이나 메뉴 구성, 가성비에 대한 체감은 방문 시기와 입맛에"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4741,7 +5708,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "닭요리** - **정정아식당 산곡본점**: 식신 기준 4.2점이고, 닭구이/찜/탕/갈비 메뉴로 리뷰 수가 많습니다.  **김밥·분식** - **메가김밥**: 식신에서 4.8점으로 높은 편입니다. - **대왕김밥**: 4.5점입니다.  **한식뷔페** - **삼산한식뷔페**: 다이닝코드 기준 ★5로 평가가 높습니다. - **삼덕한식뷔페식당**: ★3.5입니다.  원하시는 메뉴(고기, 국밥, 해산물 등"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4781,7 +5755,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "점이고, 닭구이/찜/탕/갈비 메뉴로 리뷰 수가 많습니다.  **김밥·분식** - **메가김밥**: 식신에서 4.8점으로 높은 편입니다. - **대왕김밥**: 4.5점입니다.  **한식뷔페** - **삼산한식뷔페**: 다이닝코드 기준 ★5로 평가가 높습니다. - **삼덕한식뷔페식당**: ★3.5입니다.  원하시는 메뉴(고기, 국밥, 해산물 등)나 인원, 예산을 알려주시면 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4821,7 +5802,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "장을 이용할 수 있습니다. - **물오른삼천포 부평본점**: 조용한 한정식집으로, 기념일이나 가족 외식에 어울립니다.  **모임·룸** - **어다리 본점**: 전 좌석이 프라이빗 룸이라 가족 모임이나 친구 모임에 좋다는 평이 있습니다.  **늦은 시간** - **호앙비엣 부평점**: 베트남 쌀국수와 반미를 파는 곳으로, 월~토 24시간 운영이라고 소개되어 있습니다.  **카페·간편식** - **올드타"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4861,7 +5849,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "**김밥·분식** - **메가김밥**: 식신에서 4.8점으로 높은 편입니다. - **대왕김밥**: 4.5점입니다.  **한식뷔페** - **삼산한식뷔페**: 다이닝코드 기준 ★5로 평가가 높습니다. - **삼덕한식뷔페식당**: ★3.5입니다.  원하시는 메뉴(고기, 국밥, 해산물 등)나 인원, 예산을 알려주시면 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4902,7 +5897,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "*모임·룸** - **어다리 본점**: 전 좌석이 프라이빗 룸이라 가족 모임이나 친구 모임에 좋다는 평이 있습니다.  **늦은 시간** - **호앙비엣 부평점**: 베트남 쌀국수와 반미를 파는 곳으로, 월~토 24시간 운영이라고 소개되어 있습니다.  **카페·간편식** - **올드타운**: 청리단길 카페거리에 있는 분위기 좋은 카페입니다. - **신포우리만두 부평점**: 손으로 빚은 만두를 빠르게 먹을 수"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -4942,7 +5944,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 한식 맛집 추천해 줘",
+              "text": "은 편입니다. - **대왕김밥**: 4.5점입니다.  **한식뷔페** - **삼산한식뷔페**: 다이닝코드 기준 ★5로 평가가 높습니다. - **삼덕한식뷔페식당**: ★3.5입니다.  원하시는 메뉴(고기, 국밥, 해산물 등)나 인원, 예산을 알려주시면 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -4983,7 +5992,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "- **호앙비엣 부평점**: 베트남 쌀국수와 반미를 파는 곳으로, 월~토 24시간 운영이라고 소개되어 있습니다.  **카페·간편식** - **올드타운**: 청리단길 카페거리에 있는 분위기 좋은 카페입니다. - **신포우리만두 부평점**: 손으로 빚은 만두를 빠르게 먹을 수 있는 곳으로, 부평역 1번 출구에서 걸어서 약 3분 거리입니다.  원하시는 음식 종류(고기, 중식, 데이트 등)나 인원, 예산"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -5023,7 +6039,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "부평 맛집 추천해 줘",
+              "text": "토 24시간 운영이라고 소개되어 있습니다.  **카페·간편식** - **올드타운**: 청리단길 카페거리에 있는 분위기 좋은 카페입니다. - **신포우리만두 부평점**: 손으로 빚은 만두를 빠르게 먹을 수 있는 곳으로, 부평역 1번 출구에서 걸어서 약 3분 거리입니다.  원하시는 음식 종류(고기, 중식, 데이트 등)나 인원, 예산을 알려주시면 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",

@@ -1,7 +1,7 @@
 {
   "region_slug": "seoul-yangcheon",
   "region_name_ko": "양천구",
-  "updated_at": "2027-01-02T19:02:54+09:00",
+  "updated_at": "2027-01-02T20:00:33+09:00",
   "measured_week": "2026-12-26",
   "label": "live",
   "count": 50,
@@ -38,7 +38,24 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "목동 맛집 추천해 줘",
+              "text": "문점입니다. 아삭한 미나리와 부드러운 보쌈의 조합이 아주 이색적이며 칼국수도 함께 즐길 수 있습니다.  ### 3. 중식 및 이색 요리 * **락희안 목동직영점 (목동역 도보권)**   * **특징:** 화상(중국 화교) 가문이 운영하는 정통 중식당입니다. 조미료를 쓰지 않아 부드럽고 깔끔한 짜장면과 두툼한 찹쌀 탕수육, 대만식 우육면 등이 유명합니다. 런치 코스 가성비도 좋습니다.  ### 4. 캐주얼 다"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "목동 맛집 추천해 줘",
+              "text": ",000원~) 집으로, 혼밥이나 늦은 식사·해장에 잘 맞습니다. (양천구 목동동로 258 / 평점 4.2)  ## 중식 · 양식 · 모임  - 락희안 목동직영점: 오목교역 인근 중식당으로 대파 꿔바로우(소 30,000원), 수제 교자(9,000~10,000원) 등이 인기입니다. (양천구 오목로 330 2~3층 / 평점 4.3)  - 빕스 프리미어 목동41타워점: 고층 전망과 샐러드바·스테이크를 함께 즐길 수"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "목동 맛집 추천해 줘",
+              "text": "try%3Dpai)  **찐사골 해물짬뽕**과 **고추짜장면**이 있어요. 여럿이 나눠 먹을 메뉴로는 해물쟁반짜장도 있습니다. [8]  ### 락희안 목동직영점 - [락희안 목동직영점](https://map.naver.com/p/entry/place/1538683609?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **대파꿔바로우**와 **어향가지새우**가 있어요. 짜장면을"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -81,7 +98,8 @@
             "serpapi/google-ai-overview": 1,
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -126,7 +144,19 @@
             "google/gemini-3.5-flash-lite": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "목동 맛집 추천해 줘",
+              "text": "드럽고 달콤 짭조름한 우대갈비나 숯불 소갈비를 푸짐하게 즐기고 싶을 때 찾기 좋은 고기 맛집들입니다.  ### 2. 족발·보쌈 및 한식 * **오목집 목동본점 (오목교역)**   * **특징:** 족발 맛집으로 전국적으로 유명한 본점입니다. 야들야들하고 잡내 없는 족발도 일품이지만, 서비스로 나오는 시원하고 칼칼한 **해물냄비(된장전골)**가 술을 부르는 치트키입니다. * **영중미나리보쌈 (오목교역)**"
+            },
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "목동 맛집 추천해 줘",
+              "text": "룸과 정갈한 반찬이 있어 모임이나 가족 외식에 무난하며, 저녁 시간대엔 예약이 편합니다. (양천구 목동 406-126 / 평점 4.4)  - 오목집 목동본점: 목동파라곤 지하 1층에 자리한 족발 전문점으로, 점심특선 막국수(7,000원)나 전골류(8,000원~)와 족발·전 메뉴를 함께 즐기기 좋습니다. (양천구 목동서로 155 파라곤 지하 1층 / 평점 4.2)  - 양천뼈다귀: 24시간 운영되는 뼈해장"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -171,7 +201,14 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "영점**: 프리미엄 돼지고기를 찾는다면 고려해볼 만합니다 (프리미엄 돼지고기 → 마장동김씨 목동직영점). - **아웃백스테이크하우스 목동점 / 빕스 목동41타워점**: 스테이크를 찾는다면 후보입니다 (스테이크 정석 → 아웃백스테이크하우스 목동점, 빕스 목동41타워점).  **가성비·한 끼** - **참잘비빔**: 1만 원 이하로 든든하게 먹기 좋다고 소개됩니다 (1만원 이하 든든한 한 끼 → 참잘비빔). -"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -217,7 +254,19 @@
             "anthropic/claude-haiku-5.5": 1,
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "점). - **마장동김씨 목동직영점**: 프리미엄 돼지고기를 찾는다면 고려해볼 만합니다 (프리미엄 돼지고기 → 마장동김씨 목동직영점). - **아웃백스테이크하우스 목동점 / 빕스 목동41타워점**: 스테이크를 찾는다면 후보입니다 (스테이크 정석 → 아웃백스테이크하우스 목동점, 빕스 목동41타워점).  **가성비·한 끼** - **참잘비빔**: 1만 원 이하로 든든하게 먹기 좋다고 소개됩니다 (1만원 이하 든든한 한"
+            },
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "목동 맛집 추천해 줘",
+              "text": "*갈릭 스노잉 피자**와 **갈릭 명란 파스타**가 있어요. 둘이 방문한다면 로맨틱 프리미엄 커플 세트도 선택할 수 있습니다. [6]  ### 아웃백스테이크하우스 목동점 - [아웃백스테이크하우스 목동점](https://map.naver.com/p/entry/place/11722928?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **아웃백 갈릭 립아이**와 **베이비 백 립**이 있어"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -258,7 +307,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "검색 결과 대부분이 식신 등 맛집 플랫폼의 큐레이션이라, 영업 여부와 메뉴는 방문 전에 확인하시는 게 좋습니다.  **데이트·분위기** - **프레고피자**: 화덕 피자를 찾는다면 데이트 장소로 언급되고 있습니다 (화덕 피자로 데이트 → 프레고피자). - **원이부엌**: 조용하게 일식 한 그릇을 원하면 어울립니다 (조용한 일식 한 그릇 → 원이부엌). - **파티세리소나 2호점**: 디저트와 브런치"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -298,7 +354,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "목동 맛집 추천해 줘",
+              "text": "취향에 따라 선택하실 수 있도록 카테고리별로 대표 맛집을 추천해 드립니다.  ---  ### 1. 고기·구이류 (회식 및 저녁 모임) * **일미락 (오목교역 근처)**   * **특징:** 목동을 대표하는 유명한 통삼겹살·목살 전문점입니다. 두툼한 고기를 직원분들이 직접 맛있게 구워주며, 깔끔한 기본 반찬과 멜젓, 장아찌류가 고기와 훌륭한 조화를 이룹니다. 맥주 라인업도 좋아 술 한잔하기 좋습"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -340,7 +403,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "목동 맛집 추천해 줘",
+              "text": "목동에서 **메뉴별로 골라보면** 이 정도 추천해요.  - **든든한 한식:** **오목식당** — 오목교역 근처 백반·김치찌개류가 당길 때. 역 6번 출구에서 걸어가기 편해요. ([matple.com](https://matple.com/place-detail?id=jpaeghZU&utm_source=openai)) - **가족 외식·고기:"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -383,7 +453,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "목동 맛집 추천해 줘",
+              "text": "목동에서는 갈비를 즐길 수 있는 **청기와타운 목동41타워점**, 훈연 양념갈비와 삼겹살을 파는 **불로부터 목동본점**, 피자와 파스타를 즐길 수 있는 **오르노 목동점**을 추천해요. [1, 2, 3]  ### 청기와타운 목동41타워점 - [청기와타운 목동41타워점](https://map.naver.com"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -423,7 +500,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "목동 맛집 추천해 줘",
+              "text": "목동 지역 맛집 유형별 추천[1] [3]  | 맛집 유형 | 추천 식당 | 주요 메뉴 및 특징 | |---|---|---| | 고기/구이 | 화로위로 목동점 | 가성비가 좋고 고기 질이 우수하며, 저렴한 주류 가격이 장점입니다. | | 고기/구이 | 조연탄 목동본점 | 두툼하고 육즙 가득한 제주 먹고기와 갈치속젓, 솥밥 비빔밥이 유명합니다. | | 고기/구이 | 일미락 목동본점 | 특허 받은 쌀누룩으로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -463,7 +547,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "*데이트·분위기** - **프레고피자**: 화덕 피자를 찾는다면 데이트 장소로 언급되고 있습니다 (화덕 피자로 데이트 → 프레고피자). - **원이부엌**: 조용하게 일식 한 그릇을 원하면 어울립니다 (조용한 일식 한 그릇 → 원이부엌). - **파티세리소나 2호점**: 디저트와 브런치 카페 분위기를 찾는 분께 추천됩니다 (디저트·브런치 카페 분위기 → 파티세리소나 2호점). - **라라코스트 목동"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -503,7 +594,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "목동 맛집 추천해 줘",
+              "text": "직접 맛있게 구워주며, 깔끔한 기본 반찬과 멜젓, 장아찌류가 고기와 훌륭한 조화를 이룹니다. 맥주 라인업도 좋아 술 한잔하기 좋습니다. * **오목교곱창 (오목교역)**   * **특징:** 당일 도축한 신선한 국내산 한우 곱창을 사용하는 곳입니다. 속이 꽉 찬 통마늘 곱창과 모둠구이가 인기 메뉴이며, 곱창 전골과 마무리 볶음밥까지 완성도가 높습니다.  * **목동우대갈비 / 남영동양문 오목교점**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -545,7 +643,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "목동 맛집 추천해 줘",
+              "text": "목동에서는 갈비를 즐길 수 있는 **청기와타운 목동41타워점**, 훈연 양념갈비와 삼겹살을 파는 **불로부터 목동본점**, 피자와 파스타를 즐길 수 있는 **오르노 목동점**을 추천해요. [1, 2, 3]  ### 청기와타운 목동41타워점 - [청기와타운 목동41타워점](https://map.naver.com/p/entry/place/1425899110?entry="
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -587,7 +692,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "목동 맛집 추천해 줘",
+              "text": "---|---| | 고기/구이 | 화로위로 목동점 | 가성비가 좋고 고기 질이 우수하며, 저렴한 주류 가격이 장점입니다. | | 고기/구이 | 조연탄 목동본점 | 두툼하고 육즙 가득한 제주 먹고기와 갈치속젓, 솥밥 비빔밥이 유명합니다. | | 고기/구이 | 일미락 목동본점 | 특허 받은 쌀누룩으로 숙성한 한돈을 맛볼 수 있으며, 회식 장소로 적합합니다. | | 한식/보쌈 | 개성집 | 생 돼지고기를 삶아낸"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -627,7 +739,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "피자로 데이트 → 프레고피자). - **원이부엌**: 조용하게 일식 한 그릇을 원하면 어울립니다 (조용한 일식 한 그릇 → 원이부엌). - **파티세리소나 2호점**: 디저트와 브런치 카페 분위기를 찾는 분께 추천됩니다 (디저트·브런치 카페 분위기 → 파티세리소나 2호점). - **라라코스트 목동점**: 파스타와 피자를 파는 패밀리 레스토랑으로, 데이트 테마로 소개되어 있습니다 (카테고리: 패밀리레스토랑 주소"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -669,7 +788,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "목동 맛집 추천해 줘",
+              "text": "우 곱창을 사용하는 곳입니다. 속이 꽉 찬 통마늘 곱창과 모둠구이가 인기 메뉴이며, 곱창 전골과 마무리 볶음밥까지 완성도가 높습니다.  * **목동우대갈비 / 남영동양문 오목교점**   * **특징:** 부드럽고 달콤 짭조름한 우대갈비나 숯불 소갈비를 푸짐하게 즐기고 싶을 때 찾기 좋은 고기 맛집들입니다.  ### 2. 족발·보쌈 및 한식 * **오목집 목동본점 (오목교역)**   * **특징:** 족"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -711,7 +837,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "목동 맛집 추천해 줘",
+              "text": "tps://matple.com/place-detail?id=jpaeghZU&utm_source=openai)) - **가족 외식·고기:** **삼숙이갈비 목동점** — 목동역 근처 돼지갈비집. 주차가 가능하다고 안내돼 있어 차로 갈 때 후보로 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=iYzGCIGudNMQ&utm_source=ope"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -753,7 +886,14 @@
           "models_count": {
             "serpapi/google-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/google-ai-overview",
+              "question": "목동 맛집 추천해 줘",
+              "text": "000원)나 전골류(8,000원~)와 족발·전 메뉴를 함께 즐기기 좋습니다. (양천구 목동서로 155 파라곤 지하 1층 / 평점 4.2)  - 양천뼈다귀: 24시간 운영되는 뼈해장국(11,000원)·감자탕 전골(36,000원~) 집으로, 혼밥이나 늦은 식사·해장에 잘 맞습니다. (양천구 목동동로 258 / 평점 4.2)  ## 중식 · 양식 · 모임  - 락희안 목동직영점: 오목교역 인근 중식당으로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -795,7 +935,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "목동 맛집 추천해 줘",
+              "text": "를 즐길 수 있는 **청기와타운 목동41타워점**, 훈연 양념갈비와 삼겹살을 파는 **불로부터 목동본점**, 피자와 파스타를 즐길 수 있는 **오르노 목동점**을 추천해요. [1, 2, 3]  ### 청기와타운 목동41타워점 - [청기와타운 목동41타워점](https://map.naver.com/p/entry/place/1425899110?entry=pai&placePath=%2Fhome%3Fentry%"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -837,7 +984,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "**파티세리소나 2호점**: 디저트와 브런치 카페 분위기를 찾는 분께 추천됩니다 (디저트·브런치 카페 분위기 → 파티세리소나 2호점). - **라라코스트 목동점**: 파스타와 피자를 파는 패밀리 레스토랑으로, 데이트 테마로 소개되어 있습니다 (카테고리: 패밀리레스토랑 주소: 서울특별시 양천구 목동동로 309 행복한백화점 5층).  **고기·회식** - **해봉정육 목동점**: 프라이빗 룸이 있어 격식 있는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -877,7 +1031,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "목동 맛집 추천해 줘",
+              "text": "는 곳입니다. 속이 꽉 찬 통마늘 곱창과 모둠구이가 인기 메뉴이며, 곱창 전골과 마무리 볶음밥까지 완성도가 높습니다.  * **목동우대갈비 / 남영동양문 오목교점**   * **특징:** 부드럽고 달콤 짭조름한 우대갈비나 숯불 소갈비를 푸짐하게 즐기고 싶을 때 찾기 좋은 고기 맛집들입니다.  ### 2. 족발·보쌈 및 한식 * **오목집 목동본점 (오목교역)**   * **특징:** 족발 맛집으로 전국적으로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -919,7 +1080,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "목동 맛집 추천해 줘",
+              "text": "**마르게리따 피자**와 **해물토마토국물파스타**가 있어요. 국물 있는 파스타를 원한다면 해물봉골레도 선택할 수 있습니다. [3]  ### 포크너 목동점 - [포크너 목동점](https://map.naver.com/p/entry/place/2045828873?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **구운 감자 뇨끼**는 한정 수량으로 판매해요. 뇨끼를 놓쳤다면"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -961,7 +1129,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "목동 맛집 추천해 줘",
+              "text": "| | 고기/구이 | 일미락 목동본점 | 특허 받은 쌀누룩으로 숙성한 한돈을 맛볼 수 있으며, 회식 장소로 적합합니다. | | 한식/보쌈 | 개성집 | 생 돼지고기를 삶아낸 보쌈과 곁들임 반찬이 있으며, 콩나물국밥도 판매합니다. | | 돈카츠 | 정돈 현대백화점 목동점 | 안심돈카츠와 스페셜등심돈카츠가 있으며, 바삭한 식감과 깔끔한 장국이 특징입니다. | | 해산물 | 착한낙지 목동점 | 매콤한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1003,7 +1178,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "테마로 소개되어 있습니다 (카테고리: 패밀리레스토랑 주소: 서울특별시 양천구 목동동로 309 행복한백화점 5층).  **고기·회식** - **해봉정육 목동점**: 프라이빗 룸이 있어 격식 있는 회식이나 접대에 적합하다고 소개됩니다 (프라이빗 룸에서 격식 있는 회식/접대 → 해봉정육 목동점). 현대41타워 B1에 있습니다. - **리정원 오목교점**: 돼지 숙성구이를 찾는 분께 좋고, 오목교역에서 가까운"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1043,7 +1225,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "목동 맛집 추천해 줘",
+              "text": ".diningcode.com/profile.php?rid=iYzGCIGudNMQ&utm_source=openai)) - **혼밥·점심:** **빅포1982 목동점** — 쌀국수와 분짜 등 베트남 음식. 1인석이 있고 목동역에서 가까워 간단히 먹기 편해 보여요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=hhH0wIwgN46v&utm_source"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1083,7 +1272,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "목동 맛집 추천해 줘",
+              "text": "i)  **구운 감자 뇨끼**는 한정 수량으로 판매해요. 뇨끼를 놓쳤다면 명란 크림 파스타나 라구 파스타를 고를 수 있습니다. [4]  ### 고기싸롱 목동점 - [고기싸롱 목동점](https://map.naver.com/p/entry/place/1515126518?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **제육볶음**을 셀프바와 공기밥 무제한으로 즐길 수 있어요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1125,7 +1321,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "목동 맛집 추천해 줘",
+              "text": "로 적합합니다. | | 한식/보쌈 | 개성집 | 생 돼지고기를 삶아낸 보쌈과 곁들임 반찬이 있으며, 콩나물국밥도 판매합니다. | | 돈카츠 | 정돈 현대백화점 목동점 | 안심돈카츠와 스페셜등심돈카츠가 있으며, 바삭한 식감과 깔끔한 장국이 특징입니다. | | 해산물 | 착한낙지 목동점 | 매콤한 낙지볶음이나 낙지덮밥을 즐길 수 있으며, 셀프바 이용이 가능합니다. |  ### 방문 시 참고 사항  *   방문 전 영"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1168,7 +1371,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "있는 회식이나 접대에 적합하다고 소개됩니다 (프라이빗 룸에서 격식 있는 회식/접대 → 해봉정육 목동점). 현대41타워 B1에 있습니다. - **리정원 오목교점**: 돼지 숙성구이를 찾는 분께 좋고, 오목교역에서 가까운 편입니다 (지하철 접근성 최우선 → 리정원 오목교점(오목교역 1분)). - **가헌생갈비 목동본점**: 돼지고기 위주의 회식 장소로 함께 언급됩니다 (돼지고기 위주·직원 굽기 케어 → 리정원"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1210,7 +1420,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1250,7 +1461,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "목동 맛집 추천해 줘",
+              "text": "ngcode.com/profile.php?rid=hhH0wIwgN46v&utm_source=openai)) - **분위기 있는 데이트:** **진동** — 오목교역 근처 파스타·이탈리안 요리집. 주차 정보와 콜키지 가능 여부도 안내돼 있어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=hUI2cPwO8lID&utm_source=o"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1292,7 +1510,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "목동 맛집 추천해 줘",
+              "text": "*을 셀프바와 공기밥 무제한으로 즐길 수 있어요. 고기를 마음껏 먹고 싶다면 1인당 20,900원인 무한리필 메뉴도 있습니다. [5]  ### 매드포갈릭 목동점 - [매드포갈릭 목동점](https://map.naver.com/p/entry/place/12815774?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **갈릭 스노잉 피자**와 **갈릭 명란 파스타**가 있어요. 둘"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1332,7 +1557,14 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-overview",
+              "question": "목동 맛집 추천해 줘",
+              "text": "| | 돈카츠 | 정돈 현대백화점 목동점 | 안심돈카츠와 스페셜등심돈카츠가 있으며, 바삭한 식감과 깔끔한 장국이 특징입니다. | | 해산물 | 착한낙지 목동점 | 매콤한 낙지볶음이나 낙지덮밥을 즐길 수 있으며, 셀프바 이용이 가능합니다. |  ### 방문 시 참고 사항  *   방문 전 영업시간 및 휴무일, 주차 가능 여부를 지도 앱이나 공식 채널을 통해 확인하는 것이 좋습니다.[10] *   고기집의 경"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1372,7 +1604,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "교점**: 돼지 숙성구이를 찾는 분께 좋고, 오목교역에서 가까운 편입니다 (지하철 접근성 최우선 → 리정원 오목교점(오목교역 1분)). - **가헌생갈비 목동본점**: 돼지고기 위주의 회식 장소로 함께 언급됩니다 (돼지고기 위주·직원 굽기 케어 → 리정원 오목교점, 가헌생갈비 목동본점). - **마장동김씨 목동직영점**: 프리미엄 돼지고기를 찾는다면 고려해볼 만합니다 (프리미엄 돼지고기 → 마장동김씨 목동직영"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1414,7 +1653,14 @@
           "models_count": {
             "openai/gpt-6-luna": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "openai/gpt-6-luna",
+              "question": "목동 맛집 추천해 줘",
+              "text": "iningcode.com/profile.php?rid=hUI2cPwO8lID&utm_source=openai)) - **해산물에 한잔:** **어부블루스 목동** — 숙성회가 대표 메뉴인 오목교역 인근 식당. 전용 주차장은 없다고 하니 대중교통이 편해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=CH9pXPMlSJjf&utm_source="
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1456,7 +1702,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1496,7 +1743,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "목동본점**: 돼지고기 위주의 회식 장소로 함께 언급됩니다 (돼지고기 위주·직원 굽기 케어 → 리정원 오목교점, 가헌생갈비 목동본점). - **마장동김씨 목동직영점**: 프리미엄 돼지고기를 찾는다면 고려해볼 만합니다 (프리미엄 돼지고기 → 마장동김씨 목동직영점). - **아웃백스테이크하우스 목동점 / 빕스 목동41타워점**: 스테이크를 찾는다면 후보입니다 (스테이크 정석 → 아웃백스테이크하우스 목동점, 빕스 목"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1536,7 +1790,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "목동 맛집 추천해 줘",
+              "text": "장면과 두툼한 찹쌀 탕수육, 대만식 우육면 등이 유명합니다. 런치 코스 가성비도 좋습니다.  ### 4. 캐주얼 다이닝 & 브런치·카페 * **젠틀한식탁 (목동본점)**   * **특징:** 분위기 좋은 파스타, 리조또, 스테이크 등 양식 및 퓨전 요리를 선보이는 곳으로 데이트 장소나 기념일에 방문하기 좋습니다. * **파티세리소나 / 블루밀**   * **특징:** 목동에서 맛있는 베이커리와 디저트를 찾는다면"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1576,7 +1837,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "목동 맛집 추천해 줘",
+              "text": "3Dpai)  **아웃백 갈릭 립아이**와 **베이비 백 립**이 있어요. 파스타를 곁들이고 싶다면 투움바 파스타도 있습니다. [7]  ### 유관장반점 오목교역직영점 - [유관장반점 오목교역직영점](https://map.naver.com/p/entry/place/2013515240?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **찐사골 해물짬뽕**과 **고추짜장면**이 있어요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1618,7 +1886,8 @@
           "models_count": {
             "serpapi/naver-ai-overview": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1658,7 +1927,8 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": []
         },
         "hygiene": {
           "status": "unknown",
@@ -1698,7 +1968,14 @@
           "models_count": {
             "google/gemini-3.5-flash-lite": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "google/gemini-3.5-flash-lite",
+              "question": "목동 맛집 추천해 줘",
+              "text": "기 좋은 파스타, 리조또, 스테이크 등 양식 및 퓨전 요리를 선보이는 곳으로 데이트 장소나 기념일에 방문하기 좋습니다. * **파티세리소나 / 블루밀**   * **특징:** 목동에서 맛있는 베이커리와 디저트를 찾는다면 추천하는 곳들입니다. 에그타르트, 소금빵, 식빵류 등 빵지순례 코스로도 유명합니다.  ---  💡 **선택 팁:** * **시끌벅적하게 술과 고기를 즐기고 싶다면:** 오목교역 *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1738,7 +2015,14 @@
           "models_count": {
             "serpapi/naver-ai-mode": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "serpapi/naver-ai-mode",
+              "question": "목동 맛집 추천해 줘",
+              "text": "ntry%3Dpai)  **대파꿔바로우**와 **어향가지새우**가 있어요. 짜장면을 먹고 싶다면 락희안 옛날 짜장도 있습니다. [9]  ### 빕스 목동점 - [빕스 목동점](https://map.naver.com/p/entry/place/1675693284?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)  **샐러드바**를 중심으로 식사하기 좋아요. 평일 점심은 39,70"
+            }
+          ]
         },
         "hygiene": {
           "status": "ok_low",
@@ -1781,7 +2065,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "워점**: 스테이크를 찾는다면 후보입니다 (스테이크 정석 → 아웃백스테이크하우스 목동점, 빕스 목동41타워점).  **가성비·한 끼** - **참잘비빔**: 1만 원 이하로 든든하게 먹기 좋다고 소개됩니다 (1만원 이하 든든한 한 끼 → 참잘비빔). - **짜장천국 목동본점**: 혼밥이나 빠른 식사에 맞고, 짜장면이 4천 원대입니다 (짜장천국 목동본점 — 4천원대 짜장면과 부담 적은 세트). - *"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1823,7 +2114,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "**가성비·한 끼** - **참잘비빔**: 1만 원 이하로 든든하게 먹기 좋다고 소개됩니다 (1만원 이하 든든한 한 끼 → 참잘비빔). - **짜장천국 목동본점**: 혼밥이나 빠른 식사에 맞고, 짜장면이 4천 원대입니다 (짜장천국 목동본점 — 4천원대 짜장면과 부담 적은 세트). - **명가들깨칼국수**: 고소한 칼국수로 알려져 있습니다 (인기메뉴는 고소한 명가들깨칼국수이며). - **아임카츠 목동점**:"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1863,7 +2161,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "장천국 목동본점**: 혼밥이나 빠른 식사에 맞고, 짜장면이 4천 원대입니다 (짜장천국 목동본점 — 4천원대 짜장면과 부담 적은 세트). - **명가들깨칼국수**: 고소한 칼국수로 알려져 있습니다 (인기메뉴는 고소한 명가들깨칼국수이며). - **아임카츠 목동점**: 아이와 함께 돈까스를 먹기 좋습니다 (아이와 함께하는 돈까스 식사 → 아임카츠 목동점).  **전통·한식** - **진미식당**: 꽃게장으로"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1905,7 +2210,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "천원대 짜장면과 부담 적은 세트). - **명가들깨칼국수**: 고소한 칼국수로 알려져 있습니다 (인기메뉴는 고소한 명가들깨칼국수이며). - **아임카츠 목동점**: 아이와 함께 돈까스를 먹기 좋습니다 (아이와 함께하는 돈까스 식사 → 아임카츠 목동점).  **전통·한식** - **진미식당**: 꽃게장으로 유명하다고 소개됩니다 (진미식당K푸드의 간판, 마성의 꽃게장). - **필경재**: 전통 한옥을 개조한"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1945,7 +2257,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "**아임카츠 목동점**: 아이와 함께 돈까스를 먹기 좋습니다 (아이와 함께하는 돈까스 식사 → 아임카츠 목동점).  **전통·한식** - **진미식당**: 꽃게장으로 유명하다고 소개됩니다 (진미식당K푸드의 간판, 마성의 꽃게장). - **필경재**: 전통 한옥을 개조한 한식당입니다 (필경재전통 한옥을 개조한 궁중 한식당). - **진전복삼계탕 목동사거리점**: 보양식을 원하거나 조용히 모이기 좋은"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -1987,7 +2306,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "아임카츠 목동점).  **전통·한식** - **진미식당**: 꽃게장으로 유명하다고 소개됩니다 (진미식당K푸드의 간판, 마성의 꽃게장). - **필경재**: 전통 한옥을 개조한 한식당입니다 (필경재전통 한옥을 개조한 궁중 한식당). - **진전복삼계탕 목동사거리점**: 보양식을 원하거나 조용히 모이기 좋은 곳으로 소개됩니다 (속 편한 보양식·조용한 모임 → 진전복삼계탕 목동사거리점).  **기타**"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2027,7 +2353,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": "진미식당K푸드의 간판, 마성의 꽃게장). - **필경재**: 전통 한옥을 개조한 한식당입니다 (필경재전통 한옥을 개조한 궁중 한식당). - **진전복삼계탕 목동사거리점**: 보양식을 원하거나 조용히 모이기 좋은 곳으로 소개됩니다 (속 편한 보양식·조용한 모임 → 진전복삼계탕 목동사거리점).  **기타** - **육회바른연어 목동파리공원점**: 생선과 육회 세트를 찾는 분께 추천됩니다 (신선한 생선·육회 세트를 찾는"
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
@@ -2067,7 +2400,14 @@
           "models_count": {
             "anthropic/claude-haiku-5.5": 1
           },
-          "question_count": 1
+          "question_count": 1,
+          "quotes": [
+            {
+              "model": "anthropic/claude-haiku-5.5",
+              "question": "목동 맛집 추천해 줘",
+              "text": ": 보양식을 원하거나 조용히 모이기 좋은 곳으로 소개됩니다 (속 편한 보양식·조용한 모임 → 진전복삼계탕 목동사거리점).  **기타** - **육회바른연어 목동파리공원점**: 생선과 육회 세트를 찾는 분께 추천됩니다 (신선한 생선·육회 세트를 찾는다면 → 육회바른연어 목동파리공원점).  원하시는 상황(데이트, 회식, 혼밥, 가족 식사 등)이나 음식 종류를 알려주시면 더 좁혀서 추천해 드릴게요."
+            }
+          ]
         },
         "hygiene": {
           "status": "unknown",
