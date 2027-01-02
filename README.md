@@ -28,7 +28,9 @@ AI 는 "추천"은 해도 **"검증"은 하지 않습니다**. 주방문은 그 
 
 ---
 
-## 🎯 어떻게 쓰나
+## ✨ 주요 기능
+
+### 🎯 3단계로 끝
 
 1. 내 동네를 고르고
 2. **"AI 추천 맛집 검색"** 누르고
@@ -38,7 +40,11 @@ AI 는 "추천"은 해도 **"검증"은 하지 않습니다**. 주방문은 그 
 
 | ![AI 추천 리스트](docs/images/ai-list.png) | ![식당 리포트](docs/images/report.png) |
 |:---:|:---:|
-| AI 추천 맛집 리스트 | 식당 리포트 (해목 논현점 · 위생등급 '적합') |
+| AI 추천 맛집 리스트 — GenRank 링크 포함 | 식당 리포트 (해목 논현점 · 위생등급 '적합') |
+
+### 🤖 AI 별 언급 비교 차트
+
+리포트의 AI 섹션을 펼치면 **각 AI (Claude·GPT·Gemini·네이버·Google·Perplexity) 가 이 식당을 몇 번 추천했는지** 수평 바 차트로 한눈에 비교. GenRank 측정 결과를 그대로 그래프화.
 
 ### 🔄 반대 방향도 돼요
 
@@ -47,13 +53,19 @@ AI 는 모르지만 위생등급은 인증받은 식당부터 시작할 수도 �
 
 ![위생등급 식당 검색 + AI 도 추천 필터](docs/images/hygiene-search.png)
 
-### 📤 공유 카드 자동 생성
+### 📤 공유 카드 — 식당별 고유 컬러
 
-카톡·인스타로 보낼 수 있는 PNG 카드 — 식당명, 공공기록 요약, 주소, AI 통계, 측정일.
+카톡·인스타로 보낼 수 있는 PNG 카드. 식당명, 공공기록 확인 건수, 주소, AI 통계, 측정일 포함.  
+**같은 공공기록 상태라도 식당 이름 해시로 배경 그라데이션이 달라집니다** (8개 팔레트 × 미세 회전).
 
 <div align="center">
   <img src="docs/images/share-card.png" width="600"/>
 </div>
+
+### 🔗 딥링크 공유
+
+`#/r/seoul-gangnam/s/해목 논현점` 같은 해시 라우팅 — 특정 식당 리포트 바로 공유 가능.  
+모바일 Web Share API · 클립보드 · prompt 3단 fallback.
 
 ---
 
@@ -61,7 +73,7 @@ AI 는 모르지만 위생등급은 인증받은 식당부터 시작할 수도 �
 
 | 데이터 | 출처 | 뭘 보나 |
 |---|---|---|
-| **AI 추천** | [GenRank.com API v2](https://www.genrank.com/data/api) | 어느 AI가 몇 번·어느 질문에서 이 집을 추천했나 |
+| **AI 추천** | [GenRank.com API v2](https://www.genrank.com/data/api) | 어느 AI 가 몇 번·어느 질문에서 이 집을 추천했나 |
 | **위생등급** | [식약처 공공 API `C004`](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=C004) | '매우우수·우수·좋음' 등급 + 유효기간 |
 | **행정처분** | [식약처 공공 API `I2630`](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I2630) | 영업정지·과태료·시정명령 이력 (공개 기한 내만) |
 | **영업 신고** | [행정안전부 LOCALDATA](https://www.data.go.kr/data/15154916/openapi.do) | 현재 영업상태·폐업일·도로명 주소 |
@@ -103,12 +115,29 @@ backend/scripts/count.py report    # frontend/data/report_*.json 생성
 backend/scripts/count.py search    # 위생등급 식당 검색 인덱스 생성
 ```
 
+### 🧪 시연 영상 자동화 파이프라인 (추가 크레딧)
+
+수동 촬영 없이 **코드로 시연 영상 생성** — `demo/` 폴더:
+
+```
+demo/script.py            # 씬별 나레이션 + 브라우저 액션
+demo/make_narration.py    # Edge TTS (ko-KR) 로 씬별 mp3 생성
+demo/record_demo.py       # Playwright 로 브라우저 자동 조작 + 화면 녹화
+demo/assemble.py          # FFmpeg 로 인트로 + 본 + 아웃트로 합성
+demo/capture_screenshots.py  # 블로그·README 용 스크린샷 자동 캡쳐
+```
+
+한 번에 실행: `python demo/record_demo.py && python demo/assemble.py`
+
 ---
 
 ## 🛠 기술 스택
 
 - **Frontend**: Vanilla HTML/CSS/JS (Pretendard web font, html2canvas)
+  - 해시 라우팅 · 동적 og 메타 · JSON-LD 구조화 데이터
+  - 반응형 (모바일·PC) · 토스트 알림 · 노크 애니메이션
 - **Backend (수집)**: Python 3.12, uv, httpx, rapidfuzz (fuzzy 매칭), Pillow
+- **Demo 파이프라인**: Playwright, edge-tts, imageio-ffmpeg, mutagen
 - **Deploy**: Vercel (정적 호스팅, 무료 플랜)
 - **APIs**: GenRank API v2, 식약처 openapi, 행정안전부 data.go.kr
 - **CI/CD**: GitHub Actions (cron 수집 workflow — 공모전 기간 수동)
@@ -173,6 +202,9 @@ kitchen-door/
 │       ├── index.json             # 전체 지역 인덱스 + totals
 │       ├── report_<region>.json   # 지역별 AI 추천 X-레이 리포트
 │       └── search_<region>.json   # 지역별 위생등급 검색 인덱스
+├── demo/                          # 시연 영상 자동화 파이프라인 (gitignored)
+│   ├── script.py, make_narration.py, record_demo.py, assemble.py
+│   └── output/demo.mp4
 └── docs/images/                   # README 스크린샷
 ```
 
@@ -197,18 +229,18 @@ AI 서비스들은 자신 있게 말하지만 공공데이터는 정직해야 �
 - **마감**: 2027-01-11 23:59 (KST)
 - **결과 발표**: 2027-01-19
 
-### 심사 항목 연결 (8개 × 10점)
+### 심사 항목 × 주방문이 어떻게 충족하는가 (8개 × 10점)
 
 | 항목 | 주방문이 어떻게 |
 |---|---|
-| 독창성 | AI 추천 + 공공기록 대조 — 같은 컨셉의 참가작 없음 · 노크 인터랙션 서사 |
-| 데이터의 새 쓰임 | AI 언급 데이터 × 4개 공공 DB 결합. 한쪽으론 풀 수 없던 검증 |
-| 사용자와 문제 | "예약 전 검증" 실사용 시나리오 · 모바일 우선 UX |
-| 핵심 기능 | 양방향(AI→공공, 공공→AI) 탐색, 딥링크 공유, 공유 카드 |
-| 디자인과 만듦새 | 반응형 · 노크 애니메이션 · sticky 공유 카드 · 브랜드 컬러 |
-| 검색 노출 | 동적 og 메타 · sitemap.xml · robots.txt |
-| GenRank 연결 | 각 식당에 GenRank 엔티티 링크 · 측정 주차 표시 · 화면 출처 표기 |
-| 안정성 | 로딩 스피너 · fallback · 매칭 실패 시 '확인 불가' 명시 |
+| **독창성** | 앱 이름 → 노크 인터랙션 서사. AI 추천 × 공공기록 교차 검증 컨셉 독자 · 유령 식당 탐지 |
+| **데이터의 새 쓰임** | AI 언급 데이터 × 4종 공공 DB 매칭. AI 별 언급 비교 바 차트로 시각화 |
+| **사용자와 문제** | 홈 히어로 아래 '왜 주방문?' 3카드로 문제·솔루션·신뢰 한번에. 실측 수치 노출 |
+| **핵심 기능** | 홈에 '3단계 작동 원리' 카드. 양방향(AI→공공, 공공→AI) 탐색. 딥링크·공유 카드 |
+| **디자인과 만듦새** | 반응형 · 노크 애니메이션 · sticky 공유 카드 · 식당별 고유 그라데이션 팔레트 |
+| **검색 노출** | JSON-LD (WebApplication + BreadcrumbList) · 동적 og 메타 · sitemap.xml · robots.txt |
+| **GenRank 연결** | 홈 'Powered by GenRank' 배지 · 식당 카드·리포트·공유 링크 3군데 GenRank 엔티티 링크 · 측정 주차 표시 |
+| **안정성** | 로딩 스피너 · 에러 토스트 · 매칭 실패 시 '확인 불가' 명시 · 딥링크 fallback 3단 |
 
 ---
 
