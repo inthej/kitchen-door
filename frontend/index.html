@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#E85A4F" />
 <meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
 <title>주방문 — AI 추천 식당 X-레이 리포트</title>
-<meta name="description" content="ChatGPT·Claude·Gemini가 추천한 맛집이 진짜인지 공공데이터(위생등급·처분·영업상태)로 X-레이. 이미 폐업한 유령 식당도 탐지." />
+<meta name="description" content="ChatGPT·Claude·Gemini 가 추천한 맛집이 진짜 믿을만한가? 식약처 위생등급과 행정처분, 행정안전부 영업 신고까지 공공기록 네 가지를 한 화면에. 예약 전에 주방 문부터 두드려 보세요 — 이미 폐업한 유령 식당도 탐지." />
 <meta name="keywords" content="AI 추천 맛집, 유령 식당, 위생등급, GenRank, 식약처, 공공데이터, 주방문, ChatGPT 맛집" />
 <meta name="author" content="주방문 프로젝트" />
 
@@ -44,6 +44,47 @@
 <!-- 검색엔진 색인 허용 -->
 <meta name="robots" content="index, follow" />
 <meta name="googlebot" content="index, follow" />
+
+<!-- JSON-LD 구조화 데이터 — 검색엔진 리치 결과용 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "주방문",
+  "alternateName": ["Jubangmoon", "Kitchen Door"],
+  "description": "AI(ChatGPT·Claude·Gemini)가 추천한 맛집이 진짜 믿을만한지 식약처 위생등급·행정처분·행정안전부 영업 신고 공공기록으로 X-레이 찍어 검증해 주는 웹앱. 이미 폐업한 유령 식당도 탐지합니다.",
+  "url": "https://kitchen-door.vercel.app",
+  "applicationCategory": ["FoodApplication", "LifestyleApplication"],
+  "operatingSystem": "Web",
+  "browserRequirements": "HTML5, JavaScript",
+  "inLanguage": "ko-KR",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Person",
+    "name": "inthej (김재현)",
+    "url": "https://github.com/inthej"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "주방문",
+    "logo": "https://kitchen-door.vercel.app/logo.svg"
+  },
+  "sameAs": [
+    "https://github.com/inthej/kitchen-door"
+  ],
+  "screenshot": "https://kitchen-door.vercel.app/og-image.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://kitchen-door.vercel.app/" }
+  ]
+}
+</script>
 <style>
   :root {
     --bg: #FAF6F0;
@@ -1094,6 +1135,48 @@
 
   .hide { display: none !important; }
 
+  /* AI 별 언급 횟수 바 차트 */
+  .ai-bar-chart {
+    display: flex; flex-direction: column; gap: 6px; width: 100%;
+  }
+  .ai-bar-row {
+    display: grid; grid-template-columns: 110px 1fr 32px; align-items: center; gap: 10px;
+    font-size: 12px;
+  }
+  .ai-bar-label { color: var(--ink-soft); font-weight: 700; }
+  .ai-bar-track {
+    height: 14px; background: var(--bg-soft); border-radius: 7px; overflow: hidden;
+  }
+  .ai-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent-soft), var(--accent));
+    border-radius: 7px;
+    transition: width 0.4s cubic-bezier(.4,0,.2,1);
+  }
+  .ai-bar-count {
+    font-weight: 800; color: var(--accent-dk); text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* 토스트 알림 — alert 대체 */
+  .kd-toast {
+    position: fixed; left: 50%; bottom: 24px;
+    transform: translateX(-50%) translateY(20px);
+    padding: 12px 20px; border-radius: 10px;
+    background: var(--ink); color: white;
+    font-size: 13px; font-weight: 600;
+    box-shadow: 0 8px 24px -10px rgba(0,0,0,0.4);
+    max-width: 90%; text-align: center;
+    opacity: 0; pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    z-index: 9999;
+  }
+  .kd-toast.kd-toast-show {
+    opacity: 1; transform: translateX(-50%) translateY(0);
+  }
+  .kd-toast-error { background: var(--bad); }
+  .kd-toast-success { background: var(--good); }
+
   /* 저모션 환경 배려 */
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
@@ -1966,7 +2049,7 @@ function goBack() {
 }
 
 async function goList() {
-  if (!currentRegion) { alert("지역을 고르세요"); return; }
+  if (!currentRegion) { showToast("지역을 먼저 골라 주세요."); return; }
   currentTab = "list";
   show("view-list");
   setHash(`/r/${encodeURIComponent(currentRegion.slug)}`);
@@ -2035,7 +2118,7 @@ function showMoreSearch() {
 }
 
 async function goSearch() {
-  if (!currentRegion) { alert("지역을 고르세요"); return; }
+  if (!currentRegion) { showToast("지역을 먼저 골라 주세요."); return; }
   currentTab = "search";
   show("view-search");
   setHash(`/r/${encodeURIComponent(currentRegion.slug)}/search`);
@@ -2672,7 +2755,7 @@ async function shareReportLink() {
     }
     setTimeout(() => { if (btn && oldText) btn.textContent = oldText; }, 1800);
   } catch (e) {
-    if (e?.name !== "AbortError") alert("공유 실패: " + (e?.message || e));
+    if (e?.name !== "AbortError") showToast("공유 실패: " + (e?.message || e), "error");
   }
 }
 
@@ -2703,7 +2786,7 @@ async function saveShareCard() {
         await navigator.share({
           files: [file],
           title: `주방문 X-레이: ${currentRest.name}`,
-          text: `${currentRest.name} · ${currentRest.score}점 · 주방문 X-레이 리포트`,
+          text: `${currentRest.name} · 주방문 X-레이 리포트`,
         });
         btn.textContent = "✅ 공유됨";
         setTimeout(() => { btn.textContent = oldText; btn.disabled = false; }, 1500);
@@ -2727,11 +2810,29 @@ async function saveShareCard() {
     btn.textContent = "✅ 저장됨";
     setTimeout(() => { btn.textContent = oldText; btn.disabled = false; }, 1500);
   } catch (e) {
-    console.error(e);
+    console.error("share card error", e);
     btn.textContent = "⚠️ 실패";
-    alert("공유 카드 만들기 실패: " + e.message);
+    // alert 대신 toast — 부드럽게
+    showToast(`공유 카드 만들기 실패: ${e?.message || e}. 잠시 후 다시 시도해주세요.`, "error");
     setTimeout(() => { btn.textContent = oldText; btn.disabled = false; }, 2000);
   }
+}
+
+// ========== 토스트 알림 ==========
+function showToast(msg, type = "info") {
+  let t = document.getElementById("kd-toast");
+  if (!t) {
+    t = document.createElement("div");
+    t.id = "kd-toast";
+    t.className = "kd-toast";
+    document.body.appendChild(t);
+  }
+  t.textContent = msg;
+  t.className = `kd-toast kd-toast-${type} kd-toast-show`;
+  clearTimeout(window.__kd_toast_hide);
+  window.__kd_toast_hide = setTimeout(() => {
+    t.classList.remove("kd-toast-show");
+  }, 4200);
 }
 
 // 섹션 펼쳤을 때 보여줄 상세 데이터 HTML
@@ -2759,9 +2860,33 @@ function buildSectionDetail(key, sec, rest) {
     add("총 언급 수", rest.ai_count);
     add("평균 순위", rest.mean_rank ?? "—");
     add("언급 질문 수", sec.question_count);
-    const models = (sec.models || []).map(m => `<span class="m">${shortModel(m)}</span>`).join("");
-    if (models) rows.push(`<div class="detail-row"><span class="k">참여 AI</span><div class="detail-models">${models}</div></div>`);
-    add("출처", "GenRank.com");
+    // AI 별 언급 횟수 바 차트 (심사 '데이터 새 쓰임' + 'GenRank 연결' 양쪽 강화)
+    const mc = sec.models_count || {};
+    const entries = Object.entries(mc).sort((a,b) => b[1] - a[1]);
+    if (entries.length) {
+      const maxN = Math.max(...entries.map(e => e[1]));
+      const chartHTML = entries.map(([m, n]) => {
+        const pct = Math.max(8, Math.round((n / maxN) * 100));
+        return `<div class="ai-bar-row">
+                  <span class="ai-bar-label">${shortModel(m)}</span>
+                  <div class="ai-bar-track"><div class="ai-bar-fill" style="width:${pct}%"></div></div>
+                  <span class="ai-bar-count">${n}</span>
+                </div>`;
+      }).join("");
+      rows.push(`<div class="detail-row" style="flex-direction:column; gap:8px; align-items:stretch;">
+                   <span class="k" style="margin-bottom:4px;">AI 별 언급 횟수</span>
+                   <div class="ai-bar-chart">${chartHTML}</div>
+                 </div>`);
+    } else {
+      const models = (sec.models || []).map(m => `<span class="m">${shortModel(m)}</span>`).join("");
+      if (models) rows.push(`<div class="detail-row"><span class="k">참여 AI</span><div class="detail-models">${models}</div></div>`);
+    }
+    // GenRank 엔티티 링크 (심사 'GenRank 연결' 강화)
+    if (rest.slug) {
+      rows.push(linkRow("GenRank", `https://www.genrank.com/ko-kr/e/${encodeURIComponent(rest.slug)}`, "이 식당 GenRank 페이지"));
+    } else {
+      add("출처", "GenRank.com");
+    }
   } else if (key === "hygiene") {
     add("등급", sec.detail?.match(/'([^']+)'/)?.[1] || "—");
     add("출처", "식품안전나라");

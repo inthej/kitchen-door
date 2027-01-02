@@ -1029,12 +1029,16 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
                             "rank_sum": 0,
                             "count": 0,
                             "models": set(),
+                            "models_count": {},  # model_id → 언급 횟수
                             "questions": set(),
                         }
                     entities[key]["count"] += 1
                     entities[key]["rank_sum"] += ent.get("rank") or 0
                     if model_name:
                         entities[key]["models"].add(model_name)
+                        entities[key]["models_count"][model_name] = (
+                            entities[key]["models_count"].get(model_name, 0) + 1
+                        )
                     if q_text:
                         entities[key]["questions"].add(q_text)
 
@@ -1048,6 +1052,7 @@ def export_reports(date: str, label: str, region_slugs: tuple[str, ...]) -> None
                 "status": "info",
                 "detail": f"{len(ent['models'])}개 AI 모델 · {ent['count']}번 언급",
                 "models": sorted(ent["models"]),
+                "models_count": dict(sorted(ent["models_count"].items(), key=lambda kv: -kv[1])),
                 "question_count": len(ent["questions"]),
             }
 
