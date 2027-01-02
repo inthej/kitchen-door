@@ -1612,7 +1612,7 @@ async function boot() {
     return;
   }
   try {
-    regionsIndex = await fetchJSON("./data/index.json");
+    regionsIndex = await fetchJSON("/data/index.json");
     if (!regionsIndex?.regions?.length) {
       showLoadError("등록된 지역이 없습니다. 데이터 수집을 먼저 진행해주세요.");
       return;
@@ -1724,10 +1724,10 @@ async function doPrefetch() {
   const entries = (regionsIndex?.regions || []).filter(r => PREFETCH_REGIONS.includes(r.slug));
   for (const r of entries) {
     if (r.report_file) {
-      try { await fetchJSON(`./data/${r.report_file}`); } catch {}
+      try { await fetchJSON(`/data/${r.report_file}`); } catch {}
     }
     if (r.search_file) {
-      try { await fetchJSON(`./data/${r.search_file}`); } catch {}
+      try { await fetchJSON(`/data/${r.search_file}`); } catch {}
     }
   }
 }
@@ -2258,7 +2258,7 @@ async function goList() {
   document.getElementById("list-body").innerHTML =
     `<div class="load-box"><span class="spinner"></span>${regionFullName(currentRegion)} AI 추천 ${currentRegion.stats?.total ?? "?"}곳 리포트 로드 중… (1~2초)</div>`;
   try {
-    currentReport = await fetchJSON(`./data/${currentRegion.report_file}`);
+    currentReport = await fetchJSON(`/data/${currentRegion.report_file}`);
     if (!currentReport?.restaurants?.length) {
       const rn = currentRegion.name_ko || currentRegion.slug;
       document.getElementById("list-body").innerHTML =
@@ -2283,7 +2283,7 @@ async function goList() {
       if (el) el.textContent = 0;  // 프리페치 오기 전 초기화 (이전 지역 수 잔상 제거)
     });
     if (currentRegion.search_file) {
-      fetchJSON(`./data/${currentRegion.search_file}`).then(s => {
+      fetchJSON(`/data/${currentRegion.search_file}`).then(s => {
         ["tab-search-badge","tab-search-badge2"].forEach(id => {
           const el = document.getElementById(id);
           if (el) el.textContent = s?.count || 0;
@@ -2353,7 +2353,7 @@ async function goSearch() {
     `<div class="load-box"><span class="spinner"></span>${regionFullName(currentRegion)} 위생등급 식당 목록 로드 중… (1~2초)</div>`;
 
   try {
-    const url = `./data/${currentRegion.search_file}`;
+    const url = `/data/${currentRegion.search_file}`;
     window._currentSearch = await fetchJSON(url);
     if (!window._currentSearch?.restaurants?.length) {
       document.getElementById("search-body").innerHTML =
@@ -2378,7 +2378,7 @@ async function goSearch() {
       if (el) el.textContent = 0;  // 프리페치 오기 전 초기화 (이전 지역 수 잔상 제거)
     });
     if (currentRegion.report_file) {
-      fetchJSON(`./data/${currentRegion.report_file}`).then(r => {
+      fetchJSON(`/data/${currentRegion.report_file}`).then(r => {
         ["tab-ai-badge","tab-ai-badge2"].forEach(id => {
           const el = document.getElementById(id);
           if (el) el.textContent = r?.count ?? r?.restaurants?.length ?? 0;
