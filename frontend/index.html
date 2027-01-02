@@ -1599,8 +1599,11 @@ async function boot() {
     const content = document.getElementById("region-picker-content");
     if (picker) picker.classList.add("ready");
     if (content) content.setAttribute("aria-hidden", "false");
-    // 초기 해시 있으면 해당 지역·식당으로 딥링크 진입
-    if (location.hash && location.hash !== "#/" && location.hash !== "#") {
+    // 초기 path / 해시 있으면 해당 지역·식당으로 딥링크 진입
+    const pn = location.pathname;
+    const hasPathRoute = pn && pn !== "/" && pn.startsWith("/r/");
+    const hasHashRoute = location.hash && location.hash !== "#/" && location.hash !== "#";
+    if (hasPathRoute || hasHashRoute) {
       routeFromHash();
     }
     const d = new Date(regionsIndex.updated_at || "");
@@ -2122,20 +2125,29 @@ function goHome() {
 // 규칙:
 //   #/                          홈
 //   #/r/{region_slug}           그 지역 AI 추천 맛집 목록
-//   #/r/{region_slug}/search    그 지역 위생등급 식당 목록
-//   #/r/{region_slug}/s/{name}  특정 식당 리포트
-let _suppressHashSync = false;  // routeFromHash 실행 중엔 setHash 무시 (루프 방지)
+//   /r/{region_slug}/search    그 지역 위생등급 식당 목록 (path 기반)
+//   /r/{region_slug}/s/{name}  특정 식당 리포트 (path 기반)
+//
+// Vercel rewrites 로 /r/... 경로를 모두 index.html 로 서빙. JS 가 pathname 읽어 라우팅.
+// 레거시: 기존 해시(#/r/...) URL 들어온 경우 새 path 로 리다이렉트.
+let _suppressHashSync = false;
 function setHash(path) {
   if (_suppressHashSync) return;
-  const cur = location.hash.replace(/^#/, "");
-  if (cur === path) return;
-  history.replaceState(null, "", "#" + path);
+  const cur = location.pathname + location.search;
+  const target = path === "/" ? "/" : path;
+  if (cur === target) return;
+  history.replaceState(null, "", target);
 }
 function buildRestHash(regionSlug, restName) {
   return `/r/${encodeURIComponent(regionSlug)}/s/${encodeURIComponent(restName)}`;
 }
 function parseHash() {
-  const raw = location.hash.replace(/^#/, "").replace(/^\/?/, "/");
+  // 우선 pathname 확인, 기존 해시 URL 호환 위해 hash 도 fallback
+  let raw = location.pathname;
+  if ((!raw || raw === "/") && location.hash) {
+    raw = location.hash.replace(/^#/, "");
+  }
+  raw = raw.replace(/^\/?/, "/");
   if (raw === "/" || raw === "") return { view: "home" };
   const m = raw.match(/^\/r\/([^/]+)(?:\/(search|s\/(.+)))?$/);
   if (!m) return { view: "home" };
@@ -2161,7 +2173,7 @@ async function routeFromHash() {
     } else if (route.view === "rest") {
       await goList();
       const rest = currentReport?.restaurants?.find(x => (x.name || "") === route.rest);
-      if (rest) openReport(rest, false);  // 딥링크 진입 시 노크 skip
+      if (rest) openReport(rest, false);
     } else {
       await goList();
     }
@@ -2169,13 +2181,15 @@ async function routeFromHash() {
     _suppressHashSync = false;
   }
 }
+window.addEventListener("popstate", () => routeFromHash());
+// 레거시 해시 URL 받은 경우 초기 load 시 대응
 window.addEventListener("hashchange", () => routeFromHash());
 
 // 뷰 전환 시 title / description / canonical 동적 업데이트 (SEO)
 function setMeta({ title, description, path }) {
   const fullTitle = title ? `${title} | 주방문` : "주방문 — AI 추천 식당 X-레이 리포트";
   document.title = fullTitle;
-  const canonical = `https://kitchen-door.vercel.app/${path ? "#" + path : ""}`;
+  const canonical = `https://kitchen-door.vercel.app${path || "/"}`;
   const set = (sel, attr, val) => {
     const el = document.querySelector(sel);
     if (el && val != null) el.setAttribute(attr, val);
@@ -2926,7 +2940,7 @@ function renderReport(r) {
 // ============ 리포트 URL 공유 (복사 또는 Web Share) ============
 async function shareReportLink() {
   if (!currentRest || !currentRegion) return;
-  const url = `${location.origin}${location.pathname}#${buildRestHash(currentRegion.slug, currentRest.name)}`;
+  const url = `${location.origin}${buildRestHash(currentRegion.slug, currentRest.name)}`;
   const text = `${currentRest.name} · 주방문 X-레이 리포트`;
   const btn = document.getElementById("share-link-btn");
   const oldText = btn?.textContent;

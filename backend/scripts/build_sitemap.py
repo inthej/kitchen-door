@@ -3,8 +3,8 @@
 실행: uv run --project backend backend/scripts/build_sitemap.py
 결과: frontend/sitemap.xml, frontend/robots.txt
 
-현재는 해시 라우팅이라 검색엔진 색인 한계 있음.
-추후 vercel rewrites + path 기반 URL 전환 시 그대로 사용 가능.
+vercel.json rewrites 로 /r/:region, /r/:region/search, /r/:region/s/:name 경로가
+index.html 을 서빙하므로 크롤러가 실제 경로를 색인 가능.
 """
 from __future__ import annotations
 
@@ -29,9 +29,9 @@ for r in doc.get("regions", []):
     if not slug:
         continue
     if r.get("report_file"):
-        urls.append((f"{SITE}/#/r/{slug}", "0.8", "weekly"))
+        urls.append((f"{SITE}/r/{slug}", "0.8", "weekly"))
     if r.get("search_file"):
-        urls.append((f"{SITE}/#/r/{slug}/search", "0.6", "weekly"))
+        urls.append((f"{SITE}/r/{slug}/search", "0.6", "weekly"))
 
 sitemap_xml = ['<?xml version="1.0" encoding="UTF-8"?>',
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
