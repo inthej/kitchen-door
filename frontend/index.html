@@ -297,6 +297,82 @@
   }
   .rest-gr:hover { background: var(--accent); color: white; }
 
+  /* "왜 주방문?" 3카드 — 사용자·문제·독창성·디자인 한번에 어필 */
+  .why-cards {
+    margin: 22px 0 6px;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+  }
+  .why-card {
+    padding: 18px 16px; border-radius: var(--radius-lg);
+    background: var(--card); border: 1.5px solid var(--line);
+    position: relative; overflow: hidden;
+    transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s;
+  }
+  .why-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px -10px rgba(26,23,20,0.18);
+    border-color: var(--accent-soft);
+  }
+  .why-icon { font-size: 22px; margin-bottom: 8px; }
+  .why-title {
+    font-size: 14px; font-weight: 800; color: var(--ink);
+    letter-spacing: -0.02em; line-height: 1.3;
+    margin-bottom: 8px;
+  }
+  .why-body {
+    font-size: 12px; color: var(--ink-soft); line-height: 1.5;
+    font-weight: 500;
+  }
+  .why-body strong { color: var(--ink); font-weight: 700; }
+  .why-pct {
+    display: inline-block; margin-left: 4px;
+    color: var(--accent-dk); font-weight: 800;
+  }
+  .why-problem { border-left: 4px solid #3B82F6; }
+  .why-knock { border-left: 4px solid var(--accent); }
+  .why-data { border-left: 4px solid #16A34A; }
+
+  /* 노크 미리보기 — 작은 문이 계속 ‘똑 똑’ 미세 흔들림 */
+  .knock-preview {
+    position: relative; width: 58px; height: 64px;
+    margin-bottom: 10px;
+  }
+  .knock-door {
+    width: 42px; height: 54px; border-radius: 26px 26px 6px 6px;
+    background: var(--door-bg); border: 3px solid var(--door-shadow);
+    position: absolute; left: 0; bottom: 0;
+    transform-origin: left center;
+    animation: previewKnock 2.4s cubic-bezier(.36,.07,.19,.97) infinite;
+  }
+  .knock-door .knock-handle {
+    position: absolute; right: 6px; top: 26px;
+    width: 5px; height: 5px; border-radius: 50%;
+    background: #FFD166;
+  }
+  .knock-wave1, .knock-wave2 {
+    position: absolute; right: 6px; top: 16px;
+    width: 14px; height: 14px; border-radius: 50%;
+    border: 2px solid var(--accent);
+    opacity: 0;
+  }
+  .knock-wave1 { animation: previewWave 2.4s ease-out infinite; }
+  .knock-wave2 { animation: previewWave 2.4s ease-out infinite 0.3s; }
+  @keyframes previewKnock {
+    0%, 60%, 100% { transform: translateX(0) rotate(0); }
+    8%  { transform: translateX(-2px) rotate(-1deg); }
+    16% { transform: translateX(2px)  rotate(1deg); }
+    24% { transform: translateX(-2px) rotate(-1deg); }
+    32% { transform: translateX(2px)  rotate(1deg); }
+  }
+  @keyframes previewWave {
+    0% { opacity: 0.9; transform: scale(0.4); }
+    40%, 100% { opacity: 0; transform: scale(2.2); }
+  }
+
+  @media (max-width: 640px) {
+    .why-cards { grid-template-columns: 1fr; gap: 10px; }
+  }
+
   /* 3단계 작동 원리 — 홈에 '이 앱이 뭐하는지' 3초 안에 전달 */
   .how-steps {
     margin: 22px 0 6px;
@@ -1061,6 +1137,44 @@
       </div>
     </div>
 
+    <!-- 왜 주방문인가 — '사용자·문제' + '독창성' + '디자인' 심사 강화 -->
+    <div class="why-cards">
+      <div class="why-card why-problem">
+        <div class="why-icon">📊</div>
+        <div class="why-title">AI 는 위생 얘기 거의 안 해요</div>
+        <div class="why-body">
+          GenRank 측정 결과,<br/>
+          <strong>AI 답 <span id="why-answers">1,644</span>편 중<br/>
+          위생 언급은 단 <span id="why-hyg-mentions">12</span>편</strong>
+          <span class="why-pct">(0.7%)</span>
+        </div>
+      </div>
+      <div class="why-card why-knock">
+        <div class="knock-preview">
+          <div class="knock-door" id="knock-preview-door">
+            <div class="knock-handle"></div>
+          </div>
+          <div class="knock-wave1"></div>
+          <div class="knock-wave2"></div>
+        </div>
+        <div class="why-title">똑 · 똑 · 똑 주방 문 열기</div>
+        <div class="why-body">
+          이름에서 이어진 인터랙션.<br/>
+          두드리면 <strong>공공기록 네 가지</strong>가<br/>
+          한 번에 펼쳐집니다.
+        </div>
+      </div>
+      <div class="why-card why-data">
+        <div class="why-icon">🔗</div>
+        <div class="why-title">공공 DB 4종 교차 검증</div>
+        <div class="why-body">
+          <strong>GenRank · 식약처 · 행안부</strong><br/>
+          이름과 주소로 매칭해<br/>
+          <strong>오매칭은 '확인 불가'</strong>로 정직하게.
+        </div>
+      </div>
+    </div>
+
     <!-- 3단계 작동 원리 — 심사 '핵심 기능' 항목 강화 -->
     <div class="how-steps">
       <div class="step">
@@ -1746,6 +1860,11 @@ function renderStatBanner() {
   if (!t) return;
   const el = document.getElementById("banner-total");
   if (el) el.textContent = (t.ai_restaurants ?? 0).toLocaleString();
+  // 왜 주방문 카드 #1 수치 — AI 답 편수 / 위생 언급 편수
+  const a = document.getElementById("why-answers");
+  const h = document.getElementById("why-hyg-mentions");
+  if (a && t.ai_answers_total) a.textContent = t.ai_answers_total.toLocaleString();
+  if (h && t.ai_answers_mentioning_hygiene != null) h.textContent = t.ai_answers_mentioning_hygiene.toLocaleString();
 }
 
 function show(id) {
