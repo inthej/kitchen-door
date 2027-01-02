@@ -1209,8 +1209,12 @@
   .quote-text {
     font-size: 12.5px; color: var(--ink-soft); line-height: 1.55;
     font-style: italic;
-    word-break: keep-all;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
   }
+  .quote-item { overflow: hidden; }
+  .quote-list { min-width: 0; }
 
   /* AI 별 언급 횟수 바 차트 */
   .ai-bar-chart {
@@ -2145,6 +2149,8 @@ function goHome() {
     description: "ChatGPT·Claude·Gemini가 추천한 맛집이 진짜인지 공공데이터(위생등급·처분·영업상태)로 X-레이. 이미 폐업한 유령 식당도 탐지.",
     path: "/",
   });
+  // 최근 본 식당 — 리포트 열면 저장되므로 매번 갱신
+  renderRecentRestaurants();
 }
 
 // ========== 해시 라우팅 ==========
@@ -3169,6 +3175,15 @@ function buildSectionDetail(key, sec, rest) {
       rows.push(`<div class="detail-row" style="flex-direction:column; gap:8px; align-items:stretch;">
                    <span class="k" style="margin-bottom:4px;">AI 가 실제로 이렇게 말했어요</span>
                    <div class="quote-list">${quotesHTML}</div>
+                 </div>`);
+    } else if (rest.ai_count > 0 && rest.slug) {
+      // AI 언급은 있지만 본문 스니펫이 수집되지 않은 경우 — GenRank 원문으로 유도
+      rows.push(`<div class="detail-row" style="flex-direction:column; gap:6px; align-items:stretch;">
+                   <span class="k" style="margin-bottom:4px;">AI 답 원문</span>
+                   <div style="font-size:12px;color:var(--ink-ghost);line-height:1.6;">
+                     이 식당이 언급된 AI 답 본문은 GenRank 페이지에서 볼 수 있어요.<br/>
+                     <a href="https://www.genrank.com/ko-kr/e/${encodeURIComponent(rest.slug)}" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;">GenRank 에서 원문 보기 ↗</a>
+                   </div>
                  </div>`);
     }
     // GenRank 엔티티 링크 (심사 'GenRank 연결' 강화)
