@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚪 주방문 (Jubangmoon)
+# 🚪 주방문 (kitchen-door)
 
 ### **AI가 추천한 맛집, 공공데이터로 X-레이 찍어 드려요.**
 
